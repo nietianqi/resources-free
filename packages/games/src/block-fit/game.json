@@ -1,0 +1,122 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "blocks",
+    "puzzle",
+    "casual"
+  ],
+  "added": "2026-12-28",
+  "rank": 12,
+  "color": "#2a2f57",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Block Fit",
+      "seoTitle": "Block Fit: Free Block Puzzle on an 8×8 Board",
+      "index": true,
+      "tagline": "Place three pieces at a time and clear full rows and columns.",
+      "description": "There is no clock and nothing falls. You see three pieces, choose where each one goes, and clear every full row or column of the eight by eight board. Clearing on several turns in a row multiplies the points. The run ends when none of your pieces fits.",
+      "howTo": [
+        "Drag a piece onto the board. You can also press the piece and then a cell.",
+        "A full row or column disappears and makes room again.",
+        "You get three new pieces once all three are placed. Pieces cannot be turned."
+      ],
+      "tips": [
+        "Keep a three by three space free. The big square comes sooner than you think.",
+        "Clearing two lines at once gives four times the points of one.",
+        "Avoid single holes. They need a piece that rarely comes."
+      ],
+      "shots": [
+        "Two turns in: the next three pieces wait below the board, among them the large square."
+      ]
+    },
+    "zh": {
+      "title": "方块填格",
+      "seoTitle": "方块填格：免费在线方块拼图",
+      "index": true,
+      "tagline": "每次放三块，填满整行整列就能消除。",
+      "description": "没有倒计时，也没有方块下落。每次给你三块，自己决定放在哪里，填满 8×8 棋盘上的整行或整列即可消除。连续几步都有消除，得分会成倍增加。三块都放不下时，本局结束。",
+      "howTo": [
+        "把方块拖到棋盘上，也可以先点方块，再点格子。",
+        "填满的行或列会消失，腾出空间。",
+        "三块全部放完后会得到新的三块。方块不能旋转。"
+      ],
+      "tips": [
+        "留出一块 3×3 的空地，大方块来得比想象中快。",
+        "一次消两行，得分是消一行的四倍。",
+        "避免留下单个空洞，能填上它的方块很少出现。"
+      ],
+      "shots": [
+        "两轮之后：棋盘下方是接下来的三块，其中有最占地方的大方块。"
+      ]
+    },
+    "ja": {
+      "title": "ブロックフィット",
+      "seoTitle": "ブロックフィット：8×8のブロックパズル",
+      "index": true,
+      "tagline": "3つのピースを置いて、行や列をそろえて消そう。",
+      "description": "制限時間も落下もありません。配られた3つのピースの置き場所を考え、8×8の盤でそろった行や列を消していきます。続けて消すと得点が倍増します。手持ちのピースがどれも置けなくなると終了です。",
+      "howTo": [
+        "ピースを盤にドラッグします。ピースを押してからマスを押しても置けます。",
+        "そろった行や列は消えて、また場所が空きます。",
+        "3つとも置くと、新しい3つが配られます。ピースは回転できません。"
+      ],
+      "tips": [
+        "3×3の空きを残しておきましょう。大きな四角は思ったより早く来ます。",
+        "2列同時に消すと、1列の4倍の得点です。",
+        "1マスだけの穴は避けましょう。埋められるピースはめったに来ません。"
+      ],
+      "shots": [
+        "2巡したところ。盤の下に次の3ピースがあり、大きな正方形も控えています。"
+      ]
+    },
+    "es": {
+      "title": "Encaja bloques",
+      "seoTitle": "Encaja bloques: rompecabezas de bloques gratis",
+      "index": true,
+      "tagline": "Coloca tres piezas cada vez y completa filas y columnas para borrarlas.",
+      "description": "Sin reloj y sin piezas que caen. Ves tres piezas, decides dónde va cada una y borras las filas o columnas completas del tablero de ocho por ocho. Si borras en varias jugadas seguidas, los puntos se multiplican. La partida acaba cuando ninguna pieza cabe.",
+      "howTo": [
+        "Arrastra una pieza al tablero. También puedes tocar la pieza y después una casilla.",
+        "Una fila o columna completa desaparece y deja sitio.",
+        "Recibes tres piezas nuevas cuando has colocado las tres. No se pueden girar."
+      ],
+      "tips": [
+        "Guarda un hueco de tres por tres. El cuadrado grande llega antes de lo que crees.",
+        "Borrar dos líneas a la vez da cuatro veces más puntos que una.",
+        "Evita los huecos sueltos: la pieza que los llena sale muy poco."
+      ],
+      "shots": [
+        "Tras dos rondas: abajo esperan tres piezas, entre ellas el cuadrado grande."
+      ]
+    },
+    "pt": {
+      "title": "Encaixe os blocos",
+      "seoTitle": "Encaixe os blocos: quebra-cabeça de blocos",
+      "index": true,
+      "tagline": "Coloque três peças por vez e complete linhas e colunas para limpar.",
+      "description": "Sem relógio e sem peças caindo. Você vê três peças, decide onde cada uma vai e limpa as linhas ou colunas completas do tabuleiro de oito por oito. Limpar em várias jogadas seguidas multiplica os pontos. A partida acaba quando nenhuma peça cabe.",
+      "howTo": [
+        "Arraste uma peça para o tabuleiro. Também dá para tocar na peça e depois em uma casa.",
+        "Uma linha ou coluna completa some e abre espaço.",
+        "Você recebe três peças novas depois de colocar as três. Elas não podem ser giradas."
+      ],
+      "tips": [
+        "Deixe livre um espaço de três por três. O quadrado grande chega antes do que você pensa.",
+        "Limpar duas linhas de uma vez vale quatro vezes mais do que uma.",
+        "Evite buracos isolados: a peça que os preenche aparece pouco."
+      ],
+      "shots": [
+        "Depois de duas rodadas: embaixo esperam três peças, entre elas o quadrado grande."
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { indexProblems } from '@gp/games/indexing';
+import AdSlot from '../../../components/AdSlot.astro';
+import Board from '../../../components/Board.astro';
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import GameCard from '../../../components/GameCard.tsx';
+import { site } from '../../../config/site.ts';
+import { DEFAULT_LANG, LANGS, langParam, langs, path } from '../../../i18n/config.ts';
+import { reasonFor } from '../../../i18n/related.ts';
+import { categoryText, fill, pick, ui } from '../../../i18n/ui.ts';
+import Player from '../../../islands/Player.tsx';
+import Base from '../../../layouts/Base.astro';
+import { changed, dailyHref, games, indexed, textOf, toCard, translated } from '../../../lib/games.ts';
+import { SHOT, shotHref, shotsOf } from '../../../lib/shots.ts';
+import { suggestionsFor, weights } from '../../../lib/suggestions.ts';
+
+export const getStaticPaths = () =>
+  langs.flatMap((lang) => games.map((game) => ({ params: { lang: langParam(lang), slug: game.slug }, props: { lang, game } })));
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { lang, game } = Astro.props;
+const t = ui[lang];
+const text = textOf(game, lang);
+const available = translated(game);
+const listed = indexed(game);
+const contentLang = available.includes(lang) ? lang : DEFAULT_LANG;
+const category = categoryText[lang][game.category];
+const external = game.source.type === 'external' ? game.source : null;
+if (external && new URL(external.url).origin === Astro.site?.origin) {
+  throw new Error('External games need a separate origin: ' + game.slug);
+}
+const src = external ? external.url : `/play/${game.slug}/?lang=${lang}`;
+const suggestions = suggestionsFor(game).map((g) => ({ card: toCard(g, lang), note: reasonFor(game, g, lang, weights) }));
+const shots = shotsOf(game);
+const problems = indexProblems(game, shots.length);
+if (problems.length) throw new Error('Not ready for search engines. Complete the text or set index to false.\n' + problems.join('\n'));
+const page = `games/${game.slug}/`;
+const day = (date: string) => new Intl.DateTimeFormat(LANGS[lang].hreflang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date));
+const controls = new Intl.ListFormat(LANGS[lang].hreflang, { type: 'conjunction' }).format(game.input.map((i) => t[i]));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': ['VideoGame', 'WebApplication'],
+  name: text.title,
+  description: text.description,
+  url: new URL(path(contentLang, page), Astro.site).href,
+  image: new URL(`/og/${game.slug}.png`, Astro.site).href,
+  inLanguage: LANGS[contentLang].hreflang,
+  genre: category.name,
+  gamePlatform: 'Web browser',
+  applicationCategory: 'GameApplication',
+  operatingSystem: 'Any',
+  datePublished: game.added,
+  dateModified: changed(game),
+  ...(shots.length > 0 && { screenshot: shots.map((n) => new URL(shotHref(game.slug, n), Astro.site).href) }),
+  author: { '@type': 'Organization', name: external?.author ?? site.name },
+  offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+};
+const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen', 'exitFullscreen', 'favorite', 'unfavorite', 'share', 'copied');
+---
+<Base lang={lang} title={text.seoTitle ?? fill(t.gameTitle, { title: text.title })} description={text.seoDescription ?? text.tagline} page={page} available={available} indexed={listed} noindex={!listed.includes(contentLang)} image={`/og/${game.slug}.png`} jsonLd={jsonLd}>
+  <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name: category.name, href: path(lang, `category/${game.category}/`) }, { name: text.title, href: path(lang, page) }]} />
+  <h1 class="mb-4 mt-2 text-3xl">{text.title}</h1>
+  <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_17rem]">
+    <div class="min-w-0">
+      <script is:inline>addEventListener('click', (event) => { if (event.target.closest('[data-play]')) window.playPressed = true; });</script>
+      <Player client:load slug={game.slug} title={text.title} playLabel={fill(t.playGame, { title: text.title })} coverAlt={fill(t.coverAlt, { title: text.title, text: text.tagline })} lang={lang} src={src} sdk={external?.sdk ?? true} scoreOrder={game.scoreOrder} t={playerText} />
+      <AdSlot name="gameBelow" t={t} class="mt-6" />
+      <div class="mt-8 max-w-prose" lang={contentLang === lang ? undefined : LANGS[contentLang].hreflang}>
+        <p class="text-lg">{text.description}</p>
+        {game.daily && <p class="mt-4"><a class="btn-quiet" href={path(lang, dailyHref(game))}>{t.playDaily}</a></p>}
+        {shots.map((n) => (
+          <figure class="mt-6">
+            <img class="w-full rounded-xl" src={shotHref(game.slug, n)} width={SHOT.width} height={SHOT.height} loading="lazy" decoding="async" alt={fill(t.shotAlt, { title: text.title })} />
+            {text.shots[n - 1] && <figcaption class="mt-2 text-sm text-soft">{text.shots[n - 1]}</figcaption>}
+          </figure>
+        ))}
+        <h2 class="mb-3 mt-8 text-2xl">{t.howTo}</h2>
+        <ul class="list-disc space-y-2 pl-5 marker:text-soft">{text.howTo.map((line) => <li>{line}</li>)}</ul>
+        {text.facts && (
+          <>
+            <h2 class="mb-3 mt-8 text-2xl">{t.facts}</h2>
+            <ul class="list-disc space-y-2 pl-5 marker:text-soft">{text.facts.map((line) => <li>{line}</li>)}</ul>
+          </>
+        )}
+        <h2 class="mb-3 mt-8 text-2xl">{t.tips}</h2>
+        <ul class="list-disc space-y-2 pl-5 marker:text-soft">{text.tips.map((line) => <li>{line}</li>)}</ul>
+        {text.guide && (
+          <>
+            <h2 class="mb-3 mt-8 text-2xl">{text.guide.title}</h2>
+            <ol class="space-y-6">
+              {text.guide.steps.map((step) => (
+                <li class="flex flex-wrap items-start gap-x-5 gap-y-3">
+                  <Board kind={text.guide!.kind} rows={step.board} />
+                  <p class="min-w-0 flex-[1_1_16rem]">{step.text}</p>
+                </li>
+              ))}
+            </ol>
+          </>
+        )}
+        {text.stuck && (
+          <>
+            <h2 class="mb-3 mt-8 text-2xl">{t.stuck}</h2>
+            {text.stuck.map(({ q, a }) => <><h3 class="mb-1 mt-5 text-lg">{q}</h3><p>{a}</p></>)}
+          </>
+        )}
+      </div>
+      <h2 class="mb-3 mt-8 text-2xl">{t.details}</h2>
+      <dl class="grid max-w-prose grid-cols-[auto_1fr] gap-x-6 gap-y-2">
+        <dt class="text-soft">{t.category}</dt><dd><a class="text-link underline" href={path(lang, `category/${game.category}/`)}>{category.name}</a></dd>
+        <dt class="text-soft">{t.controls}</dt><dd>{controls}</dd>
+        <dt class="text-soft">{t.added}</dt><dd><time datetime={game.added}>{day(game.added)}</time></dd>
+        {game.updated && game.updated !== game.added && <><dt class="text-soft">{t.updated}</dt><dd><time datetime={game.updated}>{day(game.updated)}</time></dd></>}
+        {external && (
+          <>
+            <dt class="text-soft">{t.developer}</dt><dd>{external.authorUrl ? <a class="text-link underline" rel="noopener" href={external.authorUrl}>{external.author}</a> : external.author}</dd>
+            <dt class="text-soft">{t.license}</dt><dd>{external.license}</dd>
+          </>
+        )}
+      </dl>
+    </div>
+    <aside>
+      <AdSlot name="gameSide" t={t} class="mb-8" />
+      <h2 class="mb-4 text-2xl">{t.related}</h2>
+      <ul class="grid grid-cols-2 gap-4">{suggestions.map(({ card, note }) => <li><GameCard game={card} lang={lang} note={note} /></li>)}</ul>
+    </aside>
+  </div>
+</Base>

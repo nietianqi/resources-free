@@ -1,0 +1,118 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "cards",
+    "classic",
+    "solitaire"
+  ],
+  "added": "2026-12-28",
+  "rank": 11,
+  "color": "#1f6b4a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Klondike Solitaire",
+      "index": true,
+      "tagline": "The classic card game with drag or single-tap moves, undo and two levels.",
+      "description": "Build four suits from ace to king. On easy you turn one card at a time, on hard three. A single tap sends a card to its best place, and once every card is face up the rest plays itself. Deals are random, so not every one can be won, which is part of the game.",
+      "howTo": [
+        "Stack cards on the table in falling order and in alternating colors. Move a whole run by dragging its top card.",
+        "Bring the aces to the four places at the top and build each suit up to the king.",
+        "Press the pile at the top left for new cards. Only a king may go to an empty column."
+      ],
+      "tips": [
+        "Turn over face-down cards first. They matter more than quick points at the top.",
+        "Do not empty a column before you have a king to put there.",
+        "Undo is free, so try both ways when two moves look equally good."
+      ],
+      "shots": [
+        "Nine cards into the stock. The ace of spades can go straight to its pile."
+      ]
+    },
+    "zh": {
+      "title": "经典纸牌接龙",
+      "index": true,
+      "tagline": "经典单人纸牌，可拖动也可一点即走，支持撤销，两种难度。",
+      "description": "把四种花色从 A 叠到 K。简单难度每次翻一张，困难难度每次翻三张。轻点一张牌，它会自动去到最合适的位置；所有牌都翻开后，剩下的会自动收完。牌局随机发出，并不是每一局都能赢，这也是接龙的一部分。",
+      "howTo": [
+        "在牌桌上按从大到小、红黑交替的顺序叠牌，拖动最上面的一张可以移动整串。",
+        "把 A 放到上方四个位置，再按花色依次叠到 K。",
+        "点击左上角的牌堆翻新牌。空列只能放 K。"
+      ],
+      "tips": [
+        "优先翻开盖住的牌，这比急着往上收牌更重要。",
+        "手上没有 K 时，不要急着清空一列。",
+        "撤销不受限制，两步看起来一样好时，不妨都试试。"
+      ],
+      "shots": [
+        "牌堆翻了九张，黑桃 A 可以直接移到收牌区。"
+      ]
+    },
+    "ja": {
+      "title": "クロンダイク ソリティア",
+      "index": true,
+      "tagline": "定番のひとり用トランプ。ドラッグでもワンタップでも動かせます。",
+      "description": "4つのスートをAからKまで積み上げます。「かんたん」は1枚ずつ、「むずかしい」は3枚ずつめくります。カードをタップすると一番良い場所へ移動し、すべて表になれば残りは自動で片付きます。配札はランダムなので、クリアできない回もあります。それもこのゲームの味わいです。",
+      "howTo": [
+        "場札は数字の大きい順に、赤と黒を交互に重ねます。先頭のカードをドラッグすると、まとめて動かせます。",
+        "Aを上の4か所に置き、同じスートをKまで積み上げます。",
+        "左上の山札を押すとカードをめくります。空いた列に置けるのはKだけです。"
+      ],
+      "tips": [
+        "まず裏向きのカードを開くことを優先しましょう。",
+        "置けるKがないうちは、列を空にしないほうが得です。",
+        "元に戻すのは自由です。迷ったら両方試してみましょう。"
+      ],
+      "shots": [
+        "山札を9枚めくったところ。スペードのAはすぐに組札へ送れます。"
+      ]
+    },
+    "es": {
+      "title": "Solitario Klondike",
+      "index": true,
+      "tagline": "El solitario clásico: arrastra o toca una carta, deshaz y elige entre dos niveles.",
+      "description": "Ordena los cuatro palos del as al rey. En fácil se gira una carta cada vez, en difícil tres. Con un toque la carta va a su mejor sitio y, cuando todas están boca arriba, el resto se completa solo. El reparto es aleatorio, así que no todas las partidas se pueden ganar, y eso también es parte del juego.",
+      "howTo": [
+        "Coloca las cartas en orden descendente y alternando colores. Arrastra la primera de una serie para moverla entera.",
+        "Lleva los ases a los cuatro espacios de arriba y completa cada palo hasta el rey.",
+        "Pulsa el mazo de arriba a la izquierda para sacar cartas. En una columna vacía solo cabe un rey."
+      ],
+      "tips": [
+        "Descubre primero las cartas tapadas: valen más que subir cartas deprisa.",
+        "No vacíes una columna si no tienes un rey para ocuparla.",
+        "Deshacer es gratis. Si dudas entre dos jugadas, prueba las dos."
+      ],
+      "shots": [
+        "Nueve cartas del mazo. El as de picas puede subir directamente a su lugar."
+      ]
+    },
+    "pt": {
+      "title": "Paciência Klondike",
+      "index": true,
+      "tagline": "A paciência clássica: arraste ou toque na carta, desfaça e escolha o nível.",
+      "description": "Organize os quatro naipes do ás ao rei. No fácil você vira uma carta por vez, no difícil três. Um toque leva a carta ao melhor lugar e, quando todas estão viradas para cima, o resto se completa sozinho. As cartas são embaralhadas ao acaso, então nem toda partida tem solução, e isso faz parte do jogo.",
+      "howTo": [
+        "Empilhe as cartas em ordem decrescente, alternando as cores. Arraste a primeira de uma sequência para mover todas.",
+        "Leve os ases para os quatro espaços do alto e complete cada naipe até o rei.",
+        "Toque no monte no canto superior esquerdo para virar cartas. Só um rei pode ocupar uma coluna vazia."
+      ],
+      "tips": [
+        "Vire primeiro as cartas escondidas. Elas valem mais do que subir cartas depressa.",
+        "Não esvazie uma coluna sem ter um rei para colocar nela.",
+        "Desfazer é livre. Na dúvida entre duas jogadas, teste as duas."
+      ],
+      "shots": [
+        "Nove cartas do monte. O ás de espadas pode ir direto para a sua pilha."
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "shooting",
+    "space",
+    "reflex"
+  ],
+  "added": "2026-12-28",
+  "rank": 17,
+  "color": "#0d1230",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Star Patrol",
+      "seoTitle": "Star Patrol: Free Space Shooter Online",
+      "index": true,
+      "tagline": "Steer a small ship through drones, gunners and rocks. It fires by itself.",
+      "description": "An arcade shooter for a few minutes at a time. Your ship keeps firing, so all you have to do is steer well. Gunners aim at you, rocks take several hits, and both sometimes leave a power-up behind. The sky fills up faster the longer you last.",
+      "howTo": [
+        "Move with the arrow keys or WASD. On a touch screen, drag anywhere and the ship follows your movement.",
+        "Yellow power-ups give you up to three guns. Red ones give you a life.",
+        "You have three lives. After a hit you are safe for a moment but lose one gun."
+      ],
+      "tips": [
+        "Stay near the bottom. It gives you more time to react.",
+        "Keep moving sideways: gunners aim at the place where you are now.",
+        "Take out gunners first. Their shots limit where you can go."
+      ],
+      "shots": [
+        "Your ship fires upwards by itself while drones come down and a gunner shoots back."
+      ]
+    },
+    "zh": {
+      "title": "星际巡逻",
+      "seoTitle": "星际巡逻：免费太空飞机射击游戏",
+      "index": true,
+      "tagline": "驾驶小飞船穿过无人机、炮手和陨石，自动开火。",
+      "description": "几分钟一局的街机射击。飞船会一直开火，你只需要专心驾驶。炮手会瞄准你，陨石要打好几下，它们有时会留下强化道具。坚持越久，天空越拥挤。",
+      "howTo": [
+        "用方向键或 WASD 移动。触屏上在任意位置拖动，飞船会跟随你的手势。",
+        "黄色道具最多增加到三门炮，红色道具增加一条生命。",
+        "共有三条生命。被击中后短暂无敌，但会失去一门炮。"
+      ],
+      "tips": [
+        "待在屏幕下方，反应时间更充裕。",
+        "保持左右移动，炮手瞄准的是你当前的位置。",
+        "优先击落炮手，它们的子弹会限制你的走位。"
+      ],
+      "shots": [
+        "飞船自动向上开火，无人机俯冲而来，炮手也在还击。"
+      ]
+    },
+    "ja": {
+      "title": "スターパトロール",
+      "seoTitle": "スターパトロール：無料の宇宙シューティング",
+      "index": true,
+      "tagline": "小さな宇宙船でドローンや砲台、岩をかわそう。弾は自動で発射。",
+      "description": "数分で遊べるシューティングです。弾は自動で出るので、操縦に集中できます。砲台はあなたを狙い、岩は何発も当てないと壊れません。どちらもときどき強化アイテムを落とします。長く生き残るほど、空はにぎやかになります。",
+      "howTo": [
+        "矢印キーかWASDで移動します。タッチ画面では、どこをドラッグしても船が同じだけ動きます。",
+        "黄色のアイテムで砲が最大3門に、赤いアイテムで命が増えます。",
+        "命は3つ。被弾すると少しの間無敵になりますが、砲が1門減ります。"
+      ],
+      "tips": [
+        "画面の下のほうにいると、反応する時間が増えます。",
+        "横に動き続けましょう。砲台は今いる場所を狙います。",
+        "まず砲台を倒しましょう。弾で逃げ場が狭くなります。"
+      ],
+      "shots": [
+        "自機は自動で撃ち続け、ドローンが降下し、砲撃機が撃ち返してきます。"
+      ]
+    },
+    "es": {
+      "title": "Patrulla estelar",
+      "seoTitle": "Patrulla estelar: disparos en el espacio gratis",
+      "index": true,
+      "tagline": "Guía una pequeña nave entre drones, cañones y rocas. Dispara sola.",
+      "description": "Un juego de disparos para ratos de pocos minutos. Tu nave dispara sin parar, así que solo tienes que pilotar bien. Los cañones te apuntan, las rocas aguantan varios impactos y a veces ambos dejan una mejora. Cuanto más resistes, más se llena el cielo.",
+      "howTo": [
+        "Muévete con las flechas o WASD. En pantalla táctil, arrastra en cualquier parte y la nave seguirá tu gesto.",
+        "Las mejoras amarillas te dan hasta tres cañones. Las rojas, una vida.",
+        "Tienes tres vidas. Tras un golpe eres inmune un momento, pero pierdes un cañón."
+      ],
+      "tips": [
+        "Quédate cerca del borde inferior: tendrás más tiempo para reaccionar.",
+        "Muévete siempre de lado, porque los cañones apuntan a donde estás ahora.",
+        "Derriba primero los cañones. Sus disparos te quitan espacio."
+      ],
+      "shots": [
+        "Tu nave dispara sola hacia arriba mientras bajan los drones y un cañón responde."
+      ]
+    },
+    "pt": {
+      "title": "Patrulha estelar",
+      "seoTitle": "Patrulha estelar: tiro espacial grátis",
+      "index": true,
+      "tagline": "Guie uma pequena nave entre drones, canhões e rochas. Ela atira sozinha.",
+      "description": "Um jogo de tiro para poucos minutos por vez. A nave atira sem parar, então basta pilotar bem. Os canhões miram em você, as rochas aguentam vários tiros e às vezes os dois deixam um reforço. Quanto mais você dura, mais cheio fica o céu.",
+      "howTo": [
+        "Mova-se com as setas ou WASD. Na tela de toque, arraste em qualquer lugar e a nave segue o seu gesto.",
+        "Reforços amarelos dão até três canhões. Os vermelhos dão uma vida.",
+        "Você tem três vidas. Depois de um golpe fica protegido por um instante, mas perde um canhão."
+      ],
+      "tips": [
+        "Fique perto da parte de baixo: sobra mais tempo para reagir.",
+        "Mova-se sempre para os lados, porque os canhões miram onde você está agora.",
+        "Derrube primeiro os canhões. Os tiros deles limitam o seu caminho."
+      ],
+      "shots": [
+        "A sua nave atira sozinha para cima enquanto drones descem e um canhão revida."
+      ]
+    }
+  }
+}

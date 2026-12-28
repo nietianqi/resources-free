@@ -1,0 +1,12 @@
+:root { --bg: #f7d774; --panel: #fbe7a6; --ink: #2c2410; --muted: #6d5a24; --accent: #1f4fbf; --accent-ink: #fff; }
+.four { --c: min(calc(98cqw / 7), calc(98cqh / 6), 96px); display: grid; grid-template-columns: repeat(7, var(--c)); border-radius: calc(var(--c) * 0.2); overflow: hidden; background: #2456c9; box-shadow: 0 6px 0 #173a8c; }
+.four button { display: grid; grid-template-rows: repeat(6, var(--c)); padding: 0; border: 0; border-radius: 0; background: none; }
+.four button:hover { background: #3166e0; }
+.four button:focus-visible { outline-offset: -4px; outline-color: #fff; }
+.four span { display: grid; place-items: center; overflow: hidden; margin: 8%; border-radius: 50%; background: #173a8c; }
+.four i { width: 100%; height: 100%; border-radius: 50%; transform: translateY(-110%); }
+.four .one i { background: #ef4b4b; box-shadow: inset 0 0 0 calc(var(--c) * 0.08) #c93434; transform: none; transition: transform 260ms cubic-bezier(.5,0,.9,.6); }
+.four .two i { background: #ffd23f; box-shadow: inset 0 0 0 calc(var(--c) * 0.08) #dba91c; transform: none; transition: transform 260ms cubic-bezier(.5,0,.9,.6); }
+.four .last { outline: 3px solid #ffffffa0; }
+.four .line { outline: 4px solid #fff; animation: win 500ms 3; }
+@keyframes win { 50% { scale: 1.1; } }

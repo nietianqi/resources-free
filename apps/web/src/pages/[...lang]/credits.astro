@@ -1,0 +1,39 @@
+---
+import { path, toLang } from '../../i18n/config.ts';
+import { ui } from '../../i18n/ui.ts';
+import Base from '../../layouts/Base.astro';
+import { games, textOf } from '../../lib/games.ts';
+import { langPaths } from '../../lib/routes.ts';
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+const t = ui[lang];
+const own = games.filter((g) => g.source.type === 'internal');
+const third = games.filter((g) => g.source.type === 'external');
+const materials = games.flatMap((g) => g.materials.map((m) => ({ ...m, game: textOf(g, lang).title })));
+const software = [
+  ['Astro', 'https://astro.build', 'MIT'], ['React', 'https://react.dev', 'MIT'], ['Tailwind CSS', 'https://tailwindcss.com', 'MIT'],
+  ['Phaser', 'https://phaser.io', 'MIT'], ['howler.js', 'https://howlerjs.com', 'MIT'], ['Dexie.js', 'https://dexie.org', 'Apache-2.0'],
+  ['Fuse.js', 'https://www.fusejs.io', 'Apache-2.0'], ['Bricolage Grotesque', 'https://github.com/ateliertriay/bricolage', 'OFL-1.1'],
+];
+---
+<Base lang={lang} title={t.creditsTitle} description={t.creditsDescription} page="credits/" withAds={false}>
+  <article class="max-w-prose">
+    <h1 class="text-3xl">{t.creditsTitle}</h1>
+    <h2 class="mb-2 mt-8 text-xl">{t.creditsOwn}</h2>
+    <ul class="list-disc pl-5">{own.map((g) => <li><a class="text-link underline" href={path(lang, `games/${g.slug}/`)}>{textOf(g, lang).title}</a></li>)}</ul>
+    {third.length > 0 && (
+      <>
+        <h2 class="mb-2 mt-8 text-xl">{t.creditsThird}</h2>
+        <ul class="list-disc pl-5">{third.map((g) => <li><a class="text-link underline" href={path(lang, `games/${g.slug}/`)}>{textOf(g, lang).title}</a>{g.source.type === 'external' && ` (${g.source.author}, ${g.source.license})`}</li>)}</ul>
+      </>
+    )}
+    {materials.length > 0 && (
+      <>
+        <h2 class="mb-2 mt-8 text-xl">{t.creditsMaterials}</h2>
+        <ul class="list-disc pl-5">{materials.map((m) => <li>{m.game}: <a class="text-link underline" rel="noopener" href={m.url}>{m.name}</a> ({m.author}, {m.license}; {t.changes}: {m.changes})</li>)}</ul>
+      </>
+    )}
+    <h2 class="mb-2 mt-8 text-xl">{t.creditsSoftware}</h2>
+    <ul class="list-disc pl-5">{software.map(([name, href, license]) => <li><a class="text-link underline" rel="noopener" href={href}>{name}</a> ({license})</li>)}</ul>
+  </article>
+</Base>

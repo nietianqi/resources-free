@@ -1,0 +1,12 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import GameList from '../../../../components/GameList.astro';
+import { site } from '../../../../config/site.ts';
+import { langParam, langs } from '../../../../i18n/config.ts';
+import { games, paged } from '../../../../lib/games.ts';
+export const getStaticPaths = () =>
+  langs.flatMap((lang) => paged(games, site.pageSize).slice(1).map((list) => ({ params: { lang: langParam(lang), page: String(list.number) }, props: { lang, list } })));
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { lang, list } = Astro.props;
+---
+<GameList lang={lang} list={list} />

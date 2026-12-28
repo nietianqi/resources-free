@@ -1,0 +1,119 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "board",
+    "strategy",
+    "versus-computer"
+  ],
+  "added": "2026-12-28",
+  "rank": 23,
+  "color": "#1b6e58",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Reversi",
+      "index": true,
+      "tagline": "Trap a line of discs and turn it over. Three computer opponents.",
+      "description": "Two sides, one board and a lead that can flip on the very last move. Easy grabs whatever it can, medium thinks ahead, and hard fights for the corners and counts out the ending. You play dark and move first. Your winning streak is kept for each level.",
+      "howTo": [
+        "Place a disc so that one or more light discs lie in a straight line between it and another dark disc. They all turn dark.",
+        "Dots show where you can play. A side that cannot move is skipped.",
+        "Whoever has more discs when nobody can move wins."
+      ],
+      "tips": [
+        "Corners can never be turned back. Take them whenever you can.",
+        "Avoid the cells next to an empty corner. They hand it to your opponent.",
+        "Having few discs in the middle of the game is often good: it leaves you more moves."
+      ],
+      "shots": [
+        "Black is behind 5 to 11. The small dots show where a disc may go."
+      ]
+    },
+    "zh": {
+      "title": "黑白棋",
+      "index": true,
+      "tagline": "夹住对方的棋子把它们翻过来，三档电脑对手。",
+      "description": "两方对弈，领先优势可能在最后一步翻转。简单对手见子就吃，中等会往前想，困难则争夺角落并算清残局。你执黑先行，每个难度分别记录连胜。",
+      "howTo": [
+        "落子时，要让一排或多排白子夹在新棋子与另一颗黑子之间，它们会全部翻成黑色。",
+        "圆点表示可以落子的位置。无处可下的一方会被跳过。",
+        "双方都不能再下时，棋子多的一方获胜。"
+      ],
+      "tips": [
+        "角上的棋子永远不会被翻回去，有机会就占。",
+        "角还空着时，别下在它旁边，那等于把角送给对手。",
+        "中盘棋子少往往是好事，你可选的位置会更多。"
+      ],
+      "shots": [
+        "黑方 5 比 11 落后，小圆点标出可以落子的位置。"
+      ]
+    },
+    "ja": {
+      "title": "リバーシ",
+      "index": true,
+      "tagline": "石をはさんで裏返そう。コンピューターは3段階の強さ。",
+      "description": "最後の一手で形勢がひっくり返ることもある、二人用の盤上ゲームです。「かんたん」は取れるだけ取り、「ふつう」は少し先を読み、「むずかしい」は角を狙って終盤を読み切ります。あなたは黒で先手。難易度ごとに連勝を記録します。",
+      "howTo": [
+        "新しい石と別の黒石で、縦・横・斜めに白石をはさむと、すべて黒になります。",
+        "点の付いたマスに置けます。置けない側の番は飛ばされます。",
+        "どちらも置けなくなったとき、石の多いほうが勝ちです。"
+      ],
+      "tips": [
+        "角の石は二度と返されません。取れるときに取りましょう。",
+        "空いている角の隣は避けましょう。相手に角を渡すことになります。",
+        "中盤は石が少ないほうが有利なことも多く、打てる場所が増えます。"
+      ],
+      "shots": [
+        "黒が5対11で劣勢。小さな点は石を置ける場所です。"
+      ]
+    },
+    "es": {
+      "title": "Reversi",
+      "index": true,
+      "tagline": "Encierra una línea de fichas y dales la vuelta. Tres rivales controlados por la computadora.",
+      "description": "Dos bandos, un tablero y una ventaja que puede cambiar en la última jugada. Fácil toma todo lo que puede, medio piensa un poco más y difícil lucha por las esquinas y calcula el final. Juegas con las oscuras y empiezas tú. Se guarda tu racha en cada nivel.",
+      "howTo": [
+        "Coloca una ficha de modo que una o más claras queden en línea recta entre ella y otra oscura. Todas se vuelven oscuras.",
+        "Los puntos muestran dónde puedes jugar. Quien no puede mover pierde el turno.",
+        "Cuando nadie puede mover, gana quien tenga más fichas."
+      ],
+      "tips": [
+        "Las esquinas nunca se pierden. Ocúpalas siempre que puedas.",
+        "Evita las casillas junto a una esquina vacía: se la regalas al rival.",
+        "Tener pocas fichas a mitad de partida suele ser bueno, porque te deja más jugadas."
+      ],
+      "shots": [
+        "Las negras pierden 5 a 11. Los puntos pequeños indican dónde se puede jugar."
+      ]
+    },
+    "pt": {
+      "title": "Reversi",
+      "index": true,
+      "tagline": "Prenda uma linha de peças e vire todas. Três adversários no computador.",
+      "description": "Dois lados, um tabuleiro e uma vantagem que pode virar na última jogada. O fácil pega tudo o que pode, o médio pensa um pouco mais e o difícil briga pelos cantos e calcula o final. Você joga com as escuras e começa. A sequência de vitórias fica salva em cada nível.",
+      "howTo": [
+        "Coloque uma peça de modo que uma ou mais claras fiquem em linha reta entre ela e outra escura. Todas ficam escuras.",
+        "Os pontos mostram onde você pode jogar. Quem não pode mover perde a vez.",
+        "Quando ninguém mais pode mover, vence quem tiver mais peças."
+      ],
+      "tips": [
+        "Os cantos nunca são virados de volta. Ocupe-os sempre que puder.",
+        "Evite as casas ao lado de um canto vazio: você o entrega ao adversário.",
+        "Ter poucas peças no meio do jogo costuma ser bom, pois sobram mais jogadas."
+      ],
+      "shots": [
+        "As pretas perdem por 5 a 11. Os pontinhos mostram onde se pode jogar."
+      ]
+    }
+  }
+}

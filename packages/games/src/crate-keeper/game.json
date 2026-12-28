@@ -1,0 +1,124 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "pushing",
+    "levels",
+    "brain"
+  ],
+  "added": "2026-12-28",
+  "rank": 22,
+  "color": "#5a4a6b",
+  "scoreUnit": "level",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Crate Keeper",
+      "seoTitle": "Crate Keeper: Free Box Pushing Puzzle, 24 Levels",
+      "index": true,
+      "tagline": "Push every crate onto its mark in 24 small yards.",
+      "description": "A warehouse puzzle in the style of the old crate-pushing games. You can push but never pull, so one careless shove into a corner can cost the level. The 24 yards were designed for this site and each has been solved by computer, from four pushes up to nineteen.",
+      "howTo": [
+        "Move with the arrow keys or by swiping. Walking into a crate pushes it.",
+        "Press a free floor cell to walk there directly.",
+        "A level is done when every crate stands on a red mark. Undo takes back single steps."
+      ],
+      "tips": [
+        "Before each push, ask where the crate can go afterwards.",
+        "A crate in a corner without a mark is stuck for good.",
+        "Work out which crate belongs to the mark that is hardest to reach, and place that one first."
+      ],
+      "shots": [
+        "Yard 1: one crate on the left, one red mark in the far corner."
+      ]
+    },
+    "zh": {
+      "title": "推箱子",
+      "seoTitle": "推箱子：24 关免费在线玩",
+      "index": true,
+      "tagline": "24 个小仓库，把每个箱子推到标记上。",
+      "description": "经典推箱子玩法的仓库谜题。箱子只能推不能拉，一不小心推进角落，这一关可能就输了。24 个关卡均为本站设计，每一关都由电脑验证可解，最少推动次数从 4 次到 19 次。",
+      "howTo": [
+        "用方向键或滑动来移动，走向箱子就会推动它。",
+        "点击空地可以直接走过去。",
+        "所有箱子都在红色标记上时过关。撤销可以逐步退回。"
+      ],
+      "tips": [
+        "每推一次之前，先想想箱子之后还能去哪里。",
+        "被推进没有标记的角落，箱子就再也出不来了。",
+        "先找出最难到达的标记，把对应的箱子先放好。"
+      ],
+      "shots": [
+        "第 1 关：左侧一个箱子，远处角落一个红色目标。"
+      ]
+    },
+    "ja": {
+      "title": "クレートキーパー",
+      "seoTitle": "クレートキーパー：箱を押す倉庫パズル",
+      "index": true,
+      "tagline": "24の小さな倉庫で、すべての箱を印の上へ押そう。",
+      "description": "昔ながらの箱押しタイプの倉庫パズルです。箱は押せても引けないので、うっかり角に押し込むと行き詰まります。24の倉庫はこのサイトのために作り、どれもコンピューターで解けることを確認済みです。最短の押し回数は4回から19回までです。",
+      "howTo": [
+        "矢印キーかスワイプで移動します。箱に向かって進むと押せます。",
+        "空いている床を押すと、そこまで歩きます。",
+        "すべての箱が赤い印に乗ればクリア。「元に戻す」で一歩ずつ戻れます。"
+      ],
+      "tips": [
+        "押す前に、その箱が次にどこへ行けるかを考えましょう。",
+        "印のない角に入った箱は、もう動かせません。",
+        "一番届きにくい印に合う箱を見つけて、先に置きましょう。"
+      ],
+      "shots": [
+        "レベル1。左に箱が1つ、奥の角に赤い印が1つあります。"
+      ]
+    },
+    "es": {
+      "title": "Guardián de cajas",
+      "seoTitle": "Guardián de cajas: empuja cajas en 24 niveles",
+      "index": true,
+      "tagline": "Empuja todas las cajas hasta su marca en 24 pequeños almacenes.",
+      "description": "Un rompecabezas de almacén al estilo de los juegos clásicos de empujar cajas. Puedes empujar, pero nunca arrastrar, así que un descuido en una esquina puede costarte el nivel. Los 24 almacenes se han diseñado para este sitio y una computadora resolvió cada uno, desde cuatro empujones hasta diecinueve.",
+      "howTo": [
+        "Muévete con las flechas o deslizando. Al caminar hacia una caja la empujas.",
+        "Pulsa una casilla libre para ir directamente.",
+        "El nivel termina cuando todas las cajas están sobre una marca roja. Deshacer retrocede paso a paso."
+      ],
+      "tips": [
+        "Antes de empujar, piensa adónde podrá ir la caja después.",
+        "Una caja en una esquina sin marca ya no se puede mover.",
+        "Averigua qué caja va a la marca más difícil y colócala primero."
+      ],
+      "shots": [
+        "Almacén 1: una caja a la izquierda y una marca roja en la esquina opuesta."
+      ]
+    },
+    "pt": {
+      "title": "Guardião das caixas",
+      "seoTitle": "Guardião das caixas: empurre caixas em 24 fases",
+      "index": true,
+      "tagline": "Empurre todas as caixas até as marcas em 24 pequenos depósitos.",
+      "description": "Um quebra-cabeça de depósito no estilo dos jogos clássicos de empurrar caixas. Dá para empurrar, mas nunca puxar, então um descuido no canto pode custar o nível. Os 24 depósitos foram feitos para este site e cada um foi resolvido por computador, de quatro a dezenove empurrões.",
+      "howTo": [
+        "Mova-se com as setas ou deslizando. Andar em direção a uma caixa a empurra.",
+        "Toque em uma casa livre para ir direto até ela.",
+        "O nível termina quando todas as caixas estão sobre uma marca vermelha. Desfazer volta passo a passo."
+      ],
+      "tips": [
+        "Antes de empurrar, pense para onde a caixa poderá ir depois.",
+        "Uma caixa em um canto sem marca não sai mais.",
+        "Descubra qual caixa vai para a marca mais difícil e coloque essa primeiro."
+      ],
+      "shots": [
+        "Pátio 1: uma caixa à esquerda e uma marca vermelha no canto oposto."
+      ]
+    }
+  }
+}

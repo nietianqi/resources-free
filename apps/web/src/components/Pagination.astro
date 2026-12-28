@@ -1,0 +1,18 @@
+---
+import { fill, type UI } from '../i18n/ui.ts';
+interface Props { number: number; total: number; href: (page: number) => string; t: UI }
+const { number, total, href, t } = Astro.props;
+const shown = Array.from({ length: total }, (_, i) => i + 1).filter((n) => n === 1 || n === total || Math.abs(n - number) < 3);
+---
+{total > 1 && (
+  <nav class="mt-10 flex flex-wrap items-center justify-center gap-2" aria-label={t.pagination}>
+    {number > 1 && <a class="btn-quiet" rel="prev" href={href(number - 1)}>{t.previous}</a>}
+    {shown.map((n, i) => (
+      <>
+        {i > 0 && n - shown[i - 1] > 1 && <span aria-hidden="true">…</span>}
+        <a class:list={['btn-quiet', n === number && 'border-link font-bold']} href={href(n)} aria-label={fill(t.page, { n })} aria-current={n === number ? 'page' : undefined}>{n}</a>
+      </>
+    ))}
+    {number < total && <a class="btn-quiet" rel="next" href={href(number + 1)}>{t.next}</a>}
+  </nav>
+)}

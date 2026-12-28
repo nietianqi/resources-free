@@ -1,0 +1,128 @@
+---
+import '../styles/global.css';
+import { ads } from '../config/ads.ts';
+import { site } from '../config/site.ts';
+import SearchBox from '../islands/SearchBox.tsx';
+import { DEFAULT_LANG, LANGS, langs, path, type Lang } from '../i18n/config.ts';
+import { categoryText, pick, ui } from '../i18n/ui.ts';
+import { usedCategories } from '../lib/games.ts';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Path without the language prefix, for example "games/snake/". */
+  page: string;
+  /** Languages in which this page has its own content. */
+  available?: Lang[];
+  /** Languages that search engines may list. Same as available unless a translation is still held back. */
+  indexed?: Lang[];
+  image?: string;
+  noindex?: boolean;
+  jsonLd?: object;
+  /** Loads the AdSense script. Off for pages without content of their own. */
+  withAds?: boolean;
+}
+const { lang, title, description, page, available = langs, indexed = available, image = '/og/site.png', noindex = false, jsonLd, withAds = true } = Astro.props;
+const t = ui[lang];
+const absolute = (target: string) => new URL(target, Astro.site).href;
+const canonical = absolute(path(available.includes(lang) ? lang : DEFAULT_LANG, page));
+const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
+const nav = [
+  { href: path(lang, 'games/'), page: 'games/', label: t.allGames },
+  { href: path(lang, 'top/'), page: 'top/', label: t.top },
+  { href: path(lang, 'my-games/'), page: 'my-games/', label: t.library },
+];
+const footer = [
+  { href: path(lang, 'about/'), label: t.about },
+  { href: path(lang, 'privacy/'), label: t.privacy },
+  { href: path(lang, 'credits/'), label: t.credits },
+];
+const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
+---
+<!doctype html>
+<html lang={LANGS[lang].hreflang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : (
+      <>
+        <link rel="canonical" href={canonical} />
+        {indexed.map((l) => <link rel="alternate" hreflang={LANGS[l].hreflang} href={absolute(path(l, page))} />)}
+        <link rel="alternate" hreflang="x-default" href={absolute(path(indexed.includes(DEFAULT_LANG) ? DEFAULT_LANG : indexed[0], page))} />
+      </>
+    )}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={absolute(image)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0d3b42" />
+    <link rel="icon" href="/icon-96.png" type="image/png" sizes="96x96" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    {jsonLd && <script is:inline type="application/ld+json" set:html={JSON.stringify(jsonLd).replace(/</g, '\\u003c')} />}
+    {withAds && ads.client && (
+      <>
+        <script is:inline async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ads.client}`} crossorigin="anonymous"></script>
+        {ads.h5 && <script is:inline>window.adsbygoogle = window.adsbygoogle || []; window.adBreak = window.adConfig = function (o) { window.adsbygoogle.push(o); };</script>}
+      </>
+    )}
+    {site.analyticsToken && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: site.analyticsToken })}></script>}
+  </head>
+  <body>
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-sun focus:p-3 focus:text-sun-ink">{t.skip}</a>
+    <div id="lang-hint" class="on-bar bg-link px-4 py-2 text-center text-page" hidden><a class="underline" href="/"></a></div>
+    <header class="on-bar bg-bar text-bar-ink">
+      <div class="wrap flex flex-wrap items-center gap-x-6 gap-y-2 py-3">
+        <a href={path(lang)} class="flex items-center gap-2 font-display text-2xl font-bold">
+          <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M3 29V3h9l9 13V3h8v26h-9L11 16v13z" fill="#ffc933"></path></svg>
+          {site.name}
+        </a>
+        <nav aria-label={t.menu} class="order-last flex w-full gap-1 overflow-x-auto md:order-none md:w-auto">
+          {nav.map((item) => (
+            <a href={item.href} aria-current={page.startsWith(item.page) ? 'page' : undefined} class="whitespace-nowrap rounded-lg px-3 py-2 text-bar-soft hover:bg-bar-field hover:text-bar-ink aria-[current=page]:bg-bar-field aria-[current=page]:text-bar-ink">{item.label}</a>
+          ))}
+        </nav>
+        <details class="relative ml-auto md:order-last md:ml-0">
+          <summary class="flex min-h-11 list-none items-center gap-2 rounded-lg px-2 hover:bg-bar-field [&::-webkit-details-marker]:hidden">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg>
+            <span class="sr-only">{t.language}: </span>{LANGS[lang].label}
+          </summary>
+          <ul class="absolute right-0 z-40 mt-1 min-w-44 rounded-xl border border-line bg-surface p-1 text-ink shadow-lg">
+            {langs.map((l) => <li><a class="block rounded-lg px-3 py-2 hover:bg-page aria-[current=true]:font-bold" lang={LANGS[l].hreflang} hreflang={LANGS[l].hreflang} href={path(l, page)} aria-current={l === lang ? 'true' : undefined}>{LANGS[l].label}</a></li>)}
+          </ul>
+        </details>
+        <div class="w-full md:ml-auto md:w-72"><SearchBox client:load lang={lang} t={searchText} /></div>
+      </div>
+    </header>
+    <main id="main" class="wrap flex-1 py-6 md:py-8"><slot /></main>
+    <footer class="mt-8 border-t border-line bg-surface">
+      <div class="wrap flex flex-wrap justify-between gap-x-12 gap-y-6 py-8 text-sm">
+        <ul class="flex flex-wrap gap-x-5 gap-y-2">
+          {usedCategories.map((c) => <li><a class="hover:text-link hover:underline" href={path(lang, `category/${c}/`)}>{categoryText[lang][c].name}</a></li>)}
+        </ul>
+        <ul class="flex flex-wrap gap-x-5 gap-y-2 text-soft">
+          {footer.map((item) => <li><a class="hover:text-link hover:underline" href={item.href}>{item.label}</a></li>)}
+        </ul>
+      </div>
+    </footer>
+    <script is:inline define:vars={{ here: lang, pages: Object.fromEntries(available.map((l) => [l, { href: path(l, page), text: ui[l].switchTo, lang: LANGS[l].hreflang }])) }}>
+      // Offers the visitor's own language. It never redirects, so search engines and shared links stay put.
+      const wanted = (navigator.languages || []).map((l) => l.toLowerCase().split('-')[0]).find((l) => l === here || pages[l]);
+      if (wanted && wanted !== here) {
+        const bar = document.getElementById('lang-hint');
+        const link = bar.firstElementChild;
+        Object.assign(link, { href: pages[wanted].href, textContent: pages[wanted].text, lang: pages[wanted].lang });
+        bar.hidden = false;
+      }
+    </script>
+  </body>
+</html>

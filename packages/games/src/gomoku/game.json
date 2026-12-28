@@ -1,0 +1,389 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "board",
+    "strategy",
+    "versus-computer"
+  ],
+  "added": "2026-12-28",
+  "rank": 7,
+  "color": "#925d2f",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Gomoku",
+      "seoTitle": "Gomoku: Play Five in a Row Against the Computer",
+      "seoDescription": "Play Gomoku free against the computer on a 15×15 board. Easy leaves openings, hard reads four moves ahead. Three diagrams show when to block and how to win.",
+      "index": true,
+      "tagline": "Five in a row against the computer, relaxed or sharp.",
+      "description": "Gomoku takes a minute to learn: be the first to line up five stones on a fifteen by fifteen board. The easy opponent plays sensibly but leaves openings. The hard one looks several moves ahead and punishes loose play. You always move first, and your winning streak is kept for each level.",
+      "pick": "An easy opponent for learning and a hard one that reads four moves ahead.",
+      "howTo": [
+        "You play black and place the first stone on any crossing.",
+        "Take turns with the computer. Five in a row wins, in any direction including diagonals.",
+        "Use undo to take back your last move and the reply to it."
+      ],
+      "facts": [
+        "You always play black and move first. There are no forbidden moves, and more than five in a row also wins.",
+        "Easy picks at random among the moves it rates well. It still takes a win when it sees one and stops a line that is about to reach five.",
+        "Hard compares its ten best moves and reads four moves ahead: two of its own and two of yours.",
+        "Undo takes back your last stone and the reply, as often as you like, until the game is over.",
+        "A loss resets the winning streak of that level. A draw leaves it as it is."
+      ],
+      "tips": [
+        "Three in a row with both ends open must be answered at once.",
+        "Aim to build two threats with one stone. The computer can block only one of them.",
+        "Place stones that block and extend your own line at the same time."
+      ],
+      "guide": {
+        "title": "When to block and how to win",
+        "kind": "gomoku",
+        "steps": [
+          {
+            "board": [
+              "....X....",
+              "..*OOO*..",
+              "...X.X..."
+            ],
+            "text": "White has three in a row and both ends are open. Left alone, it becomes a four with two open ends, and you can close only one. Block now, at either green point."
+          },
+          {
+            "board": [
+              ".X..X....",
+              ".OO*OO...",
+              "..X.X...."
+            ],
+            "text": "A line with a hole is just as dangerous. White needs only the green point for five. The ends do not matter here: the hole is the one move that saves you."
+          },
+          {
+            "board": [
+              ".........",
+              ".....X.O.",
+              ".O...X...",
+              "...XX*...",
+              "...O..O..",
+              "........."
+            ],
+            "text": "This is how you win. A black stone on the green point makes a row of three and a column of three, all with open ends. White can stop only one, and the other grows into an open four."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "I block every threat and still lose. Why?",
+          "a": "Blocking alone leaves the first move to the computer. When you have two ways to block, take the one that also gives you two or three stones in a line, so that it has to answer you."
+        },
+        {
+          "q": "How do I beat the hard level?",
+          "a": "Stay near the center, where lines run in all directions, and prepare threats that cross in one point. It reads four moves ahead, so plans that need more quiet moves than that can surprise it."
+        }
+      ],
+      "shots": [
+        "An early fight around the center. The dot marks the latest stone.",
+        "Hard level: white has three in a row with both ends open. Black has to block now."
+      ]
+    },
+    "zh": {
+      "title": "五子棋",
+      "seoTitle": "五子棋：与电脑对弈，附攻防图解",
+      "seoDescription": "在 15×15 棋盘上免费与电脑下五子棋。简单难度会留破绽，困难难度往前算四步，并用三个图解说明何时该挡、怎样取胜。",
+      "index": true,
+      "tagline": "与电脑对弈，先连成五子者胜，可选轻松或高手难度。",
+      "description": "五子棋一分钟就能学会：在 15×15 的棋盘上，谁先把五颗棋子连成一线就获胜。简单难度的电脑下得中规中矩，但会留下破绽；困难难度会往前多算几步，不放过松散的棋。你始终先手，每种难度都会记录连胜次数。",
+      "pick": "简单难度适合入门，困难难度会往前算四步。",
+      "howTo": [
+        "你执黑先行，可以落在任意交叉点。",
+        "与电脑轮流落子，横、竖、斜任意方向连成五子即获胜。",
+        "点击撤销可以收回你的上一步和电脑的应手。"
+      ],
+      "facts": [
+        "你始终执黑先行，没有禁手，连成六子以上也算赢。",
+        "简单难度会在评价较高的着法里随机挑一个，但能赢时会赢，也会挡住即将连成的五子。",
+        "困难难度比较十个最佳着法，并往前算四步：它两步，你两步。",
+        "对局结束前，撤销可以不限次数地收回你的上一子和电脑的应手。",
+        "输一局，该难度的连胜清零；平局不影响连胜。"
+      ],
+      "tips": [
+        "两端都空着的三连必须马上应对。",
+        "争取用一颗棋子同时形成两处威胁，电脑只能挡住一处。",
+        "尽量下既能防守又能延长自己棋形的位置。"
+      ],
+      "guide": {
+        "title": "什么时候该挡，怎样才能赢",
+        "kind": "gomoku",
+        "steps": [
+          {
+            "board": [
+              "....X....",
+              "..*OOO*..",
+              "...X.X..."
+            ],
+            "text": "白棋三连，两端都空。放着不管，就会变成两端都空的四连，而你只能堵一头。现在就要挡，两个绿圈任选其一。"
+          },
+          {
+            "board": [
+              ".X..X....",
+              ".OO*OO...",
+              "..X.X...."
+            ],
+            "text": "中间有空的一排同样危险。白棋只差绿圈就连成五子。这里两端不重要，唯一能救你的一手就是填上空位。"
+          },
+          {
+            "board": [
+              ".........",
+              ".....X.O.",
+              ".O...X...",
+              "...XX*...",
+              "...O..O..",
+              "........."
+            ],
+            "text": "取胜靠这一手。黑棋下在绿圈，横竖同时形成三连，端点全部空着。白棋只能挡一条，另一条就会长成活四。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "每次都挡住了，为什么还是输？",
+          "a": "只防守就把主动权让给了电脑。有两种挡法时，选能让自己也连成两三子的那一手，迫使它来应对你。"
+        },
+        {
+          "q": "怎样战胜困难难度？",
+          "a": "待在中心附近，那里各个方向都能连线，并准备在同一点交叉的威胁。它只往前算四步，需要更多铺垫的计划有机会让它措手不及。"
+        }
+      ],
+      "shots": [
+        "围绕中心的开局争夺，圆点标出最后一手。",
+        "困难难度：白棋已成两端都空的三连，黑棋必须马上挡。"
+      ]
+    },
+    "ja": {
+      "title": "五目並べ",
+      "seoTitle": "五目並べ：コンピューターと無料対局、図解つき",
+      "seoDescription": "15×15の盤でコンピューターと五目並べを無料対局。「かんたん」は隙があり、「むずかしい」は4手先を読みます。止めどきと勝ち方を3つの図で解説しています。",
+      "index": true,
+      "tagline": "コンピューターと対局。先に5つ並べたほうが勝ち。",
+      "description": "ルールはすぐに覚えられます。15×15の盤で、先に石を5つ並べたほうの勝ちです。「かんたん」は堅実ですが隙を見せ、「むずかしい」は数手先を読んで甘い手を咎めます。先手は常にあなたで、難易度ごとに連勝記録が残ります。",
+      "pick": "覚えるのにちょうどよい「かんたん」と、4手先を読む「むずかしい」がそろっています。",
+      "howTo": [
+        "あなたは黒番です。好きな交点に最初の石を置きます。",
+        "コンピューターと交互に打ち、縦・横・斜めのいずれかに5つ並べれば勝ちです。",
+        "「元に戻す」で自分の手と相手の応手を取り消せます。"
+      ],
+      "facts": [
+        "あなたは常に黒番で先手です。禁じ手はなく、6つ以上並べても勝ちになります。",
+        "「かんたん」は評価の高い手の中からランダムに選びます。それでも勝てる手は逃さず、五連は防ぎます。",
+        "「むずかしい」は有力な10手を比べ、自分の2手とあなたの2手、合わせて4手先まで読みます。",
+        "「元に戻す」は対局が終わるまで何度でも使え、自分の石と相手の応手を取り消します。",
+        "負けるとその難易度の連勝が0に戻ります。引き分けでは変わりません。"
+      ],
+      "tips": [
+        "両端が空いた三連は、すぐに止めなければなりません。",
+        "1手で2つの脅威を作りましょう。相手が防げるのは片方だけです。",
+        "相手を止めながら自分の列も伸びる場所を探しましょう。"
+      ],
+      "guide": {
+        "title": "止めどきと勝ち方",
+        "kind": "gomoku",
+        "steps": [
+          {
+            "board": [
+              "....X....",
+              "..*OOO*..",
+              "...X.X..."
+            ],
+            "text": "白が三連で、両端が空いています。放っておくと両端の空いた四連になり、片方しか止められません。緑の印のどちらかを今すぐ止めます。"
+          },
+          {
+            "board": [
+              ".X..X....",
+              ".OO*OO...",
+              "..X.X...."
+            ],
+            "text": "間が空いた並びも同じくらい危険です。白は緑の印に打てば五連になります。両端は関係なく、助かる手はその間だけです。"
+          },
+          {
+            "board": [
+              ".........",
+              ".....X.O.",
+              ".O...X...",
+              "...XX*...",
+              "...O..O..",
+              "........."
+            ],
+            "text": "勝つための形です。緑の印に黒を打つと、横と縦に三連が同時にでき、どの端も空いています。白が止められるのは片方だけで、もう一方が両端の空いた四連に育ちます。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "全部止めているのに負けてしまいます。",
+          "a": "守るだけでは、主導権が相手に渡ります。止め方が2つあるときは、自分の石も2つ3つ並ぶほうを選び、相手に受けさせましょう。"
+        },
+        {
+          "q": "「むずかしい」に勝つには？",
+          "a": "どの方向にも並べやすい中央付近で戦い、1点で交わる狙いを準備します。相手が読むのは4手先までなので、それより長い準備には気づきにくくなります。"
+        }
+      ],
+      "shots": [
+        "中央での序盤の攻防。印の付いた石が最後の一手です。",
+        "「むずかしい」の局面。白の三連は両端が空いており、黒はすぐに止める必要があります。"
+      ]
+    },
+    "es": {
+      "title": "Gomoku: Cinco en Línea",
+      "seoTitle": "Gomoku: cinco en línea contra la computadora",
+      "seoDescription": "Juega gomoku gratis contra la computadora en un tablero de 15×15. Fácil deja huecos y difícil calcula cuatro jugadas. Tres diagramas enseñan a bloquear y a ganar.",
+      "index": true,
+      "tagline": "Cinco en línea contra la computadora, en nivel tranquilo o exigente.",
+      "description": "El gomoku se aprende en un minuto: gana quien alinea cinco piedras en un tablero de quince por quince. El rival fácil juega con sentido, pero deja huecos. El difícil calcula varias jugadas y castiga los descuidos. Siempre empiezas tú, y se guarda tu racha de victorias en cada nivel.",
+      "pick": "Un rival fácil para aprender y otro difícil que calcula cuatro jugadas.",
+      "howTo": [
+        "Juegas con negras y pones la primera piedra en cualquier cruce.",
+        "Juegan por turnos tú y la computadora. Gana quien logra cinco en línea en cualquier dirección, también en diagonal.",
+        "Deshacer retira tu última jugada y la respuesta de la computadora."
+      ],
+      "facts": [
+        "Siempre juegas con negras y empiezas. No hay jugadas prohibidas, y más de cinco en línea también gana.",
+        "Fácil elige al azar entre las jugadas que valora bien. Aun así aprovecha una victoria y bloquea un cinco.",
+        "Difícil compara sus diez mejores jugadas y calcula cuatro por delante: dos suyas y dos tuyas.",
+        "Deshacer retira tu última piedra y la respuesta, tantas veces como quieras, hasta que termine la partida.",
+        "Perder pone a cero la racha de ese nivel. Un empate no la cambia."
+      ],
+      "tips": [
+        "Un tres con los dos extremos libres hay que frenarlo enseguida.",
+        "Busca crear dos amenazas con una sola piedra: el rival solo puede tapar una.",
+        "Coloca piedras que bloqueen y a la vez alarguen tu propia línea."
+      ],
+      "guide": {
+        "title": "Cuándo bloquear y cómo ganar",
+        "kind": "gomoku",
+        "steps": [
+          {
+            "board": [
+              "....X....",
+              "..*OOO*..",
+              "...X.X..."
+            ],
+            "text": "Las blancas tienen tres en línea con los dos extremos libres. Si las dejas, harán un cuatro abierto por ambos lados y solo podrás cerrar uno. Bloquea ya en uno de los puntos verdes."
+          },
+          {
+            "board": [
+              ".X..X....",
+              ".OO*OO...",
+              "..X.X...."
+            ],
+            "text": "Una línea con un hueco es igual de peligrosa. A las blancas solo les falta el punto verde. Aquí los extremos no importan: el hueco es la única jugada que te salva."
+          },
+          {
+            "board": [
+              ".........",
+              ".....X.O.",
+              ".O...X...",
+              "...XX*...",
+              "...O..O..",
+              "........."
+            ],
+            "text": "Así se gana. Una piedra negra en el punto verde forma tres en fila y tres en columna, todo con extremos libres. Las blancas solo paran una, y la otra crece hasta un cuatro abierto."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Bloqueo todo y aun así pierdo. ¿Por qué?",
+          "a": "Si solo bloqueas, la computadora lleva la iniciativa. Cuando haya dos maneras de bloquear, elige la que también te dé dos o tres piedras en línea, para que tenga que responderte."
+        },
+        {
+          "q": "¿Cómo gano en difícil?",
+          "a": "Quédate cerca del centro, donde hay líneas en todas las direcciones, y prepara amenazas que se crucen en un punto. Calcula cuatro jugadas, así que un plan más largo puede sorprenderla."
+        }
+      ],
+      "shots": [
+        "Lucha inicial en el centro. El punto marca la última piedra.",
+        "Nivel difícil: las blancas tienen tres con los dos extremos libres. Las negras deben bloquear ya."
+      ]
+    },
+    "pt": {
+      "title": "Gomoku: Cinco em Linha",
+      "seoTitle": "Gomoku: cinco em linha contra o computador",
+      "seoDescription": "Jogue gomoku grátis contra o computador em um tabuleiro de 15×15. Fácil deixa brechas e difícil calcula quatro jogadas. Três diagramas ensinam a bloquear e a vencer.",
+      "index": true,
+      "tagline": "Cinco em linha contra o computador, no nível leve ou afiado.",
+      "description": "Gomoku se aprende em um minuto: vence quem alinhar cinco pedras primeiro em um tabuleiro de quinze por quinze. O adversário fácil joga com bom senso, mas deixa brechas. O difícil calcula várias jogadas e castiga descuidos. Você sempre começa, e a sequência de vitórias fica salva em cada nível.",
+      "pick": "Um rival fácil para aprender e um difícil que calcula quatro jogadas.",
+      "howTo": [
+        "Você joga com as pretas e coloca a primeira pedra em qualquer cruzamento.",
+        "Alterne com o computador. Vence quem fizer cinco em linha em qualquer direção, inclusive na diagonal.",
+        "Desfazer retira a sua última jogada e a resposta do computador."
+      ],
+      "facts": [
+        "Você sempre joga com as pretas e começa. Não há jogadas proibidas, e mais de cinco em linha também vence.",
+        "Fácil escolhe ao acaso entre as jogadas que avalia bem. Mesmo assim aproveita uma vitória e bloqueia um cinco.",
+        "Difícil compara as dez melhores jogadas e calcula quatro à frente: duas dele e duas suas.",
+        "Desfazer retira a sua última pedra e a resposta, quantas vezes quiser, até a partida acabar.",
+        "Perder zera a sequência daquele nível. Um empate não muda nada."
+      ],
+      "tips": [
+        "Três em linha com as duas pontas livres precisa ser bloqueado na hora.",
+        "Tente criar duas ameaças com uma só pedra: o adversário só bloqueia uma.",
+        "Coloque pedras que bloqueiem e, ao mesmo tempo, aumentem a sua linha."
+      ],
+      "guide": {
+        "title": "Quando bloquear e como vencer",
+        "kind": "gomoku",
+        "steps": [
+          {
+            "board": [
+              "....X....",
+              "..*OOO*..",
+              "...X.X..."
+            ],
+            "text": "As brancas têm três em linha com as duas pontas livres. Se você deixar, farão um quatro aberto dos dois lados, e só dará para fechar um. Bloqueie agora em um dos pontos verdes."
+          },
+          {
+            "board": [
+              ".X..X....",
+              ".OO*OO...",
+              "..X.X...."
+            ],
+            "text": "Uma linha com um buraco é igualmente perigosa. Para as brancas só falta o ponto verde. Aqui as pontas não importam: o buraco é a única jogada que salva você."
+          },
+          {
+            "board": [
+              ".........",
+              ".....X.O.",
+              ".O...X...",
+              "...XX*...",
+              "...O..O..",
+              "........."
+            ],
+            "text": "É assim que se vence. Uma pedra preta no ponto verde forma três na horizontal e três na vertical, tudo com pontas livres. As brancas só param uma, e a outra vira um quatro aberto."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Bloqueio tudo e mesmo assim perco. Por quê?",
+          "a": "Se você só bloqueia, a iniciativa fica com o computador. Quando houver duas formas de bloquear, escolha a que também dê a você duas ou três pedras em linha, para ele ter de responder."
+        },
+        {
+          "q": "Como venço no difícil?",
+          "a": "Fique perto do centro, onde há linhas em todas as direções, e prepare ameaças que se cruzem em um ponto. Ele calcula quatro jogadas, então um plano mais longo pode surpreendê-lo."
+        }
+      ],
+      "shots": [
+        "Disputa inicial no centro. O ponto marca a última pedra.",
+        "Nível difícil: as brancas têm três com as duas pontas livres. As pretas precisam bloquear agora."
+      ]
+    }
+  }
+}

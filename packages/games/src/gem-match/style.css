@@ -1,0 +1,9 @@
+:root { --bg: #14264d; --panel: #24407a; --muted: #b3c4ea; }
+.gems { --s: min(100cqw, 100cqh); --c: calc(var(--s) / 8); position: relative; width: var(--s); height: var(--s); border-radius: 12px; overflow: hidden; touch-action: none; background: repeating-conic-gradient(#1c3466 0 25%, #203b73 0 50%) 0 0 / calc(var(--c) * 2) calc(var(--c) * 2); }
+.gems button { position: absolute; left: 0; top: 0; width: var(--c); height: var(--c); padding: 0; border: 0; background: none; transform: translate(calc(var(--x) * 100%), calc(var(--y) * 100%)); transition: transform 190ms cubic-bezier(.3,.9,.5,1), opacity 150ms; touch-action: none; }
+.gems svg { display: block; width: 100%; height: 100%; transition: scale 150ms; }
+.gems .on svg { scale: 1.16; }
+.gems .on::before { content: ''; position: absolute; inset: 3%; border-radius: 10px; border: 3px solid #fff; }
+.gems .hint svg { animation: nod 500ms 3; }
+.gems .gone { opacity: 0; } .gems .gone svg { scale: 0.3; }
+@keyframes nod { 50% { scale: 1.2; } }

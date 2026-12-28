@@ -1,0 +1,78 @@
+---
+import AdSlot from '../../components/AdSlot.astro';
+import GameCard from '../../components/GameCard.tsx';
+import GameGrid from '../../components/GameGrid.astro';
+import { site } from '../../config/site.ts';
+import { LANGS, path, toLang } from '../../i18n/config.ts';
+import { categoryText, fill, pick, ui } from '../../i18n/ui.ts';
+import PlayerRails from '../../islands/PlayerRails.tsx';
+import Base from '../../layouts/Base.astro';
+import { dailyHref, games, inCategory, isSmall, newest, toCard, usedCategories } from '../../lib/games.ts';
+import { langPaths } from '../../lib/routes.ts';
+
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+const t = ui[lang];
+const [lead, ...rest] = games.slice(0, 5).map((game) => toCard(game, lang));
+// "New" only says something once the site holds more than the first batch.
+const compact = games.length <= 15;
+// A category with one or two games would leave a row almost empty, so small ones share a section.
+const small = compact ? [] : usedCategories.filter(isSmall);
+const more = compact ? games.slice(5) : games.filter((game) => small.includes(game.category));
+const showNewest = !compact && new Set(games.map((g) => g.added)).size > 1;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.name,
+  url: new URL(path(lang), Astro.site).href,
+  inLanguage: LANGS[lang].hreflang,
+};
+---
+<Base lang={lang} title={`${site.name}: ${t.homeTitle}`} description={t.homeDescription} page="" jsonLd={jsonLd}>
+  <h1 class="text-3xl md:text-4xl">{t.homeHeading}</h1>
+  <p class="mt-1 max-w-prose text-soft">{t.homeLead}</p>
+  <nav class="mt-4 flex flex-wrap gap-2" aria-label={t.category}>
+    <a class="btn-sun" href={path(lang, 'games/')}>{t.allGames} <span class="text-sm font-normal">{games.length}</span></a>
+    {usedCategories.map((id) => (
+      <a class="btn-quiet gap-2" href={path(lang, `category/${id}/`)}>{categoryText[lang][id].name} <span class="text-sm text-soft">{inCategory(id).length}</span></a>
+    ))}
+  </nav>
+  <div class="mt-6 grid gap-x-4 gap-y-6 lg:grid-cols-2">
+    {lead && <GameCard game={lead} lang={lang} big eager />}
+    <ul class="grid grid-cols-2 content-start gap-x-4 gap-y-5">
+      {rest.slice(0, 4).map((game) => <li><GameCard game={game} lang={lang} eager /></li>)}
+    </ul>
+  </div>
+  {games.filter((game) => game.daily).map((game) => (
+    <a class="mt-6 flex items-center gap-4 rounded-xl border border-line bg-surface p-3 hover:border-link" href={path(lang, dailyHref(game))}>
+      <img class="rounded-lg" src={`/covers/${game.slug}.svg`} alt="" width="112" height="70" loading="lazy" />
+      <span class="min-w-0">
+        <strong class="block font-display text-xl">{fill(t.dailyTitle, { title: toCard(game, lang).title })}</strong>
+        <span class="text-soft">{t.dailyLead}</span>
+      </span>
+    </a>
+  ))}
+  <PlayerRails client:idle lang={lang} t={pick(t, 'recent', 'forYou')} />
+  {showNewest && (
+    <section class="mt-10">
+      <h2 class="mb-4 text-2xl">{t.newest}</h2>
+      <GameGrid cards={newest.slice(0, 10).map((g) => toCard(g, lang))} lang={lang} />
+    </section>
+  )}
+  <AdSlot name="home" t={t} class="mt-10" />
+  {more.length > 0 && (
+    <section class="mt-10">
+      <h2 class="mb-4 text-2xl">{t.moreGames}</h2>
+      <GameGrid cards={more.map((g) => toCard(g, lang))} lang={lang} />
+    </section>
+  )}
+  {!compact && usedCategories.filter((id) => !small.includes(id)).map((category) => (
+    <section class="mt-10">
+      <div class="mb-4 flex items-baseline justify-between gap-4">
+        <h2 class="text-2xl">{categoryText[lang][category].name}</h2>
+        <a class="whitespace-nowrap text-link underline-offset-4 hover:underline" href={path(lang, `category/${category}/`)}>{t.seeAll}<span class="sr-only">: {categoryText[lang][category].name}</span></a>
+      </div>
+      <GameGrid cards={inCategory(category).slice(0, 10).map((g) => toCard(g, lang))} lang={lang} />
+    </section>
+  ))}
+</Base>

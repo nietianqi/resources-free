@@ -1,0 +1,47 @@
+---
+import AdSlot from '../../components/AdSlot.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { LANGS, path, toLang } from '../../i18n/config.ts';
+import { daily } from '../../i18n/daily.ts';
+import { fill, pick, ui } from '../../i18n/ui.ts';
+import Player from '../../islands/Player.tsx';
+import Base from '../../layouts/Base.astro';
+import { games, textOf } from '../../lib/games.ts';
+import { langPaths } from '../../lib/routes.ts';
+
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+const t = ui[lang];
+const text = daily[lang];
+const game = games.find((g) => g.slug === 'sudoku')!;
+const sudoku = textOf(game, lang);
+const page = 'daily-sudoku/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': ['VideoGame', 'WebApplication'],
+  name: text.heading,
+  description: text.description,
+  url: new URL(path(lang, page), Astro.site).href,
+  image: new URL('/og/sudoku.png', Astro.site).href,
+  inLanguage: LANGS[lang].hreflang,
+  gamePlatform: 'Web browser',
+  applicationCategory: 'GameApplication',
+  operatingSystem: 'Any',
+  offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
+};
+const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen', 'exitFullscreen', 'favorite', 'unfavorite', 'share', 'copied');
+---
+<Base lang={lang} title={text.title} description={text.description} page={page} image="/og/sudoku.png" jsonLd={jsonLd}>
+  <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name: sudoku.title, href: path(lang, 'games/sudoku/') }, { name: text.heading, href: path(lang, page) }]} />
+  <h1 class="mt-2 text-3xl">{text.heading}</h1>
+  <p class="mb-4 mt-1 max-w-prose text-soft">{text.lead}</p>
+  <div class="max-w-5xl">
+    <script is:inline>addEventListener('click', (event) => { if (event.target.closest('[data-play]')) window.playPressed = true; });</script>
+    <Player client:load slug="sudoku" mode="daily" title={text.heading} playLabel={fill(t.playGame, { title: text.heading })} coverAlt={fill(t.coverAlt, { title: text.heading, text: sudoku.tagline })} lang={lang} src={`/play/sudoku/?lang=${lang}`} sdk scoreOrder={game.scoreOrder} t={playerText} />
+    <AdSlot name="gameBelow" t={t} class="mt-6" />
+  </div>
+  <div class="max-w-prose">
+    {text.sections.map((s) => <><h2 class="mb-2 mt-8 text-2xl">{s.heading}</h2><p>{s.text}</p></>)}
+    <p class="mt-8"><a class="btn-quiet h-auto py-2" href={path(lang, 'games/sudoku/')}>{text.free}</a></p>
+  </div>
+</Base>

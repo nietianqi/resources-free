@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "one-button",
+    "timing",
+    "endless"
+  ],
+  "added": "2026-12-28",
+  "rank": 24,
+  "color": "#4a86b8",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Sky Stack",
+      "seoTitle": "Sky Stack: Free Stacking Tower Game",
+      "index": true,
+      "tagline": "One button, one tower: drop each floor exactly on the last.",
+      "description": "A floor slides from side to side and you decide when it drops. Whatever hangs over the edge is cut off, so the tower gets narrower with every mistake. Precise work is rewarded: from the third exact drop in a row, the floors grow wider again.",
+      "howTo": [
+        "Press the screen or Space to drop the moving floor.",
+        "Overhanging parts fall off, and the next floor is as wide as what is left.",
+        "Miss the tower completely and the run is over."
+      ],
+      "tips": [
+        "Watch the edge of the tower, not the moving floor.",
+        "The floor always starts at one side. Count the rhythm.",
+        "Three exact drops in a row are worth more than speed. They repair your tower."
+      ],
+      "shots": [
+        "Three floors up. The next one is sliding in from the side."
+      ]
+    },
+    "zh": {
+      "title": "叠高楼",
+      "seoTitle": "叠高楼：免费在线盖楼小游戏",
+      "index": true,
+      "tagline": "一个按键，一座高楼：让每一层正好落在上一层。",
+      "description": "楼层左右滑动，由你决定何时落下。伸出边缘的部分会被切掉，失误越多，楼越窄。精准会有回报：从连续第三次完美落下开始，楼层会重新变宽。",
+      "howTo": [
+        "点击屏幕或按空格，让移动的楼层落下。",
+        "悬空的部分会掉落，下一层的宽度就是剩下的宽度。",
+        "完全没有落在楼上，本局结束。"
+      ],
+      "tips": [
+        "盯住楼的边缘，而不是移动的楼层。",
+        "楼层总是从一侧出发，可以数着节奏来。",
+        "连续三次完美比速度更重要，它能修补你的楼。"
+      ],
+      "shots": [
+        "已经叠了三层，下一层正从侧面滑过来。"
+      ]
+    },
+    "ja": {
+      "title": "スカイスタック",
+      "seoTitle": "スカイスタック：ビルを積み上げるゲーム",
+      "index": true,
+      "tagline": "ボタン1つでタワー作り。階をぴったり重ねよう。",
+      "description": "左右に動く階を、好きなタイミングで落とします。はみ出した部分は切り落とされ、ミスのたびにタワーは細くなります。正確さにはごほうびがあり、3回続けてぴったり重ねると、階がまた広がり始めます。",
+      "howTo": [
+        "画面を押すかスペースキーで、動いている階を落とします。",
+        "はみ出した部分は落ち、残った幅が次の階の幅になります。",
+        "タワーから完全に外れると終了です。"
+      ],
+      "tips": [
+        "動く階ではなく、タワーの端を見ましょう。",
+        "階は必ず片側から出てきます。リズムを数えましょう。",
+        "速さより3回連続のぴったりを。タワーが元に戻っていきます。"
+      ],
+      "shots": [
+        "3階まで積み上げ、次の階が横から滑ってきます。"
+      ]
+    },
+    "es": {
+      "title": "Torre al cielo",
+      "seoTitle": "Torre al cielo: apila pisos gratis",
+      "index": true,
+      "tagline": "Un botón y una torre: suelta cada piso justo encima del anterior.",
+      "description": "Un piso se desliza de lado a lado y tú decides cuándo cae. Lo que sobresale se corta, así que la torre se estrecha con cada fallo. La precisión tiene premio: desde la tercera caída exacta seguida, los pisos vuelven a ensancharse.",
+      "howTo": [
+        "Pulsa la pantalla o Espacio para soltar el piso.",
+        "Lo que sobresale se cae, y el siguiente piso mide lo que ha quedado.",
+        "Si no tocas la torre, la partida termina."
+      ],
+      "tips": [
+        "Mira el borde de la torre y no el piso que se mueve.",
+        "El piso siempre sale de un lado. Cuenta el ritmo.",
+        "Tres caídas exactas seguidas valen más que la prisa: reparan la torre."
+      ],
+      "shots": [
+        "Tres pisos arriba. El siguiente se acerca deslizándose."
+      ]
+    },
+    "pt": {
+      "title": "Torre no céu",
+      "seoTitle": "Torre no céu: empilhe andares grátis",
+      "index": true,
+      "tagline": "Um botão e uma torre: solte cada andar bem em cima do anterior.",
+      "description": "Um andar desliza de um lado para o outro e você decide quando ele cai. O que sobra para fora é cortado, então a torre fica mais estreita a cada erro. A precisão é recompensada: a partir da terceira queda exata seguida, os andares voltam a crescer.",
+      "howTo": [
+        "Toque na tela ou pressione Espaço para soltar o andar.",
+        "O que fica para fora cai, e o próximo andar tem a largura do que sobrou.",
+        "Se errar a torre por completo, a partida acaba."
+      ],
+      "tips": [
+        "Olhe para a borda da torre, não para o andar em movimento.",
+        "O andar sempre sai de um lado. Conte o ritmo.",
+        "Três quedas exatas seguidas valem mais do que a pressa: elas consertam a torre."
+      ],
+      "shots": [
+        "Três andares empilhados. O próximo vem deslizando de lado."
+      ]
+    }
+  }
+}

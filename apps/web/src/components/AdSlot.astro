@@ -1,0 +1,21 @@
+---
+import { ads, type AdSlotName } from '../config/ads.ts';
+import type { UI } from '../i18n/ui.ts';
+interface Props { name: AdSlotName; t: UI; class?: string }
+const { name, t, class: className } = Astro.props;
+const slot = ads.slots[name];
+const live = Boolean(ads.client && slot.id);
+// The height is reserved up front, so a late ad does not push the page around.
+---
+{live && (
+  <aside class:list={['text-center', className]} aria-label={t.ad}>
+    <p class="mb-1 text-xs text-soft">{t.ad}</p>
+    <ins class="adsbygoogle block" style={`min-height:${slot.height}px`} data-ad-client={ads.client} data-ad-slot={slot.id} data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+  </aside>
+)}
+{!live && import.meta.env.DEV && (
+  <aside class:list={['grid place-items-center rounded-xl border border-dashed border-line text-sm text-soft', className]} style={`min-height:${slot.height}px`}>
+    {t.ad}: {name}
+  </aside>
+)}

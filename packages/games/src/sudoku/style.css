@@ -1,0 +1,11 @@
+:root { --bg: #dfe8ec; --panel: #c5d3da; --ink: #17252d; --muted: #49606c; --accent: #1f5fd0; --accent-ink: #fff; }
+.sudoku { --s: min(100cqw, 100cqh); width: var(--s); height: var(--s); display: grid; grid-template: repeat(9, 1fr) / repeat(9, 1fr); background: #17252d; border: 2px solid #17252d; border-radius: 8px; overflow: hidden; gap: 1px; }
+.sudoku button { position: relative; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; background: #fff; font-size: calc(var(--s) * 0.062); line-height: 1; color: #1f5fd0; }
+.sudoku .r { margin-right: 1px; } .sudoku .b { margin-bottom: 1px; }
+.sudoku .given { color: #17252d; font-weight: 700; }
+.sudoku .peer { background: #eaf0f8; } .sudoku .same { background: #c9daf7; } .sudoku .bad { color: #c4202f; background: #fbe0e1; }
+.sudoku .on { background: #ffe08a; }
+.sudoku button:focus-visible { outline-offset: -3px; }
+.sudoku small { display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); position: absolute; inset: 2px; place-items: center; font-size: calc(var(--s) * 0.026); color: #49606c; }
+.digits { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; width: min(100%, 460px); }
+.digits .gp-tool { min-width: 0; height: 46px; padding: 0; font-size: 21px; font-weight: 700; }

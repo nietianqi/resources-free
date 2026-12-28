@@ -1,0 +1,54 @@
+---
+import type { BoardKind } from '@gp/games/schema';
+/** Small diagrams for the guides. The notation is described next to BOARDS in schema.ts. */
+interface Props { kind: BoardKind; rows: string[] }
+const { kind, rows } = Astro.props;
+interface Cell { text: string; look: string }
+const PLAIN = 'bg-surface text-ink';
+const GOOD = 'bg-[#2c7a3f] text-white';
+const POINT = 'bg-soft text-surface';
+const COLORS = ['#ef4f5f', '#3f8cff', '#ffc933', '#37b86b', '#a065e8', '#ff8a3d', '#4fd3d8', '#f58ac4', '#8b5a3c', '#9aa9b8'];
+const SIGNS = '●▲■◆★✚▼♥♣○';
+
+const cell = (c: string): Cell => {
+  if (kind === 'mines') return c === 'F' ? { text: '⚑', look: 'bg-[#c4202f] text-white' } : c === 'S' ? { text: '✓', look: GOOD } : { text: c, look: c === '?' ? POINT : PLAIN };
+  if (kind === 'sudoku') return /[a-i]/.test(c) ? { text: String(c.charCodeAt(0) - 96), look: GOOD } : c === 'x' ? { text: '×', look: 'bg-surface text-soft font-normal' } : c === '?' ? { text: '?', look: POINT } : { text: c === '.' ? '' : c, look: PLAIN };
+  if (kind === 'tiles') return c === '_' ? { text: '', look: '' } : { text: c.replace('*', ''), look: c.endsWith('*') ? GOOD : PLAIN };
+  return { x: { text: '×', look: 'bg-surface text-soft font-normal' }, '#': { text: '', look: 'bg-ink' }, '+': { text: '', look: 'bg-[#2c7a3f]' }, '-': { text: '×', look: GOOD } }[c] ?? { text: '', look: 'bg-surface' };
+};
+const lines = rows.map((row) => {
+  const [clue, body] = kind === 'nonogram' ? row.split(':') : ['', row];
+  return { clue, cells: kind === 'tiles' ? body.split(' ') : [...body] };
+});
+const columns = lines[0].cells.length;
+const size = columns > 5 ? 1.7 : 2.25;
+---
+{kind === 'tubes' ? (
+  <div class="flex shrink-0 gap-2 rounded-lg bg-[#2b2350] p-3" aria-hidden="true">
+    {rows.map((tube) => (
+      <span class="flex h-[7.5rem] w-8 flex-col-reverse overflow-hidden rounded-b-2xl border-2 border-t-0 border-white/60">
+        {[...tube].filter((c) => c !== '.').map((c) => <span class="grid h-1/4 place-items-center text-sm text-[#1b1530]" style={`background:${COLORS[c.charCodeAt(0) - 65]}`}>{SIGNS[c.charCodeAt(0) - 65]}</span>)}
+      </span>
+    ))}
+  </div>
+) : kind === 'gomoku' ? (
+  <div class="grid shrink-0 overflow-hidden rounded-lg bg-[#e0b36a]" style={`grid-template-columns: repeat(${columns}, ${size}rem)`} aria-hidden="true">
+    {lines.flatMap(({ cells }) => cells.map((c) => (
+      <span class="goban-cell">{c !== '.' && <span class:list={['relative size-[82%] rounded-full', c === 'X' ? 'bg-[#17201f]' : c === 'O' ? 'bg-white shadow' : 'border-4 border-[#1d6b34] bg-[#e0b36a]']}></span>}</span>
+    )))}
+  </div>
+) : (
+  <div class="flex shrink-0 items-center gap-2 font-bold" aria-hidden="true">
+    {kind === 'nonogram' && <span class="grid gap-0.5 text-right">{lines.map(({ clue }) => <span class="grid items-center" style={`height:${size}rem`}>{clue}</span>)}</span>}
+    <div class:list={['grid gap-0.5 rounded-lg bg-line p-1', kind === 'sudoku' && 'sudoku-board']} style={`grid-template-columns: repeat(${columns}, ${size}rem)`}>
+      {lines.flatMap(({ cells }) => cells.map(cell).map(({ text, look }) => <span class:list={['grid place-items-center rounded', look]} style={`height:${size}rem`}>{text}</span>))}
+    </div>
+  </div>
+)}
+<style>
+  .sudoku-board { gap: 1px; }
+  .sudoku-board > span { border-radius: 2px; }
+  .sudoku-board > span:nth-child(9n + 3), .sudoku-board > span:nth-child(9n + 6) { margin-right: 3px; }
+  .sudoku-board > span:nth-child(n + 19):nth-child(-n + 27), .sudoku-board > span:nth-child(n + 46):nth-child(-n + 54) { margin-bottom: 3px; }
+  .goban-cell { display: grid; place-items: center; aspect-ratio: 1; background: linear-gradient(#6b4a1c, #6b4a1c) center / 100% 1px no-repeat, linear-gradient(#6b4a1c, #6b4a1c) center / 1px 100% no-repeat; }
+</style>

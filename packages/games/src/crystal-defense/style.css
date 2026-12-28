@@ -1,0 +1,5 @@
+:root { --bg: #26364a; --panel: #3b5069; --muted: #b9cbe0; }
+.tower { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; } .tower b { font-size: 19px; }
+.tower[aria-pressed='true'] { background: #f4f7fb; color: #1d2a3a; } .tower[aria-pressed='true'] b { filter: brightness(0.75); }
+.tower.poor { opacity: 0.5; } .wave:not(:disabled) { background: #b06bff; color: #160726; font-weight: 700; }
+.gp-tool[hidden] { display: none; }

@@ -1,0 +1,17 @@
+:root { --bg: #f6e6d3; --panel: #ead2b5; --ink: #3a2618; --muted: #7a5c44; --accent: #a5452b; --accent-ink: #fff; }
+.cafe { width: min(100cqw, 460px); max-height: 100cqh; overflow-y: auto; display: grid; gap: 6px; padding: 2px; }
+.cafe .line, .cafe .forecast { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 48px; padding: 4px 8px 4px 14px; border-radius: 10px; background: #fffaf2; line-height: 1.2; }
+.cafe .forecast { justify-content: flex-start; background: #cfe5ee; font-size: 20px; font-weight: 700; }
+.cafe small { display: block; font-size: 12px; font-weight: 400; color: #6b5140; }
+.cafe .line b { padding-right: 8px; font-size: 18px; font-variant-numeric: tabular-nums; }
+.sky svg { display: block; width: 44px; height: 44px; }
+.pick { display: grid; grid-template-columns: 42px 48px 42px; align-items: center; text-align: center; flex: none; }
+.pick output { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.step { height: 40px; border: 0; border-radius: 8px; background: #ead2b5; font-size: 20px; }
+.step.buy { flex: none; min-width: 98px; padding: 0 12px; font-size: 14px; font-weight: 600; }
+.step:disabled, .open:disabled { opacity: 0.45; cursor: default; }
+.cafe .cost { margin: 2px 0; text-align: center; font-size: 14px; color: #6b5140; } .cafe .short { color: #b3261e; font-weight: 700; }
+.cafe .good b { color: #1f7a45; } .cafe .bad b { color: #b3261e; }
+.cafe .open { position: sticky; bottom: 0; width: 100%; }
+.cafe .open:disabled { opacity: 1; background: #cbb298; color: #fff; }
+@container (max-width: 460px) { .cafe .line, .cafe .forecast { min-height: 42px; padding-block: 1px; } .cafe .step { height: 38px; } }

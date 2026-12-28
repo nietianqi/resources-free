@@ -1,0 +1,10 @@
+---
+import type { Lang } from '../i18n/config.ts';
+import type { Card } from '../lib/card.ts';
+import GameCard from './GameCard.tsx';
+interface Props { cards: Card[]; lang: Lang; eager?: number }
+const { cards, lang, eager = 0 } = Astro.props;
+---
+<ul class="game-grid">
+  {cards.map((game, i) => <li><GameCard game={game} lang={lang} eager={i < eager} /></li>)}
+</ul>

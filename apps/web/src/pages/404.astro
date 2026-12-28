@@ -1,0 +1,12 @@
+---
+import { LANGS, langs, path } from '../i18n/config.ts';
+import { ui } from '../i18n/ui.ts';
+import Base from '../layouts/Base.astro';
+---
+<Base lang="en" title={ui.en.notFound} description={ui.en.notFoundText} page="" noindex withAds={false}>
+  <h1 class="text-3xl">{ui.en.notFound}</h1>
+  <p class="mt-2">{ui.en.notFoundText}</p>
+  <ul class="mt-6 flex flex-wrap gap-2">
+    {langs.map((l) => <li><a class="btn-quiet" lang={LANGS[l].hreflang} href={path(l, 'games/')}>{ui[l].allGames}</a></li>)}
+  </ul>
+</Base>

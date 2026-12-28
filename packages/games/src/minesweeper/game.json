@@ -1,0 +1,359 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "classic",
+    "brain",
+    "numbers"
+  ],
+  "added": "2026-12-28",
+  "rank": 6,
+  "color": "#3a5545",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Minesweeper",
+      "seoTitle": "Minesweeper: Free Online, with Patterns Explained",
+      "seoDescription": "Free Minesweeper in your browser: 9×9 with 10 mines, 12×14 with 28 or 16×16 with 48. The first dig is always safe, and three diagrams explain the key patterns.",
+      "index": true,
+      "tagline": "Read the numbers, flag the mines and clear the field against the clock.",
+      "description": "Minesweeper asks one question again and again: what do these numbers prove? Three field sizes run from 10 mines to 48. The first dig is always safe and always opens an area, so every game starts with something to reason about. Your best time is kept for each size.",
+      "pick": "The first dig always opens an area, and the page shows how to read the numbers that follow.",
+      "howTo": [
+        "Click or tap a cell to dig. A number tells you how many of the eight cells around it hold mines.",
+        "Right-click, long-press or use the Flag button to mark a mine.",
+        "Dig on a number that has all its flags to open the rest of its neighbors."
+      ],
+      "facts": [
+        "Easy is 9 by 9 with 10 mines, medium 12 by 14 with 28, hard 16 by 16 with 48. That is roughly one mine in 8, in 6 and in 5 cells.",
+        "Mines are laid after your first dig, never on that cell or the cells around it.",
+        "You win when every safe cell is open. Flags do not count towards it.",
+        "Digging on a number opens its other neighbors only when the number of flags around it is exactly right.",
+        "Fields are random, so now and then a position cannot be settled by logic alone."
+      ],
+      "tips": [
+        "A 1 that touches a single closed cell has found its mine.",
+        "Along a straight edge, the pattern 1-2-1 always means mines beside both ones.",
+        "Flags are optional. Skipping them is faster once you trust your reading."
+      ],
+      "guide": {
+        "title": "Working out the next safe cell",
+        "steps": [
+          {
+            "board": [
+              "FSS",
+              "S1S",
+              "SSS"
+            ],
+            "text": "Start with numbers that are already satisfied. This 1 has its one mine flagged, so every other closed cell around it is safe to dig."
+          },
+          {
+            "board": [
+              "??S",
+              "111"
+            ],
+            "text": "Compare neighbors. At the left edge, the first 1 touches only the two cells marked with a question mark, so one of them is the mine. The second 1 touches the same two cells plus a third. Its mine is already accounted for, so the third cell is safe."
+          },
+          {
+            "board": [
+              "SFSFS",
+              "11211"
+            ],
+            "text": "Look at 1-2-1 in the middle of the row. If the cell above the 2 were a mine, the 2 would need another one beside it, and one of the 1s would then touch two mines. So the mines sit above the two 1s, and the cells between and beside them are safe."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "I pressed a number and hit a mine. Why?",
+          "a": "One of the flags around it was in the wrong place. The game trusts your flags: when their count matches the number, it opens everything else. Check the flags before you press."
+        },
+        {
+          "q": "No number gives a safe cell. What now?",
+          "a": "Look at the mine counter. Near the end, the number of mines left often settles a corner that the numbers alone leave open. If two cells still look the same, dig where a wrong guess costs you the least progress."
+        }
+      ],
+      "shots": [
+        "Easy field: every flag here was worked out from the numbers next to it.",
+        "Hard field, 16 by 16 with 48 mines. A 5 near the corner is surrounded by flags."
+      ]
+    },
+    "zh": {
+      "title": "扫雷",
+      "seoTitle": "扫雷在线玩：三种难度，附推理图解",
+      "seoDescription": "免费在线扫雷：9×9 共 10 颗雷、12×14 共 28 颗、16×16 共 48 颗。第一次翻开必定安全，并用三个图解讲清关键的推理方法。",
+      "index": true,
+      "tagline": "读懂数字，标记地雷，用最短时间清空雷区。",
+      "description": "扫雷反复在问同一个问题：这些数字能证明什么？三种雷区大小，地雷从 10 颗到 48 颗。第一次翻开一定安全，而且一定会打开一片区域，所以每局开始就有线索可推理。每种大小都会记录最快用时。",
+      "pick": "第一下必定翻开一片区域，页面还用图解教你读懂后面的数字。",
+      "howTo": [
+        "点击格子翻开。数字表示周围八格中有几颗地雷。",
+        "右键、长按或使用“插旗”按钮来标记地雷。",
+        "数字周围的旗子已插满时，再点这个数字可以打开其余格子。"
+      ],
+      "facts": [
+        "简单为 9×9、10 颗雷，中等为 12×14、28 颗，困难为 16×16、48 颗，大约每 8 格、6 格、5 格就有一颗雷。",
+        "地雷在你第一次翻开之后才布下，不会放在那一格和它周围。",
+        "所有安全格都翻开就获胜，插没插旗不影响胜负。",
+        "点已翻开的数字时，只有周围旗子数量刚好相等，才会打开其余格子。",
+        "雷区随机生成，因此偶尔会出现仅凭推理无法确定的局面。"
+      ],
+      "tips": [
+        "数字 1 周围只剩一个未翻开的格子时，那里就是地雷。",
+        "沿着直边出现 1-2-1 时，地雷一定在两个 1 的旁边。",
+        "插旗不是必须的，熟练之后不插旗更快。"
+      ],
+      "guide": {
+        "title": "怎样推断下一个安全格",
+        "steps": [
+          {
+            "board": [
+              "FSS",
+              "S1S",
+              "SSS"
+            ],
+            "text": "先看已经满足的数字。这个 1 周围的那颗地雷已经插旗，所以它周围其余未翻开的格子都可以放心翻开。"
+          },
+          {
+            "board": [
+              "??S",
+              "111"
+            ],
+            "text": "再比较相邻的数字。在左侧边缘，第一个 1 只接触两个标着问号的格子，地雷必在其中之一。第二个 1 接触同样的两格，另外多一格。它的那颗地雷已经有了着落，所以多出来的第三格是安全的。"
+          },
+          {
+            "board": [
+              "SFSFS",
+              "11211"
+            ],
+            "text": "看这一行中间的 1-2-1。假如 2 正上方是地雷，2 还需要旁边再有一颗，这样其中一个 1 就会接触到两颗地雷，产生矛盾。所以地雷在两个 1 的正上方，它们之间和外侧的格子都是安全的。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "点了一个数字却踩雷了，为什么？",
+          "a": "周围有一面旗插错了。游戏相信你的旗子：旗数与数字相等时，就会打开其余所有格子。点之前先核对旗子。"
+        },
+        {
+          "q": "所有数字都推不出安全格，怎么办？",
+          "a": "看左上角的剩余雷数。接近尾声时，剩余雷数常常能确定单靠数字分不清的角落。如果两格仍然完全一样，只能选损失较小的一格试。"
+        }
+      ],
+      "shots": [
+        "简单雷区：图中每面旗都由旁边的数字推理得出。",
+        "困难雷区 16×16，共 48 颗地雷，角落附近的 5 周围插满了旗。"
+      ]
+    },
+    "ja": {
+      "title": "マインスイーパー",
+      "seoTitle": "マインスイーパー：無料、3サイズ、解き方の図解つき",
+      "seoDescription": "無料のマインスイーパー。9×9に10個、12×14に28個、16×16に48個の3種類。最初の1マスは必ず安全で、基本のパターンを3つの図で解説しています。",
+      "index": true,
+      "tagline": "数字を読み、地雷に旗を立て、最速タイムで開けきろう。",
+      "description": "マインスイーパーが問うのはいつも同じ、「この数字から何が言えるか」です。広さは3種類、地雷は10個から48個。最初の1マスは必ず安全で、必ず周囲が開くので、どのゲームも手がかりから始まります。広さごとにベストタイムを記録します。",
+      "pick": "最初の一手で必ず周囲が開き、その先の数字の読み方もページの図解で学べます。",
+      "howTo": [
+        "マスをクリックまたはタップして開きます。数字は周囲8マスにある地雷の数です。",
+        "右クリック、長押し、または「旗」ボタンで地雷に印を付けます。",
+        "旗が揃った数字を押すと、残りの周囲のマスが開きます。"
+      ],
+      "facts": [
+        "「かんたん」は9×9に10個、「ふつう」は12×14に28個、「むずかしい」は16×16に48個。およそ8マス、6マス、5マスに1個の割合です。",
+        "地雷は最初に開いたあとで置かれ、そのマスと周囲には入りません。",
+        "安全なマスをすべて開けば勝ちです。旗の有無は関係ありません。",
+        "開いた数字を押して周囲が開くのは、周りの旗の数がちょうど合っているときだけです。",
+        "盤面はランダムなので、推理だけでは決められない局面がまれにあります。"
+      ],
+      "tips": [
+        "閉じたマスが1つしか接していない「1」は、そこが地雷です。",
+        "直線の境界に1-2-1と並んだら、地雷は両方の1の隣にあります。",
+        "旗は必須ではありません。慣れたら立てないほうが速く進めます。"
+      ],
+      "guide": {
+        "title": "次の安全なマスの見つけ方",
+        "steps": [
+          {
+            "board": [
+              "FSS",
+              "S1S",
+              "SSS"
+            ],
+            "text": "まず、条件を満たした数字を探します。この「1」は地雷1個に旗が立っているので、周囲の残りの閉じたマスはすべて安全に開けます。"
+          },
+          {
+            "board": [
+              "??S",
+              "111"
+            ],
+            "text": "次に、隣り合う数字を比べます。左端では、最初の「1」に接しているのは「?」の2マスだけなので、地雷はそのどちらかです。2番目の「1」は同じ2マスに加えてもう1マスに接しています。地雷はすでに2マスのどちらかにあるので、3つ目のマスは安全です。"
+          },
+          {
+            "board": [
+              "SFSFS",
+              "11211"
+            ],
+            "text": "列の中央の1-2-1を見ます。「2」の真上が地雷だとすると、「2」にはその隣にもう1個必要になり、どちらかの「1」が地雷2個に接してしまいます。したがって地雷は両方の「1」の真上にあり、その間と外側のマスは安全です。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "数字を押したら地雷でした。なぜですか。",
+          "a": "周りの旗のどれかが間違っています。旗の数が数字と合うと、残りのマスをすべて開く仕組みです。押す前に旗を確かめましょう。"
+        },
+        {
+          "q": "どの数字からも安全なマスがわかりません。",
+          "a": "残りの地雷の数を見ましょう。終盤では、数字だけでは決まらない隅が、残り個数から決まることがよくあります。それでも2マスが同じ条件なら、外れても痛手の少ないほうを開くしかありません。"
+        }
+      ],
+      "shots": [
+        "「かんたん」の盤面。旗はすべて、隣の数字から推理したものです。",
+        "「むずかしい」は16×16に地雷48個。隅の近くの「5」は旗に囲まれています。"
+      ]
+    },
+    "es": {
+      "title": "Buscaminas",
+      "seoTitle": "Buscaminas gratis: tres tamaños y patrones",
+      "seoDescription": "Buscaminas gratis en el navegador: 9×9 con 10 minas, 12×14 con 28 o 16×16 con 48. La primera casilla siempre es segura y tres diagramas explican los patrones.",
+      "index": true,
+      "tagline": "Lee los números, marca las minas y despeja el campo contrarreloj.",
+      "description": "El Buscaminas repite siempre la misma pregunta: ¿qué demuestran estos números? Hay tres tamaños de campo, de 10 a 48 minas. La primera casilla siempre es segura y abre una zona, así que cada partida empieza con pistas. Se guarda tu mejor tiempo en cada tamaño.",
+      "pick": "La primera casilla siempre abre una zona, y la página explica cómo leer los números.",
+      "howTo": [
+        "Haz clic o toca una casilla para abrirla. El número indica cuántas de las ocho casillas vecinas tienen mina.",
+        "Usa el botón derecho, una pulsación larga o el botón Bandera para marcar una mina.",
+        "Pulsa un número que ya tiene todas sus banderas para abrir el resto de vecinas."
+      ],
+      "facts": [
+        "Fácil es de 9 por 9 con 10 minas, medio de 12 por 14 con 28 y difícil de 16 por 16 con 48. Es más o menos una mina cada 8, cada 6 y cada 5 casillas.",
+        "Las minas se colocan después de tu primera casilla, nunca en ella ni a su alrededor.",
+        "Ganas cuando todas las casillas seguras están abiertas. Las banderas no cuentan.",
+        "Pulsar un número abre el resto de sus vecinas solo si tiene alrededor el número exacto de banderas.",
+        "Los campos son aleatorios, así que de vez en cuando una posición no se resuelve solo con lógica."
+      ],
+      "tips": [
+        "Un 1 con una sola casilla cerrada al lado ya ha encontrado su mina.",
+        "En un borde recto, el patrón 1-2-1 significa que hay minas junto a los dos unos.",
+        "Las banderas son opcionales. Sin ellas irás más rápido cuando tengas práctica."
+      ],
+      "guide": {
+        "title": "Cómo deducir la siguiente casilla segura",
+        "steps": [
+          {
+            "board": [
+              "FSS",
+              "S1S",
+              "SSS"
+            ],
+            "text": "Empieza por los números ya resueltos. Este 1 tiene su única mina marcada, así que puedes abrir sin riesgo las demás casillas cerradas que lo rodean."
+          },
+          {
+            "board": [
+              "??S",
+              "111"
+            ],
+            "text": "Compara números vecinos. En el borde izquierdo, el primer 1 solo toca las dos casillas con interrogación, así que la mina está en una de ellas. El segundo 1 toca esas dos y una tercera. Su mina ya está entre las dos primeras, de modo que la tercera es segura."
+          },
+          {
+            "board": [
+              "SFSFS",
+              "11211"
+            ],
+            "text": "Fíjate en el 1-2-1 del centro de la fila. Si hubiera una mina encima del 2, el 2 necesitaría otra al lado y uno de los unos tocaría dos minas. Por eso las minas están encima de los dos unos, y las casillas que hay entre ellas y a los lados son seguras."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Pulsé un número y salió una mina. ¿Por qué?",
+          "a": "Una de las banderas de alrededor estaba mal puesta. El juego confía en tus banderas: si su cantidad coincide con el número, abre todo lo demás. Revísalas antes de pulsar."
+        },
+        {
+          "q": "Ningún número da una casilla segura. ¿Y ahora?",
+          "a": "Mira el contador de minas. Hacia el final, las minas que quedan suelen decidir una esquina que los números dejan abierta. Si dos casillas siguen iguales, abre la que menos progreso te cueste si fallas."
+        }
+      ],
+      "shots": [
+        "Campo fácil: cada bandera se dedujo de los números vecinos.",
+        "Campo difícil de 16 por 16 con 48 minas. Cerca de la esquina hay un 5 rodeado de banderas."
+      ]
+    },
+    "pt": {
+      "title": "Campo Minado",
+      "seoTitle": "Campo Minado grátis: três tamanhos e padrões",
+      "seoDescription": "Campo Minado grátis no navegador: 9×9 com 10 minas, 12×14 com 28 ou 16×16 com 48. A primeira casa é sempre segura, e três diagramas explicam os padrões.",
+      "index": true,
+      "tagline": "Leia os números, marque as minas e limpe o campo contra o relógio.",
+      "description": "O Campo Minado faz sempre a mesma pergunta: o que estes números provam? São três tamanhos de campo, de 10 a 48 minas. A primeira casa é sempre segura e abre uma área, então todo jogo começa com pistas. O melhor tempo fica salvo para cada tamanho.",
+      "pick": "A primeira casa sempre abre uma área, e a página explica como ler os números.",
+      "howTo": [
+        "Clique ou toque em uma casa para abrir. O número mostra quantas das oito casas ao redor têm minas.",
+        "Use o botão direito, um toque longo ou o botão Bandeira para marcar uma mina.",
+        "Clique em um número que já tem todas as bandeiras para abrir as outras vizinhas."
+      ],
+      "facts": [
+        "Fácil tem 9 por 9 com 10 minas, médio 12 por 14 com 28 e difícil 16 por 16 com 48. É mais ou menos uma mina a cada 8, a cada 6 e a cada 5 casas.",
+        "As minas são colocadas depois da sua primeira casa, nunca nela nem em volta.",
+        "Você vence quando todas as casas seguras estão abertas. As bandeiras não contam.",
+        "Tocar em um número abre as outras vizinhas só se ele tiver em volta o número exato de bandeiras.",
+        "Os campos são aleatórios, então de vez em quando uma posição não se resolve só com lógica."
+      ],
+      "tips": [
+        "Um 1 com uma única casa fechada ao lado já achou a sua mina.",
+        "Em uma borda reta, o padrão 1-2-1 significa minas ao lado dos dois números 1.",
+        "As bandeiras são opcionais. Sem elas você joga mais rápido quando pegar prática."
+      ],
+      "guide": {
+        "title": "Como descobrir a próxima casa segura",
+        "steps": [
+          {
+            "board": [
+              "FSS",
+              "S1S",
+              "SSS"
+            ],
+            "text": "Comece pelos números já resolvidos. Este 1 já tem a sua única mina marcada, então você pode abrir sem risco as outras casas fechadas ao redor."
+          },
+          {
+            "board": [
+              "??S",
+              "111"
+            ],
+            "text": "Compare números vizinhos. Na borda esquerda, o primeiro 1 toca só as duas casas com interrogação, então a mina está em uma delas. O segundo 1 toca essas duas e mais uma terceira. A mina dele já está entre as duas primeiras, portanto a terceira é segura."
+          },
+          {
+            "board": [
+              "SFSFS",
+              "11211"
+            ],
+            "text": "Veja o 1-2-1 no meio da linha. Se houvesse uma mina acima do 2, ele precisaria de outra ao lado, e um dos números 1 tocaria duas minas. Por isso as minas ficam acima dos dois números 1, e as casas entre elas e ao lado são seguras."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Toquei em um número e saiu uma mina. Por quê?",
+          "a": "Uma das bandeiras em volta estava no lugar errado. O jogo confia nas suas bandeiras: quando a quantidade bate com o número, ele abre todo o resto. Confira antes de tocar."
+        },
+        {
+          "q": "Nenhum número dá uma casa segura. E agora?",
+          "a": "Olhe o contador de minas. Perto do fim, as minas que restam costumam decidir um canto que os números deixam em aberto. Se duas casas continuam iguais, abra aquela em que errar custa menos."
+        }
+      ],
+      "shots": [
+        "Campo fácil: cada bandeira foi deduzida dos números vizinhos.",
+        "Campo difícil de 16 por 16 com 48 minas. Perto do canto há um 5 cercado de bandeiras."
+      ]
+    }
+  }
+}

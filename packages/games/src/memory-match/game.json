@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "memory",
+    "cards",
+    "kids"
+  ],
+  "added": "2026-12-28",
+  "rank": 9,
+  "color": "#7a3560",
+  "scoreUnit": "moves",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Memory Match",
+      "index": true,
+      "tagline": "Turn over two cards at a time and find every pair.",
+      "description": "Memory Match deals a fresh set of picture cards each round: 12 cards on easy, 20 on medium and 30 on hard. There is no clock, only a count of your moves, so it suits a quiet break or a game with a child. Your lowest count is kept for each size.",
+      "pick": "No clock and no reading needed, which makes it the easiest one to share with a child.",
+      "howTo": [
+        "Turn over two cards. If the pictures match, they stay open.",
+        "If they differ, they turn back. Remember where they were.",
+        "Find all pairs in as few moves as you can."
+      ],
+      "tips": [
+        "Work through the cards in a fixed order at first. Positions are easier to recall than random picks.",
+        "Turn the unknown card first. If you know its partner, you have a pair.",
+        "You do not need to wait for two cards to turn back. Just pick the next one."
+      ],
+      "shots": [
+        "Medium size with 20 cards: four pairs found in four moves, and a fifth begun."
+      ]
+    },
+    "zh": {
+      "title": "记忆翻牌",
+      "index": true,
+      "tagline": "每次翻开两张牌，找出所有配对。",
+      "description": "每一局都会重新发一组图案牌：简单 12 张，中等 20 张，困难 30 张。没有时间限制，只计算步数，适合安静地休息一会儿，也适合陪孩子一起玩。每种大小都会记录最少步数。",
+      "pick": "不计时，也不用识字，最适合和孩子一起玩。",
+      "howTo": [
+        "每次翻开两张牌，图案相同就保持翻开。",
+        "图案不同会翻回去，请记住它们的位置。",
+        "用尽量少的步数找出所有配对。"
+      ],
+      "tips": [
+        "开始时按固定顺序翻牌，比随意翻更容易记住位置。",
+        "先翻不认识的牌，如果记得另一张在哪里，就能配成一对。",
+        "不必等两张牌翻回去，直接点下一张即可。"
+      ],
+      "shots": [
+        "中等难度共 20 张牌：四步找到四对，正在翻第五对。"
+      ]
+    },
+    "ja": {
+      "title": "神経衰弱",
+      "index": true,
+      "tagline": "2枚ずつめくって、すべてのペアを見つけよう。",
+      "description": "毎回新しい絵柄のカードが配られます。「かんたん」は12枚、「ふつう」は20枚、「むずかしい」は30枚です。時間制限はなく、数えるのは手数だけ。静かな休憩にも、お子さんと一緒に遊ぶのにも向いています。枚数ごとに最少手数を記録します。",
+      "pick": "時間制限も文字を読む必要もなく、子どもと一緒に遊ぶのにいちばん向いています。",
+      "howTo": [
+        "カードを2枚めくります。同じ絵柄ならそのまま残ります。",
+        "違う絵柄なら裏返ります。場所を覚えておきましょう。",
+        "できるだけ少ない手数ですべてのペアを見つけます。"
+      ],
+      "tips": [
+        "最初は決まった順番でめくると、場所を覚えやすくなります。",
+        "まだ見ていないカードを先にめくりましょう。相方の場所を覚えていればペアになります。",
+        "2枚が裏返るのを待つ必要はありません。すぐに次を選べます。"
+      ],
+      "shots": [
+        "「ふつう」は20枚。4手で4組を見つけ、5組目をめくっています。"
+      ]
+    },
+    "es": {
+      "title": "Parejas de Memoria",
+      "index": true,
+      "tagline": "Descubre dos cartas cada vez y encuentra todas las parejas.",
+      "description": "Cada ronda reparte un juego nuevo de cartas con dibujos: 12 en fácil, 20 en medio y 30 en difícil. No hay reloj, solo se cuentan los movimientos, así que va bien para una pausa tranquila o para jugar con un niño. Se guarda tu mejor marca en cada tamaño.",
+      "pick": "Sin reloj y sin nada que leer: el más fácil de compartir con un niño.",
+      "howTo": [
+        "Descubre dos cartas. Si los dibujos coinciden, se quedan abiertas.",
+        "Si son distintos, se vuelven a tapar. Recuerda dónde estaban.",
+        "Encuentra todas las parejas con los menos movimientos posibles."
+      ],
+      "tips": [
+        "Al principio sigue un orden fijo: las posiciones se recuerdan mejor que al azar.",
+        "Descubre primero la carta desconocida. Si sabes dónde está su pareja, ya la tienes.",
+        "No hace falta esperar a que se tapen las cartas: elige ya la siguiente."
+      ],
+      "shots": [
+        "Tamaño medio con 20 cartas: cuatro parejas en cuatro movimientos y la quinta en marcha."
+      ]
+    },
+    "pt": {
+      "title": "Jogo da Memória",
+      "index": true,
+      "tagline": "Vire duas cartas por vez e encontre todos os pares.",
+      "description": "Cada rodada distribui um novo conjunto de cartas com desenhos: 12 no fácil, 20 no médio e 30 no difícil. Não há relógio, só a contagem de jogadas, então combina com uma pausa tranquila ou com uma partida com crianças. A sua menor contagem fica salva em cada tamanho.",
+      "pick": "Sem relógio e sem nada para ler: o mais fácil de dividir com uma criança.",
+      "howTo": [
+        "Vire duas cartas. Se os desenhos forem iguais, elas ficam abertas.",
+        "Se forem diferentes, elas viram de volta. Lembre onde estavam.",
+        "Encontre todos os pares com o mínimo de jogadas."
+      ],
+      "tips": [
+        "No começo, siga uma ordem fixa: fica mais fácil lembrar das posições.",
+        "Vire primeiro a carta desconhecida. Se souber onde está o par, você já o tem.",
+        "Não é preciso esperar as cartas virarem de volta: escolha logo a próxima."
+      ],
+      "shots": [
+        "Tamanho médio com 20 cartas: quatro pares em quatro movimentos e o quinto a caminho."
+      ]
+    }
+  }
+}

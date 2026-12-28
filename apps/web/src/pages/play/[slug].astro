@@ -1,0 +1,28 @@
+---
+import type { InferGetStaticPropsType } from 'astro';
+import { games } from '../../lib/games.ts';
+export const getStaticPaths = () =>
+  games.filter((game) => game.source.type === 'internal').map((game) => ({ params: { slug: game.slug }, props: { game } }));
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+const { game } = Astro.props;
+const titles = Object.fromEntries(Object.entries(game.i18n).map(([lang, text]) => [lang, text.title]));
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex" />
+    <title>{game.i18n.en.title}</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="game" data-slug={game.slug} data-order={game.scoreOrder} data-titles={JSON.stringify(titles)}></div>
+    <script>
+      import { run } from '@gp/games/runtime';
+      const root = document.getElementById('game')!;
+      const { slug, order, titles } = root.dataset;
+      void run(slug!, order === 'low' ? 'low' : 'high', root, JSON.parse(titles!));
+    </script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+:root { --bg: #2d2a4a; --panel: #413d68; --muted: #bdb8dd; }
+.merge { --s: min(100cqw, 100cqh); --gap: calc(var(--s) * 0.022); --c: calc((var(--s) - var(--gap) * 5) / 4); position: relative; width: var(--s); height: var(--s); border-radius: 12px; background: #211e39; }
+.merge i, .merge b { position: absolute; left: var(--gap); top: var(--gap); width: var(--c); height: var(--c); border-radius: 9px; transform: translate(calc(var(--x) * (var(--c) + var(--gap))), calc(var(--y) * (var(--c) + var(--gap)))); }
+.merge i { background: #37335a; }
+.merge b { display: grid; place-items: center; font-size: calc(var(--c) * var(--f, 0.44)); line-height: 1; font-variant-numeric: tabular-nums; transition: transform 110ms ease-out; }
+.merge b.fresh { animation: grow 160ms 70ms ease-out backwards; }
+.merge b.merged { animation: bump 170ms 70ms ease-out; z-index: 1; }
+.merge b.gone { z-index: 0; }
+@keyframes grow { from { scale: 0; } }
+@keyframes bump { 50% { scale: 1.12; } }

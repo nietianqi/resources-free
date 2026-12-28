@@ -1,0 +1,9 @@
+---
+import TextPage from '../../components/TextPage.astro';
+import { toLang } from '../../i18n/config.ts';
+import { privacy } from '../../i18n/legal.ts';
+import { langPaths } from '../../lib/routes.ts';
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+---
+<TextPage lang={lang} page="privacy/" doc={privacy[lang]} />

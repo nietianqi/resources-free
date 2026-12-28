@@ -1,0 +1,122 @@
+{
+  "status": "published",
+  "category": "defense",
+  "tags": [
+    "towers",
+    "strategy",
+    "waves"
+  ],
+  "added": "2026-12-28",
+  "rank": 14,
+  "color": "#589563",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Crystal Defense",
+      "seoTitle": "Crystal Defense: Free Tower Defense, 20 Waves",
+      "index": true,
+      "tagline": "Build bolt, cannon and frost towers and hold out for 20 waves.",
+      "description": "A tower defense game with three towers that each have a clear job. Bolts hit fast, cannons hurt groups, and frost slows down whatever passes. You decide when the next wave comes. Two maps: one with a long winding path, one that is short and unforgiving.",
+      "howTo": [
+        "Choose a tower below the map and press a free cell to build it. The number is its price in gold.",
+        "Press a tower to upgrade it up to level four, or to sell it.",
+        "Press Next wave when you are ready. Each creature that reaches the crystal costs a life, big ones cost three."
+      ],
+      "tips": [
+        "Build where the path passes a tower twice, for example inside a bend.",
+        "One frost tower at the front makes all the others stronger.",
+        "From the middle of the game, upgrades are worth more than new towers."
+      ],
+      "shots": [
+        "Wave 1: a bolt tower and a frost tower cover two stretches of the path."
+      ]
+    },
+    "zh": {
+      "title": "水晶塔防",
+      "seoTitle": "水晶塔防：20 波免费在线塔防",
+      "index": true,
+      "tagline": "建造箭塔、炮塔和冰塔，守住 20 波进攻。",
+      "description": "三种塔各有分工的塔防游戏。箭塔攻击快，炮塔打击成群敌人，冰塔让经过的敌人变慢。什么时候迎接下一波由你决定。共有两张地图：一张道路蜿蜒漫长，另一张更短也更严苛。",
+      "howTo": [
+        "在地图下方选择一种塔，再点击空地建造，数字是所需金币。",
+        "点击已建的塔可升级（最高四级）或出售。",
+        "准备好后点击“下一波”。每个到达水晶的敌人扣一条生命，大型敌人扣三条。"
+      ],
+      "tips": [
+        "建在道路会经过两次的地方，例如弯道内侧。",
+        "前方放一座冰塔，其他塔的作用都会提高。",
+        "到了中期，升级比新建更划算。"
+      ],
+      "shots": [
+        "第 1 波：箭塔和冰塔同时覆盖两段路。"
+      ]
+    },
+    "ja": {
+      "title": "クリスタルディフェンス",
+      "seoTitle": "クリスタルディフェンス：無料タワーディフェンス",
+      "index": true,
+      "tagline": "ボルト、大砲、氷の3種の塔を建て、20ウェーブを守り抜こう。",
+      "description": "役割のはっきりした3種類の塔で戦うタワーディフェンスです。ボルトは連射、大砲は集団に強く、氷は通る敵を遅くします。次のウェーブを呼ぶタイミングは自由。長く曲がりくねった道と、短くて厳しい道の2つのマップがあります。",
+      "howTo": [
+        "マップの下で塔を選び、空いているマスを押して建てます。数字は必要なゴールドです。",
+        "塔を押すと、レベル4までの強化や売却ができます。",
+        "準備ができたら「次のウェーブ」を押します。敵がクリスタルに着くとライフが1減り、大型の敵なら3減ります。"
+      ],
+      "tips": [
+        "曲がり角の内側など、道が2回通る場所に建てましょう。",
+        "手前に氷の塔を1つ置くと、ほかの塔がすべて活きます。",
+        "中盤からは、新しく建てるより強化のほうが得です。"
+      ],
+      "shots": [
+        "ウェーブ1。ボルトの塔と氷の塔が、道の2か所をカバーしています。"
+      ]
+    },
+    "es": {
+      "title": "Defensa del cristal",
+      "seoTitle": "Defensa del cristal: juego de defensa de torres",
+      "index": true,
+      "tagline": "Construye torres de rayos, cañones y hielo y resiste 20 oleadas.",
+      "description": "Un juego de defensa con tres torres, cada una con su función. Los rayos golpean rápido, los cañones dañan a grupos y el hielo frena a quien pasa. Tú decides cuándo llega la siguiente oleada. Hay dos mapas: uno con un camino largo y sinuoso, y otro corto y exigente.",
+      "howTo": [
+        "Elige una torre debajo del mapa y pulsa una casilla libre para construirla. El número es su precio en oro.",
+        "Pulsa una torre para mejorarla hasta el nivel cuatro o venderla.",
+        "Pulsa Siguiente oleada cuando quieras. Cada criatura que llega al cristal cuesta una vida, y las grandes tres."
+      ],
+      "tips": [
+        "Construye donde el camino pase dos veces cerca, por ejemplo dentro de una curva.",
+        "Una torre de hielo al principio hace más fuertes a todas las demás.",
+        "A partir de la mitad, mejorar rinde más que construir."
+      ],
+      "shots": [
+        "Oleada 1: una torre de rayos y una de hielo cubren dos tramos del camino."
+      ]
+    },
+    "pt": {
+      "title": "Defesa do cristal",
+      "seoTitle": "Defesa do cristal: jogo de defesa de torres",
+      "index": true,
+      "tagline": "Construa torres de raio, canhão e gelo e resista a 20 ondas.",
+      "description": "Um jogo de defesa com três torres, cada uma com a sua função. Os raios atacam rápido, os canhões ferem grupos e o gelo atrasa quem passa. Você decide quando vem a próxima onda. São dois mapas: um com caminho longo e cheio de curvas, outro curto e exigente.",
+      "howTo": [
+        "Escolha uma torre abaixo do mapa e toque em uma casa livre para construir. O número é o preço em ouro.",
+        "Toque em uma torre para melhorá-la até o nível quatro ou vendê-la.",
+        "Toque em Próxima onda quando estiver pronto. Cada criatura que chega ao cristal custa uma vida, e as grandes custam três."
+      ],
+      "tips": [
+        "Construa onde o caminho passa duas vezes por perto, como dentro de uma curva.",
+        "Uma torre de gelo no começo deixa todas as outras mais fortes.",
+        "A partir do meio do jogo, melhorar rende mais do que construir."
+      ],
+      "shots": [
+        "Onda 1: uma torre de raios e uma de gelo cobrem dois trechos do caminho."
+      ]
+    }
+  }
+}

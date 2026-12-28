@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "jumping",
+    "endless",
+    "reflex"
+  ],
+  "added": "2026-12-28",
+  "rank": 19,
+  "color": "#3f8f4c",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "River Road",
+      "seoTitle": "River Road: Free Road Crossing Game",
+      "index": true,
+      "tagline": "Hop across busy roads and drifting logs, one row at a time.",
+      "description": "A little hen wants to get as far as possible. Cars come from both sides, rivers can only be crossed on logs, and the view slowly moves on, so you cannot wait forever. Every row counts one point, and no two runs have the same road.",
+      "howTo": [
+        "Tap or press Space to hop ahead. Swipe or use the arrow keys to go in any direction.",
+        "Stay on the logs in the river, and get off before they leave the screen.",
+        "The run ends with a car, with water, or when the view leaves you behind."
+      ],
+      "tips": [
+        "The middle of a meadow is never blocked by trees.",
+        "Watch the speed of the next row before you leave the present one.",
+        "Neighboring rows of the same kind move in opposite directions."
+      ],
+      "shots": [
+        "One road behind the next: after the meadow comes another road, then logs on the river."
+      ]
+    },
+    "zh": {
+      "title": "过马路过河",
+      "seoTitle": "过马路过河：免费在线过马路小游戏",
+      "index": true,
+      "tagline": "一步一步跳过繁忙的马路和漂流的圆木。",
+      "description": "一只小母鸡想走得越远越好。车辆从两侧驶来，过河只能踩圆木，画面还会慢慢前移，不能一直等。每前进一行得一分，每一局的道路都不一样。",
+      "howTo": [
+        "点按或按空格向前跳，滑动或用方向键可向任意方向移动。",
+        "过河时要站在圆木上，并在漂出画面之前离开。",
+        "被车撞到、掉进水里或被画面甩在后面，本局就结束。"
+      ],
+      "tips": [
+        "草地的中间几格不会被树挡住。",
+        "离开当前这一行之前，先看清下一行的速度。",
+        "相邻的同类路面，移动方向总是相反。"
+      ],
+      "shots": [
+        "马路一条接一条：草地之后又是马路，再往前是河上的浮木。"
+      ]
+    },
+    "ja": {
+      "title": "リバーロード",
+      "seoTitle": "リバーロード：道路と川を渡るゲーム",
+      "index": true,
+      "tagline": "車道と流れる丸太を、一列ずつ跳んで渡ろう。",
+      "description": "小さなめんどりが、できるだけ遠くを目指します。車は左右から来て、川は丸太に乗らないと渡れません。画面はゆっくり進むので、いつまでも待つことはできません。1列進むごとに1点。道は毎回変わります。",
+      "howTo": [
+        "タップかスペースキーで前へ跳びます。スワイプか矢印キーで好きな方向へ動けます。",
+        "川では丸太の上に乗り、画面の外へ流される前に降りましょう。",
+        "車にぶつかる、水に落ちる、画面に置いていかれると終了です。"
+      ],
+      "tips": [
+        "草地の中央は、木でふさがれることがありません。",
+        "今の列を離れる前に、次の列の速さを見ましょう。",
+        "同じ種類の列が続くときは、必ず逆向きに動きます。"
+      ],
+      "shots": [
+        "道路の先に草地、また道路、その先は丸太の流れる川です。"
+      ]
+    },
+    "es": {
+      "title": "Camino y río",
+      "seoTitle": "Camino y río: cruza la calle y el río gratis",
+      "index": true,
+      "tagline": "Cruza carreteras y troncos a la deriva, salto a salto.",
+      "description": "Una gallinita quiere llegar lo más lejos posible. Los autos vienen por ambos lados, los ríos solo se cruzan sobre troncos y la vista avanza despacio, así que no puedes esperar siempre. Cada fila vale un punto y no hay dos partidas iguales.",
+      "howTo": [
+        "Toca o pulsa Espacio para saltar hacia delante. Desliza o usa las flechas para ir en cualquier dirección.",
+        "En el río quédate sobre los troncos y baja antes de que salgan de la pantalla.",
+        "La partida acaba con un auto, con el agua o si la vista te deja atrás."
+      ],
+      "tips": [
+        "El centro de los prados nunca está tapado por árboles.",
+        "Observa la velocidad de la fila siguiente antes de dejar la tuya.",
+        "Las filas vecinas del mismo tipo se mueven en sentidos opuestos."
+      ],
+      "shots": [
+        "Tras el prado viene otra carretera y después los troncos del río."
+      ]
+    },
+    "pt": {
+      "title": "Estrada e rio",
+      "seoTitle": "Estrada e rio: atravesse a rua e o rio grátis",
+      "index": true,
+      "tagline": "Atravesse estradas e troncos à deriva, um pulo por vez.",
+      "description": "Uma galinha quer chegar o mais longe possível. Os carros vêm dos dois lados, os rios só se cruzam sobre troncos e a tela avança devagar, então não dá para esperar para sempre. Cada linha vale um ponto e nenhuma partida é igual a outra.",
+      "howTo": [
+        "Toque ou pressione Espaço para pular para a frente. Deslize ou use as setas para ir em qualquer direção.",
+        "No rio, fique sobre os troncos e saia antes que deixem a tela.",
+        "A partida acaba com um carro, com a água ou se a tela deixar você para trás."
+      ],
+      "tips": [
+        "O meio dos gramados nunca fica bloqueado por árvores.",
+        "Observe a velocidade da próxima linha antes de sair da sua.",
+        "Linhas vizinhas do mesmo tipo se movem em sentidos opostos."
+      ],
+      "shots": [
+        "Depois do gramado vem outra estrada e, em seguida, os troncos no rio."
+      ]
+    }
+  }
+}

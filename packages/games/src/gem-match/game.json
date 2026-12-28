@@ -1,0 +1,128 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "match-3",
+    "puzzle",
+    "casual"
+  ],
+  "added": "2026-12-28",
+  "rank": 2,
+  "color": "#24407a",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Gem Match",
+      "seoTitle": "Gem Match: Free Match 3 Game Online",
+      "index": true,
+      "tagline": "Swap neighboring gems, line up three and chase the goal in 24 moves.",
+      "description": "Gem Match is a match-three puzzle on an eight by eight board. Every level gives you 24 moves to reach a points goal, and the goal rises each time. When gems fall into place and match again on their own, the chain multiplies your points, so one careful swap near the bottom can be worth more than five quick ones.",
+      "pick": "Levels of 24 moves without a clock: enough to plan a chain, short enough for a bus ride.",
+      "howTo": [
+        "Drag a gem towards its neighbor, or tap one and then the other.",
+        "Line up three or more of the same gem to clear them. A swap that makes no line is undone and costs nothing.",
+        "Reach the goal before your moves run out to go on to the next level."
+      ],
+      "tips": [
+        "Match low on the board. More gems fall, which gives chains a better chance.",
+        "Four in a row scores double and five in a row more than triple.",
+        "If you pause for a while, the board nudges two gems that can be swapped."
+      ],
+      "shots": [
+        "Halfway to the first goal of 900 points with 21 moves left."
+      ]
+    },
+    "zh": {
+      "title": "宝石消消乐",
+      "seoTitle": "宝石消消乐：免费在线三消游戏",
+      "index": true,
+      "tagline": "交换相邻宝石，三个连成一线，在 24 步内达成目标。",
+      "description": "宝石消消乐是一款 8×8 棋盘的三消游戏。每一关有 24 步，目标分数逐关提高。宝石下落后如果自动连成新的一线，就会形成连锁并成倍加分，所以在底部仔细走一步，往往胜过匆忙走五步。",
+      "pick": "每关 24 步且不计时，够你布局连锁，又短得适合等车时玩。",
+      "howTo": [
+        "把宝石拖向相邻的位置，或依次点击两颗宝石来交换。",
+        "三颗或更多相同宝石连成一线即可消除。不能消除的交换会自动还原，不消耗步数。",
+        "在步数用完之前达到目标分数，进入下一关。"
+      ],
+      "tips": [
+        "优先消除底部的宝石，下落的宝石越多，越容易形成连锁。",
+        "四连的分数是三连的两倍，五连超过三倍。",
+        "停顿一会儿，棋盘会晃动两颗可以交换的宝石作为提示。"
+      ],
+      "shots": [
+        "第 1 关目标 900 分已过半，还剩 21 步。"
+      ]
+    },
+    "ja": {
+      "title": "ジェムマッチ",
+      "seoTitle": "ジェムマッチ：宝石のマッチ3パズル",
+      "index": true,
+      "tagline": "隣り合う宝石を入れ替えて3つ揃え、24手以内に目標達成。",
+      "description": "ジェムマッチは8×8マスのマッチ3パズルです。各レベルの手数は24手で、目標スコアはレベルごとに上がります。落ちてきた宝石が自然に揃うと連鎖になり、得点が倍増します。下のほうで考えて打つ1手が、急いだ5手を上回ることもあります。",
+      "pick": "1レベル24手で時間制限なし。連鎖を狙う余裕があり、移動中にも収まる長さです。",
+      "howTo": [
+        "宝石を隣へドラッグするか、2つを順にタップして入れ替えます。",
+        "同じ宝石が3つ以上並ぶと消えます。揃わない入れ替えは元に戻り、手数は減りません。",
+        "手数がなくなる前に目標スコアに届けば次のレベルへ進みます。"
+      ],
+      "tips": [
+        "盤面の下側で揃えると多くの宝石が落ち、連鎖が起きやすくなります。",
+        "4つ揃えは3つ揃えの2倍、5つ揃えは3倍以上の得点です。",
+        "しばらく待つと、入れ替えられる宝石が揺れて教えてくれます。"
+      ],
+      "shots": [
+        "最初の目標900点の半分まで来て、残りは21手です。"
+      ]
+    },
+    "es": {
+      "title": "Gemas en Línea",
+      "seoTitle": "Gemas en Línea: juego match 3 gratis",
+      "index": true,
+      "tagline": "Intercambia gemas vecinas, alinea tres y alcanza la meta en 24 jugadas.",
+      "description": "Gemas en Línea es un juego de combinar tres en un tablero de ocho por ocho. Cada nivel te da 24 jugadas para llegar a una meta de puntos, que sube nivel a nivel. Si las gemas que caen vuelven a alinearse solas, la cadena multiplica los puntos: un cambio bien pensado abajo puede valer más que cinco rápidos.",
+      "pick": "Niveles de 24 jugadas sin reloj: alcanza para planear una cadena y cabe en un viaje en autobús.",
+      "howTo": [
+        "Arrastra una gema hacia su vecina, o toca primero una y después la otra.",
+        "Alinea tres o más gemas iguales para eliminarlas. Un cambio sin línea se deshace y no gasta jugada.",
+        "Alcanza la meta antes de quedarte sin jugadas para pasar de nivel."
+      ],
+      "tips": [
+        "Combina en la parte baja: caen más gemas y hay más cadenas.",
+        "Cuatro en línea valen el doble que tres, y cinco más del triple.",
+        "Si esperas un poco, el tablero mueve dos gemas que puedes intercambiar."
+      ],
+      "shots": [
+        "A mitad de la primera meta de 900 puntos, con 21 jugadas por delante."
+      ]
+    },
+    "pt": {
+      "title": "Combina Gemas",
+      "seoTitle": "Combina Gemas: jogo de combinar 3 grátis",
+      "index": true,
+      "tagline": "Troque gemas vizinhas, alinhe três e alcance a meta em 24 jogadas.",
+      "description": "Combina Gemas é um jogo de combinar três em um tabuleiro de oito por oito. Cada nível dá 24 jogadas para chegar à meta de pontos, que sobe a cada nível. Quando as gemas que caem se alinham sozinhas, a cadeia multiplica os pontos: uma troca bem pensada embaixo pode valer mais do que cinco apressadas.",
+      "pick": "Fases de 24 jogadas sem relógio: dá para planejar uma sequência e cabe em uma viagem de ônibus.",
+      "howTo": [
+        "Arraste uma gema até a vizinha, ou toque em uma e depois na outra.",
+        "Alinhe três ou mais gemas iguais para eliminá-las. Uma troca sem linha é desfeita e não gasta jogada.",
+        "Alcance a meta antes que as jogadas acabem para passar de nível."
+      ],
+      "tips": [
+        "Combine na parte de baixo: mais gemas caem e surgem mais cadeias.",
+        "Quatro em linha valem o dobro de três, e cinco mais do que o triplo.",
+        "Se você esperar um pouco, o tabuleiro balança duas gemas que podem ser trocadas."
+      ],
+      "shots": [
+        "Na metade da primeira meta de 900 pontos, com 21 jogadas pela frente."
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+---
+import TextPage from '../../components/TextPage.astro';
+import { toLang } from '../../i18n/config.ts';
+import { about } from '../../i18n/legal.ts';
+import { langPaths } from '../../lib/routes.ts';
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+---
+<TextPage lang={lang} page="about/" doc={about[lang]} />

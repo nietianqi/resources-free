@@ -1,0 +1,9 @@
+:root { --bg: #2a2250; --panel: #3d3370; --muted: #c5bdea; }
+.tubes { --w: min(calc(96cqw / var(--n)), calc(48cqh / 3.1), 84px); display: grid; grid-template-columns: repeat(var(--n), var(--w)); gap: calc(var(--w) * 0.18) 0; }
+.tubes button { padding: 0 11%; height: calc(var(--w) * 2.9); border: 0; background: none; transition: transform 130ms ease-out; }
+.tubes .on { transform: translateY(-7%); }
+.glass { display: flex; flex-direction: column-reverse; height: 100%; padding: 4px; border: 3px solid #ffffff70; border-top: 0; border-radius: 6px 6px 40px 40px; overflow: hidden; background: #ffffff12; }
+.on .glass { border-color: #ffc933; }
+.done .glass { border-color: #7be3a0; }
+.tubes i { display: grid; place-items: center; height: calc(100% / 4.4); font-style: normal; font-size: calc(var(--w) * 0.24); color: #0000006b; }
+.tubes i:first-child { border-radius: 0 0 32px 32px; }

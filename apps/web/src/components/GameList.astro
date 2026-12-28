@@ -1,0 +1,27 @@
+---
+import { path, type Lang } from '../i18n/config.ts';
+import { categoryText, fill, pick, ui } from '../i18n/ui.ts';
+import Browser from '../islands/Browser.tsx';
+import Base from '../layouts/Base.astro';
+import { toCard, usedCategories, type PageOf } from '../lib/games.ts';
+import type { Game } from '@gp/games/schema';
+import AdSlot from './AdSlot.astro';
+import GameGrid from './GameGrid.astro';
+import Pagination from './Pagination.astro';
+interface Props { lang: Lang; list: PageOf<Game> }
+const { lang, list } = Astro.props;
+const t = ui[lang];
+const href = (n: number) => path(lang, n === 1 ? 'games/' : `games/page/${n}/`);
+const suffix = list.number > 1 ? ` (${fill(t.page, { n: list.number })})` : '';
+const text = pick(t, 'search', 'category', 'anyCategory', 'anyInput', 'resetFilters', 'controls', 'keyboard', 'mouse', 'touch', 'sort', 'sortPopular', 'sortNew', 'sortName', 'noResults', 'results', 'loadFailed', 'retry');
+const categories = usedCategories.map((id) => ({ id, name: categoryText[lang][id].name }));
+---
+<Base lang={lang} title={t.allTitle + suffix} description={t.allDescription} page={list.number === 1 ? 'games/' : `games/page/${list.number}/`}>
+  <h1 class="text-3xl">{t.allGames}</h1>
+  <p class="mb-6 mt-1 max-w-prose text-soft">{t.allDescription}</p>
+  <Browser client:load lang={lang} categories={categories} t={text}>
+    <GameGrid cards={list.items.map((g) => toCard(g, lang))} lang={lang} eager={6} />
+    <Pagination number={list.number} total={list.total} href={href} t={t} />
+  </Browser>
+  <AdSlot name="list" t={t} class="mt-10" />
+</Base>

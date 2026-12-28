@@ -1,0 +1,9 @@
+---
+import GameList from '../../../components/GameList.astro';
+import { site } from '../../../config/site.ts';
+import { toLang } from '../../../i18n/config.ts';
+import { games, paged } from '../../../lib/games.ts';
+import { langPaths } from '../../../lib/routes.ts';
+export const getStaticPaths = langPaths;
+---
+<GameList lang={toLang(Astro.params.lang)} list={paged(games, site.pageSize)[0]} />

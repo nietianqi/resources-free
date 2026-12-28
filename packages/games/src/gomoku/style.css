@@ -1,0 +1,11 @@
+:root { --bg: #7a4a21; --panel: #925d2f; --muted: #f0d3b0; }
+.goban { --s: min(100cqw, 100cqh); --c: calc(var(--s) / 15); width: var(--s); height: var(--s); display: grid; grid-template: repeat(15, 1fr) / repeat(15, 1fr); border-radius: 8px; background: #e8b56b; position: relative; }
+.goban::before { content: ''; position: absolute; inset: calc(var(--c) / 2); border: solid #6b4018; border-width: 0 1px 1px 0; background: linear-gradient(#6b4018 1px, transparent 1px) 0 0 / 100% var(--c), linear-gradient(90deg, #6b4018 1px, transparent 1px) 0 0 / var(--c) 100%; }
+.goban button { position: relative; padding: 0; border: 0; background: none; min-width: 0; min-height: 0; touch-action: manipulation; }
+.goban button::after { content: ''; position: absolute; inset: 7%; border-radius: 50%; }
+.goban .star::after { inset: 40%; background: #6b4018; }
+.goban button:not(.one, .two):hover::after { inset: 25%; background: #1b1b1f66; }
+.goban .one::after { background: radial-gradient(circle at 35% 30%, #5a5a66, #1b1b1f 60%); }
+.goban .two::after { background: radial-gradient(circle at 35% 30%, #fff, #dcd8d0 80%); }
+.goban .last::before { content: ''; position: absolute; z-index: 1; inset: 40%; border-radius: 50%; background: #ff5a45; }
+.goban .line::after { box-shadow: 0 0 0 3px #ff5a45; }

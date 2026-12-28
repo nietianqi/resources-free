@@ -1,0 +1,490 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "classic",
+    "brain"
+  ],
+  "added": "2026-12-28",
+  "rank": 3,
+  "color": "#dfe8ec",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "daily": true,
+  "i18n": {
+    "en": {
+      "title": "Sudoku",
+      "seoTitle": "Sudoku: Free Online, 3 Levels, One Solution Each",
+      "seoDescription": "Play Sudoku free in your browser: 42, 34 or 28 given digits, always one solution, with notes and hints. Three real positions show how to find the next digit.",
+      "index": true,
+      "tagline": "Fresh number puzzles at three levels, each with exactly one solution.",
+      "description": "Every Sudoku here is made on your device when you press new game, and checked so that it has a single solution. You never have to guess. Pencil notes, conflict marking and hints are built in, and the clock keeps your best time for each level. Leave whenever you like: the puzzle and the clock are saved.",
+      "pick": "Every grid has one solution, notes tidy themselves up, and a new shared puzzle waits each day.",
+      "howTo": [
+        "Fill the grid so that each row, column and three by three box holds the digits 1 to 9 once.",
+        "Choose a cell, then press a digit on the pad or the keyboard.",
+        "Turn on Notes to pencil in candidates. Press N to switch with the keyboard.",
+        "Choose Daily in the menu for the puzzle of the day. It changes at midnight on your clock and is stored apart from your free games."
+      ],
+      "facts": [
+        "Easy gives you 42 digits, medium 34 and hard 28.",
+        "Every grid is checked before you see it, so there is always exactly one solution.",
+        "A hint fills the selected cell with the correct digit and adds 30 seconds to the clock.",
+        "When you enter a digit, the same digit disappears from the notes in its row, column and box.",
+        "Red digits mean that a number appears twice in a row, column or box. Red does not tell you whether a digit matches the solution."
+      ],
+      "tips": [
+        "Start with the digit that already appears most often.",
+        "Look at a box together with the rows and columns that cross it. Often only one cell is left for a digit.",
+        "A hint fills in one correct digit and adds 30 seconds to your time."
+      ],
+      "guide": {
+        "title": "Three ways to find the next digit",
+        "kind": "sudoku",
+        "steps": [
+          {
+            "board": [
+              "8.4..31..",
+              "9f2.8..57",
+              ".7...58..",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Look for a cell with one candidate left. The green cell shares its row with 9, 2, 8, 5 and 7, its column adds 1 and 3, and its box adds 4. Only 6 is missing."
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2.8..57",
+              ".7...58..",
+              "xxx.5291.",
+              "xix.....3",
+              "x2x..47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Take one digit and one box. Where can 9 go in the left middle box? The top row of the box already sees a 9 on the right, and the first and third columns each hold a 9 as well. The cells marked with a cross are out, so one place is left."
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2d8..57",
+              ".7.x.58??",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Let one box clear another. In the top right box, 4 fits only in the two cells marked with a question mark, both in the third row. So that row has its 4, and the cell with the cross cannot be one. In the top middle box, 4 then has to go in the green cell."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "No cell seems to have an answer. Where do I look first?",
+          "a": "Write notes for the box with the fewest gaps, then check whether a digit appears in only one of its cells. A digit can be forced there even when the cell itself still shows three or four candidates."
+        },
+        {
+          "q": "Nothing is red, but the puzzle does not end. Why?",
+          "a": "Red only marks repeated digits. A wrong digit can sit quietly until its row, column or box fills up. Compare the last digits you placed without a clear reason, and erase those first."
+        },
+        {
+          "q": "Do I ever have to guess on hard?",
+          "a": "No. With 28 digits the solution is still unique, but you will need the third method on this page more often, and notes become worth the time."
+        }
+      ],
+      "shots": [
+        "Pencil notes in the three upper boxes of a medium grid.",
+        "A second 1 in the same row: both digits turn red at once."
+      ]
+    },
+    "zh": {
+      "title": "数独",
+      "seoTitle": "数独在线玩：三种难度，唯一解，附图解",
+      "seoDescription": "免费在线数独：简单、中等、困难分别给出 42、34、28 个数字，每题唯一解，带笔记和提示，并用三个真实局面讲解下一步怎么找。",
+      "index": true,
+      "tagline": "三种难度，题目随时生成，每题只有唯一解。",
+      "description": "这里的每道数独都在你点击新游戏时由设备即时生成，并经过检验，保证只有一个解，不需要靠猜。游戏自带笔记、冲突标记和提示功能，并按难度记录最快用时。你可以随时离开，题目和计时都会保存。",
+      "pick": "每题只有唯一解，笔记会自动清理，每天还有一道人人相同的新题。",
+      "howTo": [
+        "在每一行、每一列和每个 3×3 宫格中填入 1 到 9，且不能重复。",
+        "先选中一个格子，再点击数字盘或按键盘数字键。",
+        "打开“笔记”可以标出候选数字，键盘按 N 切换。",
+        "在菜单中选择“每日一题”可玩当天的题目。题目在你当地时间零点更换，进度与自由模式分开保存。"
+      ],
+      "facts": [
+        "简单给出 42 个数字，中等 34 个，困难 28 个。",
+        "每道题在出现之前都会检验解的数量，确保只有一个解。",
+        "提示会在选中的格子里填入正确数字，同时用时增加 30 秒。",
+        "填入一个数字后，同行、同列、同宫笔记中的这个数字会自动消失。",
+        "数字变红表示它在同一行、列或宫里重复了，并不表示它与答案是否一致。"
+      ],
+      "tips": [
+        "从盘面上出现次数最多的数字开始。",
+        "把一个宫格与经过它的行、列一起看，常常只剩一个格子能填某个数字。",
+        "提示会填入一个正确数字，同时用时增加 30 秒。"
+      ],
+      "guide": {
+        "title": "找到下一个数字的三种方法",
+        "kind": "sudoku",
+        "steps": [
+          {
+            "board": [
+              "8.4..31..",
+              "9f2.8..57",
+              ".7...58..",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "先找只剩一个候选数的格子。绿色格子所在的行已有 9、2、8、5、7，所在的列又有 1 和 3，所在的宫还有 4，只剩下 6。"
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2.8..57",
+              ".7...58..",
+              "xxx.5291.",
+              "xix.....3",
+              "x2x..47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "选定一个数字和一个宫。左侧中间的宫里，9 能放在哪？宫内第一行右边已经有 9，第一列和第三列也各有一个 9。打叉的格子都排除后，只剩一个位置。"
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2d8..57",
+              ".7.x.58??",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "用一个宫排除另一个宫。右上宫里，4 只能放在两个问号格，它们都在第三行。于是第三行的 4 有了着落，打叉的格子不可能是 4。这样，中上宫的 4 只能放在绿色格子里。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "好像没有能填的格子，先看哪里？",
+          "a": "先给空格最少的宫写笔记，再看有没有哪个数字只出现在其中一个格子里。即使那个格子还有三四个候选数，这个数字也已经确定了。"
+        },
+        {
+          "q": "没有红色数字，却没有过关，为什么？",
+          "a": "红色只标记重复。填错的数字可能一直不显眼，直到所在的行、列或宫快填满。先擦掉最近几个没有明确理由就填下的数字。"
+        },
+        {
+          "q": "困难难度需要猜吗？",
+          "a": "不需要。给出 28 个数字时解仍然唯一，只是会更常用到本页的第三种方法，笔记也变得值得花时间。"
+        }
+      ],
+      "shots": [
+        "中等难度盘面，上方三个宫写满了铅笔笔记。",
+        "同一行出现第二个 1，两个数字立即变红。"
+      ]
+    },
+    "ja": {
+      "title": "数独",
+      "seoTitle": "数独（ナンプレ）：無料、3つの難易度、図解つき",
+      "seoDescription": "ブラウザで遊べる無料の数独。最初の数字は42個・34個・28個の3段階で、答えは必ずひとつ。メモとヒントのほか、次の一手の見つけ方を図解しています。",
+      "index": true,
+      "tagline": "3つの難易度。毎回新しい、答えがひとつだけの問題。",
+      "description": "このページの数独は「新しいゲーム」を押すたびに端末上で作られ、答えがひとつだけであることを確認しています。勘に頼る必要はありません。メモ、重複の表示、ヒントを備え、難易度ごとにベストタイムを記録します。途中でやめても、盤面とタイムは保存されます。",
+      "pick": "答えは必ずひとつ。メモは自動で整理され、毎日全員共通の新しい問題もあります。",
+      "howTo": [
+        "縦・横の各列と3×3の各ブロックに、1から9を1つずつ入れます。",
+        "マスを選び、数字ボタンかキーボードで入力します。",
+        "「メモ」をオンにすると候補の数字を書き込めます。キーボードではNで切り替えます。",
+        "メニューの「今日の問題」で日替わりの1問に挑戦できます。端末の時刻で午前0時に切り替わり、進行状況は通常のゲームとは別に保存されます。"
+      ],
+      "facts": [
+        "最初の数字は「かんたん」が42個、「ふつう」が34個、「むずかしい」が28個です。",
+        "どの問題も出題前に答えの数を調べ、ひとつだけであることを確かめています。",
+        "ヒントは選んだマスに正しい数字を入れ、タイムに30秒加算します。",
+        "数字を入れると、同じ行・列・ブロックのメモからその数字が自動で消えます。",
+        "赤い数字は、行・列・ブロックの中で重複しているしるしです。答えと合っているかどうかを示すものではありません。"
+      ],
+      "tips": [
+        "すでに多く入っている数字から探しましょう。",
+        "ブロックと、そこを通る行や列を合わせて見ると、入るマスが1つに絞れることがよくあります。",
+        "ヒントは正しい数字を1つ入れますが、タイムに30秒加算されます。"
+      ],
+      "guide": {
+        "title": "次の数字を見つける3つの方法",
+        "kind": "sudoku",
+        "steps": [
+          {
+            "board": [
+              "8.4..31..",
+              "9f2.8..57",
+              ".7...58..",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "候補が1つだけのマスを探します。緑のマスの行には9・2・8・5・7、列には1と3、ブロックには4があります。残るのは6だけです。"
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2.8..57",
+              ".7...58..",
+              "xxx.5291.",
+              "xix.....3",
+              "x2x..47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "数字とブロックを1つずつ選びます。左中央のブロックで9はどこに入るでしょうか。ブロックの上の行には右側に9があり、1列目と3列目にも9があります。×のマスが消え、残るのは1か所です。"
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2d8..57",
+              ".7.x.58??",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "あるブロックを使って別のブロックを絞ります。右上のブロックで4が入るのは「?」の2マスだけで、どちらも3行目です。3行目の4はそのどちらかなので、×のマスは4になりません。すると中央上のブロックの4は緑のマスに決まります。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "どのマスも決まりません。まずどこを見ればよいですか。",
+          "a": "空きがいちばん少ないブロックにメモを書き、1つのマスにしか出てこない数字がないか調べます。そのマスに候補が3つ4つ残っていても、その数字に決まります。"
+        },
+        {
+          "q": "赤い数字がないのにクリアになりません。",
+          "a": "赤は重複だけを示します。間違った数字は、行や列やブロックが埋まるまで目立たないことがあります。はっきりした根拠なしに入れた最近の数字から消してみましょう。"
+        },
+        {
+          "q": "「むずかしい」では勘が必要ですか。",
+          "a": "必要ありません。28個でも答えはひとつです。ただし、このページの3つ目の方法を使う場面が増え、メモを書く価値も高くなります。"
+        }
+      ],
+      "shots": [
+        "「ふつう」の盤面。上の3ブロックに候補をメモしています。",
+        "同じ行に2つ目の1を入れると、両方の数字がすぐ赤くなります。"
+      ]
+    },
+    "es": {
+      "title": "Sudoku",
+      "seoTitle": "Sudoku gratis online: tres niveles y una solución",
+      "seoDescription": "Sudoku gratis en el navegador: 42, 34 o 28 números dados y siempre una solución, con notas y pistas. Tres posiciones reales enseñan a encontrar el siguiente número.",
+      "index": true,
+      "tagline": "Sudokus nuevos en tres niveles, siempre con una única solución.",
+      "description": "Cada sudoku se crea en tu dispositivo al empezar una partida y se comprueba que tenga una sola solución, así que nunca hace falta adivinar. Incluye notas a lápiz, aviso de números repetidos y pistas, y guarda tu mejor tiempo en cada nivel. Puedes irte cuando quieras: el tablero y el reloj quedan guardados.",
+      "pick": "Cada tablero tiene una sola solución, las notas se ordenan solas y cada día hay un reto común.",
+      "howTo": [
+        "Completa la cuadrícula para que cada fila, columna y caja de tres por tres tenga los números del 1 al 9 una sola vez.",
+        "Elige una casilla y pulsa un número en pantalla o en el teclado.",
+        "Activa Notas para apuntar candidatos. Con el teclado, pulsa N.",
+        "Elige Diario en el menú para jugar el sudoku del día. Cambia a medianoche según tu reloj y se guarda aparte de tus partidas libres."
+      ],
+      "facts": [
+        "Fácil trae 42 números, medio 34 y difícil 28.",
+        "Antes de mostrarte un tablero se comprueba que tenga exactamente una solución.",
+        "Una pista coloca el número correcto en la casilla elegida y suma 30 segundos.",
+        "Al escribir un número, desaparece de las notas de su fila, su columna y su caja.",
+        "Un número rojo está repetido en una fila, columna o caja. El rojo no indica si coincide con la solución."
+      ],
+      "tips": [
+        "Empieza por el número que más se repite en el tablero.",
+        "Mira una caja junto con las filas y columnas que la cruzan: a menudo solo queda una casilla posible.",
+        "Una pista coloca un número correcto y suma 30 segundos."
+      ],
+      "guide": {
+        "title": "Tres maneras de encontrar el siguiente número",
+        "kind": "sudoku",
+        "steps": [
+          {
+            "board": [
+              "8.4..31..",
+              "9f2.8..57",
+              ".7...58..",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Busca una casilla con un solo candidato. La verde comparte fila con 9, 2, 8, 5 y 7, su columna añade 1 y 3, y su caja añade 4. Solo falta el 6."
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2.8..57",
+              ".7...58..",
+              "xxx.5291.",
+              "xix.....3",
+              "x2x..47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Elige un número y una caja. ¿Dónde cabe el 9 en la caja central izquierda? Su fila superior ya tiene un 9 a la derecha, y la primera y la tercera columna también tienen el suyo. Sin las casillas con cruz queda un solo lugar."
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2d8..57",
+              ".7.x.58??",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Usa una caja para despejar otra. En la caja superior derecha, el 4 solo cabe en las dos casillas con interrogación, ambas en la tercera fila. Esa fila ya tiene su 4, así que la casilla con cruz queda descartada. En la caja superior central, el 4 va en la casilla verde."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Ninguna casilla parece clara. ¿Por dónde empiezo?",
+          "a": "Escribe notas en la caja con menos huecos y mira si algún número aparece en una sola de sus casillas. Ese número queda decidido aunque la casilla todavía tenga tres o cuatro candidatos."
+        },
+        {
+          "q": "No hay nada en rojo, pero el sudoku no termina. ¿Por qué?",
+          "a": "El rojo solo señala repeticiones. Un número equivocado puede pasar inadvertido hasta que su fila, columna o caja se llena. Borra primero los últimos que pusiste sin una razón clara."
+        },
+        {
+          "q": "¿Hay que adivinar en difícil?",
+          "a": "No. Con 28 números la solución sigue siendo única, pero usarás más el tercer método de esta página y valdrá la pena escribir notas."
+        }
+      ],
+      "shots": [
+        "Notas a lápiz en las tres cajas superiores de un tablero medio.",
+        "Un segundo 1 en la misma fila: los dos se ponen rojos al instante."
+      ]
+    },
+    "pt": {
+      "title": "Sudoku",
+      "seoTitle": "Sudoku grátis online: três níveis, uma solução",
+      "seoDescription": "Sudoku grátis no navegador: 42, 34 ou 28 números dados e sempre uma solução, com notas e dicas. Três posições reais mostram como achar o próximo número.",
+      "index": true,
+      "tagline": "Sudokus novos em três níveis, sempre com uma única solução.",
+      "description": "Cada sudoku é criado no seu aparelho quando você começa um jogo e verificado para ter uma única solução, então nunca é preciso adivinhar. Há notas a lápis, aviso de números repetidos e dicas, e o seu melhor tempo fica registrado em cada nível. Saia quando quiser: o tabuleiro e o relógio ficam salvos.",
+      "pick": "Cada tabuleiro tem uma só solução, as notas se ajustam sozinhas e todo dia há um desafio comum.",
+      "howTo": [
+        "Preencha a grade para que cada linha, coluna e bloco de três por três tenha os números de 1 a 9 uma única vez.",
+        "Escolha uma casa e toque em um número na tela ou no teclado.",
+        "Ative Notas para anotar candidatos. No teclado, pressione N.",
+        "Escolha Diário no menu para jogar o sudoku do dia. Ele muda à meia-noite no seu relógio e fica salvo separado dos seus jogos livres."
+      ],
+      "facts": [
+        "Fácil traz 42 números, médio 34 e difícil 28.",
+        "Antes de mostrar um tabuleiro, o jogo confere que ele tem exatamente uma solução.",
+        "Uma dica coloca o número correto na casa escolhida e soma 30 segundos.",
+        "Ao escrever um número, ele some das notas da sua linha, coluna e caixa.",
+        "Um número vermelho está repetido em uma linha, coluna ou caixa. O vermelho não diz se ele bate com a solução."
+      ],
+      "tips": [
+        "Comece pelo número que mais aparece no tabuleiro.",
+        "Observe um bloco junto com as linhas e colunas que o cruzam: muitas vezes só resta uma casa possível.",
+        "Uma dica preenche um número correto e soma 30 segundos."
+      ],
+      "guide": {
+        "title": "Três maneiras de encontrar o próximo número",
+        "kind": "sudoku",
+        "steps": [
+          {
+            "board": [
+              "8.4..31..",
+              "9f2.8..57",
+              ".7...58..",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Procure uma casa com um só candidato. A verde divide a linha com 9, 2, 8, 5 e 7, a coluna acrescenta 1 e 3, e a caixa acrescenta 4. Só falta o 6."
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2.8..57",
+              ".7...58..",
+              "xxx.5291.",
+              "xix.....3",
+              "x2x..47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Escolha um número e uma caixa. Onde cabe o 9 na caixa do meio à esquerda? A linha de cima dela já tem um 9 à direita, e a primeira e a terceira colunas também têm o seu. Tirando as casas com xis, sobra um só lugar."
+          },
+          {
+            "board": [
+              "8.4..31..",
+              "9.2d8..57",
+              ".7.x.58??",
+              "....5291.",
+              "........3",
+              ".2...47..",
+              ".391.6...",
+              "2..5..43.",
+              ".1.348.92"
+            ],
+            "text": "Use uma caixa para limpar outra. Na caixa de cima à direita, o 4 só cabe nas duas casas com interrogação, ambas na terceira linha. Essa linha já tem o seu 4, então a casa com xis está fora. Na caixa de cima no meio, o 4 vai na casa verde."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Nenhuma casa parece clara. Por onde começo?",
+          "a": "Faça notas na caixa com menos espaços vazios e veja se algum número aparece em só uma das casas. Esse número está decidido, mesmo que a casa ainda tenha três ou quatro candidatos."
+        },
+        {
+          "q": "Não há nada em vermelho, mas o sudoku não termina. Por quê?",
+          "a": "O vermelho só marca repetições. Um número errado pode passar despercebido até a linha, coluna ou caixa encher. Apague primeiro os últimos que você colocou sem um motivo claro."
+        },
+        {
+          "q": "É preciso adivinhar no difícil?",
+          "a": "Não. Com 28 números a solução continua única, mas você vai usar mais o terceiro método desta página, e as notas passam a valer a pena."
+        }
+      ],
+      "shots": [
+        "Notas a lápis nas três caixas de cima de um tabuleiro médio.",
+        "Um segundo 1 na mesma linha: os dois ficam vermelhos na hora."
+      ]
+    }
+  }
+}

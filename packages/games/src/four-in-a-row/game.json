@@ -1,0 +1,119 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "board",
+    "strategy",
+    "versus-computer"
+  ],
+  "added": "2026-12-28",
+  "rank": 25,
+  "color": "#2c62c8",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Four in a Row",
+      "index": true,
+      "tagline": "Drop discs into seven columns and line up four before the computer does.",
+      "description": "Quick rounds, simple rules and more depth than it seems. The easy opponent makes mistakes, medium sees simple traps, and hard looks seven moves ahead. You drop first, and your winning streak counts for each level.",
+      "howTo": [
+        "Press a column to drop a red disc. It falls to the lowest free place.",
+        "Four in a line wins, whether across, down or diagonally.",
+        "On a keyboard, press 1 to 7, or choose a column with the arrow keys and press Enter."
+      ],
+      "tips": [
+        "The middle column belongs to more lines than any other. Start there.",
+        "Build two threats at once. Only one of them can be blocked.",
+        "Before you drop, check which place opens up above your disc."
+      ],
+      "shots": [
+        "Red has three in the bottom row, and yellow has just blocked the open end on the left."
+      ]
+    },
+    "zh": {
+      "title": "四子连珠",
+      "index": true,
+      "tagline": "七列棋盘投下棋子，抢在电脑之前连成四个。",
+      "description": "节奏快、规则简单，却比看上去更有深度。简单对手会犯错，中等能看出简单陷阱，困难会往前算七步。你先下，每个难度分别记录连胜。",
+      "howTo": [
+        "点击一列投下红子，棋子会落到最低的空位。",
+        "横、竖、斜任意方向连成四个就赢。",
+        "键盘可按 1 到 7，或用方向键选列后按回车。"
+      ],
+      "tips": [
+        "中间一列能组成的连线最多，从那里开始。",
+        "同时制造两个威胁，对手只能挡住一个。",
+        "投子之前，看看它上方会给对手留出什么位置。"
+      ],
+      "shots": [
+        "红方底行已有三枚，黄方刚刚堵住左侧的空位。"
+      ]
+    },
+    "ja": {
+      "title": "四目並べ",
+      "index": true,
+      "tagline": "7つの列にコマを落とし、コンピューターより先に4つ並べよう。",
+      "description": "短時間で終わり、ルールも簡単ですが、見た目以上に奥が深いゲームです。「かんたん」はミスをし、「ふつう」は単純な罠を見抜き、「むずかしい」は7手先まで読みます。先手はあなた。難易度ごとに連勝を記録します。",
+      "howTo": [
+        "列を押すと赤いコマが落ち、一番下の空きに入ります。",
+        "縦・横・斜めのどれかで4つ並べば勝ちです。",
+        "キーボードでは1から7を押すか、矢印キーで列を選んでEnterを押します。"
+      ],
+      "tips": [
+        "中央の列は一番多くの並びに関わります。まずはそこから。",
+        "同時に2か所を狙いましょう。防げるのは1か所だけです。",
+        "落とす前に、その真上に何が置けるようになるかを確かめましょう。"
+      ],
+      "shots": [
+        "赤は最下段に3枚。黄色が左の空きをふさいだところです。"
+      ]
+    },
+    "es": {
+      "title": "Cuatro en línea",
+      "index": true,
+      "tagline": "Deja caer fichas en siete columnas y alinea cuatro antes que la computadora.",
+      "description": "Partidas rápidas, reglas sencillas y más fondo del que parece. El rival fácil se equivoca, el medio ve trampas simples y el difícil calcula siete jugadas. Empiezas tú y se guarda tu racha en cada nivel.",
+      "howTo": [
+        "Pulsa una columna para soltar una ficha roja. Cae hasta el hueco más bajo.",
+        "Ganas con cuatro en línea: en horizontal, vertical o diagonal.",
+        "Con el teclado, pulsa del 1 al 7 o elige columna con las flechas y pulsa Enter."
+      ],
+      "tips": [
+        "La columna central participa en más líneas que ninguna. Empieza por ahí.",
+        "Crea dos amenazas a la vez: solo se puede bloquear una.",
+        "Antes de soltar, mira qué hueco queda disponible justo encima."
+      ],
+      "shots": [
+        "Las rojas tienen tres abajo y las amarillas acaban de cerrar el extremo izquierdo."
+      ]
+    },
+    "pt": {
+      "title": "Quatro em linha",
+      "index": true,
+      "tagline": "Solte peças em sete colunas e alinhe quatro antes do computador.",
+      "description": "Partidas rápidas, regras simples e mais profundidade do que parece. O adversário fácil erra, o médio enxerga armadilhas simples e o difícil calcula sete jogadas. Você começa, e a sequência de vitórias fica salva em cada nível.",
+      "howTo": [
+        "Toque em uma coluna para soltar uma peça vermelha. Ela cai até o espaço livre mais baixo.",
+        "Quatro em linha vencem: na horizontal, na vertical ou na diagonal.",
+        "No teclado, pressione de 1 a 7 ou escolha a coluna com as setas e tecle Enter."
+      ],
+      "tips": [
+        "A coluna do meio participa de mais linhas do que qualquer outra. Comece por ela.",
+        "Crie duas ameaças ao mesmo tempo: só uma pode ser bloqueada.",
+        "Antes de soltar, veja que espaço fica livre logo acima."
+      ],
+      "shots": [
+        "As vermelhas têm três embaixo e as amarelas acabaram de fechar a ponta esquerda."
+      ]
+    }
+  }
+}

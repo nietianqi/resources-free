@@ -1,0 +1,339 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "nonogram",
+    "numbers",
+    "brain"
+  ],
+  "added": "2026-12-28",
+  "rank": 21,
+  "color": "#24505c",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Picture Logic",
+      "seoTitle": "Picture Logic: Free Nonogram Puzzles, 3 Sizes",
+      "seoDescription": "Free nonogram puzzles in 5×5, 10×10 and 15×15. Every grid can be solved line by line without guessing, and three worked lines show how to start.",
+      "index": true,
+      "tagline": "Nonograms in three sizes. Fill the grid from the number clues, no guessing.",
+      "description": "Also known as nonograms or griddlers. The numbers beside each row and above each column tell you how many cells in a row are filled. New shapes are made on your device, and each one is accepted only if it can be solved line by line. The time is kept for each size.",
+      "howTo": [
+        "Each number stands for one block of filled cells, in that order, with at least one gap between blocks.",
+        "Drag across cells to fill several at once.",
+        "Mark cells that must stay empty with the Mark button, a right click or the X key."
+      ],
+      "facts": [
+        "The three sizes are 5 by 5, 10 by 10 and 15 by 15, each with its own best time.",
+        "A grid is only used if it can be finished by looking at one row or column at a time.",
+        "No row or column is ever completely empty.",
+        "Wrong cells cost no time and are not marked. The puzzle ends when every clue fits.",
+        "The shapes are made at random, so they are patterns and not pictures of things."
+      ],
+      "tips": [
+        "Start with the largest numbers. In a row of ten, an 8 always fills the six cells in the middle.",
+        "A clue turns pale when its line fits. That does not yet prove that the cells are in the right place.",
+        "Marking empty cells helps as much as filling the others."
+      ],
+      "guide": {
+        "title": "Three lines you can solve at once",
+        "kind": "nonogram",
+        "steps": [
+          {
+            "board": [
+              "8:..++++++.."
+            ],
+            "text": "Push a long block to both ends. In a row of ten, an 8 can start in the first, second or third cell. The six green cells are filled in all three cases, so they are certain."
+          },
+          {
+            "board": [
+              "3 2:#++-......"
+            ],
+            "text": "Use the edge. The first cell is filled, so it must be the start of the 3. That gives two more cells and a gap right after them. The 2 can still be in several places, so leave it for later."
+          },
+          {
+            "board": [
+              "4:--x...+..."
+            ],
+            "text": "Look for gaps that are too small. Left of the cross there are only two cells, so a 4 cannot fit and both are empty. It needs four of the seven cells on the right, and every way to place it covers the green one."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "I have finished all the big numbers. What comes next?",
+          "a": "Go through the columns that cross the cells you just filled. Each new cell or cross can settle another line, so switch between rows and columns after every few steps."
+        },
+        {
+          "q": "A clue is pale, yet the puzzle does not end.",
+          "a": "Pale means that the blocks in that line have the right lengths. They may still sit one cell too far to one side. Look for a crossing line whose clue is still dark and correct it there."
+        }
+      ],
+      "shots": [
+        "Five by five: pale clues belong to lines that already fit, crosses mark empty cells.",
+        "Ten by ten, seven rows done. The second row, with a clue of 10, was the obvious start."
+      ]
+    },
+    "zh": {
+      "title": "数织",
+      "seoTitle": "数织在线玩：三种大小，不用猜，附图解",
+      "seoDescription": "免费在线数织，有 5×5、10×10、15×15 三种大小。每题都能逐行逐列推出来，不需要猜，并用三个例子讲解怎样起步。",
+      "index": true,
+      "tagline": "三种大小的数织谜题，根据数字提示填格，不需要猜。",
+      "description": "也叫 Nonogram 或绘图方块。每行左侧和每列上方的数字，表示连续填色的格数。图案由你的设备即时生成，只有能逐行逐列推出来的才会采用。每种大小分别记录用时。",
+      "howTo": [
+        "每个数字代表一段连续的填色格，按顺序排列，段与段之间至少空一格。",
+        "按住并拖动可以一次填多个格子。",
+        "确定为空的格子，可以用“打叉”按钮、鼠标右键或 X 键标记。"
+      ],
+      "facts": [
+        "三种大小为 5×5、10×10、15×15，各自记录最快用时。",
+        "只有每次看一行或一列就能推完的题目才会被采用。",
+        "没有任何一行或一列是全空的。",
+        "填错不会加时，也不会被标出。所有提示都吻合时即完成。",
+        "图案随机生成，因此是抽象图形，不是具体物品。"
+      ],
+      "tips": [
+        "从最大的数字开始。十格一行中的 8，中间六格必定填色。",
+        "提示变浅表示这一行的段数已吻合，但位置不一定正确。",
+        "标出空格和填色一样有用。"
+      ],
+      "guide": {
+        "title": "三种一眼就能推出的情况",
+        "kind": "nonogram",
+        "steps": [
+          {
+            "board": [
+              "8:..++++++.."
+            ],
+            "text": "把长段分别推到两端。十格一行里的 8，可以从第一、第二或第三格开始。绿色的六格在三种情况下都会填色，所以是确定的。"
+          },
+          {
+            "board": [
+              "3 2:#++-......"
+            ],
+            "text": "利用边缘。第一格已经填色，它必定是 3 的开头，于是后面两格也要填，再后一格必为空。2 还有好几个位置可放，先不管。"
+          },
+          {
+            "board": [
+              "4:--x...+..."
+            ],
+            "text": "找放不下的空隙。叉号左边只有两格，放不下 4，所以这两格都是空的。4 要在右边七格里占四格，无论怎么放都会盖住绿色那格。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "大数字都填完了，接下来呢？",
+          "a": "去看刚填过的格子所在的列。每多一个填色或打叉，都可能让另一条线确定下来，所以每走几步就在行和列之间切换。"
+        },
+        {
+          "q": "提示已经变浅，却没有完成，为什么？",
+          "a": "变浅只说明这一行各段的长度对了，位置仍可能偏了一格。找到与它交叉、提示仍为深色的那一列，从那里改正。"
+        }
+      ],
+      "shots": [
+        "5×5：变浅的提示表示该行已吻合，打叉的是空格。",
+        "10×10，已完成七行。提示为 10 的第二行是最明显的突破口。"
+      ]
+    },
+    "ja": {
+      "title": "お絵かきロジック",
+      "seoTitle": "お絵かきロジック：無料、3サイズ、図解つき",
+      "seoDescription": "5×5、10×10、15×15の無料お絵かきロジック。どの問題も1列ずつの推理だけで解けます。最初の一手の見つけ方を3つの例で図解しています。",
+      "index": true,
+      "tagline": "3つの大きさのノノグラム。数字を手がかりに、勘に頼らず解こう。",
+      "description": "ノノグラムとも呼ばれるパズルです。行の左と列の上の数字は、続けて塗るマスの数を表します。形は端末上で作られ、1列ずつ論理だけで解けるものだけを出題します。大きさごとにタイムを記録します。",
+      "howTo": [
+        "数字は連続して塗るマスのかたまりを順番に表し、かたまりの間は1マス以上あきます。",
+        "ドラッグすると続けて塗れます。",
+        "空白とわかったマスは「×印」ボタン、右クリック、またはXキーで印を付けます。"
+      ],
+      "facts": [
+        "大きさは5×5、10×10、15×15の3種類で、それぞれにベストタイムが残ります。",
+        "1行または1列ずつ見ていくだけで最後まで解ける問題だけを使います。",
+        "すべて空白の行や列はありません。",
+        "間違って塗ってもタイムは加算されず、印も付きません。すべての数字が合えば完成です。",
+        "形はランダムに作られるため、具体的な絵ではなく模様になります。"
+      ],
+      "tips": [
+        "大きな数字から始めましょう。10マスの列の「8」なら、中央の6マスは必ず塗れます。",
+        "数字が薄くなるのは並びが合ったしるしで、位置まで正しいとは限りません。",
+        "空白に印を付けることも、塗るのと同じくらい役立ちます。"
+      ],
+      "guide": {
+        "title": "すぐに解ける3つの列",
+        "kind": "nonogram",
+        "steps": [
+          {
+            "board": [
+              "8:..++++++.."
+            ],
+            "text": "長いかたまりを両端に寄せてみます。10マスの列の「8」は、1・2・3マス目のどこからでも始められます。緑の6マスは、どの場合でも塗られるので確定です。"
+          },
+          {
+            "board": [
+              "3 2:#++-......"
+            ],
+            "text": "端を利用します。1マス目が塗られているので、そこが「3」の始まりです。続く2マスも塗り、その次は必ず空白になります。「2」の場所はまだ決まらないので後回しにします。"
+          },
+          {
+            "board": [
+              "4:--x...+..."
+            ],
+            "text": "小さすぎるすき間を探します。×の左は2マスしかなく「4」は入らないので、どちらも空白です。右の7マスに4マス分を置くと、どう置いても緑のマスは塗られます。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "大きな数字は全部終わりました。次はどうしますか。",
+          "a": "いま塗ったマスを通る列を順に見ます。新しい塗りや×が1つ増えるだけで別の列が決まることがあるので、数手ごとに行と列を切り替えましょう。"
+        },
+        {
+          "q": "数字は薄くなったのに完成しません。",
+          "a": "薄い数字は、かたまりの長さが合ったしるしです。位置が1マスずれているかもしれません。交差する列のうち、まだ数字が濃いところを探して直しましょう。"
+        }
+      ],
+      "shots": [
+        "5×5。薄くなった数字は並びが合った列、×印は空白のマスです。",
+        "10×10、7行まで完成。ヒントが10の2行目が一番の手がかりでした。"
+      ]
+    },
+    "es": {
+      "title": "Lógica en cuadros",
+      "seoTitle": "Lógica en cuadros: nonogramas gratis",
+      "seoDescription": "Nonogramas gratis de 5×5, 10×10 y 15×15. Todos se resuelven línea a línea sin adivinar, y tres ejemplos enseñan por dónde empezar.",
+      "index": true,
+      "tagline": "Nonogramas en tres tamaños. Rellena la cuadrícula con las pistas, sin adivinar.",
+      "description": "También se conocen como nonogramas o griddlers. Los números junto a cada fila y sobre cada columna indican cuántas casillas seguidas van rellenas. Las figuras se crean en tu dispositivo y solo se aceptan si se pueden resolver línea a línea. Se guarda tu tiempo en cada tamaño.",
+      "howTo": [
+        "Cada número es un bloque de casillas rellenas, en ese orden y con al menos un hueco entre bloques.",
+        "Arrastra para rellenar varias casillas de una vez.",
+        "Señala las casillas vacías con el botón Marcar, el botón derecho o la tecla X."
+      ],
+      "facts": [
+        "Los tamaños son 5 por 5, 10 por 10 y 15 por 15, cada uno con su mejor tiempo.",
+        "Solo se usa una cuadrícula si se puede completar mirando una fila o columna a la vez.",
+        "Ninguna fila o columna está vacía del todo.",
+        "Las casillas equivocadas no suman tiempo ni se señalan. Terminas cuando encajan todas las pistas.",
+        "Las figuras se crean al azar, por eso son dibujos abstractos y no objetos."
+      ],
+      "tips": [
+        "Empieza por los números grandes. En una fila de diez, un 8 siempre ocupa las seis casillas centrales.",
+        "Una pista se aclara cuando su línea encaja, pero eso no prueba que las casillas estén en su sitio.",
+        "Marcar los huecos ayuda tanto como rellenar."
+      ],
+      "guide": {
+        "title": "Tres líneas que se resuelven enseguida",
+        "kind": "nonogram",
+        "steps": [
+          {
+            "board": [
+              "8:..++++++.."
+            ],
+            "text": "Lleva el bloque largo a los dos extremos. En una fila de diez, un 8 puede empezar en la primera, la segunda o la tercera casilla. Las seis verdes se rellenan en los tres casos, así que son seguras."
+          },
+          {
+            "board": [
+              "3 2:#++-......"
+            ],
+            "text": "Aprovecha el borde. La primera casilla está rellena, así que ahí empieza el 3. Salen dos casillas más y un hueco justo después. El 2 aún cabe en varios sitios: déjalo para luego."
+          },
+          {
+            "board": [
+              "4:--x...+..."
+            ],
+            "text": "Busca huecos demasiado pequeños. A la izquierda de la cruz hay solo dos casillas: el 4 no cabe y ambas quedan vacías. A la derecha necesita cuatro de siete, y toda colocación cubre la verde."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Ya terminé los números grandes. ¿Qué sigue?",
+          "a": "Revisa las columnas que cruzan las casillas que acabas de rellenar. Cada casilla o cruz nueva puede resolver otra línea, así que alterna filas y columnas cada pocos pasos."
+        },
+        {
+          "q": "Una pista está clara, pero no termino. ¿Por qué?",
+          "a": "Una pista clara indica que los bloques tienen el largo correcto, pero pueden estar corridos una casilla. Busca una línea que la cruce con la pista aún oscura y corrígela ahí."
+        }
+      ],
+      "shots": [
+        "Cinco por cinco: las pistas claras son de líneas que ya encajan, las cruces marcan casillas vacías.",
+        "Diez por diez con siete filas listas. La segunda, con un 10, era el mejor comienzo."
+      ]
+    },
+    "pt": {
+      "title": "Lógica em quadros",
+      "seoTitle": "Lógica em quadros: nonogramas grátis",
+      "seoDescription": "Nonogramas grátis de 5×5, 10×10 e 15×15. Todos se resolvem linha a linha sem adivinhar, e três exemplos mostram por onde começar.",
+      "index": true,
+      "tagline": "Nonogramas em três tamanhos. Preencha a grade pelas pistas, sem adivinhar.",
+      "description": "Também conhecidos como nonogramas ou griddlers. Os números ao lado de cada linha e acima de cada coluna dizem quantas casas seguidas são preenchidas. As figuras são criadas no seu aparelho e só são aceitas se puderem ser resolvidas linha a linha. O tempo é guardado para cada tamanho.",
+      "howTo": [
+        "Cada número é um bloco de casas preenchidas, nessa ordem e com pelo menos um espaço entre os blocos.",
+        "Arraste para preencher várias casas de uma vez.",
+        "Marque as casas vazias com o botão Marcar, o botão direito ou a tecla X."
+      ],
+      "facts": [
+        "Os tamanhos são 5 por 5, 10 por 10 e 15 por 15, cada um com o seu melhor tempo.",
+        "Uma grade só é usada se der para completá-la olhando uma linha ou coluna por vez.",
+        "Nenhuma linha ou coluna fica toda vazia.",
+        "Casas erradas não somam tempo nem são marcadas. Você termina quando todas as dicas se encaixam.",
+        "As figuras são criadas ao acaso, por isso são desenhos abstratos e não objetos."
+      ],
+      "tips": [
+        "Comece pelos números grandes. Em uma linha de dez, um 8 sempre ocupa as seis casas do meio.",
+        "A pista clareia quando a linha combina, mas isso ainda não prova que as casas estão no lugar certo.",
+        "Marcar os espaços vazios ajuda tanto quanto preencher."
+      ],
+      "guide": {
+        "title": "Três linhas que se resolvem na hora",
+        "kind": "nonogram",
+        "steps": [
+          {
+            "board": [
+              "8:..++++++.."
+            ],
+            "text": "Empurre o bloco longo para as duas pontas. Em uma linha de dez, um 8 pode começar na primeira, na segunda ou na terceira casa. As seis verdes ficam cheias nos três casos, então são certas."
+          },
+          {
+            "board": [
+              "3 2:#++-......"
+            ],
+            "text": "Use a borda. A primeira casa está cheia, então o 3 começa ali. Isso dá mais duas casas e um vazio logo depois. O 2 ainda cabe em vários lugares: deixe para depois."
+          },
+          {
+            "board": [
+              "4:--x...+..."
+            ],
+            "text": "Procure espaços pequenos demais. À esquerda do xis há só duas casas: o 4 não cabe, e ambas ficam vazias. À direita ele precisa de quatro das sete, e toda posição cobre a casa verde."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Já terminei os números grandes. O que vem agora?",
+          "a": "Veja as colunas que cruzam as casas que você acabou de preencher. Cada casa cheia ou xis pode resolver outra linha, então alterne linhas e colunas a cada poucos passos."
+        },
+        {
+          "q": "Uma dica ficou clara, mas o jogo não termina. Por quê?",
+          "a": "Dica clara quer dizer que os blocos têm o tamanho certo, mas podem estar uma casa fora do lugar. Procure uma linha que a cruze com a dica ainda escura e corrija ali."
+        }
+      ],
+      "shots": [
+        "Cinco por cinco: as dicas claras são de linhas que já se encaixam, os xis marcam casas vazias.",
+        "Dez por dez com sete linhas prontas. A segunda, com um 10, era o melhor começo."
+      ]
+    }
+  }
+}

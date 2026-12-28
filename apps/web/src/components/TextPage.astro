@@ -1,0 +1,28 @@
+---
+import { ads } from '../config/ads.ts';
+import { site } from '../config/site.ts';
+import type { Lang } from '../i18n/config.ts';
+import type { about } from '../i18n/legal.ts';
+import Base from '../layouts/Base.astro';
+import { games } from '../lib/games.ts';
+interface Props { lang: Lang; page: string; doc: (typeof about)[Lang] }
+const { lang, page, doc } = Astro.props;
+const shown = {
+  ads: Boolean(ads.client),
+  analytics: Boolean(site.analyticsToken || site.eventsEndpoint),
+  contact: Boolean(site.contact),
+  maker: Boolean(site.maker),
+  external: games.some((game) => game.source.type === 'external'),
+};
+---
+<Base lang={lang} title={doc.title} description={doc.description} page={page} withAds={false}>
+  <article class="max-w-prose">
+    <h1 class="text-3xl">{doc.title}</h1>
+    {doc.sections.filter((s) => !s.when || shown[s.when]).map((s) => (
+      <>
+        <h2 class="mb-2 mt-8 text-xl">{s.heading}</h2>
+        <p>{s.text}{s.when === 'maker' && ` ${site.maker}`}{s.when === 'contact' && <>{' '}<a class="text-link underline" href={`mailto:${site.contact}`}>{site.contact}</a></>}</p>
+      </>
+    ))}
+  </article>
+</Base>

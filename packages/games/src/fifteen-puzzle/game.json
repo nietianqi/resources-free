@@ -1,0 +1,389 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "sliding",
+    "classic",
+    "numbers"
+  ],
+  "added": "2026-12-28",
+  "rank": 10,
+  "color": "#1c6663",
+  "scoreUnit": "moves",
+  "scoreOrder": "low",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Fifteen Puzzle",
+      "seoTitle": "Fifteen Puzzle: Free 15 Puzzle and How to Solve It",
+      "seoDescription": "Free 15 puzzle in 3×3, 4×4 and 5×5. Every shuffle can be solved. Three diagrams show how to finish a row, a column and the last corner.",
+      "index": true,
+      "tagline": "Slide the numbered tiles back into order around a single gap.",
+      "description": "The Fifteen Puzzle has kept people busy since the 1880s. Tiles are shuffled with real moves only, so every board here can be solved. Play the four by four original, warm up on three by three, or settle in for five by five. The puzzle counts how far tiles travel and saves your place.",
+      "pick": "Every shuffle can be solved, and three sizes let you grow from a warm-up to a long sit.",
+      "howTo": [
+        "Press a tile in the same row or column as the gap to slide it there. Tiles in between move along.",
+        "You can also use the arrow keys or swipe.",
+        "Put the numbers in order from left to right and top to bottom, with the gap in the last corner."
+      ],
+      "facts": [
+        "Three by three has 8 tiles, four by four 15 and five by five 24.",
+        "A board is mixed with 81, 256 or 625 random slides from the finished order, depending on its size.",
+        "Every tile that travels counts as one move. Sliding a line of three at once adds three.",
+        "Tiles in their final place turn lighter.",
+        "There is no clock. Your lowest number of moves is kept for each size."
+      ],
+      "tips": [
+        "Finish the top row first, then the left column, and leave them alone.",
+        "The last two tiles of a row go in together: park one in the corner, put the other beneath it and turn both in.",
+        "Save the final two by two or three by two area for last. It only needs tiles to go round."
+      ],
+      "guide": {
+        "title": "The three spots where most people get stuck",
+        "kind": "tiles",
+        "steps": [
+          {
+            "board": [
+              "1 2 _ 3*",
+              "5 6 7 4*",
+              "9 10 11 8",
+              "13 14 15 12"
+            ],
+            "text": "The last two tiles of a row go in together. Park the 3 in the corner and the 4 right below it, with the gap beside the 3. Slide the 3 left, then the 4 up, and the row is done."
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "_ 10 11 14",
+              "9* 13* 15 12"
+            ],
+            "text": "Two rows are done, so work on columns now. It is the same trick turned on its side: the 9 waits in the bottom corner, the 13 next to it, and the gap is above. The 9 goes up, the 13 goes left."
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "9 10 15* 11*",
+              "13 14 _ 12*"
+            ],
+            "text": "Three tiles are left, and they only need to go round. Here the 15 slides down, the 11 left and the 12 up, and everything is in order. If the order looks wrong, keep turning in the same direction."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "The 4 is stuck directly below its place while the 3 is already home. What now?",
+          "a": "Moving the 4 up alone is not possible without disturbing the 3. Take the 3 out again, bring both tiles into the position of the first diagram, and turn them in together."
+        },
+        {
+          "q": "Only two tiles are swapped at the end. Is the board broken?",
+          "a": "That cannot happen here, because the board was mixed with real moves. If it looks that way, a tile higher up is also out of place. Look for one that has not turned lighter."
+        }
+      ],
+      "shots": [
+        "Four by four: the light tiles, 4 and 11, are already in their places.",
+        "Five by five: 24 tiles and a longer way home."
+      ]
+    },
+    "zh": {
+      "title": "数字华容道",
+      "seoTitle": "数字华容道：3×3 到 5×5，附解法图解",
+      "seoDescription": "免费数字华容道，有 3×3、4×4、5×5 三种大小，每次打乱都有解，并用三个图解说明怎样完成一行、一列和最后的角落。",
+      "index": true,
+      "tagline": "利用唯一的空格，把打乱的数字滑回原位。",
+      "description": "数字华容道（十五数码）从 19 世纪 80 年代流行至今。这里的盘面都是用真实移动打乱的，保证每一局都有解。可以玩经典的 4×4，用 3×3 热身，或者挑战 5×5。游戏会统计方块移动的步数，并保存进度。",
+      "pick": "每次打乱都保证有解，三种大小从热身到长局都有。",
+      "howTo": [
+        "点击与空格同行或同列的方块，它会滑向空格，中间的方块一起移动。",
+        "也可以使用方向键或滑动屏幕。",
+        "把数字从左到右、从上到下排好，空格留在右下角。"
+      ],
+      "facts": [
+        "3×3 有 8 个方块，4×4 有 15 个，5×5 有 24 个。",
+        "按大小不同，盘面从完成状态随机滑动 81、256 或 625 次打乱。",
+        "每移动一个方块算一步，一次推动三个就算三步。",
+        "已经到位的方块颜色会变浅。",
+        "没有计时，每种大小分别记录最少步数。"
+      ],
+      "tips": [
+        "先完成最上面一行，再完成最左边一列，之后不要再动它们。",
+        "一行的最后两个数字要一起放入：先把一个停在角落，另一个放在它下方，再一起转进去。",
+        "最后剩下 2×2 或 3×2 的区域时，让方块绕圈移动即可。"
+      ],
+      "guide": {
+        "title": "最容易卡住的三个地方",
+        "kind": "tiles",
+        "steps": [
+          {
+            "board": [
+              "1 2 _ 3*",
+              "5 6 7 4*",
+              "9 10 11 8",
+              "13 14 15 12"
+            ],
+            "text": "一行的最后两个数字要一起放。先把 3 停在角落，4 紧挨在它下方，空格在 3 旁边。3 向左，4 向上，这一行就完成了。"
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "_ 10 11 14",
+              "9* 13* 15 12"
+            ],
+            "text": "上面两行完成后，改做列。方法一样，只是转了个方向：9 停在左下角，13 在它右边，空格在上方。9 向上，13 向左。"
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "9 10 15* 11*",
+              "13 14 _ 12*"
+            ],
+            "text": "只剩三个方块，让它们绕圈就行。这里 15 向下，11 向左，12 向上，全部归位。如果顺序看起来不对，就沿同一方向继续转。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "3 已经到位，4 却卡在自己位置的正下方，怎么办？",
+          "a": "不动 3，单独把 4 推上去是做不到的。先把 3 移出来，让两个方块回到第一个图解的位置，再一起转进去。"
+        },
+        {
+          "q": "最后只剩两个数字对调，是不是无解？",
+          "a": "这里不会出现这种情况，因为盘面是用真实移动打乱的。如果看起来像这样，说明上面还有方块没到位，找找哪个颜色没有变浅。"
+        }
+      ],
+      "shots": [
+        "4×4：颜色较浅的 4 和 11 已经在正确位置。",
+        "5×5：24 个方块，归位的路更长。"
+      ]
+    },
+    "ja": {
+      "title": "15パズル",
+      "seoTitle": "15パズル：3×3から5×5まで、解き方の図解つき",
+      "seoDescription": "3×3、4×4、5×5の無料15パズル。どの盤面も必ず解けます。行の仕上げ方、列の仕上げ方、最後の角のそろえ方を3つの図で解説しています。",
+      "index": true,
+      "tagline": "たった1つの空きマスを使って、数字を順番に戻そう。",
+      "description": "15パズルは1880年代から親しまれてきたパズルです。ここでは実際に動かしてシャッフルしているため、どの盤面も必ず解けます。定番の4×4のほか、肩慣らしの3×3、じっくり遊べる5×5を用意しました。動かした数を記録し、途中経過も保存します。",
+      "pick": "どの盤面も必ず解けます。3つのサイズで、肩慣らしから長考まで楽しめます。",
+      "howTo": [
+        "空きマスと同じ行か列のタイルを押すと滑ります。間のタイルも一緒に動きます。",
+        "矢印キーやスワイプでも動かせます。",
+        "左から右、上から下へ数字を順に並べ、空きマスを右下に残せば完成です。"
+      ],
+      "facts": [
+        "タイルは3×3が8枚、4×4が15枚、5×5が24枚です。",
+        "完成した状態から、大きさに応じて81回、256回、625回ランダムに滑らせて混ぜます。",
+        "動いたタイル1枚につき1手と数えます。3枚まとめて滑らせると3手です。",
+        "正しい位置にあるタイルは色が明るくなります。",
+        "時間制限はなく、大きさごとに最少手数が残ります。"
+      ],
+      "tips": [
+        "まず一番上の行、次に左の列を完成させ、その後は動かさないようにします。",
+        "行の最後の2枚は一緒に入れます。1枚を角に置き、もう1枚をその下に置いて回し入れます。",
+        "最後に残る2×2や3×2の部分は、タイルを回していけば揃います。"
+      ],
+      "guide": {
+        "title": "つまずきやすい3つの場面",
+        "kind": "tiles",
+        "steps": [
+          {
+            "board": [
+              "1 2 _ 3*",
+              "5 6 7 4*",
+              "9 10 11 8",
+              "13 14 15 12"
+            ],
+            "text": "行の最後の2枚は一緒に入れます。3を角に、4をそのすぐ下に置き、空きマスを3の隣にします。3を左へ、4を上へ滑らせれば1行完成です。"
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "_ 10 11 14",
+              "9* 13* 15 12"
+            ],
+            "text": "上の2行ができたら、次は列です。同じ方法を横向きに使います。9を左下の角、13をその右に置き、空きマスは9の上。9を上へ、13を左へ滑らせます。"
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "9 10 15* 11*",
+              "13 14 _ 12*"
+            ],
+            "text": "残りの3枚は、ぐるりと回すだけです。ここでは15を下へ、11を左へ、12を上へ動かせば完成です。順番が違って見えるときは、同じ向きに回し続けましょう。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "3は入ったのに、4が自分の場所のすぐ下で止まってしまいます。",
+          "a": "3を動かさずに4だけを上げることはできません。いったん3を出し、最初の図の形に2枚を並べ直してから、一緒に入れましょう。"
+        },
+        {
+          "q": "最後に2枚だけが入れ替わっています。解けない盤面ですか。",
+          "a": "実際に動かして混ぜているので、そうなることはありません。そう見えるときは、上のほうにも違うタイルがあります。明るくなっていないタイルを探しましょう。"
+        }
+      ],
+      "shots": [
+        "4×4。明るい色の4と11は、すでに正しい位置にあります。",
+        "5×5。タイルは24枚、道のりも長くなります。"
+      ]
+    },
+    "es": {
+      "title": "Juego del 15",
+      "seoTitle": "Juego del 15: rompecabezas deslizante y solución",
+      "seoDescription": "Juego del 15 gratis en 3×3, 4×4 y 5×5. Todas las mezclas tienen solución. Tres diagramas enseñan a cerrar una fila, una columna y la última esquina.",
+      "index": true,
+      "tagline": "Desliza las fichas numeradas hasta ordenarlas con un solo hueco.",
+      "description": "El Juego del 15 entretiene a la gente desde la década de 1880. Aquí las fichas se mezclan solo con movimientos reales, así que todos los tableros tienen solución. Juega al clásico de cuatro por cuatro, calienta con el de tres por tres o tómate tu tiempo con el de cinco por cinco. El juego cuenta los movimientos y guarda la partida.",
+      "pick": "Todas las mezclas tienen solución, y los tres tamaños van del calentamiento a la partida larga.",
+      "howTo": [
+        "Pulsa una ficha en la misma fila o columna que el hueco para deslizarla. Las que estén en medio se mueven con ella.",
+        "También puedes usar las flechas o deslizar el dedo.",
+        "Ordena los números de izquierda a derecha y de arriba abajo, con el hueco en la última esquina."
+      ],
+      "facts": [
+        "Tres por tres tiene 8 fichas, cuatro por cuatro 15 y cinco por cinco 24.",
+        "El tablero se mezcla con 81, 256 o 625 deslizamientos al azar desde el orden final, según el tamaño.",
+        "Cada ficha que se mueve cuenta como un movimiento. Deslizar tres a la vez suma tres.",
+        "Las fichas que están en su lugar se ven más claras.",
+        "No hay reloj. Se guarda tu menor número de movimientos en cada tamaño."
+      ],
+      "tips": [
+        "Completa primero la fila de arriba, luego la columna izquierda, y no las toques más.",
+        "Las dos últimas fichas de una fila entran juntas: deja una en la esquina, la otra debajo y gíralas.",
+        "Deja para el final la zona de dos por dos o tres por dos: basta con hacer girar las fichas."
+      ],
+      "guide": {
+        "title": "Los tres puntos donde más gente se atasca",
+        "kind": "tiles",
+        "steps": [
+          {
+            "board": [
+              "1 2 _ 3*",
+              "5 6 7 4*",
+              "9 10 11 8",
+              "13 14 15 12"
+            ],
+            "text": "Las dos últimas fichas de una fila entran juntas. Deja el 3 en la esquina y el 4 justo debajo, con el hueco al lado del 3. Desliza el 3 a la izquierda y el 4 hacia arriba: fila completa."
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "_ 10 11 14",
+              "9* 13* 15 12"
+            ],
+            "text": "Con dos filas listas, sigue por columnas. Es el mismo truco girado: el 9 espera en la esquina inferior, el 13 a su lado y el hueco arriba. El 9 sube y el 13 va a la izquierda."
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "9 10 15* 11*",
+              "13 14 _ 12*"
+            ],
+            "text": "Quedan tres fichas y solo tienen que dar la vuelta. Aquí el 15 baja, el 11 va a la izquierda y el 12 sube, y todo queda en orden. Si el orden parece malo, sigue girando en la misma dirección."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "El 3 ya está, pero el 4 quedó justo debajo de su lugar. ¿Qué hago?",
+          "a": "No se puede subir solo el 4 sin mover el 3. Saca el 3, lleva las dos fichas a la posición del primer diagrama y hazlas entrar juntas."
+        },
+        {
+          "q": "Al final solo hay dos fichas cambiadas. ¿No tiene solución?",
+          "a": "Aquí eso no puede pasar, porque el tablero se mezcla con movimientos reales. Si lo parece, hay otra ficha fuera de lugar más arriba. Busca una que no se vea más clara."
+        }
+      ],
+      "shots": [
+        "Cuatro por cuatro: las fichas claras, 4 y 11, ya están en su lugar.",
+        "Cinco por cinco: 24 fichas y un camino más largo."
+      ]
+    },
+    "pt": {
+      "title": "Jogo do 15",
+      "seoTitle": "Jogo do 15: quebra-cabeça deslizante e solução",
+      "seoDescription": "Jogo do 15 grátis em 3×3, 4×4 e 5×5. Toda mistura tem solução. Três diagramas mostram como fechar uma linha, uma coluna e o último canto.",
+      "index": true,
+      "tagline": "Deslize as peças numeradas até a ordem certa usando um só espaço.",
+      "description": "O Jogo do 15 diverte as pessoas desde a década de 1880. Aqui as peças são embaralhadas só com movimentos reais, então todo tabuleiro tem solução. Jogue o clássico de quatro por quatro, aqueça no de três por três ou encare o de cinco por cinco. O jogo conta os movimentos e salva o progresso.",
+      "pick": "Toda mistura tem solução, e os três tamanhos vão do aquecimento à partida longa.",
+      "howTo": [
+        "Toque em uma peça na mesma linha ou coluna do espaço para deslizá-la. As peças no meio vão junto.",
+        "Você também pode usar as setas ou deslizar o dedo.",
+        "Coloque os números em ordem da esquerda para a direita e de cima para baixo, com o espaço no último canto."
+      ],
+      "facts": [
+        "Três por três tem 8 peças, quatro por quatro 15 e cinco por cinco 24.",
+        "O tabuleiro é misturado com 81, 256 ou 625 deslizes ao acaso a partir da ordem final, conforme o tamanho.",
+        "Cada peça que se move conta como um movimento. Deslizar três de uma vez soma três.",
+        "As peças que estão no lugar ficam mais claras.",
+        "Não há relógio. Fica salvo o seu menor número de movimentos em cada tamanho."
+      ],
+      "tips": [
+        "Complete primeiro a linha de cima, depois a coluna da esquerda, e não mexa mais nelas.",
+        "As duas últimas peças de uma linha entram juntas: deixe uma no canto, a outra embaixo dela e gire as duas.",
+        "Deixe por último a área de dois por dois ou três por dois: basta girar as peças."
+      ],
+      "guide": {
+        "title": "Os três pontos em que mais gente trava",
+        "kind": "tiles",
+        "steps": [
+          {
+            "board": [
+              "1 2 _ 3*",
+              "5 6 7 4*",
+              "9 10 11 8",
+              "13 14 15 12"
+            ],
+            "text": "As duas últimas peças de uma linha entram juntas. Deixe o 3 no canto e o 4 logo abaixo, com o espaço vazio ao lado do 3. Deslize o 3 para a esquerda e o 4 para cima: linha completa."
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "_ 10 11 14",
+              "9* 13* 15 12"
+            ],
+            "text": "Com duas linhas prontas, passe para as colunas. É o mesmo truque girado: o 9 espera no canto de baixo, o 13 ao lado e o espaço vazio em cima. O 9 sobe e o 13 vai para a esquerda."
+          },
+          {
+            "board": [
+              "1 2 3 4",
+              "5 6 7 8",
+              "9 10 15* 11*",
+              "13 14 _ 12*"
+            ],
+            "text": "Restam três peças, e elas só precisam dar a volta. Aqui o 15 desce, o 11 vai para a esquerda e o 12 sobe, e tudo fica em ordem. Se a ordem parecer errada, continue girando na mesma direção."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "O 3 já está no lugar, mas o 4 ficou logo abaixo do dele. O que faço?",
+          "a": "Não dá para subir só o 4 sem mexer no 3. Tire o 3, leve as duas peças para a posição do primeiro diagrama e faça as duas entrarem juntas."
+        },
+        {
+          "q": "No fim só duas peças estão trocadas. Não tem solução?",
+          "a": "Aqui isso não acontece, porque o tabuleiro é misturado com movimentos reais. Se parecer assim, há outra peça fora do lugar mais acima. Procure uma que não ficou mais clara."
+        }
+      ],
+      "shots": [
+        "Quatro por quatro: as peças claras, 4 e 11, já estão no lugar.",
+        "Cinco por cinco: 24 peças e um caminho mais longo."
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@gp/game-sdk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./strings": "./src/strings.ts",
+    "./host": "./src/host.ts",
+    "./protocol": "./src/protocol.ts"
+  },
+  "scripts": { "test": "vitest run", "check": "tsc -p ." },
+  "dependencies": { "howler": "^2.2.4" },
+  "devDependencies": {
+    "@types/howler": "^2.2.13",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

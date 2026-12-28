@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "racing",
+  "tags": [
+    "cars",
+    "reflex",
+    "endless"
+  ],
+  "added": "2026-12-28",
+  "rank": 15,
+  "color": "#464b57",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Highway Dash",
+      "seoTitle": "Highway Dash: Free Car Dodging Game in Traffic",
+      "index": true,
+      "tagline": "Weave through traffic at rising speed and see how far you get.",
+      "description": "A racing game seen from above. The car accelerates by itself, the lanes fill up, and there is always one way through if you spot it in time. Coins lie on the free line, so they also show you where to go. Three crashes and the drive is over.",
+      "howTo": [
+        "Steer with the left and right arrows, or hold a finger where the car should go.",
+        "Slow down with the down arrow, with Space or with the Brake button.",
+        "Each metre is worth a point, each coin ten."
+      ],
+      "tips": [
+        "Look at the top of the screen. The car in front of you is already the past.",
+        "Braking costs points but saves lives. Use it when three lanes are blocked.",
+        "After a crash you are safe for two seconds. Use them to find a free lane."
+      ],
+      "shots": [
+        "Four lanes at 101: the red car has to choose its gap early."
+      ]
+    },
+    "zh": {
+      "title": "公路狂飙",
+      "seoTitle": "公路狂飙：免费在线躲车赛车游戏",
+      "index": true,
+      "tagline": "在车流中穿梭，速度越来越快，看你能开多远。",
+      "description": "俯视角赛车游戏。车子会自动加速，车道越来越挤，但总有一条路能过去，就看你能不能及时发现。金币就在畅通的路线上，也是在为你指路。撞车三次，旅程结束。",
+      "howTo": [
+        "用左右方向键转向，或把手指按在想去的位置。",
+        "按下方向键、空格或“刹车”按钮减速。",
+        "每前进一米得一分，每枚金币十分。"
+      ],
+      "tips": [
+        "眼睛看屏幕上方，面前的车已经来不及考虑了。",
+        "刹车会少得分，但能保命。三条车道都堵住时就用它。",
+        "撞车后有两秒保护时间，趁机换到空车道。"
+      ],
+      "shots": [
+        "四条车道，时速 101：红色赛车要早早选好空隙。"
+      ]
+    },
+    "ja": {
+      "title": "ハイウェイダッシュ",
+      "seoTitle": "ハイウェイダッシュ：車をよけるレースゲーム",
+      "index": true,
+      "tagline": "加速し続ける車で車の流れを縫い、どこまで行けるか挑戦。",
+      "description": "真上から見たレースゲームです。車は自動で加速し、車線は混んでいきますが、早く気づけば必ず1本は抜け道があります。コインは空いているコースに置かれ、道しるべにもなります。3回ぶつかると終了です。",
+      "howTo": [
+        "左右の矢印キーで操作します。タッチでは、進みたい位置に指を置き続けます。",
+        "下矢印キー、スペースキー、または「ブレーキ」ボタンで減速します。",
+        "1メートルで1点、コイン1枚で10点です。"
+      ],
+      "tips": [
+        "画面の上のほうを見ましょう。目の前の車を見てからでは遅すぎます。",
+        "ブレーキは得点が減りますが、命を守れます。3車線がふさがれたら使いましょう。",
+        "衝突後の2秒間は無敵です。その間に空いた車線へ移りましょう。"
+      ],
+      "shots": [
+        "4車線、速度101。赤い車は早めに抜け道を選びます。"
+      ]
+    },
+    "es": {
+      "title": "Carrera en la autopista",
+      "seoTitle": "Carrera en la autopista: esquiva autos gratis",
+      "index": true,
+      "tagline": "Esquiva el tráfico a velocidad creciente y mira hasta dónde llegas.",
+      "description": "Un juego de carreras visto desde arriba. El auto acelera solo, los carriles se llenan y siempre queda un paso libre si lo ves a tiempo. Las monedas están en la ruta libre, así que también te indican el camino. Con tres choques se acaba el viaje.",
+      "howTo": [
+        "Gira con las flechas izquierda y derecha o mantén el dedo donde quieras llevar el auto.",
+        "Frena con la flecha abajo, con Espacio o con el botón Frenar.",
+        "Cada metro vale un punto y cada moneda diez."
+      ],
+      "tips": [
+        "Mira la parte alta de la pantalla: el auto de delante ya es el pasado.",
+        "Frenar resta puntos pero salva vidas. Hazlo cuando haya tres carriles ocupados.",
+        "Tras un choque tienes dos segundos de protección. Úsalos para buscar un carril libre."
+      ],
+      "shots": [
+        "Cuatro carriles a 101: el auto rojo debe elegir pronto su hueco."
+      ]
+    },
+    "pt": {
+      "title": "Corrida na rodovia",
+      "seoTitle": "Corrida na rodovia: desvie dos carros grátis",
+      "index": true,
+      "tagline": "Desvie do trânsito em velocidade crescente e veja até onde você chega.",
+      "description": "Um jogo de corrida visto de cima. O carro acelera sozinho, as faixas ficam cheias e sempre existe uma passagem para quem a vê a tempo. As moedas ficam no caminho livre e também mostram por onde ir. Com três batidas a viagem acaba.",
+      "howTo": [
+        "Vire com as setas esquerda e direita ou mantenha o dedo onde o carro deve ir.",
+        "Freie com a seta para baixo, com Espaço ou com o botão Frear.",
+        "Cada metro vale um ponto e cada moeda vale dez."
+      ],
+      "tips": [
+        "Olhe para o alto da tela: o carro à sua frente já é passado.",
+        "Frear custa pontos, mas salva vidas. Use quando três faixas estiverem ocupadas.",
+        "Depois de uma batida você tem dois segundos de proteção. Use-os para achar uma faixa livre."
+      ],
+      "shots": [
+        "Quatro faixas a 101: o carro vermelho precisa escolher cedo a brecha."
+      ]
+    }
+  }
+}

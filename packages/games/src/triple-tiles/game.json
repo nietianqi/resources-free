@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "tiles",
+    "puzzle",
+    "levels"
+  ],
+  "added": "2026-12-28",
+  "rank": 20,
+  "color": "#3d7a5c",
+  "scoreUnit": "level",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Triple Tiles",
+      "seoTitle": "Triple Tiles: Free Tile Match Puzzle Online",
+      "index": true,
+      "tagline": "Take tiles from the pile and match three before your tray is full.",
+      "description": "A pile of picture tiles, some of them buried under others. Take free tiles into a tray with seven places. Three alike disappear, a full tray ends the level. Every pile was built backwards from a finished solution, so it can always be cleared.",
+      "howTo": [
+        "Press a bright tile to put it in the tray. Dark tiles are still covered.",
+        "Three tiles with the same picture leave the tray.",
+        "Clear the whole pile to reach the next level. Undo takes back the last tile."
+      ],
+      "tips": [
+        "Before you take the first of a kind, look for the other two.",
+        "Prefer tiles that uncover several others.",
+        "Once the tray holds five tiles, only finish what you have started."
+      ],
+      "shots": [
+        "Level 2: dark tiles are still covered, and the tray holds an apple and a drop."
+      ]
+    },
+    "zh": {
+      "title": "三张消除",
+      "seoTitle": "三张消除：免费在线叠牌三消",
+      "index": true,
+      "tagline": "从牌堆中取牌，在槽位装满之前凑齐三张。",
+      "description": "一堆图案牌层层相叠。把没有被压住的牌收进七格槽位，三张相同就会消失，槽位装满则失败。每一堆都从完成的解法倒推而来，所以一定能清空。",
+      "howTo": [
+        "点击明亮的牌放入槽位，暗色的牌仍被压着。",
+        "三张图案相同的牌会从槽位中消失。",
+        "清空整堆牌进入下一关。撤销可以放回上一张。"
+      ],
+      "tips": [
+        "拿第一张之前，先找到另外两张在哪里。",
+        "优先拿能露出更多牌的那一张。",
+        "槽位里已有五张时，只补齐已经开始的组合。"
+      ],
+      "shots": [
+        "第 2 关：变暗的牌还被压着，托盘里有一个苹果和一滴水。"
+      ]
+    },
+    "ja": {
+      "title": "トリプルタイル",
+      "seoTitle": "トリプルタイル：3枚そろえる牌消しパズル",
+      "index": true,
+      "tagline": "山からタイルを取り、トレイが埋まる前に3枚そろえよう。",
+      "description": "絵柄のタイルが何層にも重なっています。上に何も乗っていないタイルを、7枚分のトレイに取りましょう。同じ絵柄が3枚そろうと消え、トレイが埋まると失敗です。どの山も正解の手順から逆算して作っているので、必ず片付けられます。",
+      "howTo": [
+        "明るいタイルを押すとトレイに入ります。暗いタイルはまだ覆われています。",
+        "同じ絵柄が3枚そろうとトレイから消えます。",
+        "山をすべて片付けると次のレベルへ。「元に戻す」で最後の1枚を戻せます。"
+      ],
+      "tips": [
+        "1枚目を取る前に、残りの2枚を探しましょう。",
+        "複数のタイルが開くものを優先しましょう。",
+        "トレイに5枚あるときは、すでに始めた組だけを仕上げましょう。"
+      ],
+      "shots": [
+        "レベル2。暗いタイルはまだ下敷きで、トレイにはリンゴとしずくがあります。"
+      ]
+    },
+    "es": {
+      "title": "Tríos de fichas",
+      "seoTitle": "Tríos de fichas: juego de combinar fichas",
+      "index": true,
+      "tagline": "Toma fichas del montón y junta tres antes de llenar la bandeja.",
+      "description": "Un montón de fichas con dibujos, algunas tapadas por otras. Lleva las que están libres a una bandeja de siete huecos. Tres iguales desaparecen y una bandeja llena termina el nivel. Cada montón se ha construido al revés desde una solución, así que siempre se puede vaciar.",
+      "howTo": [
+        "Pulsa una ficha clara para llevarla a la bandeja. Las oscuras aún están tapadas.",
+        "Tres fichas con el mismo dibujo salen de la bandeja.",
+        "Vacía el montón para pasar de nivel. Deshacer devuelve la última ficha."
+      ],
+      "tips": [
+        "Antes de tomar la primera de un tipo, busca las otras dos.",
+        "Elige las fichas que destapan varias a la vez.",
+        "Con cinco fichas en la bandeja, termina solo lo que ya has empezado."
+      ],
+      "shots": [
+        "Nivel 2: las fichas oscuras siguen tapadas y la bandeja tiene una manzana y una gota."
+      ]
+    },
+    "pt": {
+      "title": "Trios de peças",
+      "seoTitle": "Trios de peças: jogo de combinar peças",
+      "index": true,
+      "tagline": "Pegue peças da pilha e junte três antes que a bandeja encha.",
+      "description": "Uma pilha de peças com desenhos, algumas cobertas por outras. Leve as peças livres para uma bandeja de sete lugares. Três iguais somem e a bandeja cheia encerra o nível. Cada pilha foi montada de trás para a frente a partir de uma solução, então sempre dá para limpar.",
+      "howTo": [
+        "Toque em uma peça clara para levá-la à bandeja. As escuras ainda estão cobertas.",
+        "Três peças com o mesmo desenho saem da bandeja.",
+        "Limpe a pilha toda para passar de nível. Desfazer devolve a última peça."
+      ],
+      "tips": [
+        "Antes de pegar a primeira de um tipo, procure as outras duas.",
+        "Prefira peças que descobrem várias outras.",
+        "Com cinco peças na bandeja, termine só o que já começou."
+      ],
+      "shots": [
+        "Nível 2: as peças escuras ainda estão cobertas, e a bandeja tem uma maçã e uma gota."
+      ]
+    }
+  }
+}

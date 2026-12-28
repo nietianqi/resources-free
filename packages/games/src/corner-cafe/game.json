@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "simulation",
+  "tags": [
+    "business",
+    "management",
+    "strategy"
+  ],
+  "added": "2026-12-28",
+  "rank": 18,
+  "color": "#a5452b",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Corner Café",
+      "seoTitle": "Corner Café: Free Cafe Management Game",
+      "index": true,
+      "tagline": "Fourteen days, one coffee machine: set prices, read the weather, make a profit.",
+      "description": "A small business game with real decisions and no waiting. Each morning you see the forecast and choose the price, the number of cups and how many flyers to hand out. Then the day plays out at once. Invest early and you earn longer, but only if some money is left for coffee.",
+      "howTo": [
+        "Set the price, the cups and the flyers, then open the café.",
+        "Cups that are not sold are lost. If you run out, disappointed guests harm your reputation.",
+        "Buy a better machine, a terrace or a cake counter to change what is possible. The cash left after day 14 is your score."
+      ],
+      "tips": [
+        "The forecast is right about four times out of five. Plan for a little less than a perfect day.",
+        "A fair price builds your reputation, and a good reputation brings more guests every day.",
+        "A terrace pays off quickly on sunny days. Late in the season it no longer does."
+      ],
+      "shots": [
+        "The result of day 3: 36 guests, but only 30 cups of coffee."
+      ]
+    },
+    "zh": {
+      "title": "街角咖啡馆",
+      "seoTitle": "街角咖啡馆：免费咖啡店经营游戏",
+      "index": true,
+      "tagline": "十四天，一台咖啡机：定价格、看天气、赚利润。",
+      "description": "有真正的取舍、不需要等待的小型经营游戏。每天早上先看天气预报，再决定价格、准备杯数和发多少传单，然后立刻揭晓当天的结果。越早投资，收益的时间越长，但要留够买咖啡豆的钱。",
+      "howTo": [
+        "设定价格、杯数和传单数量，然后开门营业。",
+        "没卖完的咖啡会浪费；如果卖光了，失望的客人会影响口碑。",
+        "购买更好的咖啡机、露天座位或蛋糕柜，会改变经营方式。第 14 天结束后的资金就是你的得分。"
+      ],
+      "tips": [
+        "天气预报大约五次准四次，备货可以比理想情况略少一点。",
+        "价格公道能积累口碑，口碑好，每天的客人就更多。",
+        "露天座位在晴天回本很快，但季末再买就不划算了。"
+      ],
+      "shots": [
+        "第 3 天的结算：来了 36 位客人，却只准备了 30 杯咖啡。"
+      ]
+    },
+    "ja": {
+      "title": "街角カフェ",
+      "seoTitle": "街角カフェ：14日間のカフェ経営ゲーム",
+      "index": true,
+      "tagline": "14日間とコーヒーマシン1台。値段を決め、天気を読み、利益を出そう。",
+      "description": "待ち時間のない、判断がものを言う小さな経営ゲームです。毎朝、天気予報を見て、値段と用意する杯数、チラシの数を決めます。結果はすぐにわかります。早く投資すれば長く稼げますが、コーヒー代は残しておきましょう。",
+      "howTo": [
+        "値段、杯数、チラシを決めて開店します。",
+        "売れ残りは無駄になります。売り切れると、がっかりしたお客さんのせいで評判が下がります。",
+        "高性能マシン、テラス席、ケーキ棚を買うと戦い方が変わります。14日目を終えたときの所持金が得点です。"
+      ],
+      "tips": [
+        "予報が当たるのは5回に4回ほど。完璧な日より少し控えめに用意しましょう。",
+        "手頃な値段は評判を上げ、評判が上がれば毎日の客が増えます。",
+        "テラス席は晴れの日にすぐ元が取れますが、終盤に買うと間に合いません。"
+      ],
+      "shots": [
+        "3日目の結果。お客さん36人に対し、用意したコーヒーは30杯でした。"
+      ]
+    },
+    "es": {
+      "title": "Café de la esquina",
+      "seoTitle": "Café de la esquina: administra tu cafetería",
+      "index": true,
+      "tagline": "Catorce días y una cafetera: fija precios, mira el clima y gana dinero.",
+      "description": "Un pequeño juego de negocios con decisiones reales y sin esperas. Cada mañana ves el pronóstico y eliges el precio, las tazas y los folletos. Después el día se resuelve al instante. Si inviertes pronto ganas durante más tiempo, pero guarda dinero para el café.",
+      "howTo": [
+        "Fija el precio, las tazas y los folletos, y abre el café.",
+        "Las tazas que no se venden se pierden. Si te quedas sin café, los clientes decepcionados dañan tu fama.",
+        "Compra una cafetera mejor, una terraza o una vitrina de pasteles para cambiar tus opciones. El dinero que quede tras el día 14 es tu puntuación."
+      ],
+      "tips": [
+        "El pronóstico acierta unas cuatro de cada cinco veces. Prepara algo menos que para un día perfecto.",
+        "Un precio justo mejora tu fama, y la buena fama trae más clientes cada día.",
+        "La terraza se paga pronto con sol, pero al final de la temporada ya no compensa."
+      ],
+      "shots": [
+        "Resultado del día 3: 36 clientes, pero solo 30 tazas de café."
+      ]
+    },
+    "pt": {
+      "title": "Café da esquina",
+      "seoTitle": "Café da esquina: jogo de administrar um café",
+      "index": true,
+      "tagline": "Catorze dias e uma máquina de café: defina preços, veja o tempo e lucre.",
+      "description": "Um pequeno jogo de negócios com decisões de verdade e sem espera. Toda manhã você vê a previsão e escolhe o preço, as xícaras e os panfletos. Depois o dia acontece na hora. Quem investe cedo ganha por mais tempo, mas é preciso guardar dinheiro para o café.",
+      "howTo": [
+        "Defina o preço, as xícaras e os panfletos e abra o café.",
+        "Xícaras não vendidas se perdem. Se o café acabar, clientes decepcionados prejudicam a sua fama.",
+        "Compre uma máquina melhor, uma varanda ou um balcão de bolos para mudar as suas opções. O dinheiro que sobrar depois do dia 14 é a sua pontuação."
+      ],
+      "tips": [
+        "A previsão acerta cerca de quatro em cada cinco vezes. Prepare um pouco menos do que para um dia perfeito.",
+        "Um preço justo melhora a fama, e a boa fama traz mais clientes todos os dias.",
+        "A varanda se paga rápido com sol, mas no fim da temporada já não compensa."
+      ],
+      "shots": [
+        "Resultado do dia 3: 36 clientes, mas só 30 xícaras de café."
+      ]
+    }
+  }
+}

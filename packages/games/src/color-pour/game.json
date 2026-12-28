@@ -1,0 +1,399 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "colors",
+    "sorting",
+    "levels"
+  ],
+  "added": "2026-12-28",
+  "rank": 16,
+  "color": "#2b2350",
+  "scoreUnit": "level",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Color Pour",
+      "seoTitle": "Color Pour: Free Water Sort Puzzle Online",
+      "seoDescription": "Free water sort puzzle with endless levels, from 3 to 10 colors. Two spare tubes, free undo and a solution for every level. Level 1 is explained step by step.",
+      "index": true,
+      "tagline": "Pour colors from tube to tube until every tube holds just one.",
+      "description": "A calm sorting puzzle with an endless row of levels. It starts with three colors and slowly grows to ten. A solution has been worked out for every level before you see it, so there is always a way. Each color also carries its own sign, which helps if some shades look alike to you.",
+      "howTo": [
+        "Press a tube to pick it up, then press the tube to pour into.",
+        "You can pour onto the same color or into an empty tube, as long as there is room.",
+        "A level is done when each tube is empty or full of a single color."
+      ],
+      "facts": [
+        "Each tube holds four portions, and every color appears exactly four times.",
+        "Level 1 has three colors, level 3 has five. From level 8 a color is added every five levels, up to ten from level 28.",
+        "There are always two empty tubes at the start.",
+        "A level looks the same for every player, so you can compare solutions with a friend.",
+        "Undo is free and goes back to the start of the level, as long as you do not leave the page."
+      ],
+      "tips": [
+        "An empty tube is your most valuable tool. Do not fill it with the first color that comes along.",
+        "Look at the second layer: which color becomes free after this move?",
+        "If you are stuck, undo a few moves instead of starting over."
+      ],
+      "guide": {
+        "title": "Level 1, solved in eight pours",
+        "kind": "tubes",
+        "steps": [
+          {
+            "board": [
+              "ACCA",
+              "CBCB",
+              "AABB",
+              "....",
+              "...."
+            ],
+            "text": "Find the tube that is closest to done. The third holds only two colors, red below and blue on top. Pour its blue into an empty tube and the red is ready to collect more."
+          },
+          {
+            "board": [
+              "ACC.",
+              "CBC.",
+              "AAA.",
+              "BBB.",
+              "...."
+            ],
+            "text": "Send matching tops home first. Red went from the first tube to the third, blue from the second to the fourth. Neither move used the last empty tube, and yellow is now on top twice."
+          },
+          {
+            "board": [
+              "....",
+              "CBC.",
+              "AAAA",
+              "BBB.",
+              "CC.."
+            ],
+            "text": "Now spend the empty tube on yellow. The two yellow portions from the first tube go there, the last red goes home, and the first tube is empty again. Yellow, blue and yellow from the second tube finish the level."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Both empty tubes are used and nothing fits. What went wrong?",
+          "a": "Usually a color got a tube of its own although its other portions were still buried. Undo to the moment before the second tube was filled and look for a color with two portions already on top."
+        },
+        {
+          "q": "Is it possible that a level has no solution?",
+          "a": "No. The game searches for a solution before it shows a level. A position in the middle can be lost, though, and then only undo or a restart helps."
+        }
+      ],
+      "shots": [
+        "Level 1 after three pours: blue has its own tube and the last tube is still empty.",
+        "Level 5 with five colors. Each color carries its own sign."
+      ]
+    },
+    "zh": {
+      "title": "倒水排序",
+      "seoTitle": "倒水排序：免费在线颜色分类小游戏",
+      "seoDescription": "免费倒水排序，关卡没有尽头，颜色从 3 种增加到 10 种。始终有两根空试管，可随时撤销，每关都有解，并附第 1 关图解。",
+      "index": true,
+      "tagline": "把颜色倒来倒去，直到每根试管只剩一种颜色。",
+      "description": "轻松的分类益智游戏，关卡没有尽头。从三种颜色开始，慢慢增加到十种。每一关在出现之前都已经找到过解法，所以一定能过。每种颜色还带有自己的符号，分不清相近颜色的玩家也能玩。",
+      "howTo": [
+        "先点一根试管拿起它，再点要倒入的试管。",
+        "只能倒在相同颜色上面或倒进空试管，并且要有空位。",
+        "每根试管都为空，或装满同一种颜色时过关。"
+      ],
+      "facts": [
+        "每根试管装四份，每种颜色恰好出现四次。",
+        "第 1 关三种颜色，第 3 关五种。从第 8 关起每五关增加一种，第 28 关达到十种。",
+        "每关开始时都有两根空试管。",
+        "同一关对所有玩家都一样，可以和朋友比较解法。",
+        "撤销免费，只要没有离开页面，就能一直退回到本关开头。"
+      ],
+      "tips": [
+        "空试管最宝贵，不要随手就用掉。",
+        "多看下面一层：倒完这一步，会露出哪种颜色？",
+        "卡住时先撤销几步，不必整关重来。"
+      ],
+      "guide": {
+        "title": "第 1 关图解：八次倒完",
+        "kind": "tubes",
+        "steps": [
+          {
+            "board": [
+              "ACCA",
+              "CBCB",
+              "AABB",
+              "....",
+              "...."
+            ],
+            "text": "先找最接近完成的试管。第三根只有两种颜色，下面红，上面蓝。把蓝色倒进空试管，红色就可以继续接收了。"
+          },
+          {
+            "board": [
+              "ACC.",
+              "CBC.",
+              "AAA.",
+              "BBB.",
+              "...."
+            ],
+            "text": "先把能归位的顶层倒回去。第一根的红色倒进第三根，第二根的蓝色倒进第四根。这两步都没有占用最后一根空试管，而黄色现在在两根的顶层。"
+          },
+          {
+            "board": [
+              "....",
+              "CBC.",
+              "AAAA",
+              "BBB.",
+              "CC.."
+            ],
+            "text": "现在把空试管留给黄色。第一根的两份黄色倒进去，最后一份红色归位，第一根又空了出来。再把第二根的黄、蓝、黄依次倒出，本关完成。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "两根空试管都用掉了，哪里也倒不进去，问题出在哪？",
+          "a": "多半是某种颜色的其余部分还压在下面，就先占了一根试管。撤销到用掉第二根之前，找一种已有两份在顶层的颜色。"
+        },
+        {
+          "q": "会不会有无解的关卡？",
+          "a": "不会。游戏先找到解法才会显示关卡。不过中途可能走进死局，这时只能撤销或重玩本关。"
+        }
+      ],
+      "shots": [
+        "第 1 关倒了三次之后：蓝色有了自己的试管，最后一根仍然空着。",
+        "第 5 关有五种颜色，每种颜色都带有自己的符号。"
+      ]
+    },
+    "ja": {
+      "title": "カラーポア",
+      "seoTitle": "カラーポア：水の色分けパズルを無料で",
+      "seoDescription": "3色から10色まで、レベルが続く無料の水の色分けパズル。空の試験管は2本、「元に戻す」は使い放題、どのレベルも必ず解けます。レベル1を図解しています。",
+      "index": true,
+      "tagline": "試験管の色水を移し替え、1本につき1色にそろえよう。",
+      "description": "のんびり遊べる色分けパズルで、レベルに終わりはありません。3色から始まり、少しずつ10色まで増えます。どのレベルも出題前に解き方を確認しているので、必ずクリアできます。色ごとに記号が付いているため、似た色が見分けにくい人も安心です。",
+      "howTo": [
+        "試験管を押して持ち上げ、次に注ぎたい試験管を押します。",
+        "同じ色の上か空の試験管に、空きがある分だけ注げます。",
+        "すべての試験管が空か、1色で満杯になればクリアです。"
+      ],
+      "facts": [
+        "試験管1本に4回分入り、どの色もちょうど4回分ずつあります。",
+        "レベル1は3色、レベル3は5色。レベル8からは5レベルごとに1色増え、レベル28で10色になります。",
+        "開始時には必ず空の試験管が2本あります。",
+        "同じレベルは誰が遊んでも同じ配置なので、友だちと解き方を比べられます。",
+        "「元に戻す」は無料で、ページを離れない限りレベルの最初まで戻れます。"
+      ],
+      "tips": [
+        "空の試験管は一番の味方です。最初に見えた色で埋めないようにしましょう。",
+        "2段目に注目。この一手で次に何色が出てきますか。",
+        "行き詰まったら、最初からではなく数手だけ戻しましょう。"
+      ],
+      "guide": {
+        "title": "レベル1を8回で解く",
+        "kind": "tubes",
+        "steps": [
+          {
+            "board": [
+              "ACCA",
+              "CBCB",
+              "AABB",
+              "....",
+              "...."
+            ],
+            "text": "完成に近い試験管を探します。3本目は下が赤、上が青の2色だけです。青を空の試験管に注げば、赤を集められるようになります。"
+          },
+          {
+            "board": [
+              "ACC.",
+              "CBC.",
+              "AAA.",
+              "BBB.",
+              "...."
+            ],
+            "text": "同じ色の上に移せるものから動かします。1本目の赤は3本目へ、2本目の青は4本目へ。最後の空の試験管を使わずに済み、黄色が2本の一番上に出ました。"
+          },
+          {
+            "board": [
+              "....",
+              "CBC.",
+              "AAAA",
+              "BBB.",
+              "CC.."
+            ],
+            "text": "ここで空の試験管を黄色に使います。1本目の黄色2回分を移し、残った赤を3本目へ戻すと、1本目がまた空になります。あとは2本目の黄・青・黄を順に注げばクリアです。"
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "空の試験管を2本とも使い、どこにも注げません。",
+          "a": "たいていは、残りがまだ下に埋まっている色に1本を使ってしまったのが原因です。2本目を使う前まで戻し、すでに2回分が上に出ている色を探しましょう。"
+        },
+        {
+          "q": "解けないレベルはありますか。",
+          "a": "ありません。解き方が見つかったレベルだけを出題します。ただし途中で行き詰まることはあり、そのときは「元に戻す」かやり直しが必要です。"
+        }
+      ],
+      "shots": [
+        "レベル1、3回注いだあと。青は1本にまとまり、最後の試験管はまだ空です。",
+        "5色のレベル5。色ごとに記号が付いています。"
+      ]
+    },
+    "es": {
+      "title": "Vierte colores",
+      "seoTitle": "Vierte colores: juego de ordenar agua gratis",
+      "seoDescription": "Juego gratis de ordenar agua por colores, con niveles sin fin y de 3 a 10 colores. Todos tienen solución y puedes deshacer sin límite. Incluye el nivel 1 explicado.",
+      "index": true,
+      "tagline": "Pasa los colores de un tubo a otro hasta que cada uno tenga solo uno.",
+      "description": "Un rompecabezas tranquilo con niveles sin fin. Empieza con tres colores y crece poco a poco hasta diez. Antes de mostrarte un nivel se ha encontrado una solución, así que siempre hay salida. Cada color lleva además su propio signo, útil si algunos tonos te parecen iguales.",
+      "howTo": [
+        "Toca un tubo para levantarlo y después el tubo en el que quieres verter.",
+        "Puedes verter sobre el mismo color o en un tubo vacío, siempre que quede sitio.",
+        "El nivel termina cuando cada tubo está vacío o lleno de un solo color."
+      ],
+      "facts": [
+        "Cada tubo tiene cuatro porciones y cada color aparece exactamente cuatro veces.",
+        "El nivel 1 tiene tres colores y el 3, cinco. Desde el nivel 8 se suma un color cada cinco niveles, hasta diez en el nivel 28.",
+        "Siempre hay dos tubos vacíos al empezar.",
+        "Cada nivel es igual para todos, así que puedes comparar soluciones con un amigo.",
+        "Deshacer es gratis y llega hasta el inicio del nivel mientras no salgas de la página."
+      ],
+      "tips": [
+        "Un tubo vacío es tu mejor herramienta. No lo gastes con el primer color que veas.",
+        "Mira la segunda capa: ¿qué color queda libre después de esta jugada?",
+        "Si te atascas, deshaz unos pasos en vez de empezar de nuevo."
+      ],
+      "guide": {
+        "title": "El nivel 1 en ocho pasos",
+        "kind": "tubes",
+        "steps": [
+          {
+            "board": [
+              "ACCA",
+              "CBCB",
+              "AABB",
+              "....",
+              "...."
+            ],
+            "text": "Busca el tubo más cercano a completarse. El tercero solo tiene dos colores: rojo abajo y azul arriba. Vierte el azul en un tubo vacío y el rojo ya puede recibir más."
+          },
+          {
+            "board": [
+              "ACC.",
+              "CBC.",
+              "AAA.",
+              "BBB.",
+              "...."
+            ],
+            "text": "Primero lleva cada color a su sitio. El rojo pasó del primer tubo al tercero y el azul del segundo al cuarto. No hizo falta el último tubo vacío, y ahora hay amarillo arriba en dos tubos."
+          },
+          {
+            "board": [
+              "....",
+              "CBC.",
+              "AAAA",
+              "BBB.",
+              "CC.."
+            ],
+            "text": "Ahora usa el tubo vacío para el amarillo. Pasan las dos porciones del primer tubo, el último rojo va a su sitio y el primer tubo queda libre. Amarillo, azul y amarillo del segundo tubo completan el nivel."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Usé los dos tubos vacíos y ya nada cabe. ¿Qué pasó?",
+          "a": "Casi siempre un color ocupó un tubo cuando sus otras porciones seguían enterradas. Deshaz hasta antes de llenar el segundo tubo y busca un color que ya tenga dos porciones arriba."
+        },
+        {
+          "q": "¿Puede haber un nivel sin solución?",
+          "a": "No. El juego encuentra una solución antes de mostrar el nivel. Pero a la mitad puedes llegar a una posición perdida, y entonces hay que deshacer o reiniciar."
+        }
+      ],
+      "shots": [
+        "Nivel 1 tras tres pasos: el azul ya tiene su tubo y el último sigue vacío.",
+        "Nivel 5 con cinco colores. Cada color lleva su propio signo."
+      ]
+    },
+    "pt": {
+      "title": "Despeje as cores",
+      "seoTitle": "Despeje as cores: jogo de separar água grátis",
+      "seoDescription": "Jogo grátis de separar água por cores, com níveis sem fim e de 3 a 10 cores. Todos têm solução e dá para desfazer sem limite. Inclui o nível 1 explicado.",
+      "index": true,
+      "tagline": "Passe as cores de tubo em tubo até cada um ter uma cor só.",
+      "description": "Um quebra-cabeça tranquilo com níveis sem fim. Começa com três cores e cresce aos poucos até dez. Antes de um nível aparecer, uma solução já foi encontrada, então sempre existe saída. Cada cor também tem o seu próprio sinal, o que ajuda se alguns tons parecem iguais para você.",
+      "howTo": [
+        "Toque em um tubo para levantá-lo e depois no tubo que vai receber a cor.",
+        "Dá para despejar sobre a mesma cor ou em um tubo vazio, desde que haja espaço.",
+        "O nível termina quando cada tubo está vazio ou cheio de uma única cor."
+      ],
+      "facts": [
+        "Cada tubo tem quatro porções, e cada cor aparece exatamente quatro vezes.",
+        "O nível 1 tem três cores e o 3 tem cinco. A partir do nível 8 entra uma cor a cada cinco níveis, até dez no nível 28.",
+        "Há sempre dois tubos vazios no começo.",
+        "Cada nível é igual para todos, então dá para comparar soluções com um amigo.",
+        "Desfazer é grátis e volta até o início do nível, desde que você não saia da página."
+      ],
+      "tips": [
+        "Um tubo vazio é a sua melhor ferramenta. Não o gaste com a primeira cor que aparecer.",
+        "Olhe a segunda camada: que cor fica livre depois desta jogada?",
+        "Se travar, desfaça alguns passos em vez de recomeçar."
+      ],
+      "guide": {
+        "title": "O nível 1 em oito passos",
+        "kind": "tubes",
+        "steps": [
+          {
+            "board": [
+              "ACCA",
+              "CBCB",
+              "AABB",
+              "....",
+              "...."
+            ],
+            "text": "Procure o tubo mais perto de ficar pronto. O terceiro só tem duas cores: vermelho embaixo e azul em cima. Despeje o azul em um tubo vazio, e o vermelho já pode receber mais."
+          },
+          {
+            "board": [
+              "ACC.",
+              "CBC.",
+              "AAA.",
+              "BBB.",
+              "...."
+            ],
+            "text": "Primeiro leve cada cor para o seu lugar. O vermelho foi do primeiro tubo para o terceiro, e o azul do segundo para o quarto. O último tubo vazio não foi usado, e agora há amarelo no topo de dois tubos."
+          },
+          {
+            "board": [
+              "....",
+              "CBC.",
+              "AAAA",
+              "BBB.",
+              "CC.."
+            ],
+            "text": "Agora use o tubo vazio para o amarelo. Vão as duas porções do primeiro tubo, o último vermelho vai para o lugar dele, e o primeiro tubo fica livre. Amarelo, azul e amarelo do segundo tubo completam o nível."
+          }
+        ]
+      },
+      "stuck": [
+        {
+          "q": "Usei os dois tubos vazios e nada mais cabe. O que aconteceu?",
+          "a": "Quase sempre uma cor ocupou um tubo quando as outras porções ainda estavam enterradas. Desfaça até antes de encher o segundo tubo e procure uma cor que já tenha duas porções no topo."
+        },
+        {
+          "q": "Pode haver um nível sem solução?",
+          "a": "Não. O jogo encontra uma solução antes de mostrar o nível. Mas no meio do caminho você pode chegar a uma posição perdida, e aí é preciso desfazer ou reiniciar."
+        }
+      ],
+      "shots": [
+        "Nível 1 depois de três passos: o azul já tem o seu tubo e o último continua vazio.",
+        "Nível 5 com cinco cores. Cada cor tem o seu próprio sinal."
+      ]
+    }
+  }
+}

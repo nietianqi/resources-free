@@ -1,0 +1,2 @@
+:root { --bg: #10203a; --panel: #1f375e; --muted: #aec4e6; }
+.gp-stage canvas { border-radius: 10px; touch-action: none; }

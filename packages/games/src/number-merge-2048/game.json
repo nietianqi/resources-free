@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "numbers",
+    "puzzle",
+    "sliding"
+  ],
+  "added": "2026-12-28",
+  "rank": 1,
+  "color": "#2d2a4a",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "2048 Number Merge",
+      "index": true,
+      "tagline": "Slide the tiles, join equal numbers and work your way up to 2048.",
+      "description": "2048 Number Merge is played on a four by four grid. Each slide moves every tile as far as it goes, and two equal tiles that meet become one tile worth their sum. A new 2 or 4 appears after each move, so space runs out quickly if you slide without a plan. Your board is saved after every move and waits for you when you come back.",
+      "pick": "The rules take ten seconds, and the board still teaches you something on the fiftieth try.",
+      "howTo": [
+        "Press an arrow key or swipe to slide all tiles.",
+        "Two tiles with the same number merge into one. A tile merges only once per slide.",
+        "Reach 2048 to win, then keep going for a higher score. The game ends when no tile can move."
+      ],
+      "tips": [
+        "Keep your largest tile in one corner and never move it away.",
+        "Build a row of descending numbers beside it, so merges can run in a chain.",
+        "You can take back one move with the undo button."
+      ],
+      "shots": [
+        "The largest tile, 128, sits in the corner with 64 and 16 beside it."
+      ]
+    },
+    "zh": {
+      "title": "2048 数字合并",
+      "index": true,
+      "tagline": "滑动方块，合并相同数字，一步步拼出 2048。",
+      "description": "2048 数字合并在 4×4 的方格上进行。每次滑动，所有方块都会移动到底，两个相同的数字相遇就合并成它们的和。每一步之后都会出现新的 2 或 4，没有计划地滑动很快就会没有空位。每走一步都会自动保存，下次回来可以接着玩。",
+      "pick": "规则十秒就懂，玩到第五十局仍能发现更好的走法。",
+      "howTo": [
+        "按方向键或滑动屏幕，让所有方块一起移动。",
+        "两个相同的数字会合并成一个，每个方块在一次滑动中只合并一次。",
+        "拼出 2048 即获胜，还可以继续挑战高分。没有方块能移动时游戏结束。"
+      ],
+      "tips": [
+        "把最大的数字固定在一个角落，不要移开。",
+        "在它旁边从大到小排成一行，这样可以连续合并。",
+        "点击撤销按钮可以退回一步。"
+      ],
+      "shots": [
+        "最大的 128 守在角落，旁边是 64 和 16。"
+      ]
+    },
+    "ja": {
+      "title": "2048 数字マージ",
+      "index": true,
+      "tagline": "タイルを滑らせて同じ数字を合体。目指すは2048。",
+      "description": "2048 数字マージは4×4のマスで遊ぶパズルです。スライドするとすべてのタイルが端まで動き、同じ数字がぶつかると合計の数字になります。1手ごとに新しい2か4が現れるので、考えずに動かすとすぐに埋まってしまいます。盤面は毎手保存され、次に来たときに続きから遊べます。",
+      "pick": "ルールは10秒でわかり、50回目でもまだ良い手が見つかります。",
+      "howTo": [
+        "矢印キーかスワイプですべてのタイルを動かします。",
+        "同じ数字の2枚が1枚になります。1回のスライドで合体できるのは各タイル1度だけです。",
+        "2048を作れば勝ち。その後も続けて高得点を狙えます。動かせなくなると終了です。"
+      ],
+      "tips": [
+        "一番大きいタイルは角に置き、動かさないようにします。",
+        "その隣に大きい順で並べると、続けて合体できます。",
+        "「元に戻す」ボタンで1手だけ戻せます。"
+      ],
+      "shots": [
+        "最大の128を角に置き、その隣に64と16を並べています。"
+      ]
+    },
+    "es": {
+      "title": "2048: Une Números",
+      "index": true,
+      "tagline": "Desliza las fichas, une números iguales y llega hasta 2048.",
+      "description": "2048: Une Números se juega en una cuadrícula de cuatro por cuatro. Cada movimiento desliza todas las fichas hasta el borde, y dos fichas iguales que chocan se convierten en su suma. Después de cada jugada aparece un 2 o un 4, así que sin un plan el espacio se acaba pronto. La partida se guarda en cada jugada y te espera cuando vuelvas.",
+      "pick": "Las reglas se entienden en diez segundos y, tras cincuenta partidas, aún se aprende algo.",
+      "howTo": [
+        "Pulsa una flecha o desliza el dedo para mover todas las fichas.",
+        "Dos fichas con el mismo número se unen en una. Cada ficha se une una sola vez por movimiento.",
+        "Llega a 2048 para ganar y sigue jugando por más puntos. La partida acaba cuando no queda ningún movimiento."
+      ],
+      "tips": [
+        "Deja la ficha más alta en una esquina y no la muevas de ahí.",
+        "Coloca a su lado los números de mayor a menor para unirlos en cadena.",
+        "El botón de deshacer te permite volver una jugada atrás."
+      ],
+      "shots": [
+        "La ficha mayor, 128, está en la esquina, con 64 y 16 a su lado."
+      ]
+    },
+    "pt": {
+      "title": "2048: Junte Números",
+      "index": true,
+      "tagline": "Deslize as peças, junte números iguais e chegue ao 2048.",
+      "description": "2048: Junte Números é jogado em uma grade de quatro por quatro. Cada movimento desliza todas as peças até a borda, e duas peças iguais que se encontram viram a soma delas. Um novo 2 ou 4 aparece depois de cada jogada, então sem um plano o espaço acaba rápido. O jogo é salvo a cada jogada e espera por você.",
+      "pick": "As regras levam dez segundos, e na quinquagésima partida ainda se aprende algo.",
+      "howTo": [
+        "Use as setas ou deslize o dedo para mover todas as peças.",
+        "Duas peças com o mesmo número viram uma só. Cada peça se junta uma única vez por movimento.",
+        "Chegue a 2048 para vencer e continue por mais pontos. O jogo termina quando nada mais se move."
+      ],
+      "tips": [
+        "Deixe a maior peça em um canto e não a tire de lá.",
+        "Organize ao lado dela os números do maior para o menor, para juntá-los em sequência.",
+        "O botão de desfazer volta uma jogada."
+      ],
+      "shots": [
+        "A maior peça, 128, fica no canto, com 64 e 16 ao lado."
+      ]
+    }
+  }
+}

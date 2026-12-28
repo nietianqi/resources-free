@@ -1,0 +1,15 @@
+---
+import { toLang } from '../../i18n/config.ts';
+import { pick, ui } from '../../i18n/ui.ts';
+import Library from '../../islands/Library.tsx';
+import Base from '../../layouts/Base.astro';
+import { langPaths } from '../../lib/routes.ts';
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+const t = ui[lang];
+const text = pick(t, 'bests', 'noBests', 'favorites', 'recentlyPlayed', 'noFavorites', 'noRecent', 'localNote', 'clear', 'clearConfirm', 'cleared', 'loadFailed', 'retry');
+---
+<Base lang={lang} title={t.libraryTitle} description={t.libraryDescription} page="my-games/" noindex withAds={false}>
+  <h1 class="text-3xl">{t.library}</h1>
+  <Library client:load lang={lang} t={text} />
+</Base>

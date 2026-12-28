@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "bubbles",
+    "aiming",
+    "casual"
+  ],
+  "added": "2026-12-28",
+  "rank": 13,
+  "color": "#1d3b6b",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Bubble Pop",
+      "seoTitle": "Bubble Pop: Free Bubble Shooter Online",
+      "index": true,
+      "tagline": "Aim, bounce off the walls and pop groups of three or more bubbles.",
+      "description": "A bubble shooter with a clear view of where each shot will land. Bubbles that lose their hold fall down and are worth double. After five shots without a pop, a new row pushes everything lower. New colors join as you go on. How long can you keep the line free?",
+      "howTo": [
+        "Point with the mouse or drag a finger to aim, then release to shoot. On a keyboard, aim with the left and right arrows and shoot with Space.",
+        "Three or more bubbles of one color pop.",
+        "The run ends when bubbles pass the dashed line."
+      ],
+      "tips": [
+        "Cut off large groups at the top. Everything below falls and counts double.",
+        "Use the walls to reach places behind other bubbles.",
+        "The small bubble on the left is your next one. Plan two shots ahead."
+      ],
+      "shots": [
+        "The dotted line shows the path, the ring where the bubble will stop. The dashed line must stay free."
+      ]
+    },
+    "zh": {
+      "title": "泡泡射手",
+      "seoTitle": "泡泡射手：免费在线泡泡龙类玩法",
+      "index": true,
+      "tagline": "瞄准、借墙反弹，三个以上同色泡泡就会消除。",
+      "description": "落点清晰可见的泡泡射击游戏。失去依附的泡泡会掉落，分数翻倍。连续五发没有消除，就会从上方压下一行新泡泡。玩得越久，颜色越多，看你能守住底线多久。",
+      "howTo": [
+        "移动鼠标或按住拖动来瞄准，松开发射。键盘用左右方向键瞄准，空格发射。",
+        "三个或更多同色泡泡连在一起就会消除。",
+        "泡泡越过虚线时本局结束。"
+      ],
+      "tips": [
+        "从上方切断一大片，下面的全部掉落，分数加倍。",
+        "利用墙面反弹，打到被挡住的位置。",
+        "左侧的小泡泡是下一发，提前想好两步。"
+      ],
+      "shots": [
+        "虚点表示弹道，圆圈是泡泡停下的位置，下方的虚线不能被越过。"
+      ]
+    },
+    "ja": {
+      "title": "バブルポップ",
+      "seoTitle": "バブルポップ：無料のバブルシューター",
+      "index": true,
+      "tagline": "狙って、壁で跳ね返して、同じ色を3つ以上つなげて消そう。",
+      "description": "着地点がはっきり見えるバブルシューターです。支えを失った泡は落ちて、得点は2倍。5回続けて消せないと、上から新しい列が押し寄せます。進むほど色も増えます。どこまで守れるでしょうか。",
+      "howTo": [
+        "マウスを動かすか、指でドラッグして狙い、離すと発射します。キーボードでは左右キーで狙い、スペースで発射します。",
+        "同じ色が3つ以上つながると消えます。",
+        "泡が点線を越えると終了です。"
+      ],
+      "tips": [
+        "上のほうを切り離すと、下の泡がまとめて落ちて得点が2倍になります。",
+        "壁の反射を使えば、泡の裏側にも届きます。",
+        "左の小さな泡が次の色です。2手先まで考えましょう。"
+      ],
+      "shots": [
+        "点線が軌道、丸い輪が止まる位置です。下の破線を越えられてはいけません。"
+      ]
+    },
+    "es": {
+      "title": "Explota burbujas",
+      "seoTitle": "Explota burbujas: tirador de burbujas gratis",
+      "index": true,
+      "tagline": "Apunta, rebota en las paredes y revienta grupos de tres o más burbujas.",
+      "description": "Un juego de burbujas que te enseña dónde caerá cada disparo. Las burbujas que se quedan sin apoyo caen y valen el doble. Tras cinco disparos sin reventar nada, una fila nueva empuja todo hacia abajo. Con el tiempo aparecen más colores. ¿Cuánto aguantarás?",
+      "howTo": [
+        "Apunta con el mouse o arrastrando el dedo y suelta para disparar. Con teclado, apunta con las flechas y dispara con Espacio.",
+        "Tres o más burbujas del mismo color revientan.",
+        "La partida acaba cuando las burbujas pasan la línea discontinua."
+      ],
+      "tips": [
+        "Corta los grupos grandes por arriba. Todo lo que cuelga cae y vale el doble.",
+        "Usa las paredes para llegar detrás de otras burbujas.",
+        "La burbuja pequeña de la izquierda es la siguiente. Planea dos disparos."
+      ],
+      "shots": [
+        "Los puntos muestran la trayectoria y el aro, dónde quedará la burbuja. La línea de abajo debe quedar libre."
+      ]
+    },
+    "pt": {
+      "title": "Estoure bolhas",
+      "seoTitle": "Estoure bolhas: atirador de bolhas grátis",
+      "index": true,
+      "tagline": "Mire, use as paredes e estoure grupos de três ou mais bolhas.",
+      "description": "Um jogo de bolhas que mostra onde cada tiro vai parar. As bolhas que perdem o apoio caem e valem o dobro. Depois de cinco tiros sem estourar nada, uma nova linha empurra tudo para baixo. Com o tempo surgem mais cores. Até quando você segura a linha?",
+      "howTo": [
+        "Mire com o mouse ou arrastando o dedo e solte para atirar. No teclado, mire com as setas e atire com Espaço.",
+        "Três ou mais bolhas da mesma cor estouram.",
+        "A partida acaba quando as bolhas passam da linha tracejada."
+      ],
+      "tips": [
+        "Corte os grupos grandes por cima. Tudo o que está pendurado cai e vale o dobro.",
+        "Use as paredes para alcançar atrás de outras bolhas.",
+        "A bolha pequena à esquerda é a próxima. Planeje dois tiros."
+      ],
+      "shots": [
+        "Os pontos mostram a trajetória e o anel, onde a bolha vai parar. A linha de baixo deve ficar livre."
+      ]
+    }
+  }
+}

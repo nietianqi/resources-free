@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "ball",
+    "reflex",
+    "retro"
+  ],
+  "added": "2026-12-28",
+  "rank": 5,
+  "color": "#182d50",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Brick Breaker",
+      "index": true,
+      "tagline": "Keep the ball in play, clear the wall and catch falling power-ups.",
+      "description": "Brick Breaker gives you a paddle, a ball and five brick layouts that repeat at a higher speed. Where the ball lands on the paddle decides its angle, so you aim rather than just react. Some bricks drop a power-up: a wider paddle, two extra balls or another life.",
+      "pick": "The spot where the ball meets the paddle sets the angle, so good aim beats quick hands.",
+      "howTo": [
+        "Move the paddle with the mouse, a finger or the arrow keys.",
+        "Click, lift your finger or press Space to launch the ball.",
+        "Gray bricks need two hits. Clear every brick to finish the level."
+      ],
+      "tips": [
+        "Hit the ball with the edge of the paddle for a flat angle, with the middle for a steep one.",
+        "Open a gap at the side and send the ball above the wall. It will do the work for you.",
+        "Do not chase a power-up if the ball is coming down on the other side."
+      ],
+      "shots": [
+        "The first brick is gone. Each row of the wall has its own color."
+      ]
+    },
+    "zh": {
+      "title": "打砖块",
+      "index": true,
+      "tagline": "接住小球，清空砖墙，收集掉落的道具。",
+      "description": "一块挡板、一个小球、五种砖块布局，循环后速度更快。小球落在挡板的哪个位置决定反弹角度，所以你是在瞄准，而不只是反应。部分砖块会掉落道具：加宽挡板、额外两个小球，或多一条命。",
+      "pick": "球碰到挡板的位置决定角度，瞄得准比手快更重要。",
+      "howTo": [
+        "用鼠标、手指或方向键移动挡板。",
+        "点击、抬起手指或按空格键发射小球。",
+        "灰色砖块需要击中两次。清空所有砖块即可过关。"
+      ],
+      "tips": [
+        "用挡板边缘接球，角度更平；用中间接球，角度更陡。",
+        "在侧面打开一个缺口，把球送到砖墙上方，它会自己完成大部分工作。",
+        "小球正从另一侧落下时，不要去追道具。"
+      ],
+      "shots": [
+        "第一块砖已经打掉，砖墙每行一种颜色。"
+      ]
+    },
+    "ja": {
+      "title": "ブロック崩し",
+      "index": true,
+      "tagline": "ボールをつないで壁を崩し、落ちてくるアイテムをキャッチ。",
+      "description": "パドルとボール、そして5種類のブロック配置。一巡すると速度が上がります。パドルのどこに当てるかで跳ね返る角度が決まるため、反応するだけでなく狙って打てます。ブロックからは、パドル拡大、ボール2個追加、ライフ追加のアイテムが落ちることがあります。",
+      "pick": "当たる位置で角度が決まるので、速さよりも狙いの正確さが効きます。",
+      "howTo": [
+        "マウス、指、または矢印キーでパドルを動かします。",
+        "クリック、指を離す、またはスペースキーでボールを発射します。",
+        "灰色のブロックは2回当てると壊れます。すべて壊せばクリアです。"
+      ],
+      "tips": [
+        "パドルの端で打つと浅い角度、中央で打つと急な角度になります。",
+        "端に穴を開けてボールを壁の上に送り込めば、あとはボールが壊してくれます。",
+        "ボールが反対側に落ちてくるときは、アイテムを追わないようにしましょう。"
+      ],
+      "shots": [
+        "最初のブロックを崩したところ。壁は段ごとに色が違います。"
+      ]
+    },
+    "es": {
+      "title": "Rompeladrillos",
+      "index": true,
+      "tagline": "Mantén la bola en juego, derriba el muro y atrapa las mejoras.",
+      "description": "Una pala, una bola y cinco muros distintos que se repiten a mayor velocidad. El punto de la pala donde cae la bola decide el ángulo, así que se trata de apuntar y no solo de reaccionar. Algunos ladrillos sueltan una mejora: pala más ancha, dos bolas más o una vida extra.",
+      "pick": "El punto de la pala decide el ángulo: apuntar bien vale más que tener manos rápidas.",
+      "howTo": [
+        "Mueve la pala con el mouse, el dedo o las flechas.",
+        "Haz clic, levanta el dedo o pulsa Espacio para lanzar la bola.",
+        "Los ladrillos grises necesitan dos golpes. Rompe todos para completar el nivel."
+      ],
+      "tips": [
+        "Golpea con el borde de la pala para un ángulo abierto y con el centro para uno vertical.",
+        "Abre un hueco en un lado y mete la bola por encima del muro: hará el trabajo sola.",
+        "No persigas una mejora si la bola baja por el otro lado."
+      ],
+      "shots": [
+        "Cayó el primer ladrillo. Cada fila del muro tiene su color."
+      ]
+    },
+    "pt": {
+      "title": "Quebra-Tijolos",
+      "index": true,
+      "tagline": "Mantenha a bola em jogo, derrube o muro e pegue os bônus.",
+      "description": "Uma raquete, uma bola e cinco muros diferentes que se repetem mais rápido. O ponto da raquete em que a bola cai decide o ângulo, então é questão de mirar, não só de reagir. Alguns tijolos soltam um bônus: raquete mais larga, duas bolas extras ou mais uma vida.",
+      "pick": "O ponto da raquete decide o ângulo: mirar bem vale mais que ter mãos rápidas.",
+      "howTo": [
+        "Mova a raquete com o mouse, o dedo ou as setas.",
+        "Clique, levante o dedo ou pressione Espaço para lançar a bola.",
+        "Tijolos cinza precisam de dois golpes. Quebre todos para concluir o nível."
+      ],
+      "tips": [
+        "Rebata com a ponta da raquete para um ângulo aberto e com o meio para um mais vertical.",
+        "Abra um vão na lateral e mande a bola para cima do muro: ela faz o resto.",
+        "Não corra atrás de um bônus se a bola estiver caindo do outro lado."
+      ],
+      "shots": [
+        "O primeiro tijolo caiu. Cada fileira do muro tem a sua cor."
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+:root { --bg: #263a2e; --panel: #3a5545; --muted: #b4cbbb; }
+.field { --u: min(100cqw / var(--w), 100cqh / var(--h), 44px); display: grid; grid-template-columns: repeat(var(--w), var(--u)); grid-auto-rows: var(--u); }
+.field button { padding: 0; border: 1px solid #263a2e; border-radius: 4px; background: #7fb069; font-weight: 800; font-size: calc(var(--u) * 0.56); line-height: 1; display: grid; place-items: center; touch-action: manipulation; -webkit-touch-callout: none; }
+.field button:hover { background: #93c47d; }
+.field button.open { background: #ece5d0; }
+.field button.boom { background: #ff6f59; }
+.field button:focus-visible { outline-offset: -3px; outline-color: #fff; }
+.field svg { width: 66%; height: 66%; pointer-events: none; }

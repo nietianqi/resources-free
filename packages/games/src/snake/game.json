@@ -1,0 +1,123 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "classic",
+    "reflex",
+    "retro"
+  ],
+  "added": "2026-12-28",
+  "rank": 4,
+  "color": "#1d5a45",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Snake",
+      "index": true,
+      "tagline": "Eat, grow and stay out of your own way as the pace picks up.",
+      "description": "Snake is the arcade classic on a seventeen by seventeen field. Each fruit adds a point and one more segment, and the snake gets a little faster every time. The first minute is relaxed. After thirty fruits you are planning a route around yourself.",
+      "pick": "Quick turns are remembered, so when you crash it is your plan that failed and not the controls.",
+      "howTo": [
+        "Steer with the arrow keys, WASD or a swipe.",
+        "Eat the fruit to grow. Each one is worth a point.",
+        "Hitting the wall or your own body ends the run."
+      ],
+      "tips": [
+        "Two quick turns in a row are both remembered, so tight U-turns are safe.",
+        "Once you are long, sweep the field in rows instead of heading straight for the fruit.",
+        "Keep a clear path to your tail. It always moves out of the way."
+      ],
+      "shots": [
+        "The first seconds: a short snake and an apple near the top right corner."
+      ]
+    },
+    "zh": {
+      "title": "贪吃蛇",
+      "index": true,
+      "tagline": "吃水果、变长、加速，小心别撞到自己。",
+      "description": "经典街机游戏贪吃蛇，场地为 17×17 格。每吃一个水果得一分，身体长一节，速度也会快一点。开始的一分钟很轻松，吃到三十个以后，就要认真规划绕开自己的路线了。",
+      "pick": "连续快速转向也会被记住，撞墙只怪路线没想好，不怪操作。",
+      "howTo": [
+        "用方向键、WASD 或滑动屏幕控制方向。",
+        "吃到水果会变长，每个得一分。",
+        "撞到墙壁或自己的身体，游戏结束。"
+      ],
+      "tips": [
+        "连续两次快速转向都会被记住，可以放心地贴身掉头。",
+        "身体变长后，一行一行地扫过场地，不要直奔水果。",
+        "始终留一条通往尾巴的路，尾巴总会让开。"
+      ],
+      "shots": [
+        "开局几秒：小蛇还很短，苹果在右上角附近。"
+      ]
+    },
+    "ja": {
+      "title": "スネーク",
+      "index": true,
+      "tagline": "食べて伸びて、加速する中で自分をよけ続けよう。",
+      "description": "17×17マスのフィールドで遊ぶ定番アーケードゲームです。フルーツを1つ食べるごとに1点入り、体が1マス伸び、少しずつ速くなります。最初の1分はのんびりですが、30個を超えるころには自分の体をよける道筋を考えることになります。",
+      "pick": "素早い連続操作も受け付けるので、負けたときの原因は操作ではなく道筋です。",
+      "howTo": [
+        "矢印キー、WASD、またはスワイプで向きを変えます。",
+        "フルーツを食べると体が伸び、1つにつき1点入ります。",
+        "壁か自分の体にぶつかると終了です。"
+      ],
+      "tips": [
+        "素早い2回の方向転換は両方とも記憶されるので、Uターンも安全です。",
+        "長くなったら、フルーツへ直行せず列ごとに往復しましょう。",
+        "しっぽへの道を空けておきましょう。しっぽは必ず動いて道を譲ります。"
+      ],
+      "shots": [
+        "開始直後。ヘビはまだ短く、リンゴは右上の近くにあります。"
+      ]
+    },
+    "es": {
+      "title": "Serpiente",
+      "index": true,
+      "tagline": "Come, crece y no te cruces contigo mientras todo se acelera.",
+      "description": "El clásico de las salas de arcade en un campo de diecisiete por diecisiete casillas. Cada fruta suma un punto y un tramo más, y la serpiente va un poco más rápido. El primer minuto es tranquilo. Con treinta frutas ya estarás planeando cómo rodearte.",
+      "pick": "Recuerda los giros rápidos: si chocas, falló tu plan y no los controles.",
+      "howTo": [
+        "Dirige con las flechas, con WASD o deslizando el dedo.",
+        "Come fruta para crecer. Cada una vale un punto.",
+        "Si chocas con la pared o con tu cuerpo, se acaba la partida."
+      ],
+      "tips": [
+        "Dos giros rápidos seguidos se recuerdan, así que puedes dar media vuelta sin miedo.",
+        "Cuando seas larga, recorre el campo por filas en lugar de ir directa a la fruta.",
+        "Deja siempre un camino hacia tu cola: ella se aparta sola."
+      ],
+      "shots": [
+        "Los primeros segundos: una serpiente corta y una manzana cerca de la esquina superior derecha."
+      ]
+    },
+    "pt": {
+      "title": "Jogo da Cobrinha",
+      "index": true,
+      "tagline": "Coma, cresça e desvie de si mesma enquanto tudo acelera.",
+      "description": "O clássico dos fliperamas em um campo de dezessete por dezessete casas. Cada fruta vale um ponto e mais um pedaço de corpo, e a cobrinha fica um pouco mais rápida. O primeiro minuto é tranquilo. Depois de trinta frutas, você já planeja como contornar a si mesma.",
+      "pick": "Ele lembra as curvas rápidas: se bater, a culpa é do plano e não dos controles.",
+      "howTo": [
+        "Controle com as setas, WASD ou deslizando o dedo.",
+        "Coma frutas para crescer. Cada uma vale um ponto.",
+        "Bater na parede ou no próprio corpo encerra o jogo."
+      ],
+      "tips": [
+        "Duas curvas rápidas seguidas são lembradas, então dá para fazer meia-volta com segurança.",
+        "Quando estiver comprida, percorra o campo em fileiras em vez de ir direto à fruta.",
+        "Deixe sempre um caminho até a cauda: ela sai da frente."
+      ],
+      "shots": [
+        "Os primeiros segundos: uma cobra curta e uma maçã perto do canto superior direito."
+      ]
+    }
+  }
+}
