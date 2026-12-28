@@ -29,10 +29,26 @@
         "A full row or column disappears and makes room again.",
         "You get three new pieces once all three are placed. Pieces cannot be turned."
       ],
+      "facts": [
+        "There are 27 pieces, counting every rotation, from a single cell to the three by three square.",
+        "Every cell you place gives one point. One line gives ten more, two lines at once 40 and three 90.",
+        "Clear lines on several pieces in a row and the bonus is multiplied by the length of the streak. One piece without a line resets it.",
+        "When three new pieces arrive, at least one of them fits somewhere."
+      ],
       "tips": [
         "Keep a three by three space free. The big square comes sooner than you think.",
         "Clearing two lines at once gives four times the points of one.",
         "Avoid single holes. They need a piece that rarely comes."
+      ],
+      "stuck": [
+        {
+          "q": "Is the order of the three pieces important?",
+          "a": "Very much. Find a place for all three before you put down the first. Often one piece clears the line that makes room for the largest."
+        },
+        {
+          "q": "The run ended although there were free cells. Why?",
+          "a": "It ends when none of the remaining pieces fits as a whole. Scattered single cells do not help, so keep the free space in one block."
+        }
       ],
       "shots": [
         "Two turns in: the next three pieces wait below the board, among them the large square."
@@ -49,10 +65,26 @@
         "填满的行或列会消失，腾出空间。",
         "三块全部放完后会得到新的三块。方块不能旋转。"
       ],
+      "facts": [
+        "共有 27 种方块（不同朝向分开算），小到一格，大到 3×3 的大方块。",
+        "每放一格得 1 分。消一条线另加 10 分，同时消两条加 40 分，三条加 90 分。",
+        "连续几块都消线时，奖励会乘以连续次数，有一块没消线就重新计算。",
+        "每次发来三块新方块时，至少有一块放得下。"
+      ],
       "tips": [
         "留出一块 3×3 的空地，大方块来得比想象中快。",
         "一次消两行，得分是消一行的四倍。",
         "避免留下单个空洞，能填上它的方块很少出现。"
+      ],
+      "stuck": [
+        {
+          "q": "三块的放置顺序重要吗？",
+          "a": "非常重要。放第一块之前，先给三块都想好位置。常常要靠其中一块消线，才能给最大的那块腾出空间。"
+        },
+        {
+          "q": "明明还有空格，为什么结束了？",
+          "a": "剩下的方块没有一块能完整放下时就会结束。零散的单格帮不上忙，尽量让空位连成一片。"
+        }
       ],
       "shots": [
         "两轮之后：棋盘下方是接下来的三块，其中有最占地方的大方块。"
@@ -69,10 +101,26 @@
         "そろった行や列は消えて、また場所が空きます。",
         "3つとも置くと、新しい3つが配られます。ピースは回転できません。"
       ],
+      "facts": [
+        "ピースは向き違いも数えて27種類。1マスから3×3の正方形まであります。",
+        "置いたマス1つにつき1点。1列消すと10点、同時に2列で40点、3列で90点が加わります。",
+        "続けて消すと、ボーナスに連続回数が掛かります。1つでも消せないと振り出しに戻ります。",
+        "新しい3つが配られるとき、少なくとも1つは必ず置けます。"
+      ],
       "tips": [
         "3×3の空きを残しておきましょう。大きな四角は思ったより早く来ます。",
         "2列同時に消すと、1列の4倍の得点です。",
         "1マスだけの穴は避けましょう。埋められるピースはめったに来ません。"
+      ],
+      "stuck": [
+        {
+          "q": "3つを置く順番は大事ですか。",
+          "a": "とても大事です。最初の1つを置く前に、3つすべての場所を考えましょう。1つで列を消すと、いちばん大きいピースの場所が空くことがよくあります。"
+        },
+        {
+          "q": "空きマスがあるのに終わりました。",
+          "a": "残りのピースがどれも丸ごと置けなくなると終わりです。ばらばらの空きマスは役に立たないので、空きはまとめておきましょう。"
+        }
       ],
       "shots": [
         "2巡したところ。盤の下に次の3ピースがあり、大きな正方形も控えています。"
@@ -89,10 +137,26 @@
         "Una fila o columna completa desaparece y deja sitio.",
         "Recibes tres piezas nuevas cuando has colocado las tres. No se pueden girar."
       ],
+      "facts": [
+        "Hay 27 piezas, contando cada orientación, desde una casilla hasta el cuadrado de tres por tres.",
+        "Cada casilla colocada da un punto. Una línea suma diez más, dos a la vez 40 y tres 90.",
+        "Si varias piezas seguidas limpian líneas, el extra se multiplica por la racha. Una pieza sin línea la corta.",
+        "Cuando llegan tres piezas nuevas, al menos una cabe en algún sitio."
+      ],
       "tips": [
         "Guarda un hueco de tres por tres. El cuadrado grande llega antes de lo que crees.",
         "Borrar dos líneas a la vez da cuatro veces más puntos que una.",
         "Evita los huecos sueltos: la pieza que los llena sale muy poco."
+      ],
+      "stuck": [
+        {
+          "q": "¿Importa el orden de las tres piezas?",
+          "a": "Mucho. Busca sitio para las tres antes de soltar la primera. A menudo una limpia la línea que abre espacio a la más grande."
+        },
+        {
+          "q": "La partida acabó con casillas libres. ¿Por qué?",
+          "a": "Termina cuando ninguna de las piezas que quedan cabe entera. Las casillas sueltas no ayudan: mantén el espacio libre junto."
+        }
       ],
       "shots": [
         "Tras dos rondas: abajo esperan tres piezas, entre ellas el cuadrado grande."
@@ -109,10 +173,26 @@
         "Uma linha ou coluna completa some e abre espaço.",
         "Você recebe três peças novas depois de colocar as três. Elas não podem ser giradas."
       ],
+      "facts": [
+        "São 27 peças, contando cada orientação, de uma casa até o quadrado de três por três.",
+        "Cada casa colocada dá um ponto. Uma linha soma mais dez, duas de uma vez 40 e três 90.",
+        "Se várias peças seguidas limpam linhas, o bônus é multiplicado pela sequência. Uma peça sem linha a interrompe.",
+        "Quando chegam três peças novas, pelo menos uma cabe em algum lugar."
+      ],
       "tips": [
         "Deixe livre um espaço de três por três. O quadrado grande chega antes do que você pensa.",
         "Limpar duas linhas de uma vez vale quatro vezes mais do que uma.",
         "Evite buracos isolados: a peça que os preenche aparece pouco."
+      ],
+      "stuck": [
+        {
+          "q": "A ordem das três peças importa?",
+          "a": "Muito. Ache lugar para as três antes de soltar a primeira. Muitas vezes uma limpa a linha que abre espaço para a maior."
+        },
+        {
+          "q": "A partida acabou com casas livres. Por quê?",
+          "a": "Ela acaba quando nenhuma das peças restantes cabe inteira. Casas soltas não ajudam: mantenha o espaço livre junto."
+        }
       ],
       "shots": [
         "Depois de duas rodadas: embaixo esperam três peças, entre elas o quadrado grande."

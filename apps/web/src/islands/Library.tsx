@@ -1,15 +1,17 @@
 import { useCallback, useEffect, useState } from 'react';
 import GameCard from '../components/GameCard.tsx';
+import { localDate } from '@gp/game-sdk/daily';
 import { translator } from '@gp/game-sdk/strings';
 import { path, type Lang } from '../i18n/config.ts';
 import type { UI } from '../i18n/ui.ts';
 import type { Card } from '../lib/card.ts';
+import { createBackup, readBackup, restoreBackup } from '../lib/backup.ts';
 import { attempt, clearAll, db, recentPlays, type Best } from '../lib/db.ts';
 import { loadCards } from '../lib/search.ts';
 
 interface Props {
   lang: Lang;
-  t: Pick<UI, 'bests' | 'noBests' | 'favorites' | 'recentlyPlayed' | 'noFavorites' | 'noRecent' | 'localNote' | 'clear' | 'clearConfirm' | 'cleared' | 'loadFailed' | 'retry'>;
+  t: Pick<UI, 'bests' | 'noBests' | 'favorites' | 'recentlyPlayed' | 'noFavorites' | 'noRecent' | 'localNote' | 'clear' | 'clearConfirm' | 'cleared' | 'backup' | 'restore' | 'restored' | 'restoreFailed' | 'backupNote' | 'loadFailed' | 'retry'>;
 }
 
 export default function Library({ lang, t }: Props) {
@@ -17,7 +19,7 @@ export default function Library({ lang, t }: Props) {
   const translate = translator(lang);
   const numbers = new Intl.NumberFormat(lang);
   const [failed, setFailed] = useState(false);
-  const [cleared, setCleared] = useState(false);
+  const [message, setMessage] = useState('');
 
   const load = useCallback(async () => {
     setFailed(false);
@@ -44,9 +46,28 @@ export default function Library({ lang, t }: Props) {
   const clear = async () => {
     if (!confirm(t.clearConfirm)) return;
     if (await clearAll()) {
-      setCleared(true);
+      setMessage(t.cleared);
       await load();
     }
+  };
+  const save = async () => {
+    const backup = await attempt(createBackup, null);
+    if (!backup) return setMessage(t.loadFailed);
+    const url = URL.createObjectURL(new Blob([JSON.stringify(backup)], { type: 'application/json' }));
+    Object.assign(document.createElement('a'), { href: url, download: `my-games-${localDate()}.json` }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  };
+  const restore = async (file: File | undefined) => {
+    if (!file) return;
+    const done = await attempt(async () => {
+      const cards = new Map((await loadCards(lang)).map((card) => [card.slug, card]));
+      const backup = readBackup(await file.text(), new Set(cards.keys()));
+      if (!backup) return false;
+      await restoreBackup(backup, (slug) => ['time', 'moves'].includes(cards.get(slug)!.scoreUnit));
+      return true;
+    }, false);
+    setMessage(done ? t.restored : t.restoreFailed);
+    if (done) await load();
   };
   if (failed) return <p>{t.loadFailed} <button type="button" className="btn-quiet ml-2" onClick={() => void load()}>{t.retry}</button></p>;
   if (!lists) return <div className="min-h-96" aria-busy="true" />;
@@ -88,9 +109,16 @@ export default function Library({ lang, t }: Props) {
         )}
       </section>
       <div className="mt-12 flex flex-wrap items-center gap-4 border-t border-line pt-6 text-sm text-soft">
-        <p>{t.localNote}</p>
+        <p className="max-w-prose">{t.localNote} {t.backupNote}</p>
+        <button type="button" className="btn-quiet" onClick={() => void save()}>{t.backup}</button>
+        <label className="btn-quiet cursor-pointer focus-within:outline-3">{t.restore}
+          <input type="file" accept=".json,application/json" className="sr-only" onChange={(event) => {
+            void restore(event.target.files?.[0]);
+            event.target.value = '';
+          }} />
+        </label>
         <button type="button" className="btn-quiet" onClick={() => void clear()}>{t.clear}</button>
-        <p role="status">{cleared && t.cleared}</p>
+        <p role="status">{message}</p>
       </div>
     </>
   );

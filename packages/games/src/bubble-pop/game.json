@@ -30,10 +30,26 @@
         "Three or more bubbles of one color pop.",
         "The run ends when bubbles pass the dashed line."
       ],
+      "facts": [
+        "The board is ten bubbles wide and starts with six rows in four colors.",
+        "A fifth color can appear after 40 shots and a sixth after 80.",
+        "A popped bubble gives 10 points, one that falls gives 20. Clearing the whole board adds 200.",
+        "You only get colors that are still on the board."
+      ],
       "tips": [
         "Cut off large groups at the top. Everything below falls and counts double.",
         "Use the walls to reach places behind other bubbles.",
         "The small bubble on the left is your next one. Plan two shots ahead."
+      ],
+      "stuck": [
+        {
+          "q": "When exactly does a new row come down?",
+          "a": "After the fifth shot in a row that pops nothing. The dots at the lower right show how many are left, and any pop fills them up again."
+        },
+        {
+          "q": "Where should I put a color that fits nowhere?",
+          "a": "Beside a single bubble of the same color, so that the next one makes three. If there is none, place it high at the edge and not in the middle of your best path."
+        }
       ],
       "shots": [
         "The dotted line shows the path, the ring where the bubble will stop. The dashed line must stay free."
@@ -50,10 +66,26 @@
         "三个或更多同色泡泡连在一起就会消除。",
         "泡泡越过虚线时本局结束。"
       ],
+      "facts": [
+        "盘面每行十个泡泡，开局六行，共四种颜色。",
+        "发射 40 次后可能出现第五种颜色，80 次后可能出现第六种。",
+        "消除一个泡泡 10 分，掉落一个 20 分，清空全场再加 200 分。",
+        "只会发给你场上还存在的颜色。"
+      ],
       "tips": [
         "从上方切断一大片，下面的全部掉落，分数加倍。",
         "利用墙面反弹，打到被挡住的位置。",
         "左侧的小泡泡是下一发，提前想好两步。"
+      ],
+      "stuck": [
+        {
+          "q": "什么时候会降下新的一行？",
+          "a": "连续第五次没有消除时。右下角的圆点表示还剩几次，只要消除一次就会重新补满。"
+        },
+        {
+          "q": "手上的颜色哪里都配不上，放哪里好？",
+          "a": "放在同色的单个泡泡旁边，下一发就能凑成三个。没有的话，放到靠边的高处，别挡住最好走的弹道。"
+        }
       ],
       "shots": [
         "虚点表示弹道，圆圈是泡泡停下的位置，下方的虚线不能被越过。"
@@ -70,10 +102,26 @@
         "同じ色が3つ以上つながると消えます。",
         "泡が点線を越えると終了です。"
       ],
+      "facts": [
+        "盤面は横10個。最初は6段、4色で始まります。",
+        "40発を過ぎると5色目、80発を過ぎると6色目が現れます。",
+        "割れると10点、落とすと20点。すべて消すと200点が加わります。",
+        "出てくるのは、盤面に残っている色だけです。"
+      ],
       "tips": [
         "上のほうを切り離すと、下の泡がまとめて落ちて得点が2倍になります。",
         "壁の反射を使えば、泡の裏側にも届きます。",
         "左の小さな泡が次の色です。2手先まで考えましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "新しい段はいつ降りてきますか。",
+          "a": "何も割れない発射が5回続いたときです。右下の点が残り回数で、1度でも割れば元に戻ります。"
+        },
+        {
+          "q": "合う場所がない色はどこに置けばよいですか。",
+          "a": "同じ色が1つだけある隣に置けば、次で3つになります。なければ、よく使う軌道を避けて端の高い所へ。"
+        }
       ],
       "shots": [
         "点線が軌道、丸い輪が止まる位置です。下の破線を越えられてはいけません。"
@@ -90,10 +138,26 @@
         "Tres o más burbujas del mismo color revientan.",
         "La partida acaba cuando las burbujas pasan la línea discontinua."
       ],
+      "facts": [
+        "El tablero tiene diez burbujas de ancho y empieza con seis filas de cuatro colores.",
+        "Tras 40 disparos puede salir un quinto color y tras 80, un sexto.",
+        "Una burbuja que explota da 10 puntos y una que cae, 20. Vaciar el tablero suma 200.",
+        "Solo recibes colores que siguen en el tablero."
+      ],
       "tips": [
         "Corta los grupos grandes por arriba. Todo lo que cuelga cae y vale el doble.",
         "Usa las paredes para llegar detrás de otras burbujas.",
         "La burbuja pequeña de la izquierda es la siguiente. Planea dos disparos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuándo baja exactamente una fila nueva?",
+          "a": "Tras el quinto disparo seguido sin explotar nada. Los puntos de abajo a la derecha indican cuántos quedan, y cualquier acierto los repone."
+        },
+        {
+          "q": "¿Dónde dejo un color que no encaja?",
+          "a": "Junto a una burbuja suelta del mismo color, y la próxima hará tres. Si no hay, ponlo arriba en un borde y no en tu mejor camino."
+        }
       ],
       "shots": [
         "Los puntos muestran la trayectoria y el aro, dónde quedará la burbuja. La línea de abajo debe quedar libre."
@@ -110,10 +174,26 @@
         "Três ou mais bolhas da mesma cor estouram.",
         "A partida acaba quando as bolhas passam da linha tracejada."
       ],
+      "facts": [
+        "O tabuleiro tem dez bolhas de largura e começa com seis fileiras de quatro cores.",
+        "Depois de 40 tiros pode surgir uma quinta cor e, depois de 80, uma sexta.",
+        "Uma bolha estourada dá 10 pontos e uma que cai dá 20. Esvaziar o tabuleiro soma 200.",
+        "Você só recebe cores que ainda estão no tabuleiro."
+      ],
       "tips": [
         "Corte os grupos grandes por cima. Tudo o que está pendurado cai e vale o dobro.",
         "Use as paredes para alcançar atrás de outras bolhas.",
         "A bolha pequena à esquerda é a próxima. Planeje dois tiros."
+      ],
+      "stuck": [
+        {
+          "q": "Quando exatamente desce uma fileira nova?",
+          "a": "Depois do quinto tiro seguido sem estourar nada. Os pontos embaixo à direita mostram quantos restam, e qualquer acerto os repõe."
+        },
+        {
+          "q": "Onde deixo uma cor que não combina?",
+          "a": "Ao lado de uma bolha solta da mesma cor, e a próxima fará três. Se não houver, coloque no alto, em uma borda, e não no seu melhor caminho."
+        }
       ],
       "shots": [
         "Os pontos mostram a trajetória e o anel, onde a bolha vai parar. A linha de baixo deve ficar livre."

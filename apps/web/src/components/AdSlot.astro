@@ -8,10 +8,12 @@ const live = Boolean(ads.client && slot.id);
 // The height is reserved up front, so a late ad does not push the page around.
 ---
 {live && (
-  <aside class:list={['text-center', className]} aria-label={t.ad}>
+  <aside class:list={['text-center', className]} aria-label={t.ad} data-ad>
     <p class="mb-1 text-xs text-soft">{t.ad}</p>
     <ins class="adsbygoogle block" style={`min-height:${slot.height}px`} data-ad-client={ads.client} data-ad-slot={slot.id} data-ad-format="auto" data-full-width-responsive="true"></ins>
-    <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+    <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});
+      // Blocked, or an account under review: Google may never report a status. Then the empty space goes away too.
+      setTimeout((box) => box.classList.add('ad-late'), 6000, document.currentScript.parentElement);</script>
   </aside>
 )}
 {!live && import.meta.env.DEV && (

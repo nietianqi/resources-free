@@ -1,5 +1,6 @@
 import type { APIRoute } from 'astro';
 import { site as config } from '../config/site.ts';
+import { collectionIds } from '../i18n/collections.ts';
 import { DEFAULT_LANG, LANGS, langs, path, type Lang } from '../i18n/config.ts';
 import { changed, games, inCategory, indexed, isSmall, paged, usedCategories } from '../lib/games.ts';
 
@@ -15,6 +16,7 @@ export const GET: APIRoute = ({ site }) => {
     ...paged(games, config.pageSize).map((p) => ({ page: p.number === 1 ? 'games/' : `games/page/${p.number}/`, available: langs, lastmod: latest(games) })),
     { page: 'top/', available: langs },
     { page: 'daily-sudoku/', available: langs },
+    ...collectionIds.map((id) => ({ page: `collections/${id}/`, available: langs })),
     ...usedCategories.filter((c) => !isSmall(c)).flatMap((c) => paged(inCategory(c), config.pageSize).map((p) => ({
       page: `category/${c}/${p.number === 1 ? '' : `${p.number}/`}`, available: langs, lastmod: latest(inCategory(c)),
     }))),

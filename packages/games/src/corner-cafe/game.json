@@ -30,10 +30,26 @@
         "Cups that are not sold are lost. If you run out, disappointed guests harm your reputation.",
         "Buy a better machine, a terrace or a cake counter to change what is possible. The cash left after day 14 is your score."
       ],
+      "facts": [
+        "You start with 80 in cash. Rent takes 15 every day, whatever you sell.",
+        "A cup costs 1 to make, or 0.6 with the better machine. A round of flyers costs 12.",
+        "The machine costs 90, the terrace 140 and the cake counter 180. All of them last until the end.",
+        "You cannot go broke: the till never falls below 20."
+      ],
       "tips": [
         "The forecast is right about four times out of five. Plan for a little less than a perfect day.",
         "A fair price builds your reputation, and a good reputation brings more guests every day.",
         "A terrace pays off quickly on sunny days. Late in the season it no longer does."
+      ],
+      "stuck": [
+        {
+          "q": "Which upgrade should I buy first?",
+          "a": "The machine is the safest: from about 40 cups a day it saves 16 every day, so it pays for itself in six days. The terrace can earn more, but only when the weather plays along."
+        },
+        {
+          "q": "My reputation keeps falling. What am I doing wrong?",
+          "a": "Two things harm it: a price above 4.20 and guests who find no coffee left. Lower the price a little or make more cups. The cake counter also adds a few points each day."
+        }
       ],
       "shots": [
         "The result of day 3: 36 guests, but only 30 cups of coffee."
@@ -50,10 +66,26 @@
         "没卖完的咖啡会浪费；如果卖光了，失望的客人会影响口碑。",
         "购买更好的咖啡机、露天座位或蛋糕柜，会改变经营方式。第 14 天结束后的资金就是你的得分。"
       ],
+      "facts": [
+        "开局资金 80，不管卖出多少，每天都要付 15 租金。",
+        "每杯成本为 1，换上更好的咖啡机后降到 0.6；一份传单 12。",
+        "咖啡机 90，露天座位 140，蛋糕柜 180，买下后一直有效。",
+        "不会破产：资金最低保留 20。"
+      ],
       "tips": [
         "天气预报大约五次准四次，备货可以比理想情况略少一点。",
         "价格公道能积累口碑，口碑好，每天的客人就更多。",
         "露天座位在晴天回本很快，但季末再买就不划算了。"
+      ],
+      "stuck": [
+        {
+          "q": "第一件该买什么？",
+          "a": "咖啡机最稳妥：每天做 40 杯就能省 16，六天回本。露天座位可能赚得更多，但要看天气。"
+        },
+        {
+          "q": "口碑一直下降，哪里做错了？",
+          "a": "有两件事会伤口碑：价格高于 4.2，以及咖啡卖完让客人空手而归。稍微降价或多做几杯。蛋糕柜每天也会加几点口碑。"
+        }
       ],
       "shots": [
         "第 3 天的结算：来了 36 位客人，却只准备了 30 杯咖啡。"
@@ -70,10 +102,26 @@
         "売れ残りは無駄になります。売り切れると、がっかりしたお客さんのせいで評判が下がります。",
         "高性能マシン、テラス席、ケーキ棚を買うと戦い方が変わります。14日目を終えたときの所持金が得点です。"
       ],
+      "facts": [
+        "所持金は80から。売れ行きに関係なく毎日15の家賃がかかります。",
+        "1杯の原価は1、高性能マシンなら0.6。チラシは1つ12です。",
+        "マシンは90、テラス席は140、ケーキ棚は180。どれも最後まで使えます。",
+        "破産はしません。所持金が20を下回ることはありません。"
+      ],
       "tips": [
         "予報が当たるのは5回に4回ほど。完璧な日より少し控えめに用意しましょう。",
         "手頃な値段は評判を上げ、評判が上がれば毎日の客が増えます。",
         "テラス席は晴れの日にすぐ元が取れますが、終盤に買うと間に合いません。"
+      ],
+      "stuck": [
+        {
+          "q": "最初に買うなら何ですか。",
+          "a": "いちばん確実なのはマシンです。1日40杯なら毎日16の節約になり、6日で元が取れます。テラス席はもっと稼げることもありますが、天気次第です。"
+        },
+        {
+          "q": "評判が下がり続けます。",
+          "a": "原因は2つ。4.2を超える値段と、売り切れです。値段を少し下げるか、杯数を増やしましょう。ケーキ棚も毎日少し評判を上げます。"
+        }
       ],
       "shots": [
         "3日目の結果。お客さん36人に対し、用意したコーヒーは30杯でした。"
@@ -90,10 +138,26 @@
         "Las tazas que no se venden se pierden. Si te quedas sin café, los clientes decepcionados dañan tu fama.",
         "Compra una cafetera mejor, una terraza o una vitrina de pasteles para cambiar tus opciones. El dinero que quede tras el día 14 es tu puntuación."
       ],
+      "facts": [
+        "Empiezas con 80. El alquiler cuesta 15 cada día, vendas lo que vendas.",
+        "Hacer una taza cuesta 1, o 0,6 con la máquina mejor. Cada tanda de folletos cuesta 12.",
+        "La máquina cuesta 90, la terraza 140 y la vitrina 180. Todas duran hasta el final.",
+        "No puedes quebrar: la caja nunca baja de 20."
+      ],
       "tips": [
         "El pronóstico acierta unas cuatro de cada cinco veces. Prepara algo menos que para un día perfecto.",
         "Un precio justo mejora tu fama, y la buena fama trae más clientes cada día.",
         "La terraza se paga pronto con sol, pero al final de la temporada ya no compensa."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué mejora compro primero?",
+          "a": "La máquina es lo más seguro: con unas 40 tazas ahorra 16 al día y se paga en seis días. La terraza puede dar más, pero solo si el tiempo acompaña."
+        },
+        {
+          "q": "Mi reputación baja sin parar. ¿Qué hago mal?",
+          "a": "Dos cosas la dañan: un precio superior a 4,20 y los clientes que se quedan sin café. Baja un poco el precio o haz más tazas. La vitrina también suma unos puntos cada día."
+        }
       ],
       "shots": [
         "Resultado del día 3: 36 clientes, pero solo 30 tazas de café."
@@ -110,10 +174,26 @@
         "Xícaras não vendidas se perdem. Se o café acabar, clientes decepcionados prejudicam a sua fama.",
         "Compre uma máquina melhor, uma varanda ou um balcão de bolos para mudar as suas opções. O dinheiro que sobrar depois do dia 14 é a sua pontuação."
       ],
+      "facts": [
+        "Você começa com 80. O aluguel custa 15 por dia, venda o que vender.",
+        "Fazer uma xícara custa 1, ou 0,6 com a máquina melhor. Cada leva de panfletos custa 12.",
+        "A máquina custa 90, o terraço 140 e o balcão de bolos 180. Tudo dura até o fim.",
+        "Você não vai à falência: o caixa nunca fica abaixo de 20."
+      ],
       "tips": [
         "A previsão acerta cerca de quatro em cada cinco vezes. Prepare um pouco menos do que para um dia perfeito.",
         "Um preço justo melhora a fama, e a boa fama traz mais clientes todos os dias.",
         "A varanda se paga rápido com sol, mas no fim da temporada já não compensa."
+      ],
+      "stuck": [
+        {
+          "q": "Qual melhoria compro primeiro?",
+          "a": "A máquina é a mais segura: com cerca de 40 xícaras economiza 16 por dia e se paga em seis dias. O terraço pode render mais, mas só se o tempo ajudar."
+        },
+        {
+          "q": "A minha reputação só cai. O que faço de errado?",
+          "a": "Duas coisas a prejudicam: um preço acima de 4,20 e clientes que ficam sem café. Baixe um pouco o preço ou faça mais xícaras. O balcão de bolos também soma alguns pontos por dia."
+        }
       ],
       "shots": [
         "Resultado do dia 3: 36 clientes, mas só 30 xícaras de café."

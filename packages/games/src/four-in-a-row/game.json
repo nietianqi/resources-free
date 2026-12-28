@@ -30,10 +30,26 @@
         "Four in a line wins, whether across, down or diagonally.",
         "On a keyboard, press 1 to 7, or choose a column with the arrow keys and press Enter."
       ],
+      "facts": [
+        "The board is seven columns wide and six rows high, with 69 possible lines of four.",
+        "Easy makes a random move about three times in ten.",
+        "Medium looks four moves ahead and hard seven, its own move included.",
+        "Undo takes back your disc and the reply to it."
+      ],
       "tips": [
         "The middle column belongs to more lines than any other. Start there.",
         "Build two threats at once. Only one of them can be blocked.",
         "Before you drop, check which place opens up above your disc."
+      ],
+      "stuck": [
+        {
+          "q": "I had three in a row and the computer won anyway. How?",
+          "a": "Look at the place below your fourth. If you fill it, the computer drops on top and blocks. A threat is only real when the cell under it is already taken."
+        },
+        {
+          "q": "How can I win on hard?",
+          "a": "Plan for the end of the round. As first player you profit from an open fourth place in the third row: when the other columns are full, the computer has to give it to you."
+        }
       ],
       "shots": [
         "Red has three in the bottom row, and yellow has just blocked the open end on the left."
@@ -49,10 +65,26 @@
         "横、竖、斜任意方向连成四个就赢。",
         "键盘可按 1 到 7，或用方向键选列后按回车。"
       ],
+      "facts": [
+        "棋盘七列六行，共有 69 种四连的位置。",
+        "简单难度大约每十步有三步是随便下的。",
+        "连自己这一步算在内，中等往前看四步，困难看七步。",
+        "撤销会同时收回你的棋子和电脑的应手。"
+      ],
       "tips": [
         "中间一列能组成的连线最多，从那里开始。",
         "同时制造两个威胁，对手只能挡住一个。",
         "投子之前，看看它上方会给对手留出什么位置。"
+      ],
+      "stuck": [
+        {
+          "q": "我都三连了，电脑怎么还是赢了？",
+          "a": "看看第四格的下面。那一格要是空的，你一填上，电脑就会落在上面堵住。只有下方已有棋子，威胁才算数。"
+        },
+        {
+          "q": "怎样赢困难难度？",
+          "a": "为终局做准备。先手的你，最好在从下往上第三行留一个四连的空位。其他列填满后，电脑只能把它让给你。"
+        }
       ],
       "shots": [
         "红方底行已有三枚，黄方刚刚堵住左侧的空位。"
@@ -68,10 +100,26 @@
         "縦・横・斜めのどれかで4つ並べば勝ちです。",
         "キーボードでは1から7を押すか、矢印キーで列を選んでEnterを押します。"
       ],
+      "facts": [
+        "盤は横7列、縦6段。4つ並ぶ場所は69通りあります。",
+        "「かんたん」は10回に3回ほどでたらめに置きます。",
+        "自分の手を含めて、「ふつう」は4手、「むずかしい」は7手先まで読みます。",
+        "「元に戻す」で自分の石と相手の応手をまとめて取り消せます。"
+      ],
       "tips": [
         "中央の列は一番多くの並びに関わります。まずはそこから。",
         "同時に2か所を狙いましょう。防げるのは1か所だけです。",
         "落とす前に、その真上に何が置けるようになるかを確かめましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "3つ並べたのに負けました。なぜですか。",
+          "a": "4つ目の真下を見ましょう。そこが空いていて自分で埋めると、相手が上に置いて止めます。真下が埋まっていて初めて本当の狙いになります。"
+        },
+        {
+          "q": "「むずかしい」に勝つには？",
+          "a": "終盤を見据えます。先手のあなたは、下から3段目に4つ目の空きを残すと有利です。ほかの列が埋まると、相手はそこを譲るしかなくなります。"
+        }
       ],
       "shots": [
         "赤は最下段に3枚。黄色が左の空きをふさいだところです。"
@@ -87,10 +135,26 @@
         "Ganas con cuatro en línea: en horizontal, vertical o diagonal.",
         "Con el teclado, pulsa del 1 al 7 o elige columna con las flechas y pulsa Enter."
       ],
+      "facts": [
+        "El tablero tiene siete columnas y seis filas, con 69 líneas de cuatro posibles.",
+        "Fácil juega al azar unas tres veces de cada diez.",
+        "Contando su propia jugada, medio ve cuatro por delante y difícil siete.",
+        "Deshacer retira tu ficha y la respuesta."
+      ],
       "tips": [
         "La columna central participa en más líneas que ninguna. Empieza por ahí.",
         "Crea dos amenazas a la vez: solo se puede bloquear una.",
         "Antes de soltar, mira qué hueco queda disponible justo encima."
+      ],
+      "stuck": [
+        {
+          "q": "Tenía tres en línea y ganó la computadora. ¿Cómo?",
+          "a": "Mira la casilla debajo de la cuarta. Si la llenas tú, la computadora cae encima y bloquea. Una amenaza solo vale cuando la de abajo ya está ocupada."
+        },
+        {
+          "q": "¿Cómo gano en difícil?",
+          "a": "Piensa en el final. Como empiezas tú, te conviene tener libre una cuarta casilla en la tercera fila desde abajo: cuando se llenen las demás columnas, la computadora tendrá que cedértela."
+        }
       ],
       "shots": [
         "Las rojas tienen tres abajo y las amarillas acaban de cerrar el extremo izquierdo."
@@ -106,10 +170,26 @@
         "Quatro em linha vencem: na horizontal, na vertical ou na diagonal.",
         "No teclado, pressione de 1 a 7 ou escolha a coluna com as setas e tecle Enter."
       ],
+      "facts": [
+        "O tabuleiro tem sete colunas e seis fileiras, com 69 linhas de quatro possíveis.",
+        "Fácil joga ao acaso cerca de três vezes em dez.",
+        "Contando a própria jogada, médio enxerga quatro à frente e difícil, sete.",
+        "Desfazer retira a sua peça e a resposta."
+      ],
       "tips": [
         "A coluna do meio participa de mais linhas do que qualquer outra. Comece por ela.",
         "Crie duas ameaças ao mesmo tempo: só uma pode ser bloqueada.",
         "Antes de soltar, veja que espaço fica livre logo acima."
+      ],
+      "stuck": [
+        {
+          "q": "Eu tinha três em linha e o computador venceu. Como?",
+          "a": "Olhe a casa abaixo da quarta. Se você a encher, o computador cai em cima e bloqueia. Uma ameaça só vale quando a de baixo já está ocupada."
+        },
+        {
+          "q": "Como venço no difícil?",
+          "a": "Pense no final. Como você começa, vale ter livre uma quarta casa na terceira fileira de baixo para cima: quando as outras colunas encherem, o computador terá de cedê-la."
+        }
       ],
       "shots": [
         "As vermelhas têm três embaixo e as amarelas acabaram de fechar a ponta esquerda."

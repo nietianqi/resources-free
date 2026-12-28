@@ -36,6 +36,7 @@ const en = {
   dailyTitle: 'Daily {title}', dailyLead: 'One new puzzle a day, the same for everyone. Your free games stay as you left them.',
   facts: 'In numbers', stuck: 'Where people get stuck', updated: 'Updated', playDaily: 'Play the Sudoku of the day',
   coverAlt: 'Cover of {title}: {text}', shotAlt: '{title}, screenshot of the game',
+  surprise: 'Surprise me', collections: 'Game collections', partOf: 'Part of', backup: 'Save a copy', restore: 'Load a copy', restored: 'Your progress has been added.', restoreFailed: 'This file is not a copy of your progress.', backupNote: 'Clearing the browser or changing devices removes this list. Save a copy to keep it or to take it to another device.',
   creditsMaterials: 'Material by others used in these games', changes: 'changes',
   creditsOwn: 'These games were made for this site.', creditsThird: 'These games come from other developers and are used under license.', creditsSoftware: 'Open source software used on this site',
 };
@@ -78,6 +79,7 @@ const zh: UI = {
   dailyTitle: '每日{title}', dailyLead: '每天一道新题，所有人题目相同，不影响自由模式的进度。',
   facts: '本站规则细节', stuck: '常见卡点', updated: '更新日期', playDaily: '玩今天的每日数独',
   coverAlt: '{title}封面：{text}', shotAlt: '{title}的游戏画面',
+  surprise: '随机一款', collections: '游戏合集', partOf: '收录于合集', backup: '备份到文件', restore: '从文件恢复', restored: '已合并备份中的记录。', restoreFailed: '这个文件不是有效的备份。', backupNote: '清除浏览器数据或更换设备后，这些记录会消失。可以备份成文件留存，或带到另一台设备上恢复。',
   creditsMaterials: '游戏中使用的第三方素材', changes: '修改',
   creditsOwn: '以下游戏为本站自研。', creditsThird: '以下游戏来自其他开发者，经授权使用。', creditsSoftware: '本站使用的开源软件',
 };
@@ -117,6 +119,7 @@ const ja: UI = {
   dailyTitle: '今日の{title}', dailyLead: '毎日1問、全員が同じ問題。フリープレイの進行状況はそのまま残ります。',
   facts: 'このゲームのルールと数値', stuck: 'つまずきやすいところ', updated: '更新日', playDaily: '今日の数独を解く',
   coverAlt: '{title}のカバー画像：{text}', shotAlt: '{title}のプレイ画面',
+  surprise: 'おまかせ', collections: 'テーマ別コレクション', partOf: 'このゲームを含むコレクション', backup: 'ファイルに保存', restore: 'ファイルから復元', restored: '記録を追加しました。', restoreFailed: 'このファイルは記録のバックアップではありません。', backupNote: 'ブラウザのデータを消したり端末を替えたりすると記録は失われます。ファイルに保存しておけば、別の端末でも復元できます。',
   creditsMaterials: 'ゲーム内で使用している第三者の素材', changes: '変更点',
   creditsOwn: 'このサイトのために制作したゲームです。', creditsThird: '他の開発者のゲームで、許諾を得て使用しています。', creditsSoftware: '使用しているオープンソースソフトウェア',
 };
@@ -156,6 +159,7 @@ const es: UI = {
   dailyTitle: '{title} diario', dailyLead: 'Un reto nuevo cada día, igual para todos. Tus partidas libres se quedan como estaban.',
   facts: 'En cifras', stuck: 'Dudas frecuentes al jugar', updated: 'Actualizado', playDaily: 'Jugar el sudoku de hoy',
   coverAlt: 'Portada de {title}: {text}', shotAlt: '{title}, captura del juego',
+  surprise: 'Sorpréndeme', collections: 'Colecciones de juegos', partOf: 'Forma parte de', backup: 'Guardar una copia', restore: 'Cargar una copia', restored: 'Tu progreso se ha añadido.', restoreFailed: 'Este archivo no es una copia de tu progreso.', backupNote: 'Si borras los datos del navegador o cambias de dispositivo, esta lista se pierde. Guarda una copia para conservarla o llevarla a otro dispositivo.',
   creditsMaterials: 'Material de terceros usado en estos juegos', changes: 'cambios',
   creditsOwn: 'Estos juegos se han creado para este sitio.', creditsThird: 'Estos juegos son de otros desarrolladores y se usan con licencia.', creditsSoftware: 'Software de código abierto usado en este sitio',
 };
@@ -195,6 +199,7 @@ const pt: UI = {
   dailyTitle: '{title} diário', dailyLead: 'Um desafio novo por dia, igual para todos. Seus jogos livres ficam como estavam.',
   facts: 'Em números', stuck: 'Dúvidas comuns ao jogar', updated: 'Atualizado', playDaily: 'Jogar o sudoku de hoje',
   coverAlt: 'Capa de {title}: {text}', shotAlt: '{title}, captura de tela do jogo',
+  surprise: 'Me surpreenda', collections: 'Coleções de jogos', partOf: 'Faz parte de', backup: 'Salvar uma cópia', restore: 'Carregar uma cópia', restored: 'O seu progresso foi adicionado.', restoreFailed: 'Este arquivo não é uma cópia do seu progresso.', backupNote: 'Se você limpar o navegador ou trocar de aparelho, esta lista se perde. Salve uma cópia para guardá-la ou levá-la a outro aparelho.',
   creditsMaterials: 'Material de terceiros usado nestes jogos', changes: 'alterações',
   creditsOwn: 'Estes jogos foram criados para este site.', creditsThird: 'Estes jogos são de outros desenvolvedores e são usados sob licença.', creditsSoftware: 'Software de código aberto usado neste site',
 };

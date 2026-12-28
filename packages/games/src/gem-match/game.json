@@ -31,10 +31,26 @@
         "Line up three or more of the same gem to clear them. A swap that makes no line is undone and costs nothing.",
         "Reach the goal before your moves run out to go on to the next level."
       ],
+      "facts": [
+        "The board has 64 cells and six kinds of gem.",
+        "Three in a row give 30 points, four 60 and five or more 100.",
+        "The second match of a chain counts double, the third triple and so on.",
+        "Level 1 asks for 900 points, and every level adds 250 to the goal."
+      ],
       "tips": [
         "Match low on the board. More gems fall, which gives chains a better chance.",
         "Four in a row scores double and five in a row more than triple.",
         "If you pause for a while, the board nudges two gems that can be swapped."
+      ],
+      "stuck": [
+        {
+          "q": "I am always a few points short. How do I score more per move?",
+          "a": "Level 1 needs 38 points a move, just above a plain match of three. One group of four or one chain every few moves is enough, so look for those before you take the first match you see."
+        },
+        {
+          "q": "Can the board run out of moves?",
+          "a": "Not for long. The game checks after each turn and deals a fresh board when no swap is left. If you just cannot see one, wait eight seconds and two gems will nudge."
+        }
       ],
       "shots": [
         "Halfway to the first goal of 900 points with 21 moves left."
@@ -52,10 +68,26 @@
         "三颗或更多相同宝石连成一线即可消除。不能消除的交换会自动还原，不消耗步数。",
         "在步数用完之前达到目标分数，进入下一关。"
       ],
+      "facts": [
+        "棋盘 64 格，共六种宝石。",
+        "三连 30 分，四连 60 分，五连及以上 100 分。",
+        "连锁的第二次消除得分翻倍，第三次三倍，依此类推。",
+        "第 1 关目标 900 分，之后每关增加 250 分。"
+      ],
       "tips": [
         "优先消除底部的宝石，下落的宝石越多，越容易形成连锁。",
         "四连的分数是三连的两倍，五连超过三倍。",
         "停顿一会儿，棋盘会晃动两颗可以交换的宝石作为提示。"
+      ],
+      "stuck": [
+        {
+          "q": "总是差一点分，怎样让每步得分更高？",
+          "a": "第 1 关平均每步要 38 分，只比普通三连多一点。每隔几步来一次四连或连锁就够了，所以别急着消第一个看到的三连。"
+        },
+        {
+          "q": "会不会出现无路可走的局面？",
+          "a": "不会卡住。每步之后都会检查，没有可换的就重新发一盘。只是没看出来的话，等八秒，会有两颗宝石晃动提示。"
+        }
       ],
       "shots": [
         "第 1 关目标 900 分已过半，还剩 21 步。"
@@ -73,10 +105,26 @@
         "同じ宝石が3つ以上並ぶと消えます。揃わない入れ替えは元に戻り、手数は減りません。",
         "手数がなくなる前に目標スコアに届けば次のレベルへ進みます。"
       ],
+      "facts": [
+        "盤は64マス、宝石は6種類です。",
+        "3つで30点、4つで60点、5つ以上で100点です。",
+        "連鎖の2回目は2倍、3回目は3倍と増えていきます。",
+        "レベル1の目標は900点。以降は1レベルごとに250点ずつ上がります。"
+      ],
       "tips": [
         "盤面の下側で揃えると多くの宝石が落ち、連鎖が起きやすくなります。",
         "4つ揃えは3つ揃えの2倍、5つ揃えは3倍以上の得点です。",
         "しばらく待つと、入れ替えられる宝石が揺れて教えてくれます。"
+      ],
+      "stuck": [
+        {
+          "q": "いつもあと少し届きません。1手の点を上げるには？",
+          "a": "レベル1に必要なのは1手平均38点で、普通の3つ消しより少し多いだけです。数手に1度、4つ消しか連鎖を作れば届きます。最初に見つけた3つに飛びつかないこと。"
+        },
+        {
+          "q": "動かせる手がなくなることはありますか。",
+          "a": "行き詰まることはありません。毎回確認し、動かせる手がなければ配り直します。見つからないときは8秒待つと、2つの宝石が揺れて教えてくれます。"
+        }
       ],
       "shots": [
         "最初の目標900点の半分まで来て、残りは21手です。"
@@ -94,10 +142,26 @@
         "Alinea tres o más gemas iguales para eliminarlas. Un cambio sin línea se deshace y no gasta jugada.",
         "Alcanza la meta antes de quedarte sin jugadas para pasar de nivel."
       ],
+      "facts": [
+        "El tablero tiene 64 casillas y seis tipos de gema.",
+        "Tres en línea dan 30 puntos, cuatro 60 y cinco o más 100.",
+        "El segundo paso de una cadena vale el doble, el tercero el triple, y así sigue.",
+        "El nivel 1 pide 900 puntos y cada nivel suma 250 a la meta."
+      ],
       "tips": [
         "Combina en la parte baja: caen más gemas y hay más cadenas.",
         "Cuatro en línea valen el doble que tres, y cinco más del triple.",
         "Si esperas un poco, el tablero mueve dos gemas que puedes intercambiar."
+      ],
+      "stuck": [
+        {
+          "q": "Siempre me faltan pocos puntos. ¿Cómo saco más por jugada?",
+          "a": "El nivel 1 pide 38 puntos por jugada, apenas más que un trío. Basta un grupo de cuatro o una cadena cada pocas jugadas: búscalos antes de tomar lo primero que veas."
+        },
+        {
+          "q": "¿Puede quedarse el tablero sin jugadas?",
+          "a": "No por mucho tiempo. Tras cada turno se comprueba y, si no queda ninguna, se reparte un tablero nuevo. Si no la ves, espera ocho segundos y dos gemas se moverán."
+        }
       ],
       "shots": [
         "A mitad de la primera meta de 900 puntos, con 21 jugadas por delante."
@@ -115,10 +179,26 @@
         "Alinhe três ou mais gemas iguais para eliminá-las. Uma troca sem linha é desfeita e não gasta jogada.",
         "Alcance a meta antes que as jogadas acabem para passar de nível."
       ],
+      "facts": [
+        "O tabuleiro tem 64 casas e seis tipos de gema.",
+        "Três em linha dão 30 pontos, quatro 60 e cinco ou mais 100.",
+        "O segundo passo de uma sequência vale o dobro, o terceiro o triplo, e assim por diante.",
+        "O nível 1 pede 900 pontos, e cada nível soma 250 à meta."
+      ],
       "tips": [
         "Combine na parte de baixo: mais gemas caem e surgem mais cadeias.",
         "Quatro em linha valem o dobro de três, e cinco mais do que o triplo.",
         "Se você esperar um pouco, o tabuleiro balança duas gemas que podem ser trocadas."
+      ],
+      "stuck": [
+        {
+          "q": "Sempre faltam poucos pontos. Como ganho mais por jogada?",
+          "a": "O nível 1 pede 38 pontos por jogada, pouco mais que um trio. Basta um grupo de quatro ou uma sequência a cada poucas jogadas: procure isso antes de pegar o primeiro que aparecer."
+        },
+        {
+          "q": "O tabuleiro pode ficar sem jogadas?",
+          "a": "Não por muito tempo. A cada turno o jogo confere e, se não restar nenhuma, distribui um tabuleiro novo. Se você não enxerga, espere oito segundos e duas gemas vão balançar."
+        }
       ],
       "shots": [
         "Na metade da primeira meta de 900 pontos, com 21 jogadas pela frente."

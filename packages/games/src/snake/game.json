@@ -30,10 +30,26 @@
         "Eat the fruit to grow. Each one is worth a point.",
         "Hitting the wall or your own body ends the run."
       ],
+      "facts": [
+        "The field has 289 cells, and the snake starts with a length of three.",
+        "It starts at about seven steps a second and reaches fourteen after 40 fruits. It does not get faster after that.",
+        "You may move into the cell that the tip of the tail is just leaving.",
+        "The fruit always appears on a free cell, never under the snake."
+      ],
       "tips": [
         "Two quick turns in a row are both remembered, so tight U-turns are safe.",
         "Once you are long, sweep the field in rows instead of heading straight for the fruit.",
         "Keep a clear path to your tail. It always moves out of the way."
+      ],
+      "stuck": [
+        {
+          "q": "I trap myself again and again. How do I avoid it?",
+          "a": "Before you turn into a gap, make sure it has a second way out. If it does not, it should be longer than the snake. When in doubt, follow your own tail for a lap."
+        },
+        {
+          "q": "The fruit lies in a corner. How do I get it safely?",
+          "a": "Enter along one wall and leave along the other. Queue the turn just before the corner. The game remembers it, so you do not have to hit the exact moment."
+        }
       ],
       "shots": [
         "The first seconds: a short snake and an apple near the top right corner."
@@ -50,10 +66,26 @@
         "吃到水果会变长，每个得一分。",
         "撞到墙壁或自己的身体，游戏结束。"
       ],
+      "facts": [
+        "场地共 289 格，小蛇开局长三格。",
+        "开始时每秒约七步，吃到 40 个果子后达到十四步，之后不再加快。",
+        "尾巴尖正要离开的那一格可以直接走进去。",
+        "果子只会出现在空格上，不会压在蛇身下面。"
+      ],
       "tips": [
         "连续两次快速转向都会被记住，可以放心地贴身掉头。",
         "身体变长后，一行一行地扫过场地，不要直奔水果。",
         "始终留一条通往尾巴的路，尾巴总会让开。"
+      ],
+      "stuck": [
+        {
+          "q": "总把自己困住，怎么避免？",
+          "a": "拐进空隙之前，先确认另有出口；没有的话，里面的空间要比蛇身长。拿不准时，跟着自己的尾巴绕一圈。"
+        },
+        {
+          "q": "果子在角落里，怎样安全吃到？",
+          "a": "沿一面墙进，沿另一面墙出。到角落前就先按好转向，游戏会记住，不必卡准那一瞬间。"
+        }
       ],
       "shots": [
         "开局几秒：小蛇还很短，苹果在右上角附近。"
@@ -70,10 +102,26 @@
         "フルーツを食べると体が伸び、1つにつき1点入ります。",
         "壁か自分の体にぶつかると終了です。"
       ],
+      "facts": [
+        "フィールドは289マス、ヘビは長さ3で始まります。",
+        "始めは1秒に約7歩、実を40個食べると14歩になり、それ以上は速くなりません。",
+        "しっぽの先がちょうど離れるマスには入れます。",
+        "実は必ず空いたマスに現れ、ヘビの下に出ることはありません。"
+      ],
       "tips": [
         "素早い2回の方向転換は両方とも記憶されるので、Uターンも安全です。",
         "長くなったら、フルーツへ直行せず列ごとに往復しましょう。",
         "しっぽへの道を空けておきましょう。しっぽは必ず動いて道を譲ります。"
+      ],
+      "stuck": [
+        {
+          "q": "自分で自分を閉じ込めてしまいます。",
+          "a": "すき間に入る前に、別の出口があるか確かめます。なければ、中の広さがヘビの長さより必要です。迷ったら自分のしっぽを追って1周しましょう。"
+        },
+        {
+          "q": "実が角にあります。安全に取るには？",
+          "a": "片方の壁に沿って入り、もう片方に沿って出ます。角の手前で先に曲がるキーを押しておけば覚えてくれるので、ぴったりの瞬間を狙う必要はありません。"
+        }
       ],
       "shots": [
         "開始直後。ヘビはまだ短く、リンゴは右上の近くにあります。"
@@ -90,10 +138,26 @@
         "Come fruta para crecer. Cada una vale un punto.",
         "Si chocas con la pared o con tu cuerpo, se acaba la partida."
       ],
+      "facts": [
+        "El campo tiene 289 casillas y la serpiente empieza con tres.",
+        "Empieza con unos siete pasos por segundo y llega a catorce con 40 frutas. Después ya no acelera.",
+        "Puedes entrar en la casilla que la punta de la cola está dejando.",
+        "La fruta siempre aparece en una casilla libre, nunca bajo la serpiente."
+      ],
       "tips": [
         "Dos giros rápidos seguidos se recuerdan, así que puedes dar media vuelta sin miedo.",
         "Cuando seas larga, recorre el campo por filas en lugar de ir directa a la fruta.",
         "Deja siempre un camino hacia tu cola: ella se aparta sola."
+      ],
+      "stuck": [
+        {
+          "q": "Me encierro una y otra vez. ¿Cómo lo evito?",
+          "a": "Antes de entrar en un hueco, comprueba que tenga otra salida. Si no la tiene, debe ser más largo que la serpiente. Si dudas, sigue tu cola una vuelta."
+        },
+        {
+          "q": "La fruta está en una esquina. ¿Cómo la tomo sin riesgo?",
+          "a": "Entra por una pared y sal por la otra. Marca el giro justo antes de la esquina: el juego lo recuerda y no hace falta acertar el instante exacto."
+        }
       ],
       "shots": [
         "Los primeros segundos: una serpiente corta y una manzana cerca de la esquina superior derecha."
@@ -110,10 +174,26 @@
         "Coma frutas para crescer. Cada uma vale um ponto.",
         "Bater na parede ou no próprio corpo encerra o jogo."
       ],
+      "facts": [
+        "O campo tem 289 casas, e a cobra começa com três.",
+        "Começa com cerca de sete passos por segundo e chega a catorze com 40 frutas. Depois não acelera mais.",
+        "Você pode entrar na casa que a ponta da cauda está deixando.",
+        "A fruta sempre aparece em uma casa livre, nunca embaixo da cobra."
+      ],
       "tips": [
         "Duas curvas rápidas seguidas são lembradas, então dá para fazer meia-volta com segurança.",
         "Quando estiver comprida, percorra o campo em fileiras em vez de ir direto à fruta.",
         "Deixe sempre um caminho até a cauda: ela sai da frente."
+      ],
+      "stuck": [
+        {
+          "q": "Eu me prendo o tempo todo. Como evito?",
+          "a": "Antes de entrar em um vão, veja se há outra saída. Se não houver, ele deve ser maior que a cobra. Na dúvida, siga a própria cauda por uma volta."
+        },
+        {
+          "q": "A fruta está em um canto. Como pego com segurança?",
+          "a": "Entre por uma parede e saia pela outra. Faça a curva um pouco antes do canto: o jogo se lembra, e não é preciso acertar o instante exato."
+        }
       ],
       "shots": [
         "Os primeiros segundos: uma cobra curta e uma maçã perto do canto superior direito."

@@ -31,10 +31,26 @@
         "Press a free floor cell to walk there directly.",
         "A level is done when every crate stands on a red mark. Undo takes back single steps."
       ],
+      "facts": [
+        "There are 24 yards. The easiest needs 4 pushes, the hardest 19.",
+        "Only one crate can be pushed at a time.",
+        "Undo has no limit and goes back to the first step of the level.",
+        "Your position is saved, so you can leave in the middle of a yard."
+      ],
       "tips": [
         "Before each push, ask where the crate can go afterwards.",
         "A crate in a corner without a mark is stuck for good.",
         "Work out which crate belongs to the mark that is hardest to reach, and place that one first."
+      ],
+      "stuck": [
+        {
+          "q": "A crate is against the wall. Is the level lost?",
+          "a": "Not if there is a red mark along the same wall. The crate can still slide along it. Without a mark on that side it will never get there, so undo."
+        },
+        {
+          "q": "I cannot find the beginning. Any method?",
+          "a": "Work backwards. Look at a mark and ask from which side the last push must come. Then make sure you can stand there. This often leaves a single order for the crates."
+        }
       ],
       "shots": [
         "Yard 1: one crate on the left, one red mark in the far corner."
@@ -51,10 +67,26 @@
         "点击空地可以直接走过去。",
         "所有箱子都在红色标记上时过关。撤销可以逐步退回。"
       ],
+      "facts": [
+        "共 24 关，最简单的推 4 次，最难的至少推 19 次。",
+        "一次只能推动一个箱子。",
+        "撤销没有次数限制，可以退回本关第一步。",
+        "位置会自动保存，中途离开也没关系。"
+      ],
       "tips": [
         "每推一次之前，先想想箱子之后还能去哪里。",
         "被推进没有标记的角落，箱子就再也出不来了。",
         "先找出最难到达的标记，把对应的箱子先放好。"
+      ],
+      "stuck": [
+        {
+          "q": "箱子贴墙了，这关是不是废了？",
+          "a": "如果同一面墙边有红色目标，就还有救，箱子可以沿墙推动。那一侧没有目标的话就到不了了，请撤销。"
+        },
+        {
+          "q": "完全没有头绪，有什么方法？",
+          "a": "倒着想。看一个目标，问自己最后一推必须从哪边来，再确认自己能站到那里。这样往往就只剩一种先后顺序。"
+        }
       ],
       "shots": [
         "第 1 关：左侧一个箱子，远处角落一个红色目标。"
@@ -71,10 +103,26 @@
         "空いている床を押すと、そこまで歩きます。",
         "すべての箱が赤い印に乗ればクリア。「元に戻す」で一歩ずつ戻れます。"
       ],
+      "facts": [
+        "全24レベル。いちばん易しいもので4回、難しいもので最短19回押します。",
+        "一度に押せる箱は1つだけです。",
+        "「元に戻す」は無制限で、レベルの最初まで戻れます。",
+        "途中の状態は保存されるので、いつでも中断できます。"
+      ],
       "tips": [
         "押す前に、その箱が次にどこへ行けるかを考えましょう。",
         "印のない角に入った箱は、もう動かせません。",
         "一番届きにくい印に合う箱を見つけて、先に置きましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "箱が壁に付いてしまいました。もう無理ですか。",
+          "a": "同じ壁沿いに赤い印があれば大丈夫。壁に沿って動かせます。印がなければ届かないので、元に戻しましょう。"
+        },
+        {
+          "q": "どこから手を付ければよいかわかりません。",
+          "a": "逆から考えます。印に向かう最後の一押しがどちら側からか、そこに立てるかを確かめましょう。箱の順番が1つに絞れることがよくあります。"
+        }
       ],
       "shots": [
         "レベル1。左に箱が1つ、奥の角に赤い印が1つあります。"
@@ -91,10 +139,26 @@
         "Pulsa una casilla libre para ir directamente.",
         "El nivel termina cuando todas las cajas están sobre una marca roja. Deshacer retrocede paso a paso."
       ],
+      "facts": [
+        "Hay 24 almacenes. El más fácil pide 4 empujones y el más difícil, 19.",
+        "Solo se puede empujar una caja a la vez.",
+        "Deshacer no tiene límite y llega al primer paso del nivel.",
+        "Tu posición se guarda: puedes salir a mitad de un almacén."
+      ],
       "tips": [
         "Antes de empujar, piensa adónde podrá ir la caja después.",
         "Una caja en una esquina sin marca ya no se puede mover.",
         "Averigua qué caja va a la marca más difícil y colócala primero."
+      ],
+      "stuck": [
+        {
+          "q": "Una caja quedó contra la pared. ¿Está perdido el nivel?",
+          "a": "No, si hay una marca roja junto a esa misma pared: la caja puede deslizarse a lo largo. Si no la hay, nunca llegará, así que deshaz."
+        },
+        {
+          "q": "No encuentro por dónde empezar. ¿Algún método?",
+          "a": "Piensa al revés. Mira una marca y pregunta desde qué lado llega el último empujón. Luego comprueba que puedes ponerte ahí. A menudo queda un solo orden posible."
+        }
       ],
       "shots": [
         "Almacén 1: una caja a la izquierda y una marca roja en la esquina opuesta."
@@ -111,10 +175,26 @@
         "Toque em uma casa livre para ir direto até ela.",
         "O nível termina quando todas as caixas estão sobre uma marca vermelha. Desfazer volta passo a passo."
       ],
+      "facts": [
+        "São 24 pátios. O mais fácil pede 4 empurrões, e o mais difícil, 19.",
+        "Só dá para empurrar uma caixa por vez.",
+        "Desfazer não tem limite e volta até o primeiro passo do nível.",
+        "A sua posição fica salva: dá para sair no meio de um pátio."
+      ],
       "tips": [
         "Antes de empurrar, pense para onde a caixa poderá ir depois.",
         "Uma caixa em um canto sem marca não sai mais.",
         "Descubra qual caixa vai para a marca mais difícil e coloque essa primeiro."
+      ],
+      "stuck": [
+        {
+          "q": "Uma caixa ficou contra a parede. Perdi o nível?",
+          "a": "Não, se houver uma marca vermelha junto à mesma parede: a caixa ainda desliza ao longo dela. Se não houver, ela nunca chega, então desfaça."
+        },
+        {
+          "q": "Não acho por onde começar. Algum método?",
+          "a": "Pense de trás para a frente. Olhe uma marca e pergunte de que lado vem o último empurrão. Depois confira se dá para ficar ali. Muitas vezes sobra uma só ordem."
+        }
       ],
       "shots": [
         "Pátio 1: uma caixa à esquerda e uma marca vermelha no canto oposto."

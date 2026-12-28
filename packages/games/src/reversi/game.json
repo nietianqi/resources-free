@@ -30,10 +30,26 @@
         "Dots show where you can play. A side that cannot move is skipped.",
         "Whoever has more discs when nobody can move wins."
       ],
+      "facts": [
+        "The game starts with four discs in the middle, and there are 60 moves at most.",
+        "Easy often plays at random and otherwise takes the move that turns most discs.",
+        "Medium looks two moves ahead, hard four. With about ten free cells left, hard plays the ending out completely.",
+        "A draw leaves your winning streak as it is."
+      ],
       "tips": [
         "Corners can never be turned back. Take them whenever you can.",
         "Avoid the cells next to an empty corner. They hand it to your opponent.",
         "Having few discs in the middle of the game is often good: it leaves you more moves."
+      ],
+      "stuck": [
+        {
+          "q": "I lead all the way and lose at the end. Why?",
+          "a": "Many discs early on mean many discs to turn, and few moves for you. Until the board is about two thirds full, count your possible moves and not your discs."
+        },
+        {
+          "q": "How do I get a corner?",
+          "a": "You cannot take it by force. Leave the computer so few moves that it has to play next to the corner. Each of your quiet moves that turns only one or two discs brings that closer."
+        }
       ],
       "shots": [
         "Black is behind 5 to 11. The small dots show where a disc may go."
@@ -49,10 +65,26 @@
         "圆点表示可以落子的位置。无处可下的一方会被跳过。",
         "双方都不能再下时，棋子多的一方获胜。"
       ],
+      "facts": [
+        "开局中央有四枚棋子，最多下 60 步。",
+        "简单难度常常随机落子，其余时候只挑翻子最多的一步。",
+        "中等往前看两步，困难看四步。剩下约十个空格时，困难会把终局完整算清。",
+        "平局不影响连胜。"
+      ],
       "tips": [
         "角上的棋子永远不会被翻回去，有机会就占。",
         "角还空着时，别下在它旁边，那等于把角送给对手。",
         "中盘棋子少往往是好事，你可选的位置会更多。"
+      ],
+      "stuck": [
+        {
+          "q": "一直领先，最后却输了，为什么？",
+          "a": "前期棋子多，意味着可被翻的也多，而你能下的位置会变少。棋盘填满三分之二之前，要数自己能走几步，而不是有几枚棋子。"
+        },
+        {
+          "q": "怎样才能占到角？",
+          "a": "角不能硬抢。要让电脑能走的地方越来越少，直到它只能下在角的旁边。每次只翻一两枚的安静着法，都在为此铺路。"
+        }
       ],
       "shots": [
         "黑方 5 比 11 落后，小圆点标出可以落子的位置。"
@@ -68,10 +100,26 @@
         "点の付いたマスに置けます。置けない側の番は飛ばされます。",
         "どちらも置けなくなったとき、石の多いほうが勝ちです。"
       ],
+      "facts": [
+        "中央に4枚置いた状態で始まり、最長でも60手で終わります。",
+        "「かんたん」はでたらめに置くことも多く、それ以外はいちばん多く返せる手を選びます。",
+        "「ふつう」は2手、「むずかしい」は4手先まで読みます。空きが10マスほどになると、「むずかしい」は最後まで読み切ります。",
+        "引き分けでは連勝は途切れません。"
+      ],
       "tips": [
         "角の石は二度と返されません。取れるときに取りましょう。",
         "空いている角の隣は避けましょう。相手に角を渡すことになります。",
         "中盤は石が少ないほうが有利なことも多く、打てる場所が増えます。"
+      ],
+      "stuck": [
+        {
+          "q": "ずっと勝っていたのに最後に負けます。",
+          "a": "序盤に石が多いと、返される石も多く、自分の打てる場所が減ります。盤の3分の2が埋まるまでは、石の数ではなく打てる場所の数を数えましょう。"
+        },
+        {
+          "q": "角を取るには？",
+          "a": "力ずくでは取れません。相手の打てる場所を減らし、角の隣に打つしかない状況にします。1、2枚だけ返す静かな手が、その近道です。"
+        }
       ],
       "shots": [
         "黒が5対11で劣勢。小さな点は石を置ける場所です。"
@@ -87,10 +135,26 @@
         "Los puntos muestran dónde puedes jugar. Quien no puede mover pierde el turno.",
         "Cuando nadie puede mover, gana quien tenga más fichas."
       ],
+      "facts": [
+        "La partida empieza con cuatro fichas en el centro y tiene 60 jugadas como máximo.",
+        "Fácil juega a menudo al azar y, si no, elige lo que voltea más fichas.",
+        "Medio ve dos jugadas y difícil cuatro. Con unas diez casillas libres, difícil calcula el final completo.",
+        "Un empate no cambia tu racha."
+      ],
       "tips": [
         "Las esquinas nunca se pierden. Ocúpalas siempre que puedas.",
         "Evita las casillas junto a una esquina vacía: se la regalas al rival.",
         "Tener pocas fichas a mitad de partida suele ser bueno, porque te deja más jugadas."
+      ],
+      "stuck": [
+        {
+          "q": "Voy ganando todo el tiempo y pierdo al final. ¿Por qué?",
+          "a": "Muchas fichas al principio son muchas para voltear y pocas jugadas para ti. Hasta llenar dos tercios del tablero, cuenta tus jugadas posibles y no tus fichas."
+        },
+        {
+          "q": "¿Cómo consigo una esquina?",
+          "a": "No se toma por la fuerza. Deja a la computadora tan pocas jugadas que tenga que jugar junto a la esquina. Cada jugada tranquila que voltea una o dos fichas te acerca."
+        }
       ],
       "shots": [
         "Las negras pierden 5 a 11. Los puntos pequeños indican dónde se puede jugar."
@@ -106,10 +170,26 @@
         "Os pontos mostram onde você pode jogar. Quem não pode mover perde a vez.",
         "Quando ninguém mais pode mover, vence quem tiver mais peças."
       ],
+      "facts": [
+        "A partida começa com quatro peças no centro e tem no máximo 60 jogadas.",
+        "Fácil joga muitas vezes ao acaso e, se não, escolhe o que vira mais peças.",
+        "Médio enxerga duas jogadas e difícil, quatro. Com cerca de dez casas livres, difícil calcula o final completo.",
+        "Um empate não muda a sua sequência."
+      ],
       "tips": [
         "Os cantos nunca são virados de volta. Ocupe-os sempre que puder.",
         "Evite as casas ao lado de um canto vazio: você o entrega ao adversário.",
         "Ter poucas peças no meio do jogo costuma ser bom, pois sobram mais jogadas."
+      ],
+      "stuck": [
+        {
+          "q": "Lidero o tempo todo e perco no fim. Por quê?",
+          "a": "Muitas peças no começo são muitas para virar e poucas jogadas para você. Até encher dois terços do tabuleiro, conte as suas jogadas possíveis, não as peças."
+        },
+        {
+          "q": "Como consigo um canto?",
+          "a": "Não se toma à força. Deixe o computador com tão poucas jogadas que ele tenha de jogar ao lado do canto. Cada jogada quieta, que vira uma ou duas peças, aproxima você disso."
+        }
       ],
       "shots": [
         "As pretas perdem por 5 a 11. Os pontinhos mostram onde se pode jogar."

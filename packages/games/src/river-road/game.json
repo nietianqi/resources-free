@@ -30,10 +30,26 @@
         "Stay on the logs in the river, and get off before they leave the screen.",
         "The run ends with a car, with water, or when the view leaves you behind."
       ],
+      "facts": [
+        "The world is nine cells wide. In a meadow, trees never stand in the three middle cells.",
+        "Each river row carries three logs, each between two and four cells long.",
+        "The view starts to move after your first hop and speeds up over the first hundred rows.",
+        "Going back costs no points. Only your farthest row counts."
+      ],
       "tips": [
         "The middle of a meadow is never blocked by trees.",
         "Watch the speed of the next row before you leave the present one.",
         "Neighboring rows of the same kind move in opposite directions."
+      ],
+      "stuck": [
+        {
+          "q": "I miss the logs. When should I jump?",
+          "a": "When the middle of the log is in front of you, not its front end. The hop takes a moment, and the log moves on during that time."
+        },
+        {
+          "q": "Traffic gets too fast later on. What helps?",
+          "a": "Use the meadows. Stand still there for a second, look at the next two rows and then cross both without a stop. Waiting between two roads is the dangerous part."
+        }
       ],
       "shots": [
         "One road behind the next: after the meadow comes another road, then logs on the river."
@@ -50,10 +66,26 @@
         "过河时要站在圆木上，并在漂出画面之前离开。",
         "被车撞到、掉进水里或被画面甩在后面，本局就结束。"
       ],
+      "facts": [
+        "地图宽九格，草地中间三格永远没有树。",
+        "每条河道有三根浮木，每根长两到四格。",
+        "第一次跳跃后画面才开始移动，并在前一百行内逐渐加快。",
+        "后退不扣分，只计算到达过的最远一行。"
+      ],
       "tips": [
         "草地的中间几格不会被树挡住。",
         "离开当前这一行之前，先看清下一行的速度。",
         "相邻的同类路面，移动方向总是相反。"
+      ],
+      "stuck": [
+        {
+          "q": "总是跳不上浮木，什么时候跳？",
+          "a": "等浮木的中段到你正前方时跳，而不是前端。跳跃需要一点时间，浮木这时还在移动。"
+        },
+        {
+          "q": "后面车流太快了，怎么办？",
+          "a": "利用草地。先停一秒，看清前面两行，再一口气通过。最危险的是停在两条马路之间。"
+        }
       ],
       "shots": [
         "马路一条接一条：草地之后又是马路，再往前是河上的浮木。"
@@ -70,10 +102,26 @@
         "川では丸太の上に乗り、画面の外へ流される前に降りましょう。",
         "車にぶつかる、水に落ちる、画面に置いていかれると終了です。"
       ],
+      "facts": [
+        "横幅は9マス。草地の中央3マスに木が立つことはありません。",
+        "川の1列には丸太が3本。長さは2マスから4マスほどです。",
+        "画面は最初の1歩で動き始め、100列目あたりまで少しずつ速くなります。",
+        "戻っても減点はなく、いちばん遠くまで進んだ列が得点です。"
+      ],
       "tips": [
         "草地の中央は、木でふさがれることがありません。",
         "今の列を離れる前に、次の列の速さを見ましょう。",
         "同じ種類の列が続くときは、必ず逆向きに動きます。"
+      ],
+      "stuck": [
+        {
+          "q": "丸太に乗れません。いつ跳べばよいですか。",
+          "a": "先端ではなく、丸太の真ん中が正面に来たときです。跳んでいる間にも丸太は進みます。"
+        },
+        {
+          "q": "先へ進むと車が速すぎます。",
+          "a": "草地を活用しましょう。1秒止まって次の2列を見てから、続けて渡ります。道と道の間で待つのがいちばん危険です。"
+        }
       ],
       "shots": [
         "道路の先に草地、また道路、その先は丸太の流れる川です。"
@@ -90,10 +138,26 @@
         "En el río quédate sobre los troncos y baja antes de que salgan de la pantalla.",
         "La partida acaba con un auto, con el agua o si la vista te deja atrás."
       ],
+      "facts": [
+        "El camino tiene nueve casillas de ancho. En los prados nunca hay árboles en las tres del medio.",
+        "Cada fila de río lleva tres troncos de entre dos y cuatro casillas.",
+        "La vista empieza a moverse tras tu primer salto y acelera durante las primeras cien filas.",
+        "Retroceder no resta puntos. Solo cuenta tu fila más lejana."
+      ],
       "tips": [
         "El centro de los prados nunca está tapado por árboles.",
         "Observa la velocidad de la fila siguiente antes de dejar la tuya.",
         "Las filas vecinas del mismo tipo se mueven en sentidos opuestos."
+      ],
+      "stuck": [
+        {
+          "q": "No acierto a los troncos. ¿Cuándo salto?",
+          "a": "Cuando tengas delante la mitad del tronco y no su punta. El salto tarda un instante y el tronco sigue avanzando."
+        },
+        {
+          "q": "Más adelante el tráfico va muy rápido. ¿Qué ayuda?",
+          "a": "Aprovecha los prados. Párate un segundo, mira las dos filas siguientes y crúzalas sin detenerte. Lo peligroso es esperar entre dos carreteras."
+        }
       ],
       "shots": [
         "Tras el prado viene otra carretera y después los troncos del río."
@@ -110,10 +174,26 @@
         "No rio, fique sobre os troncos e saia antes que deixem a tela.",
         "A partida acaba com um carro, com a água ou se a tela deixar você para trás."
       ],
+      "facts": [
+        "O caminho tem nove casas de largura. Nos gramados nunca há árvores nas três do meio.",
+        "Cada fileira de rio leva três troncos de duas a quatro casas.",
+        "A vista começa a se mover depois do primeiro pulo e acelera nas primeiras cem fileiras.",
+        "Voltar não tira pontos. Só conta a fileira mais distante."
+      ],
       "tips": [
         "O meio dos gramados nunca fica bloqueado por árvores.",
         "Observe a velocidade da próxima linha antes de sair da sua.",
         "Linhas vizinhas do mesmo tipo se movem em sentidos opostos."
+      ],
+      "stuck": [
+        {
+          "q": "Eu erro os troncos. Quando pulo?",
+          "a": "Quando o meio do tronco estiver à sua frente, e não a ponta. O pulo leva um instante, e o tronco continua andando."
+        },
+        {
+          "q": "Mais adiante o trânsito fica rápido demais. O que ajuda?",
+          "a": "Aproveite os gramados. Pare um segundo, olhe as duas fileiras seguintes e atravesse as duas sem parar. O perigo é esperar entre duas estradas."
+        }
       ],
       "shots": [
         "Depois do gramado vem outra estrada e, em seguida, os troncos no rio."

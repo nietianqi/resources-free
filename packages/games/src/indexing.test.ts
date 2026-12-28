@@ -6,7 +6,7 @@ import snake from './snake/game.json';
 const make = (slug: string, en: object): Game => ({ slug, ...gameSchema.parse({ ...snake, i18n: { en: { ...snake.i18n.en, ...en } } }) });
 
 it('holds new games back from search engines until each language is complete', () => {
-  const bare = { index: undefined, shots: undefined };
+  const bare = { index: undefined, shots: undefined, facts: undefined, stuck: undefined };
   expect(make('new-game', bare).i18n.en.index).toBe(false);
   expect(indexProblems(make('new-game', bare), 0)).toEqual([]);
   expect(indexProblems(make('new-game', { ...bare, index: true }), 0)).toHaveLength(3);

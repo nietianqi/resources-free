@@ -31,10 +31,26 @@
         "Press the down arrow or swipe down to duck under birds.",
         "You score a point for each metre and ten for each coin. One crash ends the run."
       ],
+      "facts": [
+        "The pace doubles over the first 1,000 metres and then stays the same.",
+        "Tall rocks can appear after 80 metres, birds after 200.",
+        "There is always more than one second between two obstacles, enough for a full jump.",
+        "Coins come in groups of three above a rock."
+      ],
       "tips": [
         "Let go early for a short hop, so you are back on the ground for the next rock.",
         "Ducking in mid-air brings you down faster.",
         "Watch the right edge of the screen, not the runner."
+      ],
+      "stuck": [
+        {
+          "q": "I jump over the bird and still crash. What should I do?",
+          "a": "Duck instead. Birds fly at head height and a little faster than the ground moves. On a touch screen a downward swipe keeps you low for three quarters of a second."
+        },
+        {
+          "q": "How do I get all three coins?",
+          "a": "Hold the jump and start it a little early, so that the top of the arc is right above the rock. A short hop passes below the middle coin."
+        }
       ],
       "shots": [
         "In the air: two coins ahead and the first dark rock on the ground."
@@ -52,10 +68,26 @@
         "按下方向键或向下滑动，可以蹲下躲开飞鸟。",
         "每跑一米得一分，每枚金币得十分，撞上一次就结束。"
       ],
+      "facts": [
+        "前 1000 米内速度逐渐翻倍，之后保持不变。",
+        "80 米后会出现高岩石，200 米后会出现飞鸟。",
+        "两个障碍之间总有一秒以上，足够完成一次完整的跳跃。",
+        "金币总是三枚一组，悬在岩石上方。"
+      ],
       "tips": [
         "提前松手可以小跳，更快落地应对下一块岩石。",
         "在空中下蹲可以更快落地。",
         "眼睛看屏幕右侧，而不是看角色。"
+      ],
+      "stuck": [
+        {
+          "q": "想跳过飞鸟却总撞上，怎么办？",
+          "a": "应该蹲下。飞鸟与头同高，而且比地面移动得略快。触屏上向下滑一次，会保持蹲姿四分之三秒。"
+        },
+        {
+          "q": "怎样才能三枚金币都吃到？",
+          "a": "稍早起跳并按住不放，让最高点正好在岩石上方。短跳够不到中间那枚。"
+        }
       ],
       "shots": [
         "跳在半空：前方有两枚金币，地面上是第一块黑色岩石。"
@@ -73,10 +105,26 @@
         "下矢印キーまたは下スワイプでしゃがみ、鳥をよけます。",
         "1メートルごとに1点、コイン1枚で10点。1度ぶつかると終了です。"
       ],
+      "facts": [
+        "最初の1,000メートルで速さは2倍になり、その後は一定です。",
+        "80メートルを過ぎると高い岩、200メートルを過ぎると鳥が現れます。",
+        "障害物の間は必ず1秒以上あり、大きくジャンプしても間に合います。",
+        "コインは岩の上に3枚ずつ並びます。"
+      ],
       "tips": [
         "早めに離すと小さく跳べて、次の岩に備えられます。",
         "空中でしゃがむと早く着地できます。",
         "キャラクターではなく画面の右端を見ましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "鳥を飛び越えようとしてもぶつかります。",
+          "a": "しゃがみましょう。鳥は頭の高さを、地面より少し速く飛んできます。タッチ画面では下にスワイプすると0.75秒しゃがみます。"
+        },
+        {
+          "q": "コイン3枚を全部取るには？",
+          "a": "少し早めに、長押しで跳びます。いちばん高い所が岩の真上に来れば3枚取れます。小さなジャンプでは真ん中に届きません。"
+        }
       ],
       "shots": [
         "ジャンプ中。前方にコインが2枚、地面には最初の黒い岩が見えます。"
@@ -94,10 +142,26 @@
         "Pulsa la flecha abajo o desliza hacia abajo para agacharte.",
         "Ganas un punto por metro y diez por moneda. Un solo choque termina la carrera."
       ],
+      "facts": [
+        "El ritmo se duplica en los primeros 1000 metros y luego se mantiene.",
+        "Las rocas altas pueden salir a partir de los 80 metros y los pájaros, de los 200.",
+        "Entre dos obstáculos siempre pasa más de un segundo, suficiente para un salto completo.",
+        "Las monedas aparecen de tres en tres sobre una roca."
+      ],
       "tips": [
         "Suelta pronto para dar un salto corto y estar listo para la siguiente roca.",
         "Agacharte en el aire te hace caer más rápido.",
         "Mira el borde derecho de la pantalla, no al corredor."
+      ],
+      "stuck": [
+        {
+          "q": "Salto y aun así choco con el pájaro. ¿Qué hago?",
+          "a": "Agáchate. Los pájaros vuelan a la altura de la cabeza y algo más rápido que el suelo. En pantalla táctil, deslizar hacia abajo te mantiene agachado tres cuartos de segundo."
+        },
+        {
+          "q": "¿Cómo consigo las tres monedas?",
+          "a": "Mantén pulsado el salto y empieza un poco antes, para que el punto más alto quede sobre la roca. Un salto corto pasa por debajo de la del medio."
+        }
       ],
       "shots": [
         "En pleno salto: dos monedas delante y la primera roca oscura en el suelo."
@@ -115,10 +179,26 @@
         "Pressione a seta para baixo ou deslize para baixo para se abaixar.",
         "Você ganha um ponto por metro e dez por moeda. Uma batida encerra a corrida."
       ],
+      "facts": [
+        "O ritmo dobra nos primeiros 1000 metros e depois se mantém.",
+        "As rochas altas podem surgir a partir dos 80 metros, e os pássaros, dos 200.",
+        "Entre dois obstáculos sempre passa mais de um segundo, o bastante para um pulo completo.",
+        "As moedas aparecem de três em três sobre uma rocha."
+      ],
       "tips": [
         "Solte cedo para um pulo curto e esteja pronto para a próxima pedra.",
         "Abaixar-se no ar faz você cair mais rápido.",
         "Olhe para a borda direita da tela, não para o corredor."
+      ],
+      "stuck": [
+        {
+          "q": "Eu pulo e mesmo assim bato no pássaro. O que faço?",
+          "a": "Abaixe-se. Os pássaros voam na altura da cabeça e um pouco mais rápido que o chão. Na tela de toque, deslizar para baixo mantém você abaixado por três quartos de segundo."
+        },
+        {
+          "q": "Como pego as três moedas?",
+          "a": "Segure o pulo e comece um pouco antes, para que o ponto mais alto fique sobre a rocha. Um pulo curto passa por baixo da moeda do meio."
+        }
       ],
       "shots": [
         "No ar: duas moedas à frente e a primeira rocha escura no chão."

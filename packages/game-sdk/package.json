@@ -6,6 +6,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./strings": "./src/strings.ts",
+    "./daily": "./src/daily.ts",
     "./host": "./src/host.ts",
     "./protocol": "./src/protocol.ts"
   },

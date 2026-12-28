@@ -55,7 +55,7 @@ for (const slug of slugs)
     expect(problems).toEqual([]);
   });
 
-for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/pt/category/logic/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/games/picture-logic/'])
+for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/pt/category/logic/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/collections/one-thumb/', '/es/collections/brain-training/', '/es/my-games/', '/ja/games/picture-logic/'])
   test(`page ${path} loads without overflow`, async ({ page }, info) => {
     const problems = watch(page);
     await page.goto(path);
@@ -203,4 +203,91 @@ test('the chart names ten games and a reason for each', async ({ page }) => {
   await page.goto('/es/top/');
   await expect(page.locator('main ol > li')).toHaveCount(10);
   await expect(page.locator('main ol > li').first()).toContainText('diez segundos');
+});
+
+test.describe('language of a first visit', () => {
+  test.use({ locale: 'ja-JP' });
+  test('plain addresses follow the browser, a choice is kept, and language addresses stay put', async ({ page }) => {
+    await page.goto('/games/snake/?from=mail#main');
+    await expect(page).toHaveURL('/ja/games/snake/?from=mail#main');
+    await page.goto('/zh/');
+    await expect(page).toHaveURL('/zh/');
+    await expect(page.locator('#lang-hint')).toBeVisible();
+
+    await page.goto('/');
+    await expect(page).toHaveURL('/ja/');
+    await page.locator('header summary').click();
+    await page.locator('header a[data-lang=en]').click();
+    await expect(page).toHaveURL('/');
+    await page.goto('about:blank');
+    await page.goto('/top/');
+    await expect(page).toHaveURL('/top/');
+    await expect(page.locator('#lang-hint')).toBeHidden();
+  });
+  test('switching works when storage is blocked', async ({ page }) => {
+    await page.addInitScript(() => Object.defineProperty(window, 'localStorage', { get() { throw new Error('blocked'); } }));
+    await page.goto('/ja/');
+    await page.locator('header summary').click();
+    await page.locator('header a[data-lang=en]').click();
+    await expect(page).toHaveURL('/');
+    await page.waitForTimeout(300);
+    await expect(page).toHaveURL('/');
+  });
+});
+test.describe('a language without a version', () => {
+  test.use({ locale: 'fr-FR' });
+  test('gets English', async ({ page }) => {
+    await page.goto('/');
+    await expect(page).toHaveURL('/');
+    await expect(page.locator('#lang-hint')).toBeHidden();
+  });
+});
+
+test('collections, the surprise button and links back from a game', async ({ page }) => {
+  await page.goto('/pt/');
+  await page.locator('main a[href="/pt/collections/relaxing/"]').click();
+  await expect(page.locator('h1')).toHaveText('Jogos relaxantes');
+  await expect(page.locator('main ul').first().locator('li')).toHaveCount(6);
+  await page.locator('main a[href="/pt/games/color-pour/"]').click();
+  await expect(page.locator('dl a[href="/pt/collections/relaxing/"]')).toBeVisible();
+  await page.locator('a[data-surprise]').click();
+  await expect(page).toHaveURL(/\/pt\/games\/(?!color-pour)[a-z0-9-]+\/$/);
+});
+
+test('progress can be saved to a file and loaded in another browser', async ({ page, browser }, info) => {
+  await page.goto('/games/snake/');
+  await page.getByRole('button', { name: 'Add to favorites' }).click();
+  await expect(page.getByRole('button', { name: 'Remove from favorites' })).toBeVisible();
+  await page.goto('/my-games/');
+  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: 'Save a copy' }).click()]);
+  expect(download.suggestedFilename()).toMatch(/^my-games-\d{4}-\d\d-\d\d\.json$/);
+  const file = info.outputPath('copy.json');
+  await download.saveAs(file);
+
+  const other = await (await browser.newContext({ locale: 'en-US', baseURL: info.project.use.baseURL })).newPage();
+  await other.goto('/my-games/');
+  await expect(other.getByText('No favorites yet.')).toBeVisible();
+  await other.locator('input[type=file]').setInputFiles({ name: 'x.json', mimeType: 'application/json', buffer: Buffer.from('{}') });
+  await expect(other.locator('[role=status]').last()).toHaveText('This file is not a copy of your progress.');
+  await other.locator('input[type=file]').setInputFiles(file);
+  await expect(other.locator('[role=status]').last()).toHaveText('Your progress has been added.');
+  await expect(other.locator('main a[href="/games/snake/"]').first()).toBeVisible();
+  await other.context().close();
+});
+
+test('an ad place without an ad disappears and comes back with a late ad', async ({ page }) => {
+  // The build has no ad account, so the markup of AdSlot is added here to check its styles.
+  await page.goto('/games/snake/');
+  await page.evaluate(() => document.querySelector('main')!.insertAdjacentHTML('beforeend', '<aside data-ad><p>Ad</p><ins style="display:block;min-height:280px"></ins></aside>'));
+  const box = page.locator('[data-ad]');
+  const status = (value: string) => box.locator('ins').evaluate((ins, v) => ins.setAttribute('data-ad-status', v), value);
+  await expect(box).toBeVisible();
+  await status('unfilled');
+  await expect(box).toBeHidden();
+  await status('filled');
+  await expect(box).toBeVisible();
+  await box.evaluate((el) => { el.classList.add('ad-late'); el.querySelector('ins')!.removeAttribute('data-ad-status'); });
+  await expect(box).toBeHidden();
+  await status('filled');
+  await expect(box).toBeVisible();
 });

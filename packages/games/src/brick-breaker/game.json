@@ -30,10 +30,26 @@
         "Click, lift your finger or press Space to launch the ball.",
         "Gray bricks need two hits. Clear every brick to finish the level."
       ],
+      "facts": [
+        "Every brick is worth ten points. The five layouts repeat from level 6 on.",
+        "The ball gets faster with each level until level 9 and then keeps its speed.",
+        "The angle runs from straight up at the middle of the paddle to 60 degrees at its ends.",
+        "About one brick in eight drops a power-up. The wide paddle lasts twelve seconds, and you can hold up to five lives."
+      ],
       "tips": [
         "Hit the ball with the edge of the paddle for a flat angle, with the middle for a steep one.",
         "Open a gap at the side and send the ball above the wall. It will do the work for you.",
         "Do not chase a power-up if the ball is coming down on the other side."
+      ],
+      "stuck": [
+        {
+          "q": "One last brick is left and I keep missing it.",
+          "a": "Stop catching the ball in the middle. Move a little to one side so that it leaves at a new angle, and change that point by a small step each time."
+        },
+        {
+          "q": "Do I lose a life when one of three balls falls?",
+          "a": "No. A life is gone only when the last ball falls. With three in play, follow the lowest one and let the others go if they are far away."
+        }
       ],
       "shots": [
         "The first brick is gone. Each row of the wall has its own color."
@@ -50,10 +66,26 @@
         "点击、抬起手指或按空格键发射小球。",
         "灰色砖块需要击中两次。清空所有砖块即可过关。"
       ],
+      "facts": [
+        "每块砖 10 分，五种布局从第 6 关起循环。",
+        "球速每关提升，到第 9 关后不再变快。",
+        "打在挡板正中会垂直弹起，打在两端则偏出 60 度。",
+        "大约每八块砖会掉落一个道具。加宽挡板持续 12 秒，生命最多五条。"
+      ],
       "tips": [
         "用挡板边缘接球，角度更平；用中间接球，角度更陡。",
         "在侧面打开一个缺口，把球送到砖墙上方，它会自己完成大部分工作。",
         "小球正从另一侧落下时，不要去追道具。"
+      ],
+      "stuck": [
+        {
+          "q": "只剩最后一块砖，总是打不到。",
+          "a": "别总用正中接球。稍微偏一点，让球换个角度弹出，每次再微调一点接球位置。"
+        },
+        {
+          "q": "三个球掉了一个，会扣命吗？",
+          "a": "不会，最后一个球掉落才扣命。三球同场时盯住最低的那个，离得太远的可以放弃。"
+        }
       ],
       "shots": [
         "第一块砖已经打掉，砖墙每行一种颜色。"
@@ -70,10 +102,26 @@
         "クリック、指を離す、またはスペースキーでボールを発射します。",
         "灰色のブロックは2回当てると壊れます。すべて壊せばクリアです。"
       ],
+      "facts": [
+        "ブロックは1つ10点。5種類の配置がレベル6から繰り返されます。",
+        "ボールはレベル9まで速くなり、その後は一定です。",
+        "パドルの中央なら真上へ、両端なら60度まで傾いて跳ね返ります。",
+        "およそ8個に1個がアイテムを落とします。幅広パドルは12秒間、ライフは最大5つです。"
+      ],
       "tips": [
         "パドルの端で打つと浅い角度、中央で打つと急な角度になります。",
         "端に穴を開けてボールを壁の上に送り込めば、あとはボールが壊してくれます。",
         "ボールが反対側に落ちてくるときは、アイテムを追わないようにしましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "最後の1個になかなか当たりません。",
+          "a": "中央で受けるのをやめ、少しずらして角度を変えましょう。当てる位置を毎回わずかに動かすのがコツです。"
+        },
+        {
+          "q": "3つのうち1つ落とすとライフは減りますか。",
+          "a": "減りません。最後の1つを落としたときだけ減ります。いちばん低いボールを追い、遠いものは諦めても大丈夫です。"
+        }
       ],
       "shots": [
         "最初のブロックを崩したところ。壁は段ごとに色が違います。"
@@ -90,10 +138,26 @@
         "Haz clic, levanta el dedo o pulsa Espacio para lanzar la bola.",
         "Los ladrillos grises necesitan dos golpes. Rompe todos para completar el nivel."
       ],
+      "facts": [
+        "Cada ladrillo vale diez puntos. Los cinco diseños se repiten desde el nivel 6.",
+        "La bola acelera en cada nivel hasta el 9 y después mantiene la velocidad.",
+        "El ángulo va de vertical en el centro de la pala a 60 grados en los extremos.",
+        "Más o menos uno de cada ocho ladrillos suelta una mejora. La pala ancha dura doce segundos y puedes tener hasta cinco vidas."
+      ],
       "tips": [
         "Golpea con el borde de la pala para un ángulo abierto y con el centro para uno vertical.",
         "Abre un hueco en un lado y mete la bola por encima del muro: hará el trabajo sola.",
         "No persigas una mejora si la bola baja por el otro lado."
+      ],
+      "stuck": [
+        {
+          "q": "Queda un solo ladrillo y no le acierto.",
+          "a": "Deja de recibir la bola en el centro. Muévete un poco a un lado para cambiar el ángulo y varía ese punto poco a poco."
+        },
+        {
+          "q": "¿Pierdo una vida si cae una de las tres bolas?",
+          "a": "No. Solo cuenta cuando cae la última. Con tres en juego, sigue la más baja y deja ir las que estén lejos."
+        }
       ],
       "shots": [
         "Cayó el primer ladrillo. Cada fila del muro tiene su color."
@@ -110,10 +174,26 @@
         "Clique, levante o dedo ou pressione Espaço para lançar a bola.",
         "Tijolos cinza precisam de dois golpes. Quebre todos para concluir o nível."
       ],
+      "facts": [
+        "Cada tijolo vale dez pontos. Os cinco desenhos se repetem a partir do nível 6.",
+        "A bola acelera a cada nível até o 9 e depois mantém a velocidade.",
+        "O ângulo vai de vertical no centro da raquete a 60 graus nas pontas.",
+        "Mais ou menos um em cada oito tijolos solta um bônus. A raquete larga dura doze segundos, e dá para ter até cinco vidas."
+      ],
       "tips": [
         "Rebata com a ponta da raquete para um ângulo aberto e com o meio para um mais vertical.",
         "Abra um vão na lateral e mande a bola para cima do muro: ela faz o resto.",
         "Não corra atrás de um bônus se a bola estiver caindo do outro lado."
+      ],
+      "stuck": [
+        {
+          "q": "Falta um só tijolo e eu não acerto.",
+          "a": "Pare de receber a bola no centro. Mova-se um pouco para o lado para mudar o ângulo e varie esse ponto aos poucos."
+        },
+        {
+          "q": "Perco uma vida se cair uma das três bolas?",
+          "a": "Não. Só conta quando cai a última. Com três em jogo, siga a mais baixa e deixe ir as que estiverem longe."
+        }
       ],
       "shots": [
         "O primeiro tijolo caiu. Cada fileira do muro tem a sua cor."

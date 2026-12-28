@@ -6,6 +6,7 @@ import Board from '../../../components/Board.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
 import GameCard from '../../../components/GameCard.tsx';
 import { site } from '../../../config/site.ts';
+import { collection, collectionsWith } from '../../../i18n/collections.ts';
 import { DEFAULT_LANG, LANGS, langParam, langs, path } from '../../../i18n/config.ts';
 import { reasonFor } from '../../../i18n/related.ts';
 import { categoryText, fill, pick, ui } from '../../../i18n/ui.ts';
@@ -34,6 +35,7 @@ const suggestions = suggestionsFor(game).map((g) => ({ card: toCard(g, lang), no
 const shots = shotsOf(game);
 const problems = indexProblems(game, shots.length);
 if (problems.length) throw new Error('Not ready for search engines. Complete the text or set index to false.\n' + problems.join('\n'));
+const inCollections = collectionsWith(game.slug).map((id) => collection(id, lang));
 const page = `games/${game.slug}/`;
 const day = (date: string) => new Intl.DateTimeFormat(LANGS[lang].hreflang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date));
 const controls = new Intl.ListFormat(LANGS[lang].hreflang, { type: 'conjunction' }).format(game.input.map((i) => t[i]));
@@ -107,6 +109,7 @@ const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen'
       <h2 class="mb-3 mt-8 text-2xl">{t.details}</h2>
       <dl class="grid max-w-prose grid-cols-[auto_1fr] gap-x-6 gap-y-2">
         <dt class="text-soft">{t.category}</dt><dd><a class="text-link underline" href={path(lang, `category/${game.category}/`)}>{category.name}</a></dd>
+        {inCollections.length > 0 && <><dt class="text-soft">{t.partOf}</dt><dd class="flex flex-wrap gap-x-4 gap-y-1">{inCollections.map(({ id, name }) => <a class="text-link underline" href={path(lang, `collections/${id}/`)}>{name}</a>)}</dd></>}
         <dt class="text-soft">{t.controls}</dt><dd>{controls}</dd>
         <dt class="text-soft">{t.added}</dt><dd><time datetime={game.added}>{day(game.added)}</time></dd>
         {game.updated && game.updated !== game.added && <><dt class="text-soft">{t.updated}</dt><dd><time datetime={game.updated}>{day(game.updated)}</time></dd></>}
@@ -122,6 +125,7 @@ const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen'
       <AdSlot name="gameSide" t={t} class="mb-8" />
       <h2 class="mb-4 text-2xl">{t.related}</h2>
       <ul class="grid grid-cols-2 gap-4">{suggestions.map(({ card, note }) => <li><GameCard game={card} lang={lang} note={note} /></li>)}</ul>
+      <p class="mt-6"><a class="btn-quiet" href={path(lang, 'games/')} data-surprise={game.slug}>{t.surprise}</a></p>
     </aside>
   </div>
 </Base>

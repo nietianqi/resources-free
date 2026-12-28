@@ -29,10 +29,26 @@
         "Press a tower to upgrade it up to level four, or to sell it.",
         "Press Next wave when you are ready. Each creature that reaches the crystal costs a life, big ones cost three."
       ],
+      "facts": [
+        "You start with 160 gold and 15 lives, and there are 20 waves.",
+        "A bolt tower costs 50, a frost tower 70 and a cannon 90. Selling returns 70 percent of what you paid.",
+        "Frost halves the speed of what it hits. A cannon shot also hurts everything close to its target.",
+        "Fast scouts come in every third wave, starting with the second. Brutes come in every odd wave from the fifth on."
+      ],
       "tips": [
         "Build where the path passes a tower twice, for example inside a bend.",
         "One frost tower at the front makes all the others stronger.",
         "From the middle of the game, upgrades are worth more than new towers."
+      ],
+      "stuck": [
+        {
+          "q": "The big ones walk right through. What stops them?",
+          "a": "Damage in one place. Upgrade two towers inside the same bend instead of adding new ones elsewhere, and put a frost tower next to them so that the brute stays in range longer."
+        },
+        {
+          "q": "Should I save gold between waves?",
+          "a": "Only if you are close to an upgrade. Gold earns no interest here, while a tower built now also collects from the next wave."
+        }
       ],
       "shots": [
         "Wave 1: a bolt tower and a frost tower cover two stretches of the path."
@@ -49,10 +65,26 @@
         "点击已建的塔可升级（最高四级）或出售。",
         "准备好后点击“下一波”。每个到达水晶的敌人扣一条生命，大型敌人扣三条。"
       ],
+      "facts": [
+        "开局 160 金币、15 点生命，共 20 波。",
+        "箭塔 50，冰塔 70，炮塔 90。出售可收回花费的 70%。",
+        "冰塔让命中的敌人减速一半，炮塔还会伤到目标周围的敌人。",
+        "从第 2 波起，每隔三波出现快速斥候；从第 5 波起，奇数波都有大块头。"
+      ],
       "tips": [
         "建在道路会经过两次的地方，例如弯道内侧。",
         "前方放一座冰塔，其他塔的作用都会提高。",
         "到了中期，升级比新建更划算。"
+      ],
+      "stuck": [
+        {
+          "q": "大块头总能走到终点，怎么拦？",
+          "a": "把火力集中在一处。与其到处建新塔，不如升级同一个弯道里的两座塔，再配一座冰塔，让它在射程里多待一会儿。"
+        },
+        {
+          "q": "两波之间要不要攒钱？",
+          "a": "只在快够升级时才值得攒。这里的金币没有利息，而现在建好的塔下一波就能帮你赚钱。"
+        }
       ],
       "shots": [
         "第 1 波：箭塔和冰塔同时覆盖两段路。"
@@ -69,10 +101,26 @@
         "塔を押すと、レベル4までの強化や売却ができます。",
         "準備ができたら「次のウェーブ」を押します。敵がクリスタルに着くとライフが1減り、大型の敵なら3減ります。"
       ],
+      "facts": [
+        "ゴールド160、ライフ15で始まり、全20ウェーブです。",
+        "ボルトは50、氷は70、大砲は90。売ると支払った額の70%が戻ります。",
+        "氷が当たると速さは半分に。大砲は標的の周りにもダメージを与えます。",
+        "素早い敵は第2ウェーブから3回ごと、大型の敵は第5ウェーブから奇数回に現れます。"
+      ],
       "tips": [
         "曲がり角の内側など、道が2回通る場所に建てましょう。",
         "手前に氷の塔を1つ置くと、ほかの塔がすべて活きます。",
         "中盤からは、新しく建てるより強化のほうが得です。"
+      ],
+      "stuck": [
+        {
+          "q": "大型の敵を止められません。",
+          "a": "火力を1か所に集めます。別の場所に増やすより、同じ曲がり角の2つを強化し、隣に氷の塔を置いて射程内に長く留めましょう。"
+        },
+        {
+          "q": "ウェーブの間にゴールドを貯めるべきですか。",
+          "a": "あと少しで強化できるときだけです。貯めても利息は付かず、今建てた塔は次のウェーブから稼いでくれます。"
+        }
       ],
       "shots": [
         "ウェーブ1。ボルトの塔と氷の塔が、道の2か所をカバーしています。"
@@ -89,10 +137,26 @@
         "Pulsa una torre para mejorarla hasta el nivel cuatro o venderla.",
         "Pulsa Siguiente oleada cuando quieras. Cada criatura que llega al cristal cuesta una vida, y las grandes tres."
       ],
+      "facts": [
+        "Empiezas con 160 de oro y 15 vidas, y hay 20 oleadas.",
+        "La torre de rayos cuesta 50, la de hielo 70 y el cañón 90. Al vender recuperas el 70 por ciento.",
+        "El hielo reduce a la mitad la velocidad. El cañón también daña lo que está cerca del blanco.",
+        "Los exploradores rápidos salen cada tres oleadas desde la segunda. Los brutos, en cada oleada impar desde la quinta."
+      ],
       "tips": [
         "Construye donde el camino pase dos veces cerca, por ejemplo dentro de una curva.",
         "Una torre de hielo al principio hace más fuertes a todas las demás.",
         "A partir de la mitad, mejorar rinde más que construir."
+      ],
+      "stuck": [
+        {
+          "q": "Los grandes pasan de largo. ¿Qué los detiene?",
+          "a": "Daño concentrado. Mejora dos torres en la misma curva en vez de repartir otras nuevas, y pon una de hielo al lado para que el bruto tarde más en salir."
+        },
+        {
+          "q": "¿Conviene ahorrar oro entre oleadas?",
+          "a": "Solo si te falta poco para una mejora. El oro no da intereses, y una torre construida ahora ya gana en la próxima oleada."
+        }
       ],
       "shots": [
         "Oleada 1: una torre de rayos y una de hielo cubren dos tramos del camino."
@@ -109,10 +173,26 @@
         "Toque em uma torre para melhorá-la até o nível quatro ou vendê-la.",
         "Toque em Próxima onda quando estiver pronto. Cada criatura que chega ao cristal custa uma vida, e as grandes custam três."
       ],
+      "facts": [
+        "Você começa com 160 de ouro e 15 vidas, e há 20 ondas.",
+        "A torre de raios custa 50, a de gelo 70 e o canhão 90. Ao vender, você recupera 70 por cento.",
+        "O gelo corta a velocidade pela metade. O canhão também fere o que está perto do alvo.",
+        "Os batedores rápidos vêm a cada três ondas, desde a segunda. Os brutamontes, em toda onda ímpar a partir da quinta."
+      ],
       "tips": [
         "Construa onde o caminho passa duas vezes por perto, como dentro de uma curva.",
         "Uma torre de gelo no começo deixa todas as outras mais fortes.",
         "A partir do meio do jogo, melhorar rende mais do que construir."
+      ],
+      "stuck": [
+        {
+          "q": "Os grandes passam direto. O que os detém?",
+          "a": "Dano concentrado. Melhore duas torres na mesma curva em vez de espalhar novas, e ponha uma de gelo ao lado para o brutamontes demorar mais a sair."
+        },
+        {
+          "q": "Vale a pena guardar ouro entre as ondas?",
+          "a": "Só se faltar pouco para uma melhoria. O ouro não rende juros, e uma torre construída agora já ganha na próxima onda."
+        }
       ],
       "shots": [
         "Onda 1: uma torre de raios e uma de gelo cobrem dois trechos do caminho."

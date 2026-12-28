@@ -30,10 +30,26 @@
         "If they differ, they turn back. Remember where they were.",
         "Find all pairs in as few moves as you can."
       ],
+      "facts": [
+        "There are 15 different pictures. Easy uses 6 of them, medium 10 and hard all 15.",
+        "Turning over two cards counts as one move, whether they match or not.",
+        "Cards that do not match turn back after about a second.",
+        "Every picture has its own shape as well as its own color."
+      ],
       "tips": [
         "Work through the cards in a fixed order at first. Positions are easier to recall than random picks.",
         "Turn the unknown card first. If you know its partner, you have a pair.",
         "You do not need to wait for two cards to turn back. Just pick the next one."
+      ],
+      "stuck": [
+        {
+          "q": "What is a good result?",
+          "a": "Without luck you need more moves than pairs. On easy, anything up to 10 moves is good, on medium up to 18 and on hard up to 28. These are our own rough marks, not statistics from other players."
+        },
+        {
+          "q": "I mix up the positions on the large board.",
+          "a": "Name what you see and where, for example \"moon, top left\". Words stay longer than pictures. Also finish one corner before you move to the next."
+        }
       ],
       "shots": [
         "Medium size with 20 cards: four pairs found in four moves, and a fifth begun."
@@ -50,10 +66,26 @@
         "图案不同会翻回去，请记住它们的位置。",
         "用尽量少的步数找出所有配对。"
       ],
+      "facts": [
+        "共有 15 种图案，简单用 6 种，中等 10 种，困难全部用上。",
+        "翻开两张算一步，无论是否配对。",
+        "没配对的牌大约一秒后翻回去。",
+        "每种图案不仅颜色不同，形状也不同。"
+      ],
       "tips": [
         "开始时按固定顺序翻牌，比随意翻更容易记住位置。",
         "先翻不认识的牌，如果记得另一张在哪里，就能配成一对。",
         "不必等两张牌翻回去，直接点下一张即可。"
+      ],
+      "stuck": [
+        {
+          "q": "多少步算好成绩？",
+          "a": "不靠运气的话，步数总会多于对数。简单 10 步以内、中等 18 步以内、困难 28 步以内都算不错。这是我们自己定的大致标准，并非玩家统计。"
+        },
+        {
+          "q": "大盘面上总记混位置。",
+          "a": "把看到的图案和位置念出来，例如“月亮，左上”，文字比画面记得更久。另外，翻完一个角落再去下一个。"
+        }
       ],
       "shots": [
         "中等难度共 20 张牌：四步找到四对，正在翻第五对。"
@@ -70,10 +102,26 @@
         "違う絵柄なら裏返ります。場所を覚えておきましょう。",
         "できるだけ少ない手数ですべてのペアを見つけます。"
       ],
+      "facts": [
+        "絵柄は15種類。「かんたん」は6種、「ふつう」は10種、「むずかしい」は全部使います。",
+        "2枚めくると、そろってもそろわなくても1手です。",
+        "そろわなかったカードは約1秒で裏返ります。",
+        "絵柄は色だけでなく形も違います。"
+      ],
       "tips": [
         "最初は決まった順番でめくると、場所を覚えやすくなります。",
         "まだ見ていないカードを先にめくりましょう。相方の場所を覚えていればペアになります。",
         "2枚が裏返るのを待つ必要はありません。すぐに次を選べます。"
+      ],
+      "stuck": [
+        {
+          "q": "何手なら良い成績ですか。",
+          "a": "運がなければ組数より多くかかります。「かんたん」は10手、「ふつう」は18手、「むずかしい」は28手以内なら上出来です。これは当サイトの目安で、他の人の統計ではありません。"
+        },
+        {
+          "q": "大きい盤では場所が混ざってしまいます。",
+          "a": "「月、左上」のように絵柄と場所を言葉にしましょう。言葉のほうが長く残ります。1つの隅を終えてから次へ進むのも効果的です。"
+        }
       ],
       "shots": [
         "「ふつう」は20枚。4手で4組を見つけ、5組目をめくっています。"
@@ -90,10 +138,26 @@
         "Si son distintos, se vuelven a tapar. Recuerda dónde estaban.",
         "Encuentra todas las parejas con los menos movimientos posibles."
       ],
+      "facts": [
+        "Hay 15 dibujos distintos. Fácil usa 6, medio 10 y difícil los 15.",
+        "Voltear dos cartas cuenta como un movimiento, coincidan o no.",
+        "Las que no coinciden se vuelven a tapar en un segundo más o menos.",
+        "Cada dibujo tiene su propia forma, además de su color."
+      ],
       "tips": [
         "Al principio sigue un orden fijo: las posiciones se recuerdan mejor que al azar.",
         "Descubre primero la carta desconocida. Si sabes dónde está su pareja, ya la tienes.",
         "No hace falta esperar a que se tapen las cartas: elige ya la siguiente."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué resultado es bueno?",
+          "a": "Sin suerte necesitas más movimientos que parejas. En fácil está bien hasta 10, en medio hasta 18 y en difícil hasta 28. Son referencias nuestras, no estadísticas de otros jugadores."
+        },
+        {
+          "q": "En el tablero grande confundo las posiciones.",
+          "a": "Di lo que ves y dónde, por ejemplo «luna, arriba a la izquierda». Las palabras duran más que las imágenes. Y termina una esquina antes de pasar a otra."
+        }
       ],
       "shots": [
         "Tamaño medio con 20 cartas: cuatro parejas en cuatro movimientos y la quinta en marcha."
@@ -110,10 +174,26 @@
         "Se forem diferentes, elas viram de volta. Lembre onde estavam.",
         "Encontre todos os pares com o mínimo de jogadas."
       ],
+      "facts": [
+        "São 15 desenhos diferentes. Fácil usa 6, médio 10 e difícil todos os 15.",
+        "Virar duas cartas conta como um movimento, combinem ou não.",
+        "As que não combinam viram de novo em cerca de um segundo.",
+        "Cada desenho tem a sua própria forma, além da cor."
+      ],
       "tips": [
         "No começo, siga uma ordem fixa: fica mais fácil lembrar das posições.",
         "Vire primeiro a carta desconhecida. Se souber onde está o par, você já o tem.",
         "Não é preciso esperar as cartas virarem de volta: escolha logo a próxima."
+      ],
+      "stuck": [
+        {
+          "q": "Que resultado é bom?",
+          "a": "Sem sorte você precisa de mais movimentos que pares. No fácil está bom até 10, no médio até 18 e no difícil até 28. São referências nossas, não estatísticas de outros jogadores."
+        },
+        {
+          "q": "No tabuleiro grande eu confundo as posições.",
+          "a": "Diga o que vê e onde, por exemplo \"lua, em cima à esquerda\". Palavras duram mais que imagens. E termine um canto antes de ir para outro."
+        }
       ],
       "shots": [
         "Tamanho médio com 20 cartas: quatro pares em quatro movimentos e o quinto a caminho."

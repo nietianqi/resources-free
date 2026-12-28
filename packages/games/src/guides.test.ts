@@ -1,11 +1,25 @@
 import { seeded } from '@gp/game-sdk';
 import { describe, expect, it } from 'vitest';
+import * as blocks from './block-fit/logic.ts';
+import { ballSpeed, LEVELS as WALLS } from './brick-breaker/logic.ts';
+import { coloursAt as bubbleColours } from './bubble-pop/logic.ts';
+import { speedAt as runnerSpeed } from './canyon-runner/logic.ts';
 import { allGames } from './catalog.ts';
 import { coloursAt, isSolved as isPoured, makeLevel, pour } from './color-pour/logic.ts';
+import * as cafe from './corner-cafe/logic.ts';
+import { LEVELS as YARDS } from './crate-keeper/levels.ts';
+import { parse, solve as solveYard } from './crate-keeper/logic.ts';
+import * as defense from './crystal-defense/logic.ts';
 import { isSolved as isOrdered, press, type Puzzle } from './fifteen-puzzle/logic.ts';
 import { SIZE, winningLine, type Stone } from './gomoku/logic.ts';
+import { LINES } from './four-in-a-row/logic.ts';
+import { goalFor, points } from './gem-match/logic.ts';
+import { topSpeed } from './highway-dash/logic.ts';
+import { SYMBOLS } from './memory-match/logic.ts';
 import { deduce, SIZES, type Mark } from './picture-logic/logic.ts';
+import { speedAt as floorSpeed } from './sky-stack/logic.ts';
 import { generate, PEERS, solve, type Grid } from './sudoku/logic.ts';
+import { kindsAt, makeLevel as makePile } from './triple-tiles/logic.ts';
 
 /** The diagrams teach players how to reason, so the rules of the games check them. */
 const boards = (slug: string) => allGames.find((g) => g.slug === slug)!.i18n.en.guide!.steps.map((s) => s.board);
@@ -121,6 +135,33 @@ it('states the numbers that the games really use', () => {
     for (const seed of [1, 2, 3]) expect(generate(level, seeded(seed)).givens.filter(Boolean)).toHaveLength(digits);
   expect([1, 2, 3, 7, 8, 13, 27, 28, 90].map(coloursAt)).toEqual([3, 4, 5, 5, 6, 7, 9, 10, 10]);
   expect(Object.values(SIZES)).toEqual([5, 10, 15]);
+});
+
+it('states the numbers of the other games as well', () => {
+  expect(blocks.PIECES).toHaveLength(27);
+  expect([ballSpeed(8) < ballSpeed(9), ballSpeed(9) === ballSpeed(20), WALLS.length]).toEqual([true, true, 5]);
+  expect([0, 39, 40, 80, 500].map(bubbleColours)).toEqual([4, 4, 5, 6, 6]);
+  expect([runnerSpeed(1000) / runnerSpeed(0), runnerSpeed(5000)]).toEqual([2, runnerSpeed(1000)]);
+  expect([cafe.START_CASH, cafe.RENT, cafe.FLYER_COST, cafe.UPGRADES]).toEqual([80, 15, 12, { machine: 90, terrace: 140, cake: 180 }]);
+  const pushes = YARDS.map((rows) => { const { level, position } = parse(rows); return solveYard(level, position)!; });
+  expect([pushes.length, Math.min(...pushes), Math.max(...pushes)]).toEqual([24, 4, 19]);
+  expect(Object.values(defense.TOWERS).map((t) => t.cost)).toEqual([50, 90, 70]);
+  const kinds = Array.from({ length: 20 }, (_, i) => new Set(defense.waveOf(i + 1).map((f) => f.kind)));
+  expect(kinds.flatMap((k, i) => (k.has('scout') ? [i + 1] : []))).toEqual([2, 5, 8, 11, 14, 17, 20]);
+  expect(kinds.flatMap((k, i) => (k.has('brute') ? [i + 1] : []))).toEqual([5, 7, 9, 11, 13, 15, 17, 19]);
+  expect(LINES).toHaveLength(69);
+  expect([[3], [4], [5], [6]].map(([n]) => points([Array(n).fill(0)], 1))).toEqual([30, 60, 100, 100]);
+  expect([goalFor(1), goalFor(2)]).toEqual([900, 1150]);
+  expect([topSpeed(2900) < topSpeed(3000), topSpeed(3000) === topSpeed(9000)]).toEqual([true, true]);
+  expect(SYMBOLS).toBe(15);
+  expect([floorSpeed(55) < floorSpeed(56), floorSpeed(56) === floorSpeed(99)]).toEqual([true, true]);
+  expect([1, 2, 3, 10, 11, 20].map((n) => makePile(n).tiles.length)).toEqual([21, 30, 39, 102, 108, 108]);
+  expect([1, 7, 8, 30].map(kindsAt)).toEqual([5, 11, 12, 12]);
+});
+
+it('explains every game with facts and answers in every language', () => {
+  for (const { slug, status, i18n } of allGames.filter((g) => g.status === 'published'))
+    for (const [lang, text] of Object.entries(i18n)) expect([text.facts?.length ?? 0, text.stuck?.length ?? 0].every((n) => n >= 2), `${slug}/${lang} ${status}`).toBe(true);
 });
 
 it('gives the first ten ranks a reason in every language', () => {

@@ -30,10 +30,26 @@
         "Slow down with the down arrow, with Space or with the Brake button.",
         "Each metre is worth a point, each coin ten."
       ],
+      "facts": [
+        "The road has four lanes, and about one vehicle in five is a long truck.",
+        "The open lane never moves by more than one lane from one group of cars to the next.",
+        "The top speed keeps rising for 3,000 metres.",
+        "Braking brings the car down to little more than half of that speed."
+      ],
       "tips": [
         "Look at the top of the screen. The car in front of you is already the past.",
         "Braking costs points but saves lives. Use it when three lanes are blocked.",
         "After a crash you are safe for two seconds. Use them to find a free lane."
+      ],
+      "stuck": [
+        {
+          "q": "Is there always a way through?",
+          "a": "Yes. At least one lane is left open in each group. If you find yourself boxed in, you changed lanes too late. Brake first and steer afterwards."
+        },
+        {
+          "q": "Are the coins worth the risk?",
+          "a": "They lie on the lane that stays open, so following them is usually the safe choice. Skip one only if a truck still stands between you and it."
+        }
       ],
       "shots": [
         "Four lanes at 101: the red car has to choose its gap early."
@@ -50,10 +66,26 @@
         "按下方向键、空格或“刹车”按钮减速。",
         "每前进一米得一分，每枚金币十分。"
       ],
+      "facts": [
+        "公路有四条车道，大约五辆车里有一辆是长卡车。",
+        "从一组车到下一组车，空出的车道最多只移动一条。",
+        "最高速度在前 3000 米内不断提升。",
+        "刹车能把车速降到最高速度的一半多一点。"
+      ],
       "tips": [
         "眼睛看屏幕上方，面前的车已经来不及考虑了。",
         "刹车会少得分，但能保命。三条车道都堵住时就用它。",
         "撞车后有两秒保护时间，趁机换到空车道。"
+      ],
+      "stuck": [
+        {
+          "q": "真的每次都有路可走吗？",
+          "a": "是的，每组车至少留一条空道。如果被夹住了，说明变道太晚。先刹车，再打方向。"
+        },
+        {
+          "q": "金币值得冒险去吃吗？",
+          "a": "金币就在空着的车道上，跟着走通常最安全。只有中间隔着卡车时才放弃。"
+        }
       ],
       "shots": [
         "四条车道，时速 101：红色赛车要早早选好空隙。"
@@ -70,10 +102,26 @@
         "下矢印キー、スペースキー、または「ブレーキ」ボタンで減速します。",
         "1メートルで1点、コイン1枚で10点です。"
       ],
+      "facts": [
+        "道は4車線。およそ5台に1台は長いトラックです。",
+        "空いている車線は、次の車の列までに1車線しか動きません。",
+        "最高速度は3,000メートルまで上がり続けます。",
+        "ブレーキをかけると、最高速度の半分強まで落ちます。"
+      ],
       "tips": [
         "画面の上のほうを見ましょう。目の前の車を見てからでは遅すぎます。",
         "ブレーキは得点が減りますが、命を守れます。3車線がふさがれたら使いましょう。",
         "衝突後の2秒間は無敵です。その間に空いた車線へ移りましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "必ず通り抜けられますか。",
+          "a": "はい。どの車列にも必ず1車線は空きがあります。挟まれたときは車線変更が遅れています。先にブレーキ、それからハンドルです。"
+        },
+        {
+          "q": "コインは無理してでも取るべきですか。",
+          "a": "コインは空いている車線にあるので、追うのはむしろ安全です。間にトラックがいるときだけ諦めましょう。"
+        }
       ],
       "shots": [
         "4車線、速度101。赤い車は早めに抜け道を選びます。"
@@ -90,10 +138,26 @@
         "Frena con la flecha abajo, con Espacio o con el botón Frenar.",
         "Cada metro vale un punto y cada moneda diez."
       ],
+      "facts": [
+        "La carretera tiene cuatro carriles y uno de cada cinco vehículos es un camión largo.",
+        "El carril libre nunca se desplaza más de uno entre un grupo de autos y el siguiente.",
+        "La velocidad máxima sigue subiendo durante 3000 metros.",
+        "Al frenar, el auto baja a poco más de la mitad de esa velocidad."
+      ],
       "tips": [
         "Mira la parte alta de la pantalla: el auto de delante ya es el pasado.",
         "Frenar resta puntos pero salva vidas. Hazlo cuando haya tres carriles ocupados.",
         "Tras un choque tienes dos segundos de protección. Úsalos para buscar un carril libre."
+      ],
+      "stuck": [
+        {
+          "q": "¿Siempre hay un hueco?",
+          "a": "Sí. Cada grupo deja al menos un carril libre. Si te ves encerrado, cambiaste tarde. Primero frena y después gira."
+        },
+        {
+          "q": "¿Vale la pena arriesgarse por las monedas?",
+          "a": "Están en el carril que queda libre, así que seguirlas suele ser lo seguro. Deja una solo si hay un camión en medio."
+        }
       ],
       "shots": [
         "Cuatro carriles a 101: el auto rojo debe elegir pronto su hueco."
@@ -110,10 +174,26 @@
         "Freie com a seta para baixo, com Espaço ou com o botão Frear.",
         "Cada metro vale um ponto e cada moeda vale dez."
       ],
+      "facts": [
+        "A estrada tem quatro faixas, e cerca de um em cada cinco veículos é um caminhão comprido.",
+        "A faixa livre nunca muda mais de uma posição entre um grupo de carros e o seguinte.",
+        "A velocidade máxima continua subindo por 3000 metros.",
+        "Ao frear, o carro cai para pouco mais da metade dessa velocidade."
+      ],
       "tips": [
         "Olhe para o alto da tela: o carro à sua frente já é passado.",
         "Frear custa pontos, mas salva vidas. Use quando três faixas estiverem ocupadas.",
         "Depois de uma batida você tem dois segundos de proteção. Use-os para achar uma faixa livre."
+      ],
+      "stuck": [
+        {
+          "q": "Sempre existe uma passagem?",
+          "a": "Sim. Cada grupo deixa pelo menos uma faixa livre. Se você ficou preso, mudou tarde. Primeiro freie, depois vire."
+        },
+        {
+          "q": "Vale arriscar pelas moedas?",
+          "a": "Elas ficam na faixa livre, então segui-las costuma ser o mais seguro. Deixe uma para trás só se houver um caminhão no meio."
+        }
       ],
       "shots": [
         "Quatro faixas a 101: o carro vermelho precisa escolher cedo a brecha."

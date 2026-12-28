@@ -7,7 +7,7 @@ import { langPaths } from '../../lib/routes.ts';
 export const getStaticPaths = langPaths;
 const lang = toLang(Astro.params.lang);
 const t = ui[lang];
-const text = pick(t, 'bests', 'noBests', 'favorites', 'recentlyPlayed', 'noFavorites', 'noRecent', 'localNote', 'clear', 'clearConfirm', 'cleared', 'loadFailed', 'retry');
+const text = pick(t, 'bests', 'noBests', 'favorites', 'recentlyPlayed', 'noFavorites', 'noRecent', 'localNote', 'clear', 'clearConfirm', 'cleared', 'backup', 'restore', 'restored', 'restoreFailed', 'backupNote', 'loadFailed', 'retry');
 ---
 <Base lang={lang} title={t.libraryTitle} description={t.libraryDescription} page="my-games/" noindex withAds={false}>
   <h1 class="text-3xl">{t.library}</h1>

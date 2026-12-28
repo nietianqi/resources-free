@@ -30,10 +30,26 @@
         "Two tiles with the same number merge into one. A tile merges only once per slide.",
         "Reach 2048 to win, then keep going for a higher score. The game ends when no tile can move."
       ],
+      "facts": [
+        "Nine new tiles out of ten are a 2, the tenth is a 4.",
+        "A merge scores the value of the new tile: two 64s give 128 points.",
+        "By the time you reach 2048 you have around 20,000 points.",
+        "Undo goes back a single move, so it cannot rescue a plan that failed long ago."
+      ],
       "tips": [
         "Keep your largest tile in one corner and never move it away.",
         "Build a row of descending numbers beside it, so merges can run in a chain.",
         "You can take back one move with the undo button."
+      ],
+      "stuck": [
+        {
+          "q": "My big tile left the corner. Can I still win?",
+          "a": "Yes, if you take it back quickly. Slide in the direction of that corner before a small tile settles there. If one is already in it, merge the small tile up first."
+        },
+        {
+          "q": "The board fills up around 512. What do I change?",
+          "a": "Use two directions for most moves and a third only when nothing else works. The fourth pulls your row away from the edge. Merge small tiles before you chase the next large one."
+        }
       ],
       "shots": [
         "The largest tile, 128, sits in the corner with 64 and 16 beside it."
@@ -50,10 +66,26 @@
         "两个相同的数字会合并成一个，每个方块在一次滑动中只合并一次。",
         "拼出 2048 即获胜，还可以继续挑战高分。没有方块能移动时游戏结束。"
       ],
+      "facts": [
+        "每十个新方块里，大约九个是 2，一个是 4。",
+        "合并得分等于新方块的数值，两个 64 合并得 128 分。",
+        "合出 2048 时，得分大约是两万。",
+        "只能撤销一步，挽救不了早就走错的布局。"
+      ],
       "tips": [
         "把最大的数字固定在一个角落，不要移开。",
         "在它旁边从大到小排成一行，这样可以连续合并。",
         "点击撤销按钮可以退回一步。"
+      ],
+      "stuck": [
+        {
+          "q": "最大的方块离开了角落，还有救吗？",
+          "a": "有，但要快。趁小方块还没占住，赶紧朝那个角落滑回去。如果已经被占，先把那个小方块合并变大。"
+        },
+        {
+          "q": "总在 512 左右填满棋盘，该怎么调整？",
+          "a": "大部分时间只用两个方向，走不动时才用第三个。第四个方向会把整排拉离边缘。先清理小方块，再追求更大的数字。"
+        }
       ],
       "shots": [
         "最大的 128 守在角落，旁边是 64 和 16。"
@@ -70,10 +102,26 @@
         "同じ数字の2枚が1枚になります。1回のスライドで合体できるのは各タイル1度だけです。",
         "2048を作れば勝ち。その後も続けて高得点を狙えます。動かせなくなると終了です。"
       ],
+      "facts": [
+        "新しいタイルは10回に9回が2、1回が4です。",
+        "合体すると新しいタイルの数が得点になります。64が2つなら128点です。",
+        "2048に届く頃には、得点は2万点ほどになっています。",
+        "戻せるのは1手だけ。ずっと前の失敗は取り消せません。"
+      ],
       "tips": [
         "一番大きいタイルは角に置き、動かさないようにします。",
         "その隣に大きい順で並べると、続けて合体できます。",
         "「元に戻す」ボタンで1手だけ戻せます。"
+      ],
+      "stuck": [
+        {
+          "q": "大きいタイルが角から離れました。まだ勝てますか。",
+          "a": "すぐに戻せば勝てます。小さいタイルが入る前に、その角の方向へ滑らせましょう。もう入ってしまったら、先にそれを合体させて大きくします。"
+        },
+        {
+          "q": "512あたりで盤が埋まってしまいます。",
+          "a": "ほとんどの手を2方向だけで進め、動けないときだけ3つ目を使います。4つ目は並びを端から離してしまいます。大きい数を狙う前に、小さいタイルを片づけましょう。"
+        }
       ],
       "shots": [
         "最大の128を角に置き、その隣に64と16を並べています。"
@@ -90,10 +138,26 @@
         "Dos fichas con el mismo número se unen en una. Cada ficha se une una sola vez por movimiento.",
         "Llega a 2048 para ganar y sigue jugando por más puntos. La partida acaba cuando no queda ningún movimiento."
       ],
+      "facts": [
+        "Nueve de cada diez fichas nuevas son un 2 y la décima, un 4.",
+        "Una unión puntúa el valor de la ficha nueva: dos 64 dan 128 puntos.",
+        "Cuando llegas a 2048 tienes unos 20.000 puntos.",
+        "Deshacer retrocede un solo movimiento: no salva un plan que falló hace rato."
+      ],
       "tips": [
         "Deja la ficha más alta en una esquina y no la muevas de ahí.",
         "Coloca a su lado los números de mayor a menor para unirlos en cadena.",
         "El botón de deshacer te permite volver una jugada atrás."
+      ],
+      "stuck": [
+        {
+          "q": "Mi ficha grande salió de la esquina. ¿Aún puedo ganar?",
+          "a": "Sí, si la devuelves pronto. Desliza hacia esa esquina antes de que se instale una pequeña. Si ya está ahí, primero hazla crecer con uniones."
+        },
+        {
+          "q": "El tablero se llena hacia el 512. ¿Qué cambio?",
+          "a": "Usa dos direcciones casi siempre y una tercera solo si no hay otra. La cuarta aparta tu fila del borde. Une las pequeñas antes de buscar la siguiente grande."
+        }
       ],
       "shots": [
         "La ficha mayor, 128, está en la esquina, con 64 y 16 a su lado."
@@ -110,10 +174,26 @@
         "Duas peças com o mesmo número viram uma só. Cada peça se junta uma única vez por movimento.",
         "Chegue a 2048 para vencer e continue por mais pontos. O jogo termina quando nada mais se move."
       ],
+      "facts": [
+        "Nove em cada dez peças novas são um 2, e a décima, um 4.",
+        "Uma união vale o número da peça nova: dois 64 dão 128 pontos.",
+        "Quando você chega a 2048, tem cerca de 20.000 pontos.",
+        "Desfazer volta um só movimento: não salva um plano que falhou há tempos."
+      ],
       "tips": [
         "Deixe a maior peça em um canto e não a tire de lá.",
         "Organize ao lado dela os números do maior para o menor, para juntá-los em sequência.",
         "O botão de desfazer volta uma jogada."
+      ],
+      "stuck": [
+        {
+          "q": "A minha peça grande saiu do canto. Ainda dá para vencer?",
+          "a": "Sim, se você a levar de volta logo. Deslize para aquele canto antes que uma pequena se instale. Se já estiver lá, primeiro faça-a crescer com uniões."
+        },
+        {
+          "q": "O tabuleiro enche perto do 512. O que mudo?",
+          "a": "Use duas direções quase sempre e uma terceira só se não houver outra. A quarta afasta a sua fileira da borda. Una as pequenas antes de buscar a próxima grande."
+        }
       ],
       "shots": [
         "A maior peça, 128, fica no canto, com 64 e 16 ao lado."

@@ -29,10 +29,26 @@
         "Bring the aces to the four places at the top and build each suit up to the king.",
         "Press the pile at the top left for new cards. Only a king may go to an empty column."
       ],
+      "facts": [
+        "Of the 52 cards, 28 are dealt to seven columns and 24 wait in the stock.",
+        "You may go through the stock as often as you like, on both levels.",
+        "A card can come back from the top places to the table.",
+        "The best time is kept separately for one card and for three cards."
+      ],
       "tips": [
         "Turn over face-down cards first. They matter more than quick points at the top.",
         "Do not empty a column before you have a king to put there.",
         "Undo is free, so try both ways when two moves look equally good."
+      ],
+      "stuck": [
+        {
+          "q": "Nothing moves any more. Is the game lost?",
+          "a": "Go through the stock once more and check every card against the table. Then see whether a card from the top places would help below. If neither works, undo a few moves or deal again."
+        },
+        {
+          "q": "In three-card mode I never reach the card I need.",
+          "a": "Take one card from the pile, even a less useful one. That shifts the order for the next pass, and other cards come to the top."
+        }
       ],
       "shots": [
         "Nine cards into the stock. The ace of spades can go straight to its pile."
@@ -48,10 +64,26 @@
         "把 A 放到上方四个位置，再按花色依次叠到 K。",
         "点击左上角的牌堆翻新牌。空列只能放 K。"
       ],
+      "facts": [
+        "52 张牌中，28 张发到七列，24 张留在牌堆。",
+        "两种难度下，牌堆都可以无限次重翻。",
+        "已收到上方的牌也可以拿回桌面。",
+        "翻一张和翻三张分别记录最快用时。"
+      ],
       "tips": [
         "优先翻开盖住的牌，这比急着往上收牌更重要。",
         "手上没有 K 时，不要急着清空一列。",
         "撤销不受限制，两步看起来一样好时，不妨都试试。"
+      ],
+      "stuck": [
+        {
+          "q": "没有牌能动了，这局输了吗？",
+          "a": "再翻一遍牌堆，逐张对照桌面。然后看看上方已收的牌拿下来有没有用。都不行就撤销几步，或重新发牌。"
+        },
+        {
+          "q": "翻三张时，总拿不到需要的那张牌。",
+          "a": "先从牌堆拿走一张，哪怕用处不大。下一轮的顺序就会错开，别的牌会翻到最上面。"
+        }
       ],
       "shots": [
         "牌堆翻了九张，黑桃 A 可以直接移到收牌区。"
@@ -67,10 +99,26 @@
         "Aを上の4か所に置き、同じスートをKまで積み上げます。",
         "左上の山札を押すとカードをめくります。空いた列に置けるのはKだけです。"
       ],
+      "facts": [
+        "52枚のうち28枚を7列に配り、24枚が山札になります。",
+        "どちらの難易度でも、山札は何周でもめくれます。",
+        "組札に送ったカードを場に戻すこともできます。",
+        "ベストタイムは1枚めくりと3枚めくりで別々に残ります。"
+      ],
       "tips": [
         "まず裏向きのカードを開くことを優先しましょう。",
         "置けるKがないうちは、列を空にしないほうが得です。",
         "元に戻すのは自由です。迷ったら両方試してみましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "動かせるカードがありません。負けですか。",
+          "a": "山札をもう1周して、1枚ずつ場と見比べます。次に、組札から戻すと役立つカードがないか確認を。だめなら数手戻すか、配り直しましょう。"
+        },
+        {
+          "q": "3枚めくりで、欲しいカードに届きません。",
+          "a": "あまり役に立たなくても、めくり札から1枚使いましょう。次の周で順番がずれ、別のカードが上に来ます。"
+        }
       ],
       "shots": [
         "山札を9枚めくったところ。スペードのAはすぐに組札へ送れます。"
@@ -86,10 +134,26 @@
         "Lleva los ases a los cuatro espacios de arriba y completa cada palo hasta el rey.",
         "Pulsa el mazo de arriba a la izquierda para sacar cartas. En una columna vacía solo cabe un rey."
       ],
+      "facts": [
+        "De las 52 cartas, 28 se reparten en siete columnas y 24 esperan en el mazo.",
+        "Puedes repasar el mazo tantas veces como quieras en los dos niveles.",
+        "Una carta puede volver de las casas de arriba a la mesa.",
+        "El mejor tiempo se guarda por separado para una y tres cartas."
+      ],
       "tips": [
         "Descubre primero las cartas tapadas: valen más que subir cartas deprisa.",
         "No vacíes una columna si no tienes un rey para ocuparla.",
         "Deshacer es gratis. Si dudas entre dos jugadas, prueba las dos."
+      ],
+      "stuck": [
+        {
+          "q": "Ya no se mueve nada. ¿Está perdida?",
+          "a": "Repasa el mazo una vez más y compara cada carta con la mesa. Luego mira si ayudaría bajar una de las casas. Si no, deshaz varias jugadas o reparte de nuevo."
+        },
+        {
+          "q": "Con tres cartas nunca llego a la que necesito.",
+          "a": "Usa una carta del mazo, aunque no sea la mejor. Eso cambia el orden de la siguiente vuelta y suben otras cartas."
+        }
       ],
       "shots": [
         "Nueve cartas del mazo. El as de picas puede subir directamente a su lugar."
@@ -105,10 +169,26 @@
         "Leve os ases para os quatro espaços do alto e complete cada naipe até o rei.",
         "Toque no monte no canto superior esquerdo para virar cartas. Só um rei pode ocupar uma coluna vazia."
       ],
+      "facts": [
+        "Das 52 cartas, 28 vão para sete colunas e 24 esperam no monte.",
+        "Você pode percorrer o monte quantas vezes quiser nos dois níveis.",
+        "Uma carta pode voltar das casas de cima para a mesa.",
+        "O melhor tempo é guardado separadamente para uma e três cartas."
+      ],
       "tips": [
         "Vire primeiro as cartas escondidas. Elas valem mais do que subir cartas depressa.",
         "Não esvazie uma coluna sem ter um rei para colocar nela.",
         "Desfazer é livre. Na dúvida entre duas jogadas, teste as duas."
+      ],
+      "stuck": [
+        {
+          "q": "Nada mais se move. Perdi?",
+          "a": "Percorra o monte mais uma vez e compare cada carta com a mesa. Depois veja se ajudaria descer uma das casas. Se não, desfaça algumas jogadas ou distribua de novo."
+        },
+        {
+          "q": "Com três cartas nunca chego à que preciso.",
+          "a": "Use uma carta do monte, mesmo que não seja a melhor. Isso muda a ordem da próxima volta, e outras cartas aparecem em cima."
+        }
       ],
       "shots": [
         "Nove cartas do monte. O ás de espadas pode ir direto para a sua pilha."

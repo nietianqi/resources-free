@@ -30,10 +30,26 @@
         "Three tiles with the same picture leave the tray.",
         "Clear the whole pile to reach the next level. Undo takes back the last tile."
       ],
+      "facts": [
+        "Level 1 has 21 tiles with five pictures. Each level adds nine tiles, up to 108.",
+        "One new picture joins at each level until all twelve are in play at level 8.",
+        "For every level there is a solution that never needs more than five of the seven places.",
+        "A level looks the same for every player and every time you restart it."
+      ],
       "tips": [
         "Before you take the first of a kind, look for the other two.",
         "Prefer tiles that uncover several others.",
         "Once the tray holds five tiles, only finish what you have started."
+      ],
+      "stuck": [
+        {
+          "q": "The tray filled up although I was careful. What went wrong?",
+          "a": "Usually there were four or five different pictures in it at once. Try to keep it at three. Take a new picture only if its two partners are free or lie under a single tile."
+        },
+        {
+          "q": "Can I undo after the tray is full?",
+          "a": "No, a full tray ends the attempt. Before that you can take back as many tiles as you like, so undo when the sixth place is taken and not later."
+        }
       ],
       "shots": [
         "Level 2: dark tiles are still covered, and the tray holds an apple and a drop."
@@ -50,10 +66,26 @@
         "三张图案相同的牌会从槽位中消失。",
         "清空整堆牌进入下一关。撤销可以放回上一张。"
       ],
+      "facts": [
+        "第 1 关有 21 张牌、五种图案，之后每关增加九张，最多 108 张。",
+        "每关增加一种图案，到第 8 关十二种全部登场。",
+        "每一关都有一种解法，最多只用到七个位置中的五个。",
+        "同一关对所有玩家都一样，重玩时也不会变。"
+      ],
       "tips": [
         "拿第一张之前，先找到另外两张在哪里。",
         "优先拿能露出更多牌的那一张。",
         "槽位里已有五张时，只补齐已经开始的组合。"
+      ],
+      "stuck": [
+        {
+          "q": "已经很小心了，托盘还是满了，问题在哪？",
+          "a": "多半是同时留了四五种图案。尽量控制在三种以内。只有另外两张已经露出，或只被一张牌压着时，才拿新图案。"
+        },
+        {
+          "q": "托盘满了还能撤销吗？",
+          "a": "不能，托盘一满这次尝试就结束了。在那之前可以无限撤销，所以第六个位置被占时就该撤销，别再拖。"
+        }
       ],
       "shots": [
         "第 2 关：变暗的牌还被压着，托盘里有一个苹果和一滴水。"
@@ -70,10 +102,26 @@
         "同じ絵柄が3枚そろうとトレイから消えます。",
         "山をすべて片付けると次のレベルへ。「元に戻す」で最後の1枚を戻せます。"
       ],
+      "facts": [
+        "レベル1は21枚、5種類。1レベルごとに9枚ずつ増え、最大108枚です。",
+        "絵柄は1レベルごとに1種類増え、レベル8で12種類がそろいます。",
+        "どのレベルにも、7枠のうち5枠しか使わない解き方があります。",
+        "同じレベルは誰が遊んでも、やり直しても同じ配置です。"
+      ],
       "tips": [
         "1枚目を取る前に、残りの2枚を探しましょう。",
         "複数のタイルが開くものを優先しましょう。",
         "トレイに5枚あるときは、すでに始めた組だけを仕上げましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "気をつけていたのにトレイが埋まりました。",
+          "a": "たいていは、4、5種類を同時に抱えたのが原因です。3種類までに抑えましょう。残り2枚が見えているか、上に1枚しかないときだけ新しい絵柄を取ります。"
+        },
+        {
+          "q": "トレイが埋まったあとでも戻せますか。",
+          "a": "できません。埋まった時点で終わりです。その前なら何枚でも戻せるので、6枠目が埋まったら戻しましょう。"
+        }
       ],
       "shots": [
         "レベル2。暗いタイルはまだ下敷きで、トレイにはリンゴとしずくがあります。"
@@ -90,10 +138,26 @@
         "Tres fichas con el mismo dibujo salen de la bandeja.",
         "Vacía el montón para pasar de nivel. Deshacer devuelve la última ficha."
       ],
+      "facts": [
+        "El nivel 1 tiene 21 fichas con cinco dibujos. Cada nivel suma nueve, hasta 108.",
+        "En cada nivel entra un dibujo más, hasta los doce en el nivel 8.",
+        "Todos los niveles tienen una solución que nunca ocupa más de cinco de los siete lugares.",
+        "Cada nivel es igual para todos y cada vez que lo reinicias."
+      ],
       "tips": [
         "Antes de tomar la primera de un tipo, busca las otras dos.",
         "Elige las fichas que destapan varias a la vez.",
         "Con cinco fichas en la bandeja, termina solo lo que ya has empezado."
+      ],
+      "stuck": [
+        {
+          "q": "La bandeja se llenó aunque tuve cuidado. ¿Qué falló?",
+          "a": "Casi siempre había cuatro o cinco dibujos distintos a la vez. Intenta quedarte en tres. Toma uno nuevo solo si sus dos parejas están libres o bajo una sola ficha."
+        },
+        {
+          "q": "¿Puedo deshacer con la bandeja llena?",
+          "a": "No, la bandeja llena termina el intento. Antes puedes devolver todas las fichas que quieras, así que deshaz cuando se ocupe el sexto lugar."
+        }
       ],
       "shots": [
         "Nivel 2: las fichas oscuras siguen tapadas y la bandeja tiene una manzana y una gota."
@@ -110,10 +174,26 @@
         "Três peças com o mesmo desenho saem da bandeja.",
         "Limpe a pilha toda para passar de nível. Desfazer devolve a última peça."
       ],
+      "facts": [
+        "O nível 1 tem 21 peças com cinco desenhos. Cada nível soma nove, até 108.",
+        "A cada nível entra mais um desenho, até os doze no nível 8.",
+        "Todo nível tem uma solução que nunca ocupa mais de cinco dos sete lugares.",
+        "Cada nível é igual para todos e toda vez que você recomeça."
+      ],
       "tips": [
         "Antes de pegar a primeira de um tipo, procure as outras duas.",
         "Prefira peças que descobrem várias outras.",
         "Com cinco peças na bandeja, termine só o que já começou."
+      ],
+      "stuck": [
+        {
+          "q": "A bandeja encheu mesmo com cuidado. O que deu errado?",
+          "a": "Quase sempre havia quatro ou cinco desenhos diferentes ao mesmo tempo. Tente ficar em três. Pegue um novo só se os dois pares estiverem livres ou sob uma única peça."
+        },
+        {
+          "q": "Posso desfazer com a bandeja cheia?",
+          "a": "Não, a bandeja cheia encerra a tentativa. Antes disso dá para devolver quantas peças quiser, então desfaça quando o sexto lugar for ocupado."
+        }
       ],
       "shots": [
         "Nível 2: as peças escuras ainda estão cobertas, e a bandeja tem uma maçã e uma gota."

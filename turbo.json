@@ -6,7 +6,7 @@
     "build": {
       "dependsOn": ["^build"],
       "inputs": ["$TURBO_DEFAULT$", ".env*"],
-      "env": ["CF_PAGES", "CF_PAGES_URL", "CF_PAGES_BRANCH", "PRODUCTION_BRANCH", "PUBLIC_*", "SITE_URL", "ADSENSE_PUBLISHER_ID"],
+      "env": ["CF_PAGES", "CF_PAGES_URL", "CF_PAGES_BRANCH", "PRODUCTION_BRANCH", "PUBLIC_*", "SITE_URL", "ADSENSE_PUBLISHER_ID", "INDEXNOW_KEY"],
       "outputs": ["dist/**"]
     },
     "test": { "dependsOn": ["^test"] },

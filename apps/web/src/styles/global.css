@@ -68,3 +68,7 @@
   .game-grid { display: grid; gap: 1.25rem 1rem; grid-template-columns: repeat(auto-fill, minmax(min(9.75rem, 42vw), 1fr)); }
   @media (min-width: 48rem) { .game-grid { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); } }
 }
+
+/* An ad place without an ad disappears, label included. An ad that arrives late brings it back. */
+[data-ad]:has(> ins[data-ad-status='unfilled']),
+[data-ad].ad-late:not(:has(> ins[data-ad-status='filled'])) { display: none; }

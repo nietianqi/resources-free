@@ -45,6 +45,20 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <script is:inline define:vars={{ here: lang, fallback: DEFAULT_LANG, pages: Object.fromEntries(available.map((l) => [l, path(l, page)])) }}>
+      // Addresses without a language open in the visitor's language: their earlier choice, or else the browser's.
+      // Addresses with a language never redirect, and neither do links within the site, so every version stays reachable.
+      (() => {
+        let choice = null;
+        try { choice = localStorage.getItem('lang'); } catch { /* storage is blocked */ }
+        const known = (navigator.languages || [navigator.language]).map((l) => l.toLowerCase().split('-')[0]).find((l) => pages[l]);
+        window.wantedLang = choice ? (pages[choice] ? choice : here) : known || here;
+        const inside = document.referrer.startsWith(location.origin + '/');
+        if (here === fallback && window.wantedLang !== here && !inside && location.pathname === pages[here]) {
+          location.replace(pages[window.wantedLang] + location.search + location.hash);
+        }
+      })();
+    </script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : (
@@ -79,7 +93,7 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-sun focus:p-3 focus:text-sun-ink">{t.skip}</a>
-    <div id="lang-hint" class="on-bar bg-link px-4 py-2 text-center text-page" hidden><a class="underline" href="/"></a></div>
+    <div id="lang-hint" class="on-bar bg-link px-4 py-2 text-center text-page" hidden><a class="underline" href="/" data-lang></a></div>
     <header class="on-bar bg-bar text-bar-ink">
       <div class="wrap flex flex-wrap items-center gap-x-6 gap-y-2 py-3">
         <a href={path(lang)} class="flex items-center gap-2 font-display text-2xl font-bold">
@@ -97,7 +111,7 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
             <span class="sr-only">{t.language}: </span>{LANGS[lang].label}
           </summary>
           <ul class="absolute right-0 z-40 mt-1 min-w-44 rounded-xl border border-line bg-surface p-1 text-ink shadow-lg">
-            {langs.map((l) => <li><a class="block rounded-lg px-3 py-2 hover:bg-page aria-[current=true]:font-bold" lang={LANGS[l].hreflang} hreflang={LANGS[l].hreflang} href={path(l, page)} aria-current={l === lang ? 'true' : undefined}>{LANGS[l].label}</a></li>)}
+            {langs.map((l) => <li><a class="block rounded-lg px-3 py-2 hover:bg-page aria-[current=true]:font-bold" data-lang={l} lang={LANGS[l].hreflang} hreflang={LANGS[l].hreflang} href={path(l, page)} aria-current={l === lang ? 'true' : undefined}>{LANGS[l].label}</a></li>)}
           </ul>
         </details>
         <div class="w-full md:ml-auto md:w-72"><SearchBox client:load lang={lang} t={searchText} /></div>
@@ -115,14 +129,34 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
       </div>
     </footer>
     <script is:inline define:vars={{ here: lang, pages: Object.fromEntries(available.map((l) => [l, { href: path(l, page), text: ui[l].switchTo, lang: LANGS[l].hreflang }])) }}>
-      // Offers the visitor's own language. It never redirects, so search engines and shared links stay put.
-      const wanted = (navigator.languages || []).map((l) => l.toLowerCase().split('-')[0]).find((l) => l === here || pages[l]);
-      if (wanted && wanted !== here) {
+      // Offers the visitor's own language on pages that did not switch by themselves.
+      const wanted = window.wantedLang;
+      if (wanted !== here && pages[wanted]) {
         const bar = document.getElementById('lang-hint');
         const link = bar.firstElementChild;
         Object.assign(link, { href: pages[wanted].href, textContent: pages[wanted].text, lang: pages[wanted].lang });
+        link.dataset.lang = wanted;
         bar.hidden = false;
       }
+      // Whoever picks a language keeps it.
+      addEventListener('click', (event) => {
+        const link = event.target.closest('a[data-lang]');
+        if (link) try { localStorage.setItem('lang', link.dataset.lang); } catch { /* storage is blocked */ }
+      });
+    </script>
+    <script>
+      import { path, toLang } from '../i18n/config.ts';
+      document.addEventListener('click', async (event) => {
+        const link = (event.target as Element).closest<HTMLAnchorElement>('a[data-surprise]');
+        if (!link || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        const lang = toLang(location.pathname.split('/')[1]);
+        // Loaded on demand, so pages stay light for everyone who does not press it.
+        const [{ recentPlays }, { surprise }, { loadCards }] = await Promise.all([import('../lib/db.ts'), import('../lib/random.ts'), import('../lib/search.ts')]);
+        const [cards, played] = await Promise.all([loadCards(lang).catch(() => []), recentPlays()]);
+        const slug = surprise(cards.map((c) => c.slug), played.map((p) => p.slug), link.dataset.surprise);
+        location.href = slug ? path(lang, `games/${slug}/`) : link.href;
+      });
     </script>
   </body>
 </html>

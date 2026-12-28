@@ -64,7 +64,7 @@ test('memory match: can be finished and keeps the result', async ({ page }) => {
   await page.reload();
   await expect(results.getByRole('link')).toHaveAttribute('href', '/zh/games/memory-match/');
   page.once('dialog', (dialog) => dialog.accept());
-  await page.locator('main button').click();
+  await page.getByRole('button', { name: '删除我的数据' }).click();
   await expect(results.getByRole('link')).toHaveCount(0);
 });
 

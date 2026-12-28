@@ -30,10 +30,26 @@
         "Yellow power-ups give you up to three guns. Red ones give you a life.",
         "You have three lives. After a hit you are safe for a moment but lose one gun."
       ],
+      "facts": [
+        "A drone gives 10 points, a rock 20 and a gunner 30.",
+        "Drones fall to one hit, gunners to four and rocks to five.",
+        "Almost one gunner or rock in three leaves a power-up. Drones never do.",
+        "With three guns, another yellow power-up is worth 50 points. You can hold up to five lives."
+      ],
       "tips": [
         "Stay near the bottom. It gives you more time to react.",
         "Keep moving sideways: gunners aim at the place where you are now.",
         "Take out gunners first. Their shots limit where you can go."
+      ],
+      "stuck": [
+        {
+          "q": "I run into shots that I did not see. What helps?",
+          "a": "Watch the space around your ship, not the enemies above. Your guns aim well enough by themselves, and the orange shots are slow and fly in a straight line."
+        },
+        {
+          "q": "Should I destroy everything?",
+          "a": "No. Enemies that leave at the bottom cost nothing. Let a rock pass if it would push you into a corner, and only chase it when you need a power-up."
+        }
       ],
       "shots": [
         "Your ship fires upwards by itself while drones come down and a gunner shoots back."
@@ -50,10 +66,26 @@
         "黄色道具最多增加到三门炮，红色道具增加一条生命。",
         "共有三条生命。被击中后短暂无敌，但会失去一门炮。"
       ],
+      "facts": [
+        "无人机 10 分，陨石 20 分，炮手 30 分。",
+        "无人机一击即毁，炮手要打四下，陨石要打五下。",
+        "击毁炮手或陨石时，约有三成机会掉落道具，无人机不会掉落。",
+        "已有三门炮时，再吃黄色道具得 50 分。生命最多五条。"
+      ],
       "tips": [
         "待在屏幕下方，反应时间更充裕。",
         "保持左右移动，炮手瞄准的是你当前的位置。",
         "优先击落炮手，它们的子弹会限制你的走位。"
+      ],
+      "stuck": [
+        {
+          "q": "总撞上没看见的子弹，怎么办？",
+          "a": "眼睛盯住飞船周围，而不是上方的敌人。火力会自己输出，橙色子弹很慢，而且走直线。"
+        },
+        {
+          "q": "需要把敌人全部消灭吗？",
+          "a": "不用。从底部离开的敌人不会扣任何东西。陨石会把你逼到角落时就放它过去，需要道具时再打。"
+        }
       ],
       "shots": [
         "飞船自动向上开火，无人机俯冲而来，炮手也在还击。"
@@ -70,10 +102,26 @@
         "黄色のアイテムで砲が最大3門に、赤いアイテムで命が増えます。",
         "命は3つ。被弾すると少しの間無敵になりますが、砲が1門減ります。"
       ],
+      "facts": [
+        "ドローンは10点、岩は20点、砲撃機は30点です。",
+        "ドローンは1発、砲撃機は4発、岩は5発で壊れます。",
+        "砲撃機と岩は3割ほどの確率でアイテムを落とします。ドローンは落としません。",
+        "砲が3門あるときに黄色を取ると50点。ライフは最大5つです。"
+      ],
       "tips": [
         "画面の下のほうにいると、反応する時間が増えます。",
         "横に動き続けましょう。砲台は今いる場所を狙います。",
         "まず砲台を倒しましょう。弾で逃げ場が狭くなります。"
+      ],
+      "stuck": [
+        {
+          "q": "見えていない弾に当たってしまいます。",
+          "a": "上の敵ではなく、自機の周りを見ましょう。弾は自動で出ていますし、オレンジの敵弾は遅く、まっすぐ飛びます。"
+        },
+        {
+          "q": "全部倒す必要がありますか。",
+          "a": "ありません。下へ抜けた敵で損をすることはありません。隅に追い込まれそうな岩は見送り、アイテムが欲しいときだけ狙いましょう。"
+        }
       ],
       "shots": [
         "自機は自動で撃ち続け、ドローンが降下し、砲撃機が撃ち返してきます。"
@@ -90,10 +138,26 @@
         "Las mejoras amarillas te dan hasta tres cañones. Las rojas, una vida.",
         "Tienes tres vidas. Tras un golpe eres inmune un momento, pero pierdes un cañón."
       ],
+      "facts": [
+        "Un dron da 10 puntos, una roca 20 y un artillero 30.",
+        "Los drones caen con un disparo, los artilleros con cuatro y las rocas con cinco.",
+        "Casi uno de cada tres artilleros o rocas deja una mejora. Los drones, nunca.",
+        "Con tres cañones, otra mejora amarilla vale 50 puntos. Puedes tener hasta cinco vidas."
+      ],
       "tips": [
         "Quédate cerca del borde inferior: tendrás más tiempo para reaccionar.",
         "Muévete siempre de lado, porque los cañones apuntan a donde estás ahora.",
         "Derriba primero los cañones. Sus disparos te quitan espacio."
+      ],
+      "stuck": [
+        {
+          "q": "Choco con disparos que no vi. ¿Qué ayuda?",
+          "a": "Mira el espacio alrededor de tu nave y no a los enemigos. Tus cañones disparan solos, y los tiros naranjas son lentos y van en línea recta."
+        },
+        {
+          "q": "¿Tengo que destruirlo todo?",
+          "a": "No. Los que salen por abajo no cuestan nada. Deja pasar una roca si te empuja a una esquina y persíguela solo cuando necesites una mejora."
+        }
       ],
       "shots": [
         "Tu nave dispara sola hacia arriba mientras bajan los drones y un cañón responde."
@@ -110,10 +174,26 @@
         "Reforços amarelos dão até três canhões. Os vermelhos dão uma vida.",
         "Você tem três vidas. Depois de um golpe fica protegido por um instante, mas perde um canhão."
       ],
+      "facts": [
+        "Um drone dá 10 pontos, uma rocha 20 e um artilheiro 30.",
+        "Os drones caem com um tiro, os artilheiros com quatro e as rochas com cinco.",
+        "Quase um em cada três artilheiros ou rochas deixa um bônus. Os drones, nunca.",
+        "Com três canhões, outro bônus amarelo vale 50 pontos. Dá para ter até cinco vidas."
+      ],
       "tips": [
         "Fique perto da parte de baixo: sobra mais tempo para reagir.",
         "Mova-se sempre para os lados, porque os canhões miram onde você está agora.",
         "Derrube primeiro os canhões. Os tiros deles limitam o seu caminho."
+      ],
+      "stuck": [
+        {
+          "q": "Bato em tiros que não vi. O que ajuda?",
+          "a": "Olhe o espaço em volta da nave, e não os inimigos. Os canhões atiram sozinhos, e os tiros laranja são lentos e vão em linha reta."
+        },
+        {
+          "q": "Preciso destruir tudo?",
+          "a": "Não. Os que saem por baixo não custam nada. Deixe passar uma rocha se ela empurra você para um canto e só a persiga quando precisar de um bônus."
+        }
       ],
       "shots": [
         "A sua nave atira sozinha para cima enquanto drones descem e um canhão revida."
