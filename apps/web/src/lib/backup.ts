@@ -3,8 +3,10 @@ import { db, type Best, type Favorite, type History, type Save } from './db.ts';
 export interface Backup { format: 'game-progress'; version: 1; favorites: Favorite[]; history: History[]; bests: Best[]; saves: Save[] }
 
 export async function createBackup(): Promise<Backup> {
-  const [favorites, history, bests, saves] = await Promise.all([db.favorites.toArray(), db.history.toArray(), db.bests.toArray(), db.saves.toArray()]);
-  return { format: 'game-progress', version: 1, favorites, history, bests, saves };
+  return db.transaction('r', db.tables, async (): Promise<Backup> => {
+    const [favorites, history, bests, saves] = await Promise.all([db.favorites.toArray(), db.history.toArray(), db.bests.toArray(), db.saves.toArray()]);
+    return { format: 'game-progress', version: 1, favorites, history, bests, saves };
+  });
 }
 
 const isTime = (value: unknown): value is number => Number.isFinite(value) && (value as number) >= 0;
@@ -20,14 +22,17 @@ export function readBackup(text: string, known: Set<string>): Backup | null {
   if (data?.format !== 'game-progress' || data.version !== 1) return null;
   const rows = <T extends { slug: string }>(list: T[] | undefined, valid: (row: T) => boolean): T[] =>
     (Array.isArray(list) ? list : []).filter((row) => row && known.has(row.slug) && valid(row));
-  return {
+  const backup: Backup = {
     format: 'game-progress',
     version: 1,
     favorites: rows(data.favorites, (r) => isTime(r.addedAt)).map(({ slug, addedAt }) => ({ slug, addedAt })),
     history: rows(data.history, (r) => Number.isInteger(r.plays) && r.plays > 0 && isTime(r.lastPlayed)).map(({ slug, plays, lastPlayed }) => ({ slug, plays, lastPlayed })),
-    bests: rows(data.bests, (r) => typeof r.mode === 'string' && r.mode.length <= 40 && isTime(r.score) && isTime(r.at)).map(({ slug, mode, score, at }) => ({ slug, mode, score, at })),
+    bests: rows(data.bests, (r) => typeof r.mode === 'string' && r.mode.length > 0 && r.mode.length <= 32 && isTime(r.score) && isTime(r.at)).map(({ slug, mode, score, at }) => ({ slug, mode, score, at })),
     saves: rows(data.saves, (r) => r.data != null && isTime(r.at)).map(({ slug, data: saved, at }) => ({ slug, data: saved, at })),
   };
+  const lists = [data.favorites, data.history, data.bests, data.saves];
+  const valid = backup.favorites.length + backup.history.length + backup.bests.length + backup.saves.length;
+  return valid || lists.every((list) => Array.isArray(list) && !list.length) ? backup : null;
 }
 
 /** The better of two scores. In some games the lower number wins. */

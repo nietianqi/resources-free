@@ -10,6 +10,12 @@ describe('backup files', () => {
   it('rejects anything else', () => {
     for (const text of ['', 'null', '[]', '{}', '{"format":"other","version":1}', file({ version: 2 })]) expect(readBackup(text, new Set(['snake']))).toBeNull();
   });
+  it('does not report an import when all records are malformed or unknown', () => {
+    const known = new Set(['snake']);
+    expect(readBackup(file({}), known)).toBeNull();
+    expect(readBackup(file({ favorites: [{ slug: 'removed', addedAt: 1 }] }), known)).toBeNull();
+    expect(readBackup(file({ favorites: [], history: [], saves: [], bests: [] }), known)).not.toBeNull();
+  });
   it('keeps valid rows of known games only', () => {
     const at = 5;
     const backup = readBackup(file({

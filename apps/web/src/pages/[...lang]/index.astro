@@ -3,24 +3,27 @@ import AdSlot from '../../components/AdSlot.astro';
 import GameCard from '../../components/GameCard.tsx';
 import GameGrid from '../../components/GameGrid.astro';
 import { site } from '../../config/site.ts';
-import { collection, collectionIds } from '../../i18n/collections.ts';
+import CollectionGrid from '../../components/CollectionGrid.astro';
 import { LANGS, path, toLang } from '../../i18n/config.ts';
 import { categoryText, fill, pick, ui } from '../../i18n/ui.ts';
 import PlayerRails from '../../islands/PlayerRails.tsx';
 import Base from '../../layouts/Base.astro';
-import { dailyHref, games, inCategory, isSmall, newest, toCard, usedCategories } from '../../lib/games.ts';
+import { dailyHref, games, inCategory, newest, toCard, usedCategories } from '../../lib/games.ts';
 import { langPaths } from '../../lib/routes.ts';
 
 export const getStaticPaths = langPaths;
 const lang = toLang(Astro.params.lang);
 const t = ui[lang];
-const [lead, ...rest] = games.slice(0, 5).map((game) => toCard(game, lang));
+const featured = games.slice(0, 5);
+const [lead, ...rest] = featured.map((game) => toCard(game, lang));
 // "New" only says something once the site holds more than the first batch.
 const compact = games.length <= 15;
-// A category with one or two games would leave a row almost empty, so small ones share a section.
-const small = compact ? [] : usedCategories.filter(isSmall);
-const more = compact ? games.slice(5) : games.filter((game) => small.includes(game.category));
-const showNewest = !compact && new Set(games.map((g) => g.added)).size > 1;
+const arrivals = !compact && new Set(games.map((g) => g.added)).size > 1
+  ? newest.filter((game) => !featured.includes(game)).slice(0, 5) : [];
+const remaining = games.filter((game) => !featured.includes(game) && !arrivals.includes(game));
+const sections = usedCategories.map((id) => ({ id, items: remaining.filter((game) => game.category === id) }));
+const small = sections.filter(({ items }) => compact || items.length < 3).map(({ id }) => id);
+const more = remaining.filter((game) => small.includes(game.category));
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -30,48 +33,63 @@ const jsonLd = {
 };
 ---
 <Base lang={lang} title={`${site.name}: ${t.homeTitle}`} description={t.homeDescription} page="" jsonLd={jsonLd}>
-  <h1 class="text-3xl md:text-4xl">{t.homeHeading}</h1>
-  <p class="mt-1 max-w-prose text-soft">{t.homeLead}</p>
-  <nav class="mt-4 flex flex-wrap gap-2" aria-label={t.category}>
+  <div class="flex items-center justify-between gap-3">
+    <div>
+      <h1 class="text-2xl md:text-4xl">{t.homeHeading}</h1>
+      <p class="mt-1 hidden max-w-prose text-soft sm:block">{t.homeLead}</p>
+    </div>
+    <a class="btn-quiet shrink-0 gap-2 text-sm font-bold" href={path(lang, 'games/')} data-surprise>
+      <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h3c5 0 7 12 12 12h3m-3-3 3 3-3 3M3 18h3c2 0 3-2 4-3.5M14 9c1.5-2 2-3 4-3h3m-3-3 3 3-3 3" /></svg>
+      {t.surprise}
+    </a>
+  </div>
+  <nav class="mt-3 flex gap-2 overflow-x-auto py-1 text-sm md:mt-4 lg:flex-wrap [&>a]:shrink-0" aria-label={t.category}>
     <a class="btn-sun" href={path(lang, 'games/')}>{t.allGames} <span class="text-sm font-normal">{games.length}</span></a>
-    <a class="btn-quiet" href={path(lang, 'games/')} data-surprise>{t.surprise}</a>
     {usedCategories.map((id) => (
       <a class="btn-quiet gap-2" href={path(lang, `category/${id}/`)}>{categoryText[lang][id].name} <span class="text-sm text-soft">{inCategory(id).length}</span></a>
     ))}
   </nav>
-  <div class="mt-6 grid gap-x-4 gap-y-6 lg:grid-cols-2">
-    {lead && <GameCard game={lead} lang={lang} big eager />}
-    <ul class="grid grid-cols-2 content-start gap-x-4 gap-y-5">
+  <div class="mt-3 grid gap-4 md:grid-cols-2 md:mt-5">
+    {lead && (
+      <a class="spotlight group relative isolate flex min-h-52 items-end overflow-hidden rounded-2xl bg-bar p-4 text-white sm:min-h-64 md:p-5 lg:p-7" href={path(lang, `games/${lead.slug}/`)}>
+        <img class="absolute inset-0 -z-20 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" src={`/covers/${lead.slug}.svg`} alt="" width="640" height="400" fetchpriority="high" />
+        <span class="flex w-full flex-wrap items-center justify-between gap-3">
+          <span class="min-w-0 flex-1">
+            <strong class="block font-display text-2xl leading-tight lg:text-4xl">{lead.title}</strong>
+            <span class="mt-2 hidden text-sm leading-snug text-white/90 lg:block">{lead.tagline}</span>
+          </span>
+          <span class="grid size-12 shrink-0 place-items-center rounded-full bg-sun text-sun-ink shadow-lg group-hover:bg-white md:size-14">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z" /></svg>
+          </span>
+        </span>
+      </a>
+    )}
+    <ul class="grid grid-cols-2 content-start gap-3 md:gap-4">
       {rest.slice(0, 4).map((game) => <li><GameCard game={game} lang={lang} eager /></li>)}
     </ul>
   </div>
   {games.filter((game) => game.daily).map((game) => (
-    <a class="mt-6 flex items-center gap-4 rounded-xl border border-line bg-surface p-3 hover:border-link" href={path(lang, dailyHref(game))}>
-      <img class="rounded-lg" src={`/covers/${game.slug}.svg`} alt="" width="112" height="70" loading="lazy" />
+    <a class="mt-5 flex items-center gap-4 rounded-2xl bg-bar p-3 text-bar-ink hover:bg-bar-field md:px-5" href={path(lang, dailyHref(game))}>
+      <img class="w-16 rounded-lg md:w-24" src={`/covers/${game.slug}.svg`} alt="" width="112" height="70" loading="lazy" />
       <span class="min-w-0">
         <strong class="block font-display text-xl">{fill(t.dailyTitle, { title: toCard(game, lang).title })}</strong>
-        <span class="text-soft">{t.dailyLead}</span>
+        <span class="text-sm text-bar-soft">{t.dailyLead}</span>
       </span>
+      <svg class="ml-auto mr-1 shrink-0 text-sun" aria-hidden="true" width="22" height="22" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 10h15m-6-6 6 6-6 6"/></svg>
     </a>
   ))}
   <PlayerRails client:idle lang={lang} t={pick(t, 'recent', 'forYou')} />
   <section class="mt-10">
-    <h2 class="mb-4 text-2xl">{t.collections}</h2>
-    <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      {collectionIds.map((id) => collection(id, lang)).map(({ id, name, games: picks }) => (
-        <li>
-          <a class="group block h-full rounded-xl border border-line bg-surface p-3 hover:border-link" href={path(lang, `collections/${id}/`)}>
-            <span class="grid grid-cols-3 gap-1.5">{picks.slice(0, 3).map(({ slug }) => <img class="aspect-[8/5] w-full rounded-md object-cover" src={`/covers/${slug}.svg`} alt="" width="640" height="400" loading="lazy" decoding="async" />)}</span>
-            <strong class="mt-2 block font-display text-lg leading-tight group-hover:text-link">{name}</strong>
-          </a>
-        </li>
-      ))}
-    </ul>
+    <div class="mb-4 flex items-center justify-between gap-3">
+      <h2 class="text-2xl">{t.collections}</h2>
+      <a class="shrink-0 text-link hover:underline" href={path(lang, 'collections/')}>{t.seeAll}</a>
+    </div>
+    <CollectionGrid lang={lang} />
   </section>
-  {showNewest && (
+  {arrivals.length > 0 && (
     <section class="mt-10">
       <h2 class="mb-4 text-2xl">{t.newest}</h2>
-      <GameGrid cards={newest.slice(0, 10).map((g) => toCard(g, lang))} lang={lang} />
+      <GameGrid cards={arrivals.map((g) => toCard(g, lang))} lang={lang} />
     </section>
   )}
   <AdSlot name="home" t={t} class="mt-10" />
@@ -81,13 +99,13 @@ const jsonLd = {
       <GameGrid cards={more.map((g) => toCard(g, lang))} lang={lang} />
     </section>
   )}
-  {!compact && usedCategories.filter((id) => !small.includes(id)).map((category) => (
+  {!compact && sections.filter(({ id }) => !small.includes(id)).map(({ id: category, items }) => (
     <section class="mt-10">
       <div class="mb-4 flex items-baseline justify-between gap-4">
         <h2 class="text-2xl">{categoryText[lang][category].name}</h2>
         <a class="whitespace-nowrap text-link underline-offset-4 hover:underline" href={path(lang, `category/${category}/`)}>{t.seeAll}<span class="sr-only">: {categoryText[lang][category].name}</span></a>
       </div>
-      <GameGrid cards={inCategory(category).slice(0, 10).map((g) => toCard(g, lang))} lang={lang} />
+      <GameGrid cards={items.slice(0, 10).map((g) => toCard(g, lang))} lang={lang} />
     </section>
   ))}
 </Base>

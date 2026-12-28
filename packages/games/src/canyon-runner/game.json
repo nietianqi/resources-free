@@ -54,7 +54,11 @@
       ],
       "shots": [
         "In the air: two coins ahead and the first dark rock on the ground."
-      ]
+      ],
+      "aliases": [
+        "endless runner"
+      ],
+      "seoDescription": "Leap the rocks, duck the birds and see how far the canyon goes. The pace doubles over the first 1,000 metres and then stays the same."
     },
     "zh": {
       "title": "峡谷跑酷",
@@ -91,7 +95,12 @@
       ],
       "shots": [
         "跳在半空：前方有两枚金币，地面上是第一块黑色岩石。"
-      ]
+      ],
+      "aliases": [
+        "跳跃",
+        "跑酷"
+      ],
+      "seoDescription": "跳过岩石，躲开飞鸟，看看你能在峡谷里跑多远。前 1000 米内速度逐渐翻倍，之后保持不变。"
     },
     "ja": {
       "title": "キャニオンランナー",
@@ -128,7 +137,11 @@
       ],
       "shots": [
         "ジャンプ中。前方にコインが2枚、地面には最初の黒い岩が見えます。"
-      ]
+      ],
+      "aliases": [
+        "ランゲーム"
+      ],
+      "seoDescription": "岩を跳び、鳥をかわし、どこまで走れるか挑戦。最初の1,000メートルで速さは2倍になり、その後は一定です。"
     },
     "es": {
       "title": "Corredor del Cañón",
@@ -165,7 +178,11 @@
       ],
       "shots": [
         "En pleno salto: dos monedas delante y la primera roca oscura en el suelo."
-      ]
+      ],
+      "aliases": [
+        "carrera infinita"
+      ],
+      "seoDescription": "Salta las rocas, esquiva los pájaros y mira hasta dónde llegas. El ritmo se duplica en los primeros 1000 metros y luego se mantiene."
     },
     "pt": {
       "title": "Corredor do Cânion",
@@ -202,7 +219,11 @@
       ],
       "shots": [
         "No ar: duas moedas à frente e a primeira rocha escura no chão."
-      ]
+      ],
+      "aliases": [
+        "corrida infinita"
+      ],
+      "seoDescription": "Pule as pedras, desvie dos pássaros e veja até onde você chega. O ritmo dobra nos primeiros 1000 metros e depois se mantém."
     }
   }
 }

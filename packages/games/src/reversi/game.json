@@ -53,7 +53,12 @@
       ],
       "shots": [
         "Black is behind 5 to 11. The small dots show where a disc may go."
-      ]
+      ],
+      "aliases": [
+        "disk flipping"
+      ],
+      "seoTitle": "Reversi against the computer in three difficulties",
+      "seoDescription": "Trap a line of discs and turn it over. Three computer opponents. The game starts with four discs in the middle, and there are 60 moves at most."
     },
     "zh": {
       "title": "黑白棋",
@@ -88,7 +93,13 @@
       ],
       "shots": [
         "黑方 5 比 11 落后，小圆点标出可以落子的位置。"
-      ]
+      ],
+      "aliases": [
+        "翻转棋",
+        "反棋"
+      ],
+      "seoTitle": "黑白棋人机对战，挑战三种难度",
+      "seoDescription": "夹住对方的棋子把它们翻过来，三档电脑对手。开局中央有四枚棋子，最多下 60 步。"
     },
     "ja": {
       "title": "リバーシ",
@@ -123,7 +134,13 @@
       ],
       "shots": [
         "黒が5対11で劣勢。小さな点は石を置ける場所です。"
-      ]
+      ],
+      "aliases": [
+        "リバーシ",
+        "石取り"
+      ],
+      "seoTitle": "リバーシ｜3段階の強さでコンピューターと対戦",
+      "seoDescription": "石をはさんで裏返そう。コンピューターは3段階の強さ。中央に4枚置いた状態で始まり、最長でも60手で終わります。"
     },
     "es": {
       "title": "Reversi",
@@ -158,7 +175,12 @@
       ],
       "shots": [
         "Las negras pierden 5 a 11. Los puntos pequeños indican dónde se puede jugar."
-      ]
+      ],
+      "aliases": [
+        "voltear fichas"
+      ],
+      "seoTitle": "Reversi contra el ordenador con tres niveles",
+      "seoDescription": "Encierra una línea de fichas y dales la vuelta. Tres rivales controlados por la computadora. Fácil juega a menudo al azar y, si no, elige lo que voltea más fichas."
     },
     "pt": {
       "title": "Reversi",
@@ -193,7 +215,12 @@
       ],
       "shots": [
         "As pretas perdem por 5 a 11. Os pontinhos mostram onde se pode jogar."
-      ]
+      ],
+      "aliases": [
+        "virar peças"
+      ],
+      "seoTitle": "Reversi contra o computador em três níveis",
+      "seoDescription": "Prenda uma linha de peças e vire todas. Três adversários no computador. A partida começa com quatro peças no centro e tem no máximo 60 jogadas."
     }
   }
 }

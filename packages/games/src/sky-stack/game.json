@@ -53,7 +53,11 @@
       ],
       "shots": [
         "Three floors up. The next one is sliding in from the side."
-      ]
+      ],
+      "aliases": [
+        "stacking game"
+      ],
+      "seoDescription": "One button, one tower: drop each floor exactly on the last. The first floor covers a little more than half of the screen width."
     },
     "zh": {
       "title": "叠高楼",
@@ -89,7 +93,12 @@
       ],
       "shots": [
         "已经叠了三层，下一层正从侧面滑过来。"
-      ]
+      ],
+      "aliases": [
+        "盖楼",
+        "叠叠高"
+      ],
+      "seoDescription": "一个按键，一座高楼：让每一层正好落在上一层。第一层的宽度略超过画面的一半。"
     },
     "ja": {
       "title": "スカイスタック",
@@ -125,7 +134,11 @@
       ],
       "shots": [
         "3階まで積み上げ、次の階が横から滑ってきます。"
-      ]
+      ],
+      "aliases": [
+        "積み上げ"
+      ],
+      "seoDescription": "ボタン1つでタワー作り。階をぴったり重ねよう。最初の階は画面の幅の半分より少し広めです。"
     },
     "es": {
       "title": "Torre al cielo",
@@ -161,7 +174,11 @@
       ],
       "shots": [
         "Tres pisos arriba. El siguiente se acerca deslizándose."
-      ]
+      ],
+      "aliases": [
+        "apilar bloques"
+      ],
+      "seoDescription": "Un botón y una torre: suelta cada piso justo encima del anterior. El primer piso ocupa algo más de la mitad del ancho."
     },
     "pt": {
       "title": "Torre no céu",
@@ -197,7 +214,11 @@
       ],
       "shots": [
         "Três andares empilhados. O próximo vem deslizando de lado."
-      ]
+      ],
+      "aliases": [
+        "empilhar blocos"
+      ],
+      "seoDescription": "Um botão e uma torre: solte cada andar bem em cima do anterior. O primeiro andar ocupa um pouco mais da metade da largura."
     }
   }
 }

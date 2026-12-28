@@ -93,6 +93,9 @@
       "shots": [
         "Level 1 after three pours: blue has its own tube and the last tube is still empty.",
         "Level 5 with five colors. Each color carries its own sign."
+      ],
+      "aliases": [
+        "water sort"
       ]
     },
     "zh": {
@@ -168,6 +171,10 @@
       "shots": [
         "第 1 关倒了三次之后：蓝色有了自己的试管，最后一根仍然空着。",
         "第 5 关有五种颜色，每种颜色都带有自己的符号。"
+      ],
+      "aliases": [
+        "水排序",
+        "试管"
       ]
     },
     "ja": {
@@ -243,6 +250,9 @@
       "shots": [
         "レベル1、3回注いだあと。青は1本にまとまり、最後の試験管はまだ空です。",
         "5色のレベル5。色ごとに記号が付いています。"
+      ],
+      "aliases": [
+        "水の並べ替え"
       ]
     },
     "es": {
@@ -318,6 +328,9 @@
       "shots": [
         "Nivel 1 tras tres pasos: el azul ya tiene su tubo y el último sigue vacío.",
         "Nivel 5 con cinco colores. Cada color lleva su propio signo."
+      ],
+      "aliases": [
+        "ordenar líquidos"
       ]
     },
     "pt": {
@@ -393,6 +406,9 @@
       "shots": [
         "Nível 1 depois de três passos: o azul já tem o seu tubo e o último continua vazio.",
         "Nível 5 com cinco cores. Cada cor tem o seu próprio sinal."
+      ],
+      "aliases": [
+        "separar líquidos"
       ]
     }
   }

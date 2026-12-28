@@ -91,6 +91,9 @@
       "shots": [
         "An early fight around the center. The dot marks the latest stone.",
         "Hard level: white has three in a row with both ends open. Black has to block now."
+      ],
+      "aliases": [
+        "five in a row"
       ]
     },
     "zh": {
@@ -164,6 +167,10 @@
       "shots": [
         "围绕中心的开局争夺，圆点标出最后一手。",
         "困难难度：白棋已成两端都空的三连，黑棋必须马上挡。"
+      ],
+      "aliases": [
+        "五子",
+        "连五"
       ]
     },
     "ja": {
@@ -237,6 +244,9 @@
       "shots": [
         "中央での序盤の攻防。印の付いた石が最後の一手です。",
         "「むずかしい」の局面。白の三連は両端が空いており、黒はすぐに止める必要があります。"
+      ],
+      "aliases": [
+        "ごもくならべ"
       ]
     },
     "es": {
@@ -310,6 +320,9 @@
       "shots": [
         "Lucha inicial en el centro. El punto marca la última piedra.",
         "Nivel difícil: las blancas tienen tres con los dos extremos libres. Las negras deben bloquear ya."
+      ],
+      "aliases": [
+        "cinco en raya"
       ]
     },
     "pt": {
@@ -383,6 +396,9 @@
       "shots": [
         "Disputa inicial no centro. O ponto marca a última pedra.",
         "Nível difícil: as brancas têm três com as duas pontas livres. As pretas precisam bloquear agora."
+      ],
+      "aliases": [
+        "cinco em linha"
       ]
     }
   }

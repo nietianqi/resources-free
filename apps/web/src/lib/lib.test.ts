@@ -12,7 +12,7 @@ import { createSearch } from './search.ts';
 const published = allGames.filter((game) => game.status === 'published');
 
 const card = (slug: string, category: Card['category'], tags: string[], rank: number): Card =>
-  ({ slug, title: slug, en: slug, tagline: '', category, tags, rank, input: ['touch'], scoreUnit: 'score', added: '2026-01-01' });
+  ({ slug, title: slug, en: slug, tagline: '', category, tags, rank, input: ['touch'], scoreOrder: 'high', scoreUnit: 'score', added: '2026-01-01' });
 
 describe('catalog', () => {
   it('has unique ranks and supported language keys', () => {
@@ -89,6 +89,11 @@ describe('search', () => {
     '%s: %s finds %s', (lang, query, slug) => {
       const search = createSearch(published.map((g) => toCard(g, lang)));
       expect(search(query).slice(0, 3).map((g) => g.slug)).toContain(slug);
+    });
+  it.each([['zh', '塔防', 'crystal-defense'], ['ja', 'ナンプレ', 'sudoku'], ['en', 'coffee shop', 'corner-cafe'], ['pt', 'cobrinha', 'snake'], ['es', 'buscaminas', 'minesweeper'], ['zh', '２０４８', 'number-merge-2048']] as const)(
+    'finds local names and categories in %s: %s', (lang, query, slug) => {
+      const search = createSearch(published.map((game) => toCard(game, lang)));
+      expect(search(query)[0].slug).toBe(slug);
     });
   it('scales to a thousand games', () => {
     const many = Array.from({ length: 1000 }, (_, i) => card(`game-${i}`, 'arcade', ['tag'], i));

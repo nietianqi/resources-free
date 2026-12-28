@@ -53,7 +53,12 @@
       ],
       "shots": [
         "The result of day 3: 36 guests, but only 30 cups of coffee."
-      ]
+      ],
+      "aliases": [
+        "coffee shop",
+        "tycoon"
+      ],
+      "seoDescription": "Fourteen days, one coffee machine: set prices, read the weather, make a profit. You start with 80 in cash. Rent takes 15 every day, whatever you sell."
     },
     "zh": {
       "title": "街角咖啡馆",
@@ -89,7 +94,13 @@
       ],
       "shots": [
         "第 3 天的结算：来了 36 位客人，却只准备了 30 杯咖啡。"
-      ]
+      ],
+      "aliases": [
+        "咖啡店",
+        "开店",
+        "经营"
+      ],
+      "seoDescription": "十四天，一台咖啡机：定价格、看天气、赚利润。开局资金 80，不管卖出多少，每天都要付 15 租金。"
     },
     "ja": {
       "title": "街角カフェ",
@@ -125,7 +136,12 @@
       ],
       "shots": [
         "3日目の結果。お客さん36人に対し、用意したコーヒーは30杯でした。"
-      ]
+      ],
+      "aliases": [
+        "喫茶店",
+        "カフェ経営"
+      ],
+      "seoDescription": "14日間とコーヒーマシン1台。値段を決め、天気を読み、利益を出そう。所持金は80から。売れ行きに関係なく毎日15の家賃がかかります。"
     },
     "es": {
       "title": "Café de la esquina",
@@ -161,7 +177,11 @@
       ],
       "shots": [
         "Resultado del día 3: 36 clientes, pero solo 30 tazas de café."
-      ]
+      ],
+      "aliases": [
+        "gestión de cafetería"
+      ],
+      "seoDescription": "Catorce días y una cafetera: fija precios, mira el clima y gana dinero. Empiezas con 80. El alquiler cuesta 15 cada día, vendas lo que vendas."
     },
     "pt": {
       "title": "Café da esquina",
@@ -197,7 +217,11 @@
       ],
       "shots": [
         "Resultado do dia 3: 36 clientes, mas só 30 xícaras de café."
-      ]
+      ],
+      "aliases": [
+        "administrar cafeteria"
+      ],
+      "seoDescription": "Catorze dias e uma máquina de café: defina preços, veja o tempo e lucre. Você começa com 80. O aluguel custa 15 por dia, venda o que vender."
     }
   }
 }

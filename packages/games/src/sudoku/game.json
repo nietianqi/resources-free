@@ -112,6 +112,9 @@
       "shots": [
         "Pencil notes in the three upper boxes of a medium grid.",
         "A second 1 in the same row: both digits turn red at once."
+      ],
+      "aliases": [
+        "number place"
       ]
     },
     "zh": {
@@ -205,6 +208,10 @@
       "shots": [
         "中等难度盘面，上方三个宫写满了铅笔笔记。",
         "同一行出现第二个 1，两个数字立即变红。"
+      ],
+      "aliases": [
+        "九宫格",
+        "數獨"
       ]
     },
     "ja": {
@@ -298,6 +305,10 @@
       "shots": [
         "「ふつう」の盤面。上の3ブロックに候補をメモしています。",
         "同じ行に2つ目の1を入れると、両方の数字がすぐ赤くなります。"
+      ],
+      "aliases": [
+        "ナンプレ",
+        "すうどく"
       ]
     },
     "es": {
@@ -391,6 +402,9 @@
       "shots": [
         "Notas a lápiz en las tres cajas superiores de un tablero medio.",
         "Un segundo 1 en la misma fila: los dos se ponen rojos al instante."
+      ],
+      "aliases": [
+        "sudokus"
       ]
     },
     "pt": {
@@ -484,6 +498,9 @@
       "shots": [
         "Notas a lápis nas três caixas de cima de um tabuleiro médio.",
         "Um segundo 1 na mesma linha: os dois ficam vermelhos na hora."
+      ],
+      "aliases": [
+        "sudoku clássico"
       ]
     }
   }

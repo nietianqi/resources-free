@@ -24,6 +24,7 @@ const width = (row: string, kind: BoardKind) => (kind === 'tiles' ? row.split(' 
 
 const text = z.object({
   title: z.string().trim().min(2).max(60),
+  aliases: z.array(z.string().trim().min(1).max(60)).max(10).default([]),
   tagline: z.string().trim().min(8).max(110),
   description: z.string().trim().min(40),
   howTo: z.array(z.string().trim().min(5)).min(2),

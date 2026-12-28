@@ -52,7 +52,11 @@
       ],
       "shots": [
         "Two turns in: the next three pieces wait below the board, among them the large square."
-      ]
+      ],
+      "aliases": [
+        "block puzzle"
+      ],
+      "seoDescription": "Place three pieces at a time and clear full rows and columns. There are 27 pieces, counting every rotation, from a single cell to the three by three square."
     },
     "zh": {
       "title": "方块填格",
@@ -88,7 +92,12 @@
       ],
       "shots": [
         "两轮之后：棋盘下方是接下来的三块，其中有最占地方的大方块。"
-      ]
+      ],
+      "aliases": [
+        "方块消除",
+        "拼方块"
+      ],
+      "seoDescription": "每次放三块，填满整行整列就能消除。共有 27 种方块（不同朝向分开算），小到一格，大到 3×3 的大方块。"
     },
     "ja": {
       "title": "ブロックフィット",
@@ -124,7 +133,11 @@
       ],
       "shots": [
         "2巡したところ。盤の下に次の3ピースがあり、大きな正方形も控えています。"
-      ]
+      ],
+      "aliases": [
+        "ブロックパズル"
+      ],
+      "seoDescription": "3つのピースを置いて、行や列をそろえて消そう。ピースは向き違いも数えて27種類。1マスから3×3の正方形まであります。"
     },
     "es": {
       "title": "Encaja bloques",
@@ -160,7 +173,11 @@
       ],
       "shots": [
         "Tras dos rondas: abajo esperan tres piezas, entre ellas el cuadrado grande."
-      ]
+      ],
+      "aliases": [
+        "rompecabezas de bloques"
+      ],
+      "seoDescription": "Coloca tres piezas cada vez y completa filas y columnas para borrarlas. Hay 27 piezas, contando cada orientación, desde una casilla hasta el cuadrado de tres por tres."
     },
     "pt": {
       "title": "Encaixe os blocos",
@@ -196,7 +213,11 @@
       ],
       "shots": [
         "Depois de duas rodadas: embaixo esperam três peças, entre elas o quadrado grande."
-      ]
+      ],
+      "aliases": [
+        "quebra-cabeça de blocos"
+      ],
+      "seoDescription": "Coloque três peças por vez e complete linhas e colunas para limpar. São 27 peças, contando cada orientação, de uma casa até o quadrado de três por três."
     }
   }
 }

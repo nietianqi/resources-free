@@ -91,6 +91,10 @@
       "shots": [
         "Four by four: the light tiles, 4 and 11, are already in their places.",
         "Five by five: 24 tiles and a longer way home."
+      ],
+      "aliases": [
+        "sliding puzzle",
+        "15 puzzle"
       ]
     },
     "zh": {
@@ -164,6 +168,10 @@
       "shots": [
         "4×4：颜色较浅的 4 和 11 已经在正确位置。",
         "5×5：24 个方块，归位的路更长。"
+      ],
+      "aliases": [
+        "滑块",
+        "十五拼图"
       ]
     },
     "ja": {
@@ -237,6 +245,9 @@
       "shots": [
         "4×4。明るい色の4と11は、すでに正しい位置にあります。",
         "5×5。タイルは24枚、道のりも長くなります。"
+      ],
+      "aliases": [
+        "スライドパズル"
       ]
     },
     "es": {
@@ -310,6 +321,9 @@
       "shots": [
         "Cuatro por cuatro: las fichas claras, 4 y 11, ya están en su lugar.",
         "Cinco por cinco: 24 fichas y un camino más largo."
+      ],
+      "aliases": [
+        "puzle deslizante"
       ]
     },
     "pt": {
@@ -383,6 +397,9 @@
       "shots": [
         "Quatro por quatro: as peças claras, 4 e 11, já estão no lugar.",
         "Cinco por cinco: 24 peças e um caminho mais longo."
+      ],
+      "aliases": [
+        "quebra-cabeça deslizante"
       ]
     }
   }

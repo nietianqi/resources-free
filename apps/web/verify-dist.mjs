@@ -37,7 +37,19 @@ if (!adsEnabled(env)) {
 
 const read = (path) => readFileSync(join(root, path), 'utf8');
 const sitemap = read('sitemap.xml');
-const locations = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+function alternates(markup, href) {
+  const result = new Map();
+  for (const [, lang, url] of markup.matchAll(/<(?:xhtml:)?link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)) {
+    if (result.has(lang)) throw Error('Duplicate hreflang ' + lang + ' on ' + href);
+    result.set(lang, url);
+  }
+  if (!result.has('x-default')) throw Error('Missing x-default on ' + href);
+  return result;
+}
+
+const entries = [...sitemap.matchAll(/<url><loc>([^<]+)<\/loc>([\s\S]*?)<\/url>/g)];
+const locations = entries.map((m) => m[1]);
+const groups = new Map(entries.map(([, href, body]) => [href, alternates(body, href)]));
 const seen = new Set(locations);
 if (!seen.size || seen.size !== locations.length) throw Error('Empty sitemap or duplicate URLs.');
 const site = new URL(locations[0]).origin;
@@ -50,8 +62,14 @@ for (const href of locations) {
   if (!html.includes('<link rel="canonical" href="' + href + '"') || html.includes('content="noindex"')) {
     throw Error('Noncanonical or noindex sitemap entry: ' + href);
   }
-  for (const [, alternate] of html.matchAll(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"/g)) {
-    if (!seen.has(alternate)) throw Error('Missing alternate: ' + alternate);
+  const htmlGroup = alternates(html, href);
+  const group = groups.get(href);
+  const lang = /<html lang="([^"]+)"/.exec(html)?.[1];
+  if (group.get(lang) !== href || htmlGroup.size !== group.size) throw Error('Wrong alternate group on ' + href);
+  for (const [code, url] of group) {
+    if (htmlGroup.get(code) !== url || groups.get(url)?.get(lang) !== href) {
+      throw Error('Inconsistent hreflang ' + code + ' on ' + href);
+    }
   }
 }
 
@@ -63,7 +81,8 @@ for (const file of files) {
   const html = read(file);
   const own = site + '/' + file.slice(0, -'index.html'.length);
   if (!seen.has(own)) {
-    if (!html.includes('content="noindex"') && html.includes('<link rel="canonical" href="' + own + '"')) throw Error('Indexable page missing from the sitemap: ' + own);
+    const canonical = /<link rel="canonical" href="([^"]+)"/.exec(html)?.[1];
+    if (!html.includes('content="noindex"') && !seen.has(canonical)) throw Error('Missing sitemap entry or valid canonical: ' + own);
     continue;
   }
   for (const text of [/<title>([^<]+)/, /<meta name="description" content="([^"]+)/].map((pattern) => pattern.exec(html)?.[1])) {

@@ -65,6 +65,13 @@
   .btn-quiet { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 2.75rem; min-width: 2.75rem; padding: 0 0.875rem; border-radius: 0.625rem; background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
   .btn-quiet:hover { border-color: var(--link); }
   .field { min-height: 2.75rem; padding: 0 0.75rem; border-radius: 0.625rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink); }
+  .spotlight::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(to top, rgb(4 15 28 / 97%), rgb(4 15 28 / 66%) 22%, transparent 58%);
+  }
   .game-grid { display: grid; gap: 1.25rem 1rem; grid-template-columns: repeat(auto-fill, minmax(min(9.75rem, 42vw), 1fr)); }
   @media (min-width: 48rem) { .game-grid { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); } }
 }

@@ -1,0 +1,35 @@
+---
+import Breadcrumb from '../../../components/Breadcrumb.astro';
+import CollectionGrid from '../../../components/CollectionGrid.astro';
+import { collection, collectionIds } from '../../../i18n/collections.ts';
+import { LANGS, path, toLang } from '../../../i18n/config.ts';
+import { ui } from '../../../i18n/ui.ts';
+import Base from '../../../layouts/Base.astro';
+import { langPaths } from '../../../lib/routes.ts';
+
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+const t = ui[lang];
+const page = 'collections/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  url: new URL(path(lang, page), Astro.site).href,
+  name: t.collections,
+  description: t.topicsLead,
+  inLanguage: LANGS[lang].hreflang,
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: collectionIds.map((id, i) => ({
+      '@type': 'ListItem', position: i + 1, name: collection(id, lang).name,
+      url: new URL(path(lang, `collections/${id}/`), Astro.site).href,
+    })),
+  },
+};
+---
+<Base lang={lang} title={t.collections} description={t.topicsLead} page={page} jsonLd={jsonLd} withAds={false}>
+  <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name: t.collections, href: path(lang, page) }]} />
+  <h1 class="mt-3 text-3xl">{t.collections}</h1>
+  <p class="mb-6 mt-2 max-w-prose text-soft">{t.topicsLead}</p>
+  <CollectionGrid lang={lang} expanded />
+</Base>

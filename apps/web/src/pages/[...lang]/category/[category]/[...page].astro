@@ -28,7 +28,7 @@ const jsonLd = {
   itemListElement: list.items.map((game, i) => ({ '@type': 'ListItem', position: (list.number - 1) * site.pageSize + i + 1, url: new URL(path(lang, `games/${game.slug}/`), Astro.site).href })),
 };
 ---
-<Base lang={lang} title={name + (list.number > 1 ? ` (${fill(t.page, { n: list.number })})` : '')} description={description} page={page(list.number)} noindex={isSmall(category)} jsonLd={jsonLd}>
+<Base lang={lang} title={name + (list.number > 1 ? ` (${fill(t.page, { n: list.number })})` : '')} description={list.number > 1 ? [name, fill(t.page, { n: list.number }), description].join(' · ') : description} page={page(list.number)} noindex={isSmall(category)} jsonLd={jsonLd}>
   <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name, href: path(lang, page(1)) }]} />
   <h1 class="mt-3 text-3xl">{name}</h1>
   <p class="mb-6 mt-1 max-w-prose text-soft">{description}</p>

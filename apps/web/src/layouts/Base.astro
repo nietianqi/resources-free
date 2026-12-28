@@ -29,8 +29,9 @@ const absolute = (target: string) => new URL(target, Astro.site).href;
 const canonical = absolute(path(available.includes(lang) ? lang : DEFAULT_LANG, page));
 const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
 const nav = [
-  { href: path(lang, 'games/'), page: 'games/', label: t.allGames },
-  { href: path(lang, 'top/'), page: 'top/', label: t.top },
+  { href: path(lang, 'games/'), page: 'games/', label: t.allGames, short: t.navGames },
+  { href: path(lang, 'collections/'), page: 'collections/', label: t.topics },
+  { href: path(lang, 'top/'), page: 'top/', label: t.top, short: t.navTop },
   { href: path(lang, 'my-games/'), page: 'my-games/', label: t.library },
 ];
 const footer = [
@@ -51,8 +52,10 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
       (() => {
         let choice = null;
         try { choice = localStorage.getItem('lang'); } catch { /* storage is blocked */ }
-        const known = (navigator.languages || [navigator.language]).map((l) => l.toLowerCase().split('-')[0]).find((l) => pages[l]);
-        window.wantedLang = choice ? (pages[choice] ? choice : here) : known || here;
+        const supported = (key) => Object.hasOwn(pages, key);
+        const preferences = [...(navigator.languages || []), navigator.language, Intl.DateTimeFormat().resolvedOptions().locale];
+        const known = preferences.filter(Boolean).map((l) => l.toLowerCase().split(/[-_]/)[0]).find(supported);
+        window.wantedLang = supported(choice) ? choice : known || here;
         const inside = document.referrer.startsWith(location.origin + '/');
         if (here === fallback && window.wantedLang !== here && !inside && location.pathname === pages[here]) {
           location.replace(pages[window.wantedLang] + location.search + location.hash);
@@ -69,6 +72,8 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
       </>
     )}
     <meta property="og:type" content="website" />
+    <meta property="og:locale" content={LANGS[lang].og} />
+    {indexed.filter((l) => l !== lang && !noindex).map((l) => <meta property="og:locale:alternate" content={LANGS[l].og} />)}
     <meta property="og:site_name" content={site.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -95,17 +100,17 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-sun focus:p-3 focus:text-sun-ink">{t.skip}</a>
     <div id="lang-hint" class="on-bar bg-link px-4 py-2 text-center text-page" hidden><a class="underline" href="/" data-lang></a></div>
     <header class="on-bar bg-bar text-bar-ink">
-      <div class="wrap flex flex-wrap lg:flex-nowrap items-center gap-x-6 gap-y-2 py-3">
+      <div class="wrap flex flex-wrap lg:flex-nowrap items-center gap-x-6 gap-y-2 py-2 lg:py-3">
         <a href={path(lang)} class="flex items-center gap-2 font-display text-2xl font-bold">
           <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M3 29V3h9l9 13V3h8v26h-9L11 16v13z" fill="#ffc933"></path></svg>
           {site.name}
         </a>
-        <nav aria-label={t.menu} class="order-last flex w-full gap-1 overflow-x-auto lg:order-none lg:w-auto lg:shrink-0">
+        <nav aria-label={t.menu} class="order-last flex w-full justify-between gap-1 overflow-x-auto text-[13px] min-[360px]:text-sm sm:justify-start lg:text-base lg:order-none lg:w-auto lg:shrink-0">
           {nav.map((item) => (
-            <a href={item.href} aria-current={page.startsWith(item.page) ? 'page' : undefined} class="whitespace-nowrap rounded-lg px-3 py-2 text-bar-soft hover:bg-bar-field hover:text-bar-ink aria-[current=page]:bg-bar-field aria-[current=page]:text-bar-ink">{item.label}</a>
+            <a href={item.href} aria-current={page.startsWith(item.page) ? 'page' : undefined} class="shrink-0 whitespace-nowrap rounded-lg px-1 py-2 sm:px-2 lg:px-3 text-bar-soft hover:bg-bar-field hover:text-bar-ink aria-[current=page]:bg-bar-field aria-[current=page]:text-bar-ink">{item.short && item.short !== item.label ? <><span class="sm:hidden">{item.short}</span><span class="hidden sm:inline">{item.label}</span></> : item.label}</a>
           ))}
         </nav>
-        <details class="relative ml-auto lg:order-last lg:ml-0 lg:shrink-0">
+        <details class="relative ml-auto lg:order-last lg:shrink-0">
           <summary class="flex min-h-11 list-none items-center gap-2 rounded-lg px-2 hover:bg-bar-field [&::-webkit-details-marker]:hidden">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg>
             <span class="sr-only">{t.language}: </span>{LANGS[lang].label}
@@ -114,10 +119,12 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
             {langs.map((l) => <li><a class="block rounded-lg px-3 py-2 hover:bg-page aria-[current=true]:font-bold" data-lang={l} lang={LANGS[l].hreflang} hreflang={LANGS[l].hreflang} href={path(l, page)} aria-current={l === lang ? 'true' : undefined}>{LANGS[l].label}</a></li>)}
           </ul>
         </details>
-        <div class="w-full lg:ml-auto lg:w-72 lg:min-w-0"><SearchBox client:load lang={lang} t={searchText} /></div>
+        {!/^games\/(page\/\d+\/)?$/.test(page) && (
+          <div class="w-full lg:ml-auto lg:w-72 lg:min-w-0"><SearchBox client:load lang={lang} t={searchText} /></div>
+        )}
       </div>
     </header>
-    <main id="main" class="wrap flex-1 py-6 md:py-8"><slot /></main>
+    <main id="main" class="wrap flex-1 py-4 md:py-7"><slot /></main>
     <footer class="mt-8 border-t border-line bg-surface">
       <div class="wrap flex flex-wrap justify-between gap-x-12 gap-y-6 py-8 text-sm">
         <ul class="flex flex-wrap gap-x-5 gap-y-2">
@@ -141,7 +148,13 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
       // Whoever picks a language keeps it.
       addEventListener('click', (event) => {
         const link = event.target.closest('a[data-lang]');
-        if (link) try { localStorage.setItem('lang', link.dataset.lang); } catch { /* storage is blocked */ }
+        if (!link) return;
+        // Filters are changed using replaceState, so read the current URL on activation.
+        link.search = location.search;
+        link.hash = location.hash;
+        if (!event.metaKey && !event.ctrlKey && !event.shiftKey) {
+          try { localStorage.setItem('lang', link.dataset.lang); } catch { /* storage is blocked */ }
+        }
       });
     </script>
     <script>
@@ -152,10 +165,12 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
         event.preventDefault();
         const lang = toLang(location.pathname.split('/')[1]);
         // Loaded on demand, so pages stay light for everyone who does not press it.
-        const [{ recentPlays }, { surprise }, { loadCards }] = await Promise.all([import('../lib/db.ts'), import('../lib/random.ts'), import('../lib/search.ts')]);
-        const [cards, played] = await Promise.all([loadCards(lang).catch(() => []), recentPlays()]);
-        const slug = surprise(cards.map((c) => c.slug), played.map((p) => p.slug), link.dataset.surprise);
-        location.href = slug ? path(lang, `games/${slug}/`) : link.href;
+        try {
+          const [{ recentPlays }, { surprise }, { loadCards }] = await Promise.all([import('../lib/db.ts'), import('../lib/random.ts'), import('../lib/search.ts')]);
+          const [cards, played] = await Promise.all([loadCards(lang).catch(() => []), recentPlays()]);
+          const slug = surprise(cards.map((c) => c.slug), played.map((p) => p.slug), link.dataset.surprise);
+          location.href = slug ? path(lang, `games/${slug}/`) : link.href;
+        } catch { location.href = link.href; }
       });
     </script>
   </body>

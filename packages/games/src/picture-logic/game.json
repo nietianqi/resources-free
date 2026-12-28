@@ -81,6 +81,10 @@
       "shots": [
         "Five by five: pale clues belong to lines that already fit, crosses mark empty cells.",
         "Ten by ten, seven rows done. The second row, with a clue of 10, was the obvious start."
+      ],
+      "aliases": [
+        "picture puzzle",
+        "nonogram"
       ]
     },
     "zh": {
@@ -144,6 +148,10 @@
       "shots": [
         "5×5：变浅的提示表示该行已吻合，打叉的是空格。",
         "10×10，已完成七行。提示为 10 的第二行是最明显的突破口。"
+      ],
+      "aliases": [
+        "像素填色",
+        "逻辑绘图"
       ]
     },
     "ja": {
@@ -207,6 +215,10 @@
       "shots": [
         "5×5。薄くなった数字は並びが合った列、×印は空白のマスです。",
         "10×10、7行まで完成。ヒントが10の2行目が一番の手がかりでした。"
+      ],
+      "aliases": [
+        "お絵かきロジック",
+        "ノノグラム"
       ]
     },
     "es": {
@@ -270,6 +282,9 @@
       "shots": [
         "Cinco por cinco: las pistas claras son de líneas que ya encajan, las cruces marcan casillas vacías.",
         "Diez por diez con siete filas listas. La segunda, con un 10, era el mejor comienzo."
+      ],
+      "aliases": [
+        "nonograma"
       ]
     },
     "pt": {
@@ -333,6 +348,9 @@
       "shots": [
         "Cinco por cinco: as dicas claras são de linhas que já se encaixam, os xis marcam casas vazias.",
         "Dez por dez com sete linhas prontas. A segunda, com um 10, era o melhor começo."
+      ],
+      "aliases": [
+        "nonograma"
       ]
     }
   }

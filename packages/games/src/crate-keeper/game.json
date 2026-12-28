@@ -54,7 +54,12 @@
       ],
       "shots": [
         "Yard 1: one crate on the left, one red mark in the far corner."
-      ]
+      ],
+      "aliases": [
+        "box puzzle",
+        "push boxes"
+      ],
+      "seoDescription": "Push every crate onto its mark in 24 small yards. There are 24 yards. The easiest needs 4 pushes, the hardest 19."
     },
     "zh": {
       "title": "推箱子",
@@ -90,7 +95,12 @@
       ],
       "shots": [
         "第 1 关：左侧一个箱子，远处角落一个红色目标。"
-      ]
+      ],
+      "aliases": [
+        "搬箱子",
+        "推箱"
+      ],
+      "seoDescription": "把箱子推到指定位置，逐一解开 24 个仓库的谜题。可以反复撤销，离开后还能从原来的位置继续。"
     },
     "ja": {
       "title": "クレートキーパー",
@@ -126,7 +136,11 @@
       ],
       "shots": [
         "レベル1。左に箱が1つ、奥の角に赤い印が1つあります。"
-      ]
+      ],
+      "aliases": [
+        "箱押しパズル"
+      ],
+      "seoDescription": "24の小さな倉庫で、すべての箱を印の上へ押そう。全24レベル。いちばん易しいもので4回、難しいもので最短19回押します。"
     },
     "es": {
       "title": "Guardián de cajas",
@@ -162,7 +176,11 @@
       ],
       "shots": [
         "Almacén 1: una caja a la izquierda y una marca roja en la esquina opuesta."
-      ]
+      ],
+      "aliases": [
+        "empujar cajas"
+      ],
+      "seoDescription": "Empuja todas las cajas hasta su marca en 24 pequeños almacenes. Hay 24 almacenes. El más fácil pide 4 empujones y el más difícil, 19."
     },
     "pt": {
       "title": "Guardião das caixas",
@@ -198,7 +216,11 @@
       ],
       "shots": [
         "Pátio 1: uma caixa à esquerda e uma marca vermelha no canto oposto."
-      ]
+      ],
+      "aliases": [
+        "empurrar caixas"
+      ],
+      "seoDescription": "Empurre todas as caixas até as marcas em 24 pequenos depósitos. São 24 pátios. O mais fácil pede 4 empurrões, e o mais difícil, 19."
     }
   }
 }

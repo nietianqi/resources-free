@@ -53,7 +53,13 @@
       ],
       "shots": [
         "Red has three in the bottom row, and yellow has just blocked the open end on the left."
-      ]
+      ],
+      "aliases": [
+        "four in a row",
+        "four in line"
+      ],
+      "seoTitle": "Four in a Row against the computer",
+      "seoDescription": "Drop discs into seven columns and line up four before the computer does. The board is seven columns wide and six rows high, with 69 possible lines of four."
     },
     "zh": {
       "title": "四子连珠",
@@ -88,7 +94,13 @@
       ],
       "shots": [
         "红方底行已有三枚，黄方刚刚堵住左侧的空位。"
-      ]
+      ],
+      "aliases": [
+        "四连棋",
+        "四子棋"
+      ],
+      "seoTitle": "四子连珠，七列六行的人机对战",
+      "seoDescription": "与电脑轮流把棋子投进七列六行的棋盘，横、竖或斜向先连成四枚即可获胜。可选三种难度，支持悔棋。"
     },
     "ja": {
       "title": "四目並べ",
@@ -123,7 +135,12 @@
       ],
       "shots": [
         "赤は最下段に3枚。黄色が左の空きをふさいだところです。"
-      ]
+      ],
+      "aliases": [
+        "四目並べ"
+      ],
+      "seoTitle": "四目並べ｜コンピューターと対戦",
+      "seoDescription": "7つの列にコマを落とし、コンピューターより先に4つ並べよう。盤は横7列、縦6段。4つ並ぶ場所は69通りあります。"
     },
     "es": {
       "title": "Cuatro en línea",
@@ -158,7 +175,12 @@
       ],
       "shots": [
         "Las rojas tienen tres abajo y las amarillas acaban de cerrar el extremo izquierdo."
-      ]
+      ],
+      "aliases": [
+        "cuatro en raya"
+      ],
+      "seoTitle": "Cuatro en raya contra el ordenador",
+      "seoDescription": "Deja caer fichas en siete columnas y alinea cuatro antes que la computadora. El tablero tiene siete columnas y seis filas, con 69 líneas de cuatro posibles."
     },
     "pt": {
       "title": "Quatro em linha",
@@ -193,7 +215,12 @@
       ],
       "shots": [
         "As vermelhas têm três embaixo e as amarelas acabaram de fechar a ponta esquerda."
-      ]
+      ],
+      "aliases": [
+        "quatro em linha"
+      ],
+      "seoTitle": "Quatro em linha contra o computador",
+      "seoDescription": "Solte peças em sete colunas e alinhe quatro antes do computador. O tabuleiro tem sete colunas e seis fileiras, com 69 linhas de quatro possíveis."
     }
   }
 }

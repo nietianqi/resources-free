@@ -53,7 +53,12 @@
       ],
       "shots": [
         "Four lanes at 101: the red car has to choose its gap early."
-      ]
+      ],
+      "aliases": [
+        "car racing",
+        "driving"
+      ],
+      "seoDescription": "Weave through traffic at rising speed and see how far you get. The road has four lanes, and about one vehicle in five is a long truck."
     },
     "zh": {
       "title": "公路狂飙",
@@ -89,7 +94,12 @@
       ],
       "shots": [
         "四条车道，时速 101：红色赛车要早早选好空隙。"
-      ]
+      ],
+      "aliases": [
+        "开车",
+        "赛车"
+      ],
+      "seoDescription": "在车流中穿梭，速度越来越快，看你能开多远。公路有四条车道，大约五辆车里有一辆是长卡车。"
     },
     "ja": {
       "title": "ハイウェイダッシュ",
@@ -125,7 +135,12 @@
       ],
       "shots": [
         "4車線、速度101。赤い車は早めに抜け道を選びます。"
-      ]
+      ],
+      "aliases": [
+        "車",
+        "ドライブ"
+      ],
+      "seoDescription": "加速し続ける車で車の流れを縫い、どこまで行けるか挑戦。道は4車線。およそ5台に1台は長いトラックです。"
     },
     "es": {
       "title": "Carrera en la autopista",
@@ -161,7 +176,11 @@
       ],
       "shots": [
         "Cuatro carriles a 101: el auto rojo debe elegir pronto su hueco."
-      ]
+      ],
+      "aliases": [
+        "coches"
+      ],
+      "seoDescription": "Esquiva el tráfico a velocidad creciente y mira hasta dónde llegas. La carretera tiene cuatro carriles y uno de cada cinco vehículos es un camión largo."
     },
     "pt": {
       "title": "Corrida na rodovia",
@@ -197,7 +216,11 @@
       ],
       "shots": [
         "Quatro faixas a 101: o carro vermelho precisa escolher cedo a brecha."
-      ]
+      ],
+      "aliases": [
+        "carros"
+      ],
+      "seoDescription": "Desvie do trânsito em velocidade crescente e veja até onde você chega. A estrada tem quatro faixas, e cerca de um em cada cinco veículos é um caminhão comprido."
     }
   }
 }

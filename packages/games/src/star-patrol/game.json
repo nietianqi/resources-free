@@ -53,7 +53,11 @@
       ],
       "shots": [
         "Your ship fires upwards by itself while drones come down and a gunner shoots back."
-      ]
+      ],
+      "aliases": [
+        "space shooter"
+      ],
+      "seoDescription": "Steer a small ship through drones, gunners and rocks. It fires by itself. A drone gives 10 points, a rock 20 and a gunner 30."
     },
     "zh": {
       "title": "星际巡逻",
@@ -89,7 +93,12 @@
       ],
       "shots": [
         "飞船自动向上开火，无人机俯冲而来，炮手也在还击。"
-      ]
+      ],
+      "aliases": [
+        "飞机大战",
+        "打飞机"
+      ],
+      "seoDescription": "驾驶小飞船穿过无人机、炮手和陨石，自动开火。无人机 10 分，陨石 20 分，炮手 30 分。"
     },
     "ja": {
       "title": "スターパトロール",
@@ -125,7 +134,11 @@
       ],
       "shots": [
         "自機は自動で撃ち続け、ドローンが降下し、砲撃機が撃ち返してきます。"
-      ]
+      ],
+      "aliases": [
+        "宇宙シューティング"
+      ],
+      "seoDescription": "小さな宇宙船でドローンや砲台、岩をかわそう。弾は自動で発射。ドローンは10点、岩は20点、砲撃機は30点です。"
     },
     "es": {
       "title": "Patrulla estelar",
@@ -161,7 +174,11 @@
       ],
       "shots": [
         "Tu nave dispara sola hacia arriba mientras bajan los drones y un cañón responde."
-      ]
+      ],
+      "aliases": [
+        "naves espaciales"
+      ],
+      "seoDescription": "Guía una pequeña nave entre drones, cañones y rocas. Dispara sola. Un dron da 10 puntos, una roca 20 y un artillero 30."
     },
     "pt": {
       "title": "Patrulha estelar",
@@ -197,7 +214,11 @@
       ],
       "shots": [
         "A sua nave atira sozinha para cima enquanto drones descem e um canhão revida."
-      ]
+      ],
+      "aliases": [
+        "naves espaciais"
+      ],
+      "seoDescription": "Guie uma pequena nave entre drones, canhões e rochas. Ela atira sozinha. Um drone dá 10 pontos, uma rocha 20 e um artilheiro 30."
     }
   }
 }

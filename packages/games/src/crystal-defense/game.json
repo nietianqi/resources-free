@@ -52,7 +52,12 @@
       ],
       "shots": [
         "Wave 1: a bolt tower and a frost tower cover two stretches of the path."
-      ]
+      ],
+      "aliases": [
+        "tower defence",
+        "tower defense"
+      ],
+      "seoDescription": "Build bolt, cannon and frost towers and hold out for 20 waves. You start with 160 gold and 15 lives, and there are 20 waves."
     },
     "zh": {
       "title": "水晶塔防",
@@ -88,7 +93,12 @@
       ],
       "shots": [
         "第 1 波：箭塔和冰塔同时覆盖两段路。"
-      ]
+      ],
+      "aliases": [
+        "防守",
+        "防御塔"
+      ],
+      "seoDescription": "用 160 枚金币布置箭塔、冰塔和炮塔，守住 20 波进攻。先减速再集中火力，在敌人到达终点前将其消灭。"
     },
     "ja": {
       "title": "クリスタルディフェンス",
@@ -124,7 +134,11 @@
       ],
       "shots": [
         "ウェーブ1。ボルトの塔と氷の塔が、道の2か所をカバーしています。"
-      ]
+      ],
+      "aliases": [
+        "防衛ゲーム"
+      ],
+      "seoDescription": "ボルト、大砲、氷の3種の塔を建て、20ウェーブを守り抜こう。ゴールド160、ライフ15で始まり、全20ウェーブです。"
     },
     "es": {
       "title": "Defensa del cristal",
@@ -160,7 +174,11 @@
       ],
       "shots": [
         "Oleada 1: una torre de rayos y una de hielo cubren dos tramos del camino."
-      ]
+      ],
+      "aliases": [
+        "defensa de torres"
+      ],
+      "seoDescription": "Construye torres de rayos, cañones y hielo y resiste 20 oleadas. Empiezas con 160 de oro y 15 vidas, y hay 20 oleadas."
     },
     "pt": {
       "title": "Defesa do cristal",
@@ -196,7 +214,11 @@
       ],
       "shots": [
         "Onda 1: uma torre de raios e uma de gelo cobrem dois trechos do caminho."
-      ]
+      ],
+      "aliases": [
+        "defesa de torres"
+      ],
+      "seoDescription": "Construa torres de raio, canhão e gelo e resista a 20 ondas. Você começa com 160 de ouro e 15 vidas, e há 20 ondas."
     }
   }
 }

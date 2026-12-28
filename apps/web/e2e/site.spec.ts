@@ -55,12 +55,13 @@ for (const slug of slugs)
     expect(problems).toEqual([]);
   });
 
-for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/pt/category/logic/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/collections/one-thumb/', '/es/collections/brain-training/', '/es/my-games/', '/ja/games/picture-logic/'])
+for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/pt/category/logic/', '/es/collections/', '/pt/collections/save-and-resume/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/collections/one-thumb/', '/es/collections/brain-training/', '/es/my-games/', '/ja/games/picture-logic/'])
   test(`page ${path} loads without overflow`, async ({ page }, info) => {
     const problems = watch(page);
     await page.goto(path);
     await expect(page.locator('h1')).toHaveCount(1);
     expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+    expect(await page.locator('header nav').evaluate((nav) => nav.scrollWidth - nav.clientWidth)).toBeLessThanOrEqual(0);
     const target = shot(`page${path.replaceAll('/', '_')}`, info.project.name);
     if (target) await page.screenshot({ ...target, fullPage: true });
     expect(problems).toEqual([]);
@@ -155,6 +156,26 @@ test('minesweeper page explains the reasoning in the page language', async ({ pa
   if (target) await page.locator('main ol.space-y-6').screenshot(target);
 });
 
+test('typing into the list before its scripts arrive keeps the search', async ({ page }) => {
+  let release!: () => void;
+  const gate = new Promise<void>((resolve) => { release = resolve; });
+  await page.route('**/_astro/Browser.*.js', async (route) => {
+    await gate;
+    await route.continue();
+  });
+  await page.goto('/zh/games/?from=home#main', { waitUntil: 'commit' });
+  const field = page.locator('main input[type=search]');
+  try {
+    await field.fill('memory');
+    await expect(page.locator('main select').first()).toBeDisabled();
+  } finally {
+    release();
+  }
+  await expect(page).toHaveURL('/zh/games/?from=home&q=memory#main');
+  await expect(field).toHaveValue('memory');
+  await expect(page.locator('main .game-grid:visible li')).toHaveCount(1);
+});
+
 test('controls combine with search, survive reload and reset to the static list', async ({ page }) => {
   await page.goto('/zh/');
   await page.getByRole('navigation', { name: '分类' }).getByRole('link', { name: /全部游戏/ }).click();
@@ -235,6 +256,30 @@ test.describe('language of a first visit', () => {
     await expect(page).toHaveURL('/');
   });
 });
+test('browser fallback and manual switch retain filters and anchors', async ({ page }) => {
+  await page.addInitScript(() => Object.defineProperty(navigator, 'languages', { get: () => ['de-DE', 'ja-JP'] }));
+  const suffix = 'games/?from=mail&input=touch&sort=name#main';
+  await page.goto('/' + suffix);
+  await expect(page).toHaveURL('/ja/' + suffix);
+  await expect(page.locator('main select').last()).toHaveValue('name');
+  await page.locator('header summary').click();
+  await page.locator('header a[data-lang=zh]').click();
+  await expect(page).toHaveURL('/zh/' + suffix);
+  await expect(page.locator('main select').nth(1)).toHaveValue('touch');
+  await page.goto('/');
+  await expect(page).toHaveURL('/zh/');
+});
+
+test('collection hub and localized game aliases lead to playable games', async ({ page }) => {
+  await page.goto('/ja/collections/');
+  await expect(page.locator('main a[href^="/ja/collections/"]')).toHaveCount(6);
+  await page.locator('main a[href="/ja/collections/vs-computer/"]').click();
+  await expect(page.locator('main ul').first().locator('li')).toHaveCount(3);
+  await page.goto('/ja/games/');
+  await page.getByRole('searchbox').fill('ナンプレ');
+  await expect(page.locator('main a[href*="/games/"]').first()).toHaveAttribute('href', '/ja/games/sudoku/');
+});
+
 test.describe('a language without a version', () => {
   test.use({ locale: 'fr-FR' });
   test('gets English', async ({ page }) => {

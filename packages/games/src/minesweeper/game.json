@@ -85,6 +85,9 @@
       "shots": [
         "Easy field: every flag here was worked out from the numbers next to it.",
         "Hard field, 16 by 16 with 48 mines. A 5 near the corner is surrounded by flags."
+      ],
+      "aliases": [
+        "mine sweeper"
       ]
     },
     "zh": {
@@ -152,6 +155,10 @@
       "shots": [
         "简单雷区：图中每面旗都由旁边的数字推理得出。",
         "困难雷区 16×16，共 48 颗地雷，角落附近的 5 周围插满了旗。"
+      ],
+      "aliases": [
+        "踩地雷",
+        "地雷"
       ]
     },
     "ja": {
@@ -219,6 +226,10 @@
       "shots": [
         "「かんたん」の盤面。旗はすべて、隣の数字から推理したものです。",
         "「むずかしい」は16×16に地雷48個。隅の近くの「5」は旗に囲まれています。"
+      ],
+      "aliases": [
+        "マインスイーパ",
+        "地雷探し"
       ]
     },
     "es": {
@@ -286,6 +297,9 @@
       "shots": [
         "Campo fácil: cada bandera se dedujo de los números vecinos.",
         "Campo difícil de 16 por 16 con 48 minas. Cerca de la esquina hay un 5 rodeado de banderas."
+      ],
+      "aliases": [
+        "buscaminas"
       ]
     },
     "pt": {
@@ -353,6 +367,9 @@
       "shots": [
         "Campo fácil: cada bandeira foi deduzida dos números vizinhos.",
         "Campo difícil de 16 por 16 com 48 minas. Perto do canto há um 5 cercado de bandeiras."
+      ],
+      "aliases": [
+        "campo minado"
       ]
     }
   }

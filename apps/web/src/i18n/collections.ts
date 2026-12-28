@@ -101,6 +101,49 @@ const collections = {
       'crystal-defense': ['Build with a tap and call the next wave when your thumb is ready.', '点按即可建塔，准备好了再叫下一波。', 'タップで塔を建て、準備ができたら次のウェーブを呼びます。', 'Construye con un toque y llama a la siguiente oleada cuando quieras.', 'Construa com um toque e chame a próxima onda quando quiser.'],
     },
   },
+  'vs-computer': {
+    name: ['Play the computer', '人机对弈', 'コンピューター対戦', 'Juega contra la máquina', 'Contra o computador'],
+    title: ['Three board games against the computer', '人机对弈，在线下五子棋、四子连珠和黑白棋', 'コンピューターと対戦できるボードゲーム3選', 'Tres juegos de tablero contra la máquina', 'Três jogos de tabuleiro contra o computador'],
+    description: [
+      'Choose Gomoku, Four in a Row or Reversi. Compare how each computer opponent plays and try a harder level when you are ready.',
+      '不用等人匹配。选择五子棋、四子连珠或黑白棋，先熟悉电脑的走法，再挑战更高难度，争取刷新自己的连胜纪录。',
+      '五目並べ、四目並べ、リバーシから選んで、すぐにコンピューターと対局。相手の打ち方に慣れたら難易度を上げて連勝に挑みましょう。',
+      'Elige entre cinco en raya, cuatro en raya y reversi. Aprende cómo juega la máquina y sube de nivel para intentar una nueva racha.',
+      'Escolha entre cinco em linha, quatro em linha e reversi. Observe as jogadas do computador e aumente a dificuldade para testar sua estratégia.'],
+    lead: [
+      'In the first two games you win by connecting pieces. In Reversi, the winner has more pieces when neither side can move.',
+      '想练攻防，试试前两款连线游戏。想练布局，选黑白棋，双方都不能落子时再比棋子数量。',
+      '石を並べるなら最初の2本。最後の石の数で勝負したいならリバーシがおすすめです。',
+      'En los dos primeros gana quien forma una línea. En reversi importa quién tiene más fichas cuando ya nadie puede mover.',
+      'Nos dois primeiros, vença formando uma linha. No reversi, ganha quem tiver mais peças quando ninguém puder jogar.'],
+    games: {
+      gomoku: ['Try to create two winning lines with one stone.', '一子两用，让对手挡得住一边却挡不住另一边。', '一手で2方向にチャンスを作りましょう。', 'Crea dos amenazas con una sola piedra.', 'Crie duas ameaças com uma só pedra.'],
+      'four-in-a-row': ['Look one move ahead. A drop may give your rival the square above.', '落子前先看上面一格，别帮电脑垫出获胜的位置。', '置いた石の真上を相手に使われないか確認しましょう。', 'Comprueba si tu ficha deja una victoria justo encima.', 'Veja se a peça abre uma vitória para o rival na casa de cima.'],
+      reversi: ['Take a corner when you can. It can never be flipped back.', '优先抢角，角上的棋子不会被翻回去。', '一度取った角は相手に返されません。', 'Captura las esquinas. Esas fichas nunca se voltean.', 'Conquiste os cantos. Essas peças nunca viram.'],
+    },
+  },
+  'save-and-resume': {
+    name: ['Pause and return', '可接着玩', '続きから遊べる', 'Partidas guardadas', 'Continue depois'],
+    title: ['Games that save your progress in this browser', '自动存档小游戏，随时回来接着玩', 'ブラウザに自動保存して続きから遊べるゲーム', 'Juegos que guardan tu partida en el navegador', 'Jogos que salvam seu progresso no navegador'],
+    description: [
+      'Keep your puzzle, cards or café in this browser between visits. See which games save a board and how to take a copy to another device.',
+      '数字合并、推箱子、纸牌接龙和咖啡馆经营都能在浏览器里保存进度。下次打开同一款游戏就能接着玩，也可备份后换设备。',
+      'パズルやトランプ、カフェ経営の進み具合を同じブラウザに保存。別の端末に移るときはマイゲームからバックアップできます。',
+      'Guarda tus puzles, cartas y cafetería en este navegador. Si cambias de dispositivo, guarda primero una copia en Mis juegos.',
+      'Guarde seus quebra-cabeças, cartas e café neste navegador. Antes de trocar de aparelho, salve uma cópia em Meus jogos.'],
+    lead: [
+      'Return in the same browser on this device. Before clearing browser data or switching devices, save a copy in My games.',
+      '用同一设备和浏览器回来就能继续。清理浏览器数据或更换设备之前，先到“我的游戏”备份。',
+      '同じ端末の同じブラウザで再開できます。データを消す前や機種変更の前にマイゲームで記録を保存してください。',
+      'Vuelve con el mismo navegador y dispositivo. Antes de borrar datos o cambiar de dispositivo, guarda una copia en Mis juegos.',
+      'Volte usando o mesmo navegador e aparelho. Antes de apagar os dados ou trocar de aparelho, salve uma cópia em Meus jogos.'],
+    games: {
+      'number-merge-2048': ['Every slide saves the new board.', '每次滑动后都会保存新的盘面。', 'スライドするたびに盤面を保存します。', 'Cada movimiento guarda el tablero.', 'O tabuleiro é salvo a cada jogada.'],
+      'crate-keeper': ['Return to the same warehouse and box positions.', '回来时箱子还在你上次推到的位置。', '前回の倉庫と箱の位置から再開できます。', 'Retoma el almacén con las cajas donde las dejaste.', 'Retome o armazém com as caixas onde as deixou.'],
+      'klondike-solitaire': ['Keep the deal even when you close the tab.', '关掉标签页后，回来还能继续整理同一副牌。', 'タブを閉じても同じカード配置で再開できます。', 'Conserva el reparto aunque cierres la pestaña.', 'As cartas continuam na mesa mesmo se fechar a aba.'],
+      'corner-cafe': ['Plan one business day at a time over a two-week run.', '十四天的经营挑战，可以每天只做一天的计划。', '14日間の経営を1日ずつ進められます。', 'Organiza las dos semanas de negocio día a día.', 'Planeje as duas semanas de negócios um dia de cada vez.'],
+    },
+  },
 } satisfies Record<string, Entry>;
 
 export type CollectionId = keyof typeof collections;

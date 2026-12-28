@@ -53,7 +53,12 @@
       ],
       "shots": [
         "The first brick is gone. Each row of the wall has its own color."
-      ]
+      ],
+      "aliases": [
+        "break bricks"
+      ],
+      "seoTitle": "Brick Breaker with five layouts and power-ups",
+      "seoDescription": "Keep the ball in play, clear the wall and catch falling power-ups. Every brick is worth ten points. The five layouts repeat from level 6 on."
     },
     "zh": {
       "title": "打砖块",
@@ -89,7 +94,13 @@
       ],
       "shots": [
         "第一块砖已经打掉，砖墙每行一种颜色。"
-      ]
+      ],
+      "aliases": [
+        "弹球",
+        "打砖头"
+      ],
+      "seoTitle": "打砖块，五种布局与挡板加宽道具",
+      "seoDescription": "接住小球，清空砖墙，收集掉落的道具。每块砖 10 分，五种布局从第 6 关起循环。"
     },
     "ja": {
       "title": "ブロック崩し",
@@ -125,7 +136,12 @@
       ],
       "shots": [
         "最初のブロックを崩したところ。壁は段ごとに色が違います。"
-      ]
+      ],
+      "aliases": [
+        "ブロック崩し"
+      ],
+      "seoTitle": "ブロック崩し｜5つの配置とパワーアップ",
+      "seoDescription": "ボールをつないで壁を崩し、落ちてくるアイテムをキャッチ。ブロックは1つ10点。5種類の配置がレベル6から繰り返されます。"
     },
     "es": {
       "title": "Rompeladrillos",
@@ -161,7 +177,12 @@
       ],
       "shots": [
         "Cayó el primer ladrillo. Cada fila del muro tiene su color."
-      ]
+      ],
+      "aliases": [
+        "romper ladrillos"
+      ],
+      "seoTitle": "Rompe ladrillos con cinco diseños y mejoras",
+      "seoDescription": "Mantén la bola en juego, derriba el muro y atrapa las mejoras. Cada ladrillo vale diez puntos. Los cinco diseños se repiten desde el nivel 6."
     },
     "pt": {
       "title": "Quebra-Tijolos",
@@ -197,7 +218,12 @@
       ],
       "shots": [
         "O primeiro tijolo caiu. Cada fileira do muro tem a sua cor."
-      ]
+      ],
+      "aliases": [
+        "quebra blocos"
+      ],
+      "seoTitle": "Quebra-blocos com cinco cenários e melhorias",
+      "seoDescription": "Mantenha a bola em jogo, derrube o muro e pegue os bônus. Cada tijolo vale dez pontos. Os cinco desenhos se repetem a partir do nível 6."
     }
   }
 }

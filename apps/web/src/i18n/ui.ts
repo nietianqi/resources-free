@@ -3,7 +3,7 @@ import type { Lang } from './config.ts';
 
 const en = {
   skip: 'Skip to content',
-  allGames: 'All games', top: 'Top games', library: 'My games', about: 'About', privacy: 'Privacy', credits: 'Credits',
+  navGames: 'Games', navTop: 'Top', allGames: 'All games', top: 'Top games', library: 'My games', about: 'About', privacy: 'Privacy', credits: 'Credits',
   language: 'Language', menu: 'Main menu', home: 'Home',
   homeTitle: 'Free online games, no download',
   homeHeading: 'Free online games',
@@ -36,6 +36,7 @@ const en = {
   dailyTitle: 'Daily {title}', dailyLead: 'One new puzzle a day, the same for everyone. Your free games stay as you left them.',
   facts: 'In numbers', stuck: 'Where people get stuck', updated: 'Updated', playDaily: 'Play the Sudoku of the day',
   coverAlt: 'Cover of {title}: {text}', shotAlt: '{title}, screenshot of the game',
+  topics: 'Collections', topicsLead: 'Explore short games, quiet puzzles, board games against the computer and games you can save for later.',
   surprise: 'Surprise me', collections: 'Game collections', partOf: 'Part of', backup: 'Save a copy', restore: 'Load a copy', restored: 'Your progress has been added.', restoreFailed: 'This file is not a copy of your progress.', backupNote: 'Clearing the browser or changing devices removes this list. Save a copy to keep it or to take it to another device.',
   creditsMaterials: 'Material by others used in these games', changes: 'changes',
   creditsOwn: 'These games were made for this site.', creditsThird: 'These games come from other developers and are used under license.', creditsSoftware: 'Open source software used on this site',
@@ -46,7 +47,7 @@ export type UIKey = keyof UI;
 
 const zh: UI = {
   skip: '跳到正文',
-  allGames: '全部游戏', top: '排行榜', library: '我的游戏', about: '关于', privacy: '隐私', credits: '致谢',
+  navGames: '全部游戏', navTop: '排行榜', allGames: '全部游戏', top: '排行榜', library: '我的游戏', about: '关于', privacy: '隐私', credits: '致谢',
   language: '语言', menu: '主菜单', home: '首页',
   homeTitle: '免费在线小游戏，无需下载',
   homeHeading: '免费在线小游戏',
@@ -79,6 +80,7 @@ const zh: UI = {
   dailyTitle: '每日{title}', dailyLead: '每天一道新题，所有人题目相同，不影响自由模式的进度。',
   facts: '本站规则细节', stuck: '常见卡点', updated: '更新日期', playDaily: '玩今天的每日数独',
   coverAlt: '{title}封面：{text}', shotAlt: '{title}的游戏画面',
+  topics: '游戏合集', topicsLead: '按时间和玩法选游戏，找一局五分钟的挑战、轻松解谜、人机对弈，或挑一款能保存进度的游戏。',
   surprise: '随机一款', collections: '游戏合集', partOf: '收录于合集', backup: '备份到文件', restore: '从文件恢复', restored: '已合并备份中的记录。', restoreFailed: '这个文件不是有效的备份。', backupNote: '清除浏览器数据或更换设备后，这些记录会消失。可以备份成文件留存，或带到另一台设备上恢复。',
   creditsMaterials: '游戏中使用的第三方素材', changes: '修改',
   creditsOwn: '以下游戏为本站自研。', creditsThird: '以下游戏来自其他开发者，经授权使用。', creditsSoftware: '本站使用的开源软件',
@@ -86,7 +88,7 @@ const zh: UI = {
 
 const ja: UI = {
   skip: '本文へ移動',
-  allGames: 'すべてのゲーム', top: 'ランキング', library: 'マイゲーム', about: 'サイトについて', privacy: 'プライバシー', credits: 'クレジット',
+  navGames: 'ゲーム', navTop: 'ランキング', allGames: 'すべてのゲーム', top: 'ランキング', library: 'マイゲーム', about: 'サイトについて', privacy: 'プライバシー', credits: 'クレジット',
   language: '言語', menu: 'メインメニュー', home: 'ホーム',
   homeTitle: '無料オンラインゲーム、ダウンロード不要',
   homeHeading: '無料オンラインゲーム',
@@ -119,6 +121,7 @@ const ja: UI = {
   dailyTitle: '今日の{title}', dailyLead: '毎日1問、全員が同じ問題。フリープレイの進行状況はそのまま残ります。',
   facts: 'このゲームのルールと数値', stuck: 'つまずきやすいところ', updated: '更新日', playDaily: '今日の数独を解く',
   coverAlt: '{title}のカバー画像：{text}', shotAlt: '{title}のプレイ画面',
+  topics: '特集', topicsLead: '短時間のゲーム、じっくり考えるパズル、コンピューター対戦、続きから遊べるゲームを集めました。',
   surprise: 'おまかせ', collections: 'テーマ別コレクション', partOf: 'このゲームを含むコレクション', backup: 'ファイルに保存', restore: 'ファイルから復元', restored: '記録を追加しました。', restoreFailed: 'このファイルは記録のバックアップではありません。', backupNote: 'ブラウザのデータを消したり端末を替えたりすると記録は失われます。ファイルに保存しておけば、別の端末でも復元できます。',
   creditsMaterials: 'ゲーム内で使用している第三者の素材', changes: '変更点',
   creditsOwn: 'このサイトのために制作したゲームです。', creditsThird: '他の開発者のゲームで、許諾を得て使用しています。', creditsSoftware: '使用しているオープンソースソフトウェア',
@@ -126,7 +129,7 @@ const ja: UI = {
 
 const es: UI = {
   skip: 'Ir al contenido',
-  allGames: 'Todos los juegos', top: 'Los mejores', library: 'Mis juegos', about: 'Acerca de', privacy: 'Privacidad', credits: 'Créditos',
+  navGames: 'Juegos', navTop: 'Top', allGames: 'Todos los juegos', top: 'Los mejores', library: 'Mis juegos', about: 'Acerca de', privacy: 'Privacidad', credits: 'Créditos',
   language: 'Idioma', menu: 'Menú principal', home: 'Inicio',
   homeTitle: 'Juegos gratis online, sin descargas',
   homeHeading: 'Juegos gratis online',
@@ -159,6 +162,7 @@ const es: UI = {
   dailyTitle: '{title} diario', dailyLead: 'Un reto nuevo cada día, igual para todos. Tus partidas libres se quedan como estaban.',
   facts: 'En cifras', stuck: 'Dudas frecuentes al jugar', updated: 'Actualizado', playDaily: 'Jugar el sudoku de hoy',
   coverAlt: 'Portada de {title}: {text}', shotAlt: '{title}, captura del juego',
+  topics: 'Colecciones', topicsLead: 'Elige una partida rápida, un puzle tranquilo, un duelo contra la máquina o un juego que puedas retomar después.',
   surprise: 'Sorpréndeme', collections: 'Colecciones de juegos', partOf: 'Forma parte de', backup: 'Guardar una copia', restore: 'Cargar una copia', restored: 'Tu progreso se ha añadido.', restoreFailed: 'Este archivo no es una copia de tu progreso.', backupNote: 'Si borras los datos del navegador o cambias de dispositivo, esta lista se pierde. Guarda una copia para conservarla o llevarla a otro dispositivo.',
   creditsMaterials: 'Material de terceros usado en estos juegos', changes: 'cambios',
   creditsOwn: 'Estos juegos se han creado para este sitio.', creditsThird: 'Estos juegos son de otros desarrolladores y se usan con licencia.', creditsSoftware: 'Software de código abierto usado en este sitio',
@@ -166,7 +170,7 @@ const es: UI = {
 
 const pt: UI = {
   skip: 'Ir para o conteúdo',
-  allGames: 'Todos os jogos', top: 'Melhores jogos', library: 'Meus jogos', about: 'Sobre', privacy: 'Privacidade', credits: 'Créditos',
+  navGames: 'Jogos', navTop: 'Top', allGames: 'Todos os jogos', top: 'Melhores jogos', library: 'Meus jogos', about: 'Sobre', privacy: 'Privacidade', credits: 'Créditos',
   language: 'Idioma', menu: 'Menu principal', home: 'Início',
   homeTitle: 'Jogos grátis online, sem baixar',
   homeHeading: 'Jogos grátis online',
@@ -199,6 +203,7 @@ const pt: UI = {
   dailyTitle: '{title} diário', dailyLead: 'Um desafio novo por dia, igual para todos. Seus jogos livres ficam como estavam.',
   facts: 'Em números', stuck: 'Dúvidas comuns ao jogar', updated: 'Atualizado', playDaily: 'Jogar o sudoku de hoje',
   coverAlt: 'Capa de {title}: {text}', shotAlt: '{title}, captura de tela do jogo',
+  topics: 'Coleções', topicsLead: 'Escolha uma partida rápida, um quebra-cabeça tranquilo, um duelo contra o computador ou um jogo para continuar depois.',
   surprise: 'Me surpreenda', collections: 'Coleções de jogos', partOf: 'Faz parte de', backup: 'Salvar uma cópia', restore: 'Carregar uma cópia', restored: 'O seu progresso foi adicionado.', restoreFailed: 'Este arquivo não é uma cópia do seu progresso.', backupNote: 'Se você limpar o navegador ou trocar de aparelho, esta lista se perde. Salve uma cópia para guardá-la ou levá-la a outro aparelho.',
   creditsMaterials: 'Material de terceiros usado nestes jogos', changes: 'alterações',
   creditsOwn: 'Estes jogos foram criados para este site.', creditsThird: 'Estes jogos são de outros desenvolvedores e são usados sob licença.', creditsSoftware: 'Software de código aberto usado neste site',
@@ -221,7 +226,7 @@ export const categoryText: Record<Lang, Record<Category, CategoryText>> = {
     arcade: { name: 'Arcade games', description: 'Quick reactions and one more try. Short rounds that get faster the longer you last.' },
     racing: { name: 'Racing games', description: 'Hold your line, react early and go further than last time.' },
     defense: { name: 'Tower defense games', description: 'Build, upgrade and hold out against wave after wave.' },
-    simulation: { name: 'Simulation games', description: 'Run a business, grow a town and watch your plans pay off.' },
+    simulation: { name: 'Simulation games', description: 'Set prices, plan supplies and see how the weather affects your café.' },
   },
   zh: {
     match: { name: '消除合成', description: '翻牌配对、数字合并、宝石连线。上手简单，每一步都能想得更好。' },
@@ -229,7 +234,7 @@ export const categoryText: Record<Lang, Record<Category, CategoryText>> = {
     arcade: { name: '街机动作', description: '考验反应，忍不住再来一局。坚持得越久，速度越快。' },
     racing: { name: '赛车竞速', description: '看准路线，提前反应，开得比上次更远。' },
     defense: { name: '塔防', description: '建造、升级，抵挡一波又一波的进攻。' },
-    simulation: { name: '模拟经营', description: '经营生意，建设城镇，看着计划一步步实现。' },
+    simulation: { name: '模拟经营', description: '看天气备货、定价格，试试怎样经营好一家咖啡馆。' },
   },
   ja: {
     match: { name: 'マッチ・マージ', description: 'カード合わせ、数字の合体、宝石揃え。すぐに始められて、いつでももっと良い手が見つかります。' },
@@ -237,7 +242,7 @@ export const categoryText: Record<Lang, Record<Category, CategoryText>> = {
     arcade: { name: 'アーケード', description: '反射神経と「もう一回」。続くほど速くなる短時間のゲームです。' },
     racing: { name: 'レース', description: 'ラインを読み、早めに反応して、自己ベストを更新しよう。' },
     defense: { name: 'タワーディフェンス', description: '建てて、強化して、押し寄せる波を食い止めよう。' },
-    simulation: { name: 'シミュレーション', description: '店を経営し、町を育て、計画が実る様子を楽しもう。' },
+    simulation: { name: 'シミュレーション', description: '天気に合わせて仕入れと価格を決め、カフェを経営しましょう。' },
   },
   es: {
     match: { name: 'Juegos de combinar', description: 'Empareja cartas, une números y alinea gemas. Fáciles de empezar, y siempre hay una jugada mejor.' },
@@ -245,7 +250,7 @@ export const categoryText: Record<Lang, Record<Category, CategoryText>> = {
     arcade: { name: 'Juegos arcade', description: 'Reflejos y una partida más. Rondas cortas que se aceleran cuanto más aguantas.' },
     racing: { name: 'Juegos de carreras', description: 'Busca tu línea, reacciona a tiempo y llega más lejos que antes.' },
     defense: { name: 'Defensa de torres', description: 'Construye, mejora y resiste oleada tras oleada.' },
-    simulation: { name: 'Simulación', description: 'Lleva un negocio, haz crecer una ciudad y mira cómo funcionan tus planes.' },
+    simulation: { name: 'Simulación', description: 'Gestiona tu cafetería ajustando precios y existencias según el tiempo.' },
   },
   pt: {
     match: { name: 'Jogos de combinar', description: 'Forme pares, junte números e alinhe gemas. Fáceis de começar, e sempre há uma jogada melhor.' },
@@ -253,6 +258,6 @@ export const categoryText: Record<Lang, Record<Category, CategoryText>> = {
     arcade: { name: 'Jogos arcade', description: 'Reflexo e só mais uma partida. Rodadas curtas que aceleram quanto mais você aguenta.' },
     racing: { name: 'Jogos de corrida', description: 'Escolha a sua linha, reaja cedo e vá mais longe do que antes.' },
     defense: { name: 'Defesa de torres', description: 'Construa, melhore e resista a onda após onda.' },
-    simulation: { name: 'Simulação', description: 'Cuide de um negócio, faça uma cidade crescer e veja os planos darem certo.' },
+    simulation: { name: 'Simulação', description: 'Administre o café, planeje as compras e ajuste os preços conforme a previsão do tempo.' },
   },
 };

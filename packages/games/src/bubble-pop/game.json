@@ -53,7 +53,11 @@
       ],
       "shots": [
         "The dotted line shows the path, the ring where the bubble will stop. The dashed line must stay free."
-      ]
+      ],
+      "aliases": [
+        "bubble shooter"
+      ],
+      "seoDescription": "Aim, bounce off the walls and pop groups of three or more bubbles. The board is ten bubbles wide and starts with six rows in four colors."
     },
     "zh": {
       "title": "泡泡射手",
@@ -89,7 +93,12 @@
       ],
       "shots": [
         "虚点表示弹道，圆圈是泡泡停下的位置，下方的虚线不能被越过。"
-      ]
+      ],
+      "aliases": [
+        "泡泡消除",
+        "打泡泡"
+      ],
+      "seoDescription": "瞄准、借墙反弹，三个以上同色泡泡就会消除。盘面每行十个泡泡，开局六行，共四种颜色。"
     },
     "ja": {
       "title": "バブルポップ",
@@ -125,7 +134,11 @@
       ],
       "shots": [
         "点線が軌道、丸い輪が止まる位置です。下の破線を越えられてはいけません。"
-      ]
+      ],
+      "aliases": [
+        "バブルシューター"
+      ],
+      "seoDescription": "狙って、壁で跳ね返して、同じ色を3つ以上つなげて消そう。盤面は横10個。最初は6段、4色で始まります。"
     },
     "es": {
       "title": "Explota burbujas",
@@ -161,7 +174,11 @@
       ],
       "shots": [
         "Los puntos muestran la trayectoria y el aro, dónde quedará la burbuja. La línea de abajo debe quedar libre."
-      ]
+      ],
+      "aliases": [
+        "disparar burbujas"
+      ],
+      "seoDescription": "Apunta, rebota en las paredes y revienta grupos de tres o más burbujas. El tablero tiene diez burbujas de ancho y empieza con seis filas de cuatro colores."
     },
     "pt": {
       "title": "Estoure bolhas",
@@ -197,7 +214,11 @@
       ],
       "shots": [
         "Os pontos mostram a trajetória e o anel, onde a bolha vai parar. A linha de baixo deve ficar livre."
-      ]
+      ],
+      "aliases": [
+        "atirar bolhas"
+      ],
+      "seoDescription": "Mire, use as paredes e estoure grupos de três ou mais bolhas. O tabuleiro tem dez bolhas de largura e começa com seis fileiras de quatro cores."
     }
   }
 }

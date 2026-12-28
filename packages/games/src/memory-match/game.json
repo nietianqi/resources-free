@@ -53,7 +53,13 @@
       ],
       "shots": [
         "Medium size with 20 cards: four pairs found in four moves, and a fifth begun."
-      ]
+      ],
+      "aliases": [
+        "pairs",
+        "concentration"
+      ],
+      "seoTitle": "Memory pairs with 6, 10 or 15 pairs of cards",
+      "seoDescription": "Turn over two cards at a time and find every pair. There are 15 different pictures. Easy uses 6 of them, medium 10 and hard all 15."
     },
     "zh": {
       "title": "记忆翻牌",
@@ -89,7 +95,13 @@
       ],
       "shots": [
         "中等难度共 20 张牌：四步找到四对，正在翻第五对。"
-      ]
+      ],
+      "aliases": [
+        "找对子",
+        "翻牌"
+      ],
+      "seoTitle": "记忆翻牌，挑战 6 对、10 对或 15 对图案",
+      "seoDescription": "每次翻开两张牌，找出所有配对。共有 15 种图案，简单用 6 种，中等 10 种，困难全部用上。"
     },
     "ja": {
       "title": "神経衰弱",
@@ -125,7 +137,13 @@
       ],
       "shots": [
         "「ふつう」は20枚。4手で4組を見つけ、5組目をめくっています。"
-      ]
+      ],
+      "aliases": [
+        "神経衰弱",
+        "絵合わせ"
+      ],
+      "seoTitle": "神経衰弱｜6組・10組・15組の絵合わせ",
+      "seoDescription": "2枚ずつめくって、すべてのペアを見つけよう。絵柄は15種類。「かんたん」は6種、「ふつう」は10種、「むずかしい」は全部使います。"
     },
     "es": {
       "title": "Parejas de Memoria",
@@ -161,7 +179,12 @@
       ],
       "shots": [
         "Tamaño medio con 20 cartas: cuatro parejas en cuatro movimientos y la quinta en marcha."
-      ]
+      ],
+      "aliases": [
+        "parejas"
+      ],
+      "seoTitle": "Juego de memoria con 6, 10 o 15 parejas",
+      "seoDescription": "Descubre dos cartas cada vez y encuentra todas las parejas. Hay 15 dibujos distintos. Fácil usa 6, medio 10 y difícil los 15."
     },
     "pt": {
       "title": "Jogo da Memória",
@@ -197,7 +220,12 @@
       ],
       "shots": [
         "Tamanho médio com 20 cartas: quatro pares em quatro movimentos e o quinto a caminho."
-      ]
+      ],
+      "aliases": [
+        "jogo da memória"
+      ],
+      "seoTitle": "Jogo da memória com 6, 10 ou 15 pares",
+      "seoDescription": "Vire duas cartas por vez e encontre todos os pares. São 15 desenhos diferentes. Fácil usa 6, médio 10 e difícil todos os 15."
     }
   }
 }

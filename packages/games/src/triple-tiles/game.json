@@ -53,7 +53,11 @@
       ],
       "shots": [
         "Level 2: dark tiles are still covered, and the tray holds an apple and a drop."
-      ]
+      ],
+      "aliases": [
+        "match three tiles"
+      ],
+      "seoDescription": "Take tiles from the pile and match three before your tray is full. Level 1 has 21 tiles with five pictures. Each level adds nine tiles, up to 108."
     },
     "zh": {
       "title": "三张消除",
@@ -89,7 +93,12 @@
       ],
       "shots": [
         "第 2 关：变暗的牌还被压着，托盘里有一个苹果和一滴水。"
-      ]
+      ],
+      "aliases": [
+        "三消牌",
+        "消除牌"
+      ],
+      "seoDescription": "从牌堆中取牌，在槽位装满之前凑齐三张。第 1 关有 21 张牌、五种图案，之后每关增加九张，最多 108 张。"
     },
     "ja": {
       "title": "トリプルタイル",
@@ -125,7 +134,11 @@
       ],
       "shots": [
         "レベル2。暗いタイルはまだ下敷きで、トレイにはリンゴとしずくがあります。"
-      ]
+      ],
+      "aliases": [
+        "トリプルマッチ"
+      ],
+      "seoDescription": "山からタイルを取り、トレイが埋まる前に3枚そろえよう。レベル1は21枚、5種類。1レベルごとに9枚ずつ増え、最大108枚です。"
     },
     "es": {
       "title": "Tríos de fichas",
@@ -161,7 +174,11 @@
       ],
       "shots": [
         "Nivel 2: las fichas oscuras siguen tapadas y la bandeja tiene una manzana y una gota."
-      ]
+      ],
+      "aliases": [
+        "tríos de fichas"
+      ],
+      "seoDescription": "Toma fichas del montón y junta tres antes de llenar la bandeja. El nivel 1 tiene 21 fichas con cinco dibujos. Cada nivel suma nueve, hasta 108."
     },
     "pt": {
       "title": "Trios de peças",
@@ -197,7 +214,11 @@
       ],
       "shots": [
         "Nível 2: as peças escuras ainda estão cobertas, e a bandeja tem uma maçã e uma gota."
-      ]
+      ],
+      "aliases": [
+        "trincas de peças"
+      ],
+      "seoDescription": "Pegue peças da pilha e junte três antes que a bandeja encha. O nível 1 tem 21 peças com cinco desenhos. Cada nível soma nove, até 108."
     }
   }
 }

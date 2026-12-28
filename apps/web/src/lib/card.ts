@@ -9,7 +9,9 @@ export interface Card {
   tagline: string;
   category: Category;
   tags: string[];
+  aliases?: string[];
   input: Game['input'];
+  scoreOrder: Game['scoreOrder'];
   scoreUnit: Game['scoreUnit'];
   rank: number;
   added: string;

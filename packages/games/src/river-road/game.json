@@ -53,7 +53,11 @@
       ],
       "shots": [
         "One road behind the next: after the meadow comes another road, then logs on the river."
-      ]
+      ],
+      "aliases": [
+        "cross the road"
+      ],
+      "seoDescription": "Hop across busy roads and drifting logs, one row at a time. The world is nine cells wide. In a meadow, trees never stand in the three middle cells."
     },
     "zh": {
       "title": "过马路过河",
@@ -89,7 +93,12 @@
       ],
       "shots": [
         "马路一条接一条：草地之后又是马路，再往前是河上的浮木。"
-      ]
+      ],
+      "aliases": [
+        "过河",
+        "躲车"
+      ],
+      "seoDescription": "一步一步跳过繁忙的马路和漂流的圆木。地图宽九格，草地中间三格永远没有树。"
     },
     "ja": {
       "title": "リバーロード",
@@ -125,7 +134,11 @@
       ],
       "shots": [
         "道路の先に草地、また道路、その先は丸太の流れる川です。"
-      ]
+      ],
+      "aliases": [
+        "道路横断"
+      ],
+      "seoDescription": "車道と流れる丸太を、一列ずつ跳んで渡ろう。横幅は9マス。草地の中央3マスに木が立つことはありません。"
     },
     "es": {
       "title": "Camino y río",
@@ -161,7 +174,11 @@
       ],
       "shots": [
         "Tras el prado viene otra carretera y después los troncos del río."
-      ]
+      ],
+      "aliases": [
+        "cruzar la calle"
+      ],
+      "seoDescription": "Cruza carreteras y troncos a la deriva, salto a salto. El camino tiene nueve casillas de ancho. En los prados nunca hay árboles en las tres del medio."
     },
     "pt": {
       "title": "Estrada e rio",
@@ -197,7 +214,11 @@
       ],
       "shots": [
         "Depois do gramado vem outra estrada e, em seguida, os troncos no rio."
-      ]
+      ],
+      "aliases": [
+        "atravessar a rua"
+      ],
+      "seoDescription": "Atravesse estradas e troncos à deriva, um pulo por vez. O caminho tem nove casas de largura. Nos gramados nunca há árvores nas três do meio."
     }
   }
 }

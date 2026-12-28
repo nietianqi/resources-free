@@ -52,7 +52,13 @@
       ],
       "shots": [
         "Nine cards into the stock. The ace of spades can go straight to its pile."
-      ]
+      ],
+      "aliases": [
+        "patience",
+        "card solitaire"
+      ],
+      "seoTitle": "Klondike Solitaire with one or three card draw",
+      "seoDescription": "The classic card game with drag or single-tap moves, undo and two levels. Of the 52 cards, 28 are dealt to seven columns and 24 wait in the stock."
     },
     "zh": {
       "title": "经典纸牌接龙",
@@ -87,7 +93,13 @@
       ],
       "shots": [
         "牌堆翻了九张，黑桃 A 可以直接移到收牌区。"
-      ]
+      ],
+      "aliases": [
+        "接龙",
+        "扑克牌"
+      ],
+      "seoTitle": "经典纸牌接龙，翻一张或翻三张",
+      "seoDescription": "经典单人纸牌，可拖动也可一点即走，支持撤销，两种难度。52 张牌中，28 张发到七列，24 张留在牌堆。"
     },
     "ja": {
       "title": "クロンダイク ソリティア",
@@ -122,7 +134,13 @@
       ],
       "shots": [
         "山札を9枚めくったところ。スペードのAはすぐに組札へ送れます。"
-      ]
+      ],
+      "aliases": [
+        "クロンダイク",
+        "トランプ"
+      ],
+      "seoTitle": "ソリティア｜1枚めくりと3枚めくりのクロンダイク",
+      "seoDescription": "定番のひとり用トランプ。ドラッグでもワンタップでも動かせます。52枚のうち28枚を7列に配り、24枚が山札になります。"
     },
     "es": {
       "title": "Solitario Klondike",
@@ -157,7 +175,12 @@
       ],
       "shots": [
         "Nueve cartas del mazo. El as de picas puede subir directamente a su lugar."
-      ]
+      ],
+      "aliases": [
+        "solitario clásico"
+      ],
+      "seoTitle": "Solitario Klondike de una o tres cartas",
+      "seoDescription": "El solitario clásico: arrastra o toca una carta, deshaz y elige entre dos niveles. De las 52 cartas, 28 se reparten en siete columnas y 24 esperan en el mazo."
     },
     "pt": {
       "title": "Paciência Klondike",
@@ -192,7 +215,12 @@
       ],
       "shots": [
         "Nove cartas do monte. O ás de espadas pode ir direto para a sua pilha."
-      ]
+      ],
+      "aliases": [
+        "paciência"
+      ],
+      "seoTitle": "Paciência Klondike com uma ou três cartas",
+      "seoDescription": "A paciência clássica: arraste ou toque na carta, desfaça e escolha o nível. Das 52 cartas, 28 vão para sete colunas e 24 esperam no monte."
     }
   }
 }

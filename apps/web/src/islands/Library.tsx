@@ -63,7 +63,7 @@ export default function Library({ lang, t }: Props) {
       const cards = new Map((await loadCards(lang)).map((card) => [card.slug, card]));
       const backup = readBackup(await file.text(), new Set(cards.keys()));
       if (!backup) return false;
-      await restoreBackup(backup, (slug) => ['time', 'moves'].includes(cards.get(slug)!.scoreUnit));
+      await restoreBackup(backup, (slug) => cards.get(slug)!.scoreOrder === 'low');
       return true;
     }, false);
     setMessage(done ? t.restored : t.restoreFailed);
@@ -93,7 +93,7 @@ export default function Library({ lang, t }: Props) {
                 : numbers.format(score);
               return (
                 <li key={JSON.stringify([card.slug, mode])}>
-                  <a className="flex items-center gap-3 p-3 hover:text-link" href={path(lang, `games/${card.slug}/`)}>
+                  <a className="flex items-center gap-3 p-3 hover:text-link" href={path(lang, mode === 'daily' && card.slug === 'sudoku' ? 'daily-sudoku/' : `games/${card.slug}/`)}>
                     <img className="hidden rounded-lg sm:block" src={`/covers/${card.slug}.svg`} alt="" width={80} height={50} loading="lazy" />
                     <span className="min-w-0 flex-1 wrap-anywhere font-bold">{card.title}
                       {mode !== 'classic' && <span className="block text-sm font-normal text-soft">{level}</span>}

@@ -53,7 +53,12 @@
       ],
       "shots": [
         "The first seconds: a short snake and an apple near the top right corner."
-      ]
+      ],
+      "aliases": [
+        "classic snake"
+      ],
+      "seoTitle": "Classic Snake on a 17×17 board",
+      "seoDescription": "Eat, grow and stay out of your own way as the pace picks up. The field has 289 cells, and the snake starts with a length of three."
     },
     "zh": {
       "title": "贪吃蛇",
@@ -89,7 +94,13 @@
       ],
       "shots": [
         "开局几秒：小蛇还很短，苹果在右上角附近。"
-      ]
+      ],
+      "aliases": [
+        "小蛇",
+        "吃苹果"
+      ],
+      "seoTitle": "经典贪吃蛇，挑战 17×17 棋盘",
+      "seoDescription": "在 17×17 的棋盘上吃水果，避开墙壁和自己的尾巴。每吃到一个水果，小蛇就会变长并加速，吃到 40 个后达到最高速度。"
     },
     "ja": {
       "title": "スネーク",
@@ -125,7 +136,13 @@
       ],
       "shots": [
         "開始直後。ヘビはまだ短く、リンゴは右上の近くにあります。"
-      ]
+      ],
+      "aliases": [
+        "へびゲーム",
+        "ヘビゲーム"
+      ],
+      "seoTitle": "ヘビゲームで遊ぶ｜17×17の盤面",
+      "seoDescription": "食べて伸びて、加速する中で自分をよけ続けよう。フィールドは289マス、ヘビは長さ3で始まります。"
     },
     "es": {
       "title": "Serpiente",
@@ -161,7 +178,12 @@
       ],
       "shots": [
         "Los primeros segundos: una serpiente corta y una manzana cerca de la esquina superior derecha."
-      ]
+      ],
+      "aliases": [
+        "serpiente"
+      ],
+      "seoTitle": "Serpiente clásica en un tablero de 17×17",
+      "seoDescription": "Come, crece y no te cruces contigo mientras todo se acelera. El campo tiene 289 casillas y la serpiente empieza con tres."
     },
     "pt": {
       "title": "Jogo da Cobrinha",
@@ -197,7 +219,12 @@
       ],
       "shots": [
         "Os primeiros segundos: uma cobra curta e uma maçã perto do canto superior direito."
-      ]
+      ],
+      "aliases": [
+        "cobrinha"
+      ],
+      "seoTitle": "Cobrinha clássica em um tabuleiro de 17×17",
+      "seoDescription": "Coma, cresça e desvie de si mesma enquanto tudo acelera. O campo tem 289 casas, e a cobra começa com três."
     }
   }
 }

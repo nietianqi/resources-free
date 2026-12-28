@@ -14,6 +14,6 @@ it('holds new games back from search engines until each language is complete', (
   expect(indexProblems(make('new-game', full), 1)).toEqual([]);
   expect(indexProblems(make('new-game', full), 2)).toHaveLength(1);
 });
-it('lists the launch games without the full page', () => {
-  expect(indexProblems(make('snake', { index: true, shots: [] }), 0)).toEqual([]);
+it('checks launch games against the same criteria', () => {
+  expect(indexProblems(make('snake', { index: true, shots: [] }), 0)).toContain('snake/en: no screenshot');
 });

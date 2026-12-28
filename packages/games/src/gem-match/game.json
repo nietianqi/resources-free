@@ -54,7 +54,12 @@
       ],
       "shots": [
         "Halfway to the first goal of 900 points with 21 moves left."
-      ]
+      ],
+      "aliases": [
+        "match three",
+        "match 3"
+      ],
+      "seoDescription": "Swap neighboring gems, line up three and chase the goal in 24 moves. The board has 64 cells and six kinds of gem."
     },
     "zh": {
       "title": "宝石消消乐",
@@ -91,7 +96,12 @@
       ],
       "shots": [
         "第 1 关目标 900 分已过半，还剩 21 步。"
-      ]
+      ],
+      "aliases": [
+        "三消",
+        "消消乐"
+      ],
+      "seoDescription": "交换相邻宝石，三个连成一线，在 24 步内达成目标。棋盘 64 格，共六种宝石。"
     },
     "ja": {
       "title": "ジェムマッチ",
@@ -128,7 +138,11 @@
       ],
       "shots": [
         "最初の目標900点の半分まで来て、残りは21手です。"
-      ]
+      ],
+      "aliases": [
+        "マッチ3"
+      ],
+      "seoDescription": "隣り合う宝石を入れ替えて3つ揃え、24手以内に目標達成。盤は64マス、宝石は6種類です。"
     },
     "es": {
       "title": "Gemas en Línea",
@@ -165,7 +179,11 @@
       ],
       "shots": [
         "A mitad de la primera meta de 900 puntos, con 21 jugadas por delante."
-      ]
+      ],
+      "aliases": [
+        "tres en raya de gemas"
+      ],
+      "seoDescription": "Intercambia gemas vecinas, alinea tres y alcanza la meta en 24 jugadas. El tablero tiene 64 casillas y seis tipos de gema."
     },
     "pt": {
       "title": "Combina Gemas",
@@ -202,7 +220,11 @@
       ],
       "shots": [
         "Na metade da primeira meta de 900 pontos, com 21 jogadas pela frente."
-      ]
+      ],
+      "aliases": [
+        "combinar três"
+      ],
+      "seoDescription": "Troque gemas vizinhas, alinhe três e alcance a meta em 24 jogadas. O tabuleiro tem 64 casas e seis tipos de gema."
     }
   }
 }

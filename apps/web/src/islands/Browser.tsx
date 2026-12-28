@@ -1,5 +1,6 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Category } from '@gp/games/schema';
+import { site } from '../config/site.ts';
 import GameCard from '../components/GameCard.tsx';
 import type { Lang } from '../i18n/config.ts';
 import { fill, type UI } from '../i18n/ui.ts';
@@ -16,9 +17,10 @@ interface Props {
   /** The static, crawlable list. Shown until a filter is used. */
   children?: ReactNode;
 }
-const STEP = 48;
+const STEP = site.pageSize;
 
 export default function Browser({ lang, categories, t, children }: Props) {
+  const field = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState('');
   const [category, setCategory] = useState('');
   const [input, setInput] = useState<Input>('');
@@ -31,7 +33,10 @@ export default function Browser({ lang, categories, t, children }: Props) {
 
   useEffect(() => {
     const params = new URLSearchParams(location.search);
-    setQuery(params.get('q') ?? '');
+    // A visitor can type into the static HTML before the scripts arrive.
+    const initial = field.current?.value || params.get('q') || '';
+    if (field.current) field.current.value = initial;
+    setQuery(initial);
     const wanted = params.get('category') ?? '';
     if (categories.some((c) => c.id === wanted)) setCategory(wanted);
     setInput(inputs.find((id) => id === params.get('input')) ?? '');
@@ -42,12 +47,13 @@ export default function Browser({ lang, categories, t, children }: Props) {
 
   useEffect(() => {
     if (!ready) return;
-    const params = new URLSearchParams();
+    const params = new URLSearchParams(location.search);
+    for (const key of ['q', 'category', 'input', 'sort']) params.delete(key);
     if (query.trim()) params.set('q', query.trim());
     if (category) params.set('category', category);
     if (input) params.set('input', input);
     if (sort !== 'rank') params.set('sort', sort);
-    history.replaceState(null, '', params.size ? `?${params}` : location.pathname);
+    history.replaceState(history.state, '', location.pathname + (params.size ? `?${params}` : '') + location.hash);
     setLimit(STEP);
   }, [ready, query, category, input, sort]);
 
@@ -69,21 +75,22 @@ export default function Browser({ lang, categories, t, children }: Props) {
   return (
     <>
       <div className="mb-6 flex flex-wrap gap-2">
-        <input type="search" className="field min-w-0 flex-[1_1_100%] md:flex-[1_1_14rem]" value={query} onChange={(e) => setQuery(e.target.value)} placeholder={t.search} aria-label={t.search} />
-        <select className="field min-w-0 max-w-full flex-[1_1_10rem] sm:flex-none" value={category} onChange={(e) => setCategory(e.target.value)} aria-label={t.category}>
+        <input type="search" className="field min-w-0 flex-[1_1_100%] md:flex-[1_1_14rem]" ref={field} onChange={(e) => setQuery(e.target.value)} placeholder={t.search} aria-label={t.search} />
+        <select disabled={!ready} className="field min-w-0 max-w-full flex-[1_1_10rem] sm:flex-none" value={category} onChange={(e) => setCategory(e.target.value)} aria-label={t.category}>
           <option value="">{t.anyCategory}</option>
           {categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
         </select>
-        <select className="field min-w-0 max-w-full flex-[1_1_10rem] sm:flex-none" value={input} onChange={(e) => setInput(e.target.value as Input)} aria-label={t.controls}>
+        <select disabled={!ready} className="field min-w-0 max-w-full flex-[1_1_10rem] sm:flex-none" value={input} onChange={(e) => setInput(e.target.value as Input)} aria-label={t.controls}>
           <option value="">{t.anyInput}</option>
           {inputs.map((id) => <option key={id} value={id}>{t[id]}</option>)}
         </select>
-        <select className="field min-w-0 max-w-full flex-[1_1_10rem] sm:flex-none" value={sort} onChange={(e) => setSort(e.target.value as Sort)} aria-label={t.sort}>
+        <select disabled={!ready} className="field min-w-0 max-w-full flex-[1_1_10rem] sm:flex-none" value={sort} onChange={(e) => setSort(e.target.value as Sort)} aria-label={t.sort}>
           <option value="rank">{t.sortPopular}</option>
           <option value="new">{t.sortNew}</option>
           <option value="name">{t.sortName}</option>
         </select>
         {active && <button type="button" className="btn-quiet" onClick={() => {
+          if (field.current) field.current.value = '';
           setQuery('');
           setInput('');
           setCategory('');

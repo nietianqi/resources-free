@@ -1,6 +1,8 @@
 import { games } from '@gp/games/catalog';
 import { CATEGORIES, type Category, type Game, type GameText } from '@gp/games/schema';
 import { DEFAULT_LANG, langs, type Lang } from '../i18n/config.ts';
+import { collection, collectionsWith } from '../i18n/collections.ts';
+import { categoryText } from '../i18n/ui.ts';
 import type { Card } from './card.ts';
 
 export { games };
@@ -29,7 +31,10 @@ export const toCard = (game: Game, lang: Lang): Card => ({
   tagline: textOf(game, lang).tagline,
   category: game.category,
   tags: game.tags,
+  aliases: [...textOf(game, lang).aliases, categoryText[lang][game.category].name,
+    ...collectionsWith(game.slug).map((id) => collection(id, lang).name)],
   input: game.input,
+  scoreOrder: game.scoreOrder,
   scoreUnit: game.scoreUnit,
   rank: game.rank,
   added: game.added,

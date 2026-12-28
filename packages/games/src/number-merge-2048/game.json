@@ -53,7 +53,13 @@
       ],
       "shots": [
         "The largest tile, 128, sits in the corner with 64 and 16 beside it."
-      ]
+      ],
+      "aliases": [
+        "2048",
+        "merge numbers"
+      ],
+      "seoTitle": "2048 number puzzle with undo and autosave",
+      "seoDescription": "Slide the tiles, join equal numbers and work your way up to 2048. Nine new tiles out of ten are a 2, the tenth is a 4."
     },
     "zh": {
       "title": "2048 数字合并",
@@ -89,7 +95,13 @@
       ],
       "shots": [
         "最大的 128 守在角落，旁边是 64 和 16。"
-      ]
+      ],
+      "aliases": [
+        "合成2048",
+        "数字合并"
+      ],
+      "seoTitle": "2048 数字合并，支持撤销与自动存档",
+      "seoDescription": "滑动合并相同数字，试着在 4×4 棋盘上拼出 2048。支持撤销一步，每次移动后自动保存棋盘。"
     },
     "ja": {
       "title": "2048 数字マージ",
@@ -125,7 +137,12 @@
       ],
       "shots": [
         "最大の128を角に置き、その隣に64と16を並べています。"
-      ]
+      ],
+      "aliases": [
+        "数字パズル"
+      ],
+      "seoTitle": "2048 数字パズル｜一手戻す・自動保存",
+      "seoDescription": "タイルを滑らせて同じ数字を合体。目指すは2048。新しいタイルは10回に9回が2、1回が4です。"
     },
     "es": {
       "title": "2048: Une Números",
@@ -161,7 +178,12 @@
       ],
       "shots": [
         "La ficha mayor, 128, está en la esquina, con 64 y 16 a su lado."
-      ]
+      ],
+      "aliases": [
+        "fusionar números"
+      ],
+      "seoTitle": "2048 con guardado automático y opción de deshacer",
+      "seoDescription": "Desliza las fichas, une números iguales y llega hasta 2048. Nueve de cada diez fichas nuevas son un 2 y la décima, un 4."
     },
     "pt": {
       "title": "2048: Junte Números",
@@ -197,7 +219,12 @@
       ],
       "shots": [
         "A maior peça, 128, fica no canto, com 64 e 16 ao lado."
-      ]
+      ],
+      "aliases": [
+        "juntar números"
+      ],
+      "seoTitle": "2048 com salvamento automático e opção de desfazer",
+      "seoDescription": "Deslize as peças, junte números iguais e chegue ao 2048. Nove em cada dez peças novas são um 2, e a décima, um 4."
     }
   }
 }
