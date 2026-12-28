@@ -62,11 +62,10 @@ const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen'
 <Base lang={lang} title={text.seoTitle ?? fill(t.gameTitle, { title: text.title })} description={text.seoDescription ?? text.tagline} page={page} available={available} indexed={listed} noindex={!listed.includes(contentLang)} image={`/og/${game.slug}.png`} jsonLd={jsonLd}>
   <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name: category.name, href: path(lang, `category/${game.category}/`) }, { name: text.title, href: path(lang, page) }]} />
   <h1 class="mb-4 mt-2 text-3xl">{text.title}</h1>
-  <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_17rem]">
+  <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_20rem]">
     <div class="min-w-0">
       <script is:inline>addEventListener('click', (event) => { if (event.target.closest('[data-play]')) window.playPressed = true; });</script>
       <Player client:load slug={game.slug} title={text.title} playLabel={fill(t.playGame, { title: text.title })} coverAlt={fill(t.coverAlt, { title: text.title, text: text.tagline })} lang={lang} src={src} sdk={external?.sdk ?? true} scoreOrder={game.scoreOrder} t={playerText} />
-      <AdSlot name="gameBelow" t={t} class="mt-6" />
       <div class="mt-8 max-w-prose" lang={contentLang === lang ? undefined : LANGS[contentLang].hreflang}>
         <p class="text-lg">{text.description}</p>
         {game.daily && <p class="mt-4"><a class="btn-quiet" href={path(lang, dailyHref(game))}>{t.playDaily}</a></p>}
@@ -76,7 +75,8 @@ const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen'
             {text.shots[n - 1] && <figcaption class="mt-2 text-sm text-soft">{text.shots[n - 1]}</figcaption>}
           </figure>
         ))}
-        <h2 class="mb-3 mt-8 text-2xl">{t.howTo}</h2>
+        <AdSlot name="gameBelow" t={t} class="mt-10" />
+        <h2 class="mb-3 mt-10 text-2xl">{t.howTo}</h2>
         <ul class="list-disc space-y-2 pl-5 marker:text-soft">{text.howTo.map((line) => <li>{line}</li>)}</ul>
         {text.facts && (
           <>
@@ -122,10 +122,13 @@ const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen'
       </dl>
     </div>
     <aside>
-      <AdSlot name="gameSide" t={t} class="mb-8" />
-      <h2 class="mb-4 text-2xl">{t.related}</h2>
-      <ul class="grid grid-cols-2 gap-4">{suggestions.map(({ card, note }) => <li><GameCard game={card} lang={lang} note={note} /></li>)}</ul>
-      <p class="mt-6"><a class="btn-quiet" href={path(lang, 'games/')} data-surprise={game.slug}>{t.surprise}</a></p>
+      {/* As tall as the player (Player.tsx) plus 8rem, so the ad below never comes within 150 px of the game. */}
+      <div class="lg:min-h-[calc(clamp(24rem,74svh,44rem)+8rem)]">
+        <h2 class="mb-4 text-2xl">{t.related}</h2>
+        <ul class="grid grid-cols-2 gap-4">{suggestions.map(({ card, note }) => <li><GameCard game={card} lang={lang} note={note} /></li>)}</ul>
+        <p class="mt-6"><a class="btn-quiet" href={path(lang, 'games/')} data-surprise={game.slug}>{t.surprise}</a></p>
+      </div>
+      <AdSlot name="gameSide" t={t} class="mt-10" />
     </aside>
   </div>
 </Base>

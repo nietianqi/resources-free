@@ -34,5 +34,5 @@ const jsonLd = {
   <p class="mb-6 mt-1 max-w-prose text-soft">{description}</p>
   <GameGrid cards={list.items.map((g) => toCard(g, lang))} lang={lang} eager={6} />
   <Pagination number={list.number} total={list.total} href={(n) => path(lang, page(n))} t={t} />
-  <AdSlot name="list" t={t} class="mt-10" />
+  <AdSlot name="list" t={t} class="mt-16" />
 </Base>

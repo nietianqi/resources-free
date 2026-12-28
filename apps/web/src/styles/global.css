@@ -69,6 +69,14 @@
   @media (min-width: 48rem) { .game-grid { grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); } }
 }
 
+/* Quiet and clearly not a game card. The sizes are listed in config/ads.ts. */
+.ad { padding: 0.375rem 0 0.75rem; border: 1px solid var(--line); border-radius: 0.75rem; text-align: center; }
+.ad > p { margin-bottom: 0.375rem; font-size: 0.75rem; color: var(--soft); }
+.ad-banner, .ad-box { display: block; margin-inline: auto; overflow: hidden; }
+.ad-banner { width: min(100%, 320px); height: 100px; }
+.ad-box { width: min(100%, 300px); height: 250px; }
+@media (min-width: 800px) { .ad-banner { width: 728px; height: 90px; } }
+
 /* An ad place without an ad disappears, label included. An ad that arrives late brings it back. */
 [data-ad]:has(> ins[data-ad-status='unfilled']),
 [data-ad].ad-late:not(:has(> ins[data-ad-status='filled'])) { display: none; }

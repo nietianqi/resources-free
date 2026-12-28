@@ -95,17 +95,17 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-sun focus:p-3 focus:text-sun-ink">{t.skip}</a>
     <div id="lang-hint" class="on-bar bg-link px-4 py-2 text-center text-page" hidden><a class="underline" href="/" data-lang></a></div>
     <header class="on-bar bg-bar text-bar-ink">
-      <div class="wrap flex flex-wrap items-center gap-x-6 gap-y-2 py-3">
+      <div class="wrap flex flex-wrap lg:flex-nowrap items-center gap-x-6 gap-y-2 py-3">
         <a href={path(lang)} class="flex items-center gap-2 font-display text-2xl font-bold">
           <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path d="M3 29V3h9l9 13V3h8v26h-9L11 16v13z" fill="#ffc933"></path></svg>
           {site.name}
         </a>
-        <nav aria-label={t.menu} class="order-last flex w-full gap-1 overflow-x-auto md:order-none md:w-auto">
+        <nav aria-label={t.menu} class="order-last flex w-full gap-1 overflow-x-auto lg:order-none lg:w-auto lg:shrink-0">
           {nav.map((item) => (
             <a href={item.href} aria-current={page.startsWith(item.page) ? 'page' : undefined} class="whitespace-nowrap rounded-lg px-3 py-2 text-bar-soft hover:bg-bar-field hover:text-bar-ink aria-[current=page]:bg-bar-field aria-[current=page]:text-bar-ink">{item.label}</a>
           ))}
         </nav>
-        <details class="relative ml-auto md:order-last md:ml-0">
+        <details class="relative ml-auto lg:order-last lg:ml-0 lg:shrink-0">
           <summary class="flex min-h-11 list-none items-center gap-2 rounded-lg px-2 hover:bg-bar-field [&::-webkit-details-marker]:hidden">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"></path></svg>
             <span class="sr-only">{t.language}: </span>{LANGS[lang].label}
@@ -114,7 +114,7 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
             {langs.map((l) => <li><a class="block rounded-lg px-3 py-2 hover:bg-page aria-[current=true]:font-bold" data-lang={l} lang={LANGS[l].hreflang} hreflang={LANGS[l].hreflang} href={path(l, page)} aria-current={l === lang ? 'true' : undefined}>{LANGS[l].label}</a></li>)}
           </ul>
         </details>
-        <div class="w-full md:ml-auto md:w-72"><SearchBox client:load lang={lang} t={searchText} /></div>
+        <div class="w-full lg:ml-auto lg:w-72 lg:min-w-0"><SearchBox client:load lang={lang} t={searchText} /></div>
       </div>
     </header>
     <main id="main" class="wrap flex-1 py-6 md:py-8"><slot /></main>

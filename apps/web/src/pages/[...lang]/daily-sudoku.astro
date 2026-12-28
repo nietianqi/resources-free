@@ -38,10 +38,15 @@ const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen'
   <div class="max-w-5xl">
     <script is:inline>addEventListener('click', (event) => { if (event.target.closest('[data-play]')) window.playPressed = true; });</script>
     <Player client:load slug="sudoku" mode="daily" title={text.heading} playLabel={fill(t.playGame, { title: text.heading })} coverAlt={fill(t.coverAlt, { title: text.heading, text: sudoku.tagline })} lang={lang} src={`/play/sudoku/?lang=${lang}`} sdk scoreOrder={game.scoreOrder} t={playerText} />
-    <AdSlot name="gameBelow" t={t} class="mt-6" />
   </div>
   <div class="max-w-prose">
-    {text.sections.map((s) => <><h2 class="mb-2 mt-8 text-2xl">{s.heading}</h2><p>{s.text}</p></>)}
+    {text.sections.map((s, i) => (
+      <>
+        <h2 class="mb-2 mt-8 text-2xl">{s.heading}</h2>
+        <p>{s.text}</p>
+        {i === 0 && <AdSlot name="gameBelow" t={t} class="mt-10" />}
+      </>
+    ))}
     <p class="mt-8"><a class="btn-quiet h-auto py-2" href={path(lang, 'games/sudoku/')}>{text.free}</a></p>
   </div>
 </Base>

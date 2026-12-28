@@ -5,19 +5,20 @@ interface Props { name: AdSlotName; t: UI; class?: string }
 const { name, t, class: className } = Astro.props;
 const slot = ads.slots[name];
 const live = Boolean(ads.client && slot.id);
-// The height is reserved up front, so a late ad does not push the page around.
+// The size is fixed up front, so a late ad does not push the page around.
 ---
 {live && (
-  <aside class:list={['text-center', className]} aria-label={t.ad} data-ad>
-    <p class="mb-1 text-xs text-soft">{t.ad}</p>
-    <ins class="adsbygoogle block" style={`min-height:${slot.height}px`} data-ad-client={ads.client} data-ad-slot={slot.id} data-ad-format="auto" data-full-width-responsive="true"></ins>
+  <aside class:list={['ad', className]} aria-label={t.ad} data-ad>
+    <p>{t.ad}</p>
+    <ins class={`adsbygoogle ad-${slot.shape}`} data-ad-client={ads.client} data-ad-slot={slot.id}></ins>
     <script is:inline>(window.adsbygoogle = window.adsbygoogle || []).push({});
       // Blocked, or an account under review: Google may never report a status. Then the empty space goes away too.
       setTimeout((box) => box.classList.add('ad-late'), 6000, document.currentScript.parentElement);</script>
   </aside>
 )}
 {!live && import.meta.env.DEV && (
-  <aside class:list={['grid place-items-center rounded-xl border border-dashed border-line text-sm text-soft', className]} style={`min-height:${slot.height}px`}>
-    {t.ad}: {name}
+  <aside class:list={['ad', className]}>
+    <p>{t.ad}: {name}</p>
+    <div class={`ad-${slot.shape}`}></div>
   </aside>
 )}

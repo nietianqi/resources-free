@@ -23,5 +23,5 @@ const categories = usedCategories.map((id) => ({ id, name: categoryText[lang][id
     <GameGrid cards={list.items.map((g) => toCard(g, lang))} lang={lang} eager={6} />
     <Pagination number={list.number} total={list.total} href={href} t={t} />
   </Browser>
-  <AdSlot name="list" t={t} class="mt-10" />
+  <AdSlot name="list" t={t} class="mt-16" />
 </Base>
