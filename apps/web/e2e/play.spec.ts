@@ -119,7 +119,7 @@ test('the browser tab going to the background pauses a run', async ({ page }) =>
 const givens = (game: FrameLocator) => game.locator('.sudoku button').evaluateAll((cells) => cells.map((c) => (c.classList.contains('given') ? c.textContent : '.')).join(''));
 
 test('daily sudoku: same puzzle for a date, apart from the free game, with a streak', async ({ page, browser }, info) => {
-  await page.clock.setFixedTime(new Date(2026, 11, 28, 23, 50));
+  await page.clock.setFixedTime(new Date('2026-12-28T23:50:00Z'));
   let game = await open(page, 'sudoku');
   const mode = () => game.getByRole('combobox');
   const hint = () => game.getByRole('button', { name: 'Hint' });
@@ -172,7 +172,7 @@ test('daily sudoku: same puzzle for a date, apart from the free game, with a str
   // A finished day stays finished. After local midnight there is a new puzzle and the streak goes on.
   game = await openDaily(page);
   await expect(game.locator('.gp-overlay')).toContainText('Day streak: 1');
-  await page.clock.setFixedTime(new Date(2026, 11, 29, 0, 5));
+  await page.clock.setFixedTime(new Date('2026-12-29T00:05:00Z'));
   game = await openDaily(page);
   await expect(game.locator('.gp-overlay')).toHaveCount(0);
   expect(await givens(game)).not.toBe(first);

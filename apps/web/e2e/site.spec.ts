@@ -173,7 +173,7 @@ test('typing into the list before its scripts arrive keeps the search', async ({
   }
   await expect(page).toHaveURL('/zh/games/?from=home&q=memory#main');
   await expect(field).toHaveValue('memory');
-  await expect(page.locator('main .game-grid:visible li')).toHaveCount(1);
+  await expect(page.locator('main .game-grid:visible li')).toHaveCount(2);
 });
 
 test('controls combine with search, survive reload and reset to the static list', async ({ page }) => {
@@ -182,7 +182,9 @@ test('controls combine with search, survive reload and reset to the static list'
   const initial = await page.locator('main .game-grid:visible li').count();
   await page.locator('main input[type=search]').fill('memory');
   await page.getByRole('combobox', { name: '操作方式' }).selectOption('keyboard');
-  await expect(page.locator('main [role=status]')).toContainText('没有');
+  // Memory Match has no keyboard control.
+  await expect(page.locator('main .game-grid:visible li')).toHaveCount(1);
+  await expect(page.locator('main .game-grid:visible a[href="/zh/games/memory-match/"]')).toHaveCount(0);
   await page.getByRole('combobox', { name: '操作方式' }).selectOption('touch');
   await expect(page).toHaveURL('/zh/games/?q=memory&input=touch');
   await page.reload();
