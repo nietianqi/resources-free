@@ -1,0 +1,2 @@
+:root { --bg: #5a2a1e; --panel: #7e4132; --muted: #f0cdbf; --own: #b0431f; --alike: #fbe3d6; }
+.grid-board em { font-size: calc(var(--c) * 0.27); }

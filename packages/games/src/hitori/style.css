@@ -1,0 +1,3 @@
+:root { --bg: #3b2f2a; --panel: #5d4c44; --muted: #e2d3ca; --thick: #3b2f2a; }
+.grid-board.marks [data-v='1'] { background: #35302c; color: #8f867e; } .grid-board.marks [data-v='1'].bad { background: #c43a3a; color: #fff; }
+.grid-board.marks [data-v='0']::before { content: ''; inset: 9%; border: 3px solid #4a9c74; border-radius: 50%; } .grid-board.marks [data-v='0'].bad::before { border-color: var(--bad); }

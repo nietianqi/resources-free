@@ -1,0 +1,5 @@
+:root { --bg: #14252e; --panel: #2c4654; --muted: #b9d0dc; --cell: #eef4f7; --line: #14252e; }
+.grid-board.marks [data-v='0']::before, .grid-board.marks [data-v='1']::before { content: '0'; position: absolute; inset: 9%; display: grid; place-items: center; border-radius: 16%; background: #f29a3f; color: #3b1d00; font-size: calc(var(--c) * 0.5); font-weight: 800; }
+.grid-board.marks [data-v='1']::before { content: '1'; border-radius: 50%; background: #3f8ff2; color: #fff; }
+.grid-board .locked::after { content: ''; position: absolute; left: 42%; bottom: 13%; width: 16%; height: 5%; border-radius: 9px; background: #0006; }
+.grid-board .bad { background: #f7b6b2; }

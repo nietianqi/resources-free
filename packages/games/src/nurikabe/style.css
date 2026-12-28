@@ -1,0 +1,4 @@
+:root { --bg: #0f3d52; --panel: #21607d; --muted: #b9dcea; --cell: #f3e6c4; --line: #d9c795; --thick: #0b2f40; }
+.grid-board.marks [data-v='1'] { background: #2c8fc4 radial-gradient(circle at 30% 40%, #57b0dd 12%, transparent 14%) 0 0/50% 50%; }
+.grid-board.marks [data-v='0']::before { content: ''; inset: 40%; border-radius: 50%; background: #a98f4c; } .grid-board.marks .head::before { display: none; }
+.grid-board.marks .bad { background-color: #ef8a80; }

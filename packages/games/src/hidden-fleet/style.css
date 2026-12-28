@@ -1,0 +1,7 @@
+:root { --bg: #12324a; --panel: #285474; --muted: #bcd8ea; --cell: #dcebf3; --line: #a9c8da; --thick: #0d2536; }
+.grid-board.marks { --pad: 44px; }
+.grid-board.marks [data-v='1']::before { content: ''; position: absolute; --r: 50%; inset: 12%; background: #3a4a56; border-radius: var(--r); }
+.grid-board.marks .w[data-v='1']::before { left: -2%; border-top-left-radius: 0; border-bottom-left-radius: 0; } .grid-board.marks .e[data-v='1']::before { right: -2%; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+.grid-board.marks .n[data-v='1']::before { top: -2%; border-top-left-radius: 0; border-top-right-radius: 0; } .grid-board.marks .s[data-v='1']::before { bottom: -2%; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.grid-board.marks [data-v='0'] { background: #8fc4e2; } .grid-board.marks [data-v='0']::before { content: '~'; color: #3f7fa5; } .grid-board.marks .bad::before { background: var(--bad); }
+.fleet { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 14px; } .fleet span { display: flex; gap: 2px; } .fleet i { width: 12px; height: 12px; border-radius: 4px; background: #d6e6f0; } .fleet .found i { background: #d6e6f040; }

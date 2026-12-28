@@ -1,0 +1,5 @@
+:root { --bg: #22304d; --panel: #3a4d75; --muted: #c6d3ee; --own: #2a5bb8; }
+.grid-board .end { color: #ffd34d; }
+.grid-board button::before { content: ''; position: absolute; left: 16%; right: 16%; bottom: 0; height: calc(var(--tall, 0) * 88%); border-radius: 4px 4px 0 0; background: #cfdcf3; }
+.grid-board b, .grid-board small { z-index: 1; } .grid-board b { position: relative; }
+.grid-board [data-v='1'] { --tall: 0.22; } .grid-board [data-v='2'] { --tall: 0.36; } .grid-board [data-v='3'] { --tall: 0.52; } .grid-board [data-v='4'] { --tall: 0.68; } .grid-board [data-v='5'] { --tall: 0.84; } .grid-board [data-v='6'] { --tall: 1; }

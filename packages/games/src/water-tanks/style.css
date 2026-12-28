@@ -1,0 +1,2 @@
+:root { --bg: #15424f; --panel: #2a6676; --muted: #bfe0e8; --cell: #eef6f7; --line: #cfdfe2; --thick: #12333d; }
+.grid-board.marks [data-v='1'] { background: linear-gradient(#54b9ea, #2f95d2); border-color: #45a6dc; } .grid-board.marks .bad { background: #f3a39b; }

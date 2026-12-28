@@ -1,0 +1,2 @@
+:root { --bg: #4a3512; --panel: #6f5220; --muted: #efdcb4; --own: #a5610a; --alike: #fbeccb; }
+.grid-board .l { border-left-width: 4px; } .grid-board .t { border-top-width: 4px; }

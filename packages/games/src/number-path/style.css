@@ -1,0 +1,3 @@
+:root { --bg: #20433c; --panel: #37665c; --muted: #c2ded7; --own: #14705d; --line: #dcd6c6; }
+.grid-layer path { stroke: #5cc3a5; stroke-width: 2.2; opacity: 0.55; } .grid-board b { position: relative; z-index: 2; font-size: calc(var(--c) * 0.46); }
+.grid-board .locked { background: #e3efe9; } .grid-board .end-point { background: #ffd34d; }

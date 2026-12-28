@@ -1,0 +1,4 @@
+:root { --bg: #3d2340; --panel: #623b66; --muted: #e6cbe8; --cell: #efe6d8; --thick: #3d2340; }
+.grid-board.marks [data-v='1'] { background: #7a3b86; color: #fff; } .grid-board.marks [data-v='0'] { background: #fff; } .grid-board.marks [data-v='0']::before { content: ''; inset: 44%; border-radius: 50%; background: #c9bfae; }
+.grid-board.marks .met { opacity: 1; } .grid-board.marks .met b { opacity: 0.35; } .grid-board.marks .over b { color: #e0312f; } .grid-board.marks [data-v='1'].over b { color: #ffb3ad; }
+.grid-board.done b { opacity: 0 !important; }
