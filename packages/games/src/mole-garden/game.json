@@ -22,7 +22,7 @@
   "i18n": {
     "en": {
       "title": "Mole Garden",
-      "seoTitle": "Mole Garden: Free Whack-a-Mole Style Reflex Game",
+      "seoTitle": "Mole Garden: Free Online Mole Tapping Reflex Game",
       "index": true,
       "tagline": "Tap the moles before they duck, and leave the hedgehog alone.",
       "description": "Forty-five seconds, nine holes and a lawn that will never be the same again. Moles pop up faster and faster. The golden one is worth three, and the hedgehog is a friend: hit it and you lose points.",
@@ -56,7 +56,6 @@
         "A mole and the hedgehog are out at the same time."
       ],
       "aliases": [
-        "whack a mole",
         "hit the mole",
         "reaction game"
       ],
