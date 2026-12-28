@@ -170,5 +170,5 @@ it('gives the first ten ranks a reason in every language', () => {
 });
 
 it('keeps other people\'s trademarks out of names and texts', () => {
-  for (const { slug, i18n } of allGames) expect(JSON.stringify(i18n), slug).not.toMatch(/picross|ピクロス|sokoban|倉庫番|tetris|connect four|candy crush/i);
+  for (const { slug, i18n } of allGames) expect(JSON.stringify(i18n), slug).not.toMatch(/picross|ピクロス|sokoban|倉庫番|tetris|connect four|candy crush|whack|pac-?man|吃豆|ドットイート|comer puntos|come pontos|flood it|フラッドイット|brainvita|othello|オセロ|mastermind|battleship/i);
 });

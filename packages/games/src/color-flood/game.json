@@ -56,7 +56,6 @@
         "Medium level: the brighter area at the top left has reached the middle."
       ],
       "aliases": [
-        "flood it",
         "flood fill",
         "color fill"
       ],
@@ -141,8 +140,7 @@
       ],
       "aliases": [
         "色塗りパズル",
-        "塗りつぶし",
-        "フラッドイット"
+        "塗りつぶし"
       ],
       "seoDescription": "左上から広げて、盤全体を1つの色に染めましょう。「かんたん」は8×8で5色、「ふつう」は12×12で6色、「むずかしい」は16×16で6色です。陣地はほかのマスより少し明るく表示されます。同じ盤に何度でも挑戦できます。"
     },
@@ -183,8 +181,7 @@
       ],
       "aliases": [
         "inundar de color",
-        "llenar de color",
-        "flood it"
+        "llenar de color"
       ],
       "seoDescription": "Avanza desde la esquina y pinta todo el tablero de un solo color. Tu zona se ve un poco más clara que el resto."
     },
@@ -225,8 +222,7 @@
       ],
       "aliases": [
         "inundar de cor",
-        "preencher cores",
-        "flood it"
+        "preencher cores"
       ],
       "seoDescription": "Avance a partir do canto e deixe o tabuleiro inteiro de uma só cor. A sua área aparece um pouco mais clara que o resto."
     }
