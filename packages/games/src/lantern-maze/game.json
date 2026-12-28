@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "retro",
+    "reflex",
+    "maze"
+  ],
+  "added": "2026-12-28",
+  "rank": 53,
+  "color": "#0d1526",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Lantern Maze",
+      "seoTitle": "Lantern Maze: Free Maze Chase Game, New Maze Each Level",
+      "index": true,
+      "tagline": "Collect every light in the hedge maze and stay clear of the moths.",
+      "description": "You are a firefly in a hedge maze at night, and the lights are yours to collect. The moths would like to collect you. Reach a lantern and the tables turn: for a few seconds they are the ones who flee.",
+      "howTo": [
+        "Steer with the arrow keys, WASD or a swipe. You can choose the next turn early.",
+        "Collect all the lights to reach the next level. Keep away from the moths.",
+        "A lantern in a corner frightens the moths. Catch them then for extra points."
+      ],
+      "facts": [
+        "Every level has a new maze, and no path is a dead end.",
+        "A light gives 10 points and a lantern 50. Moths caught during one lantern give 200, 400, 800 and 1600.",
+        "There are three moths at first and four from level 3 on.",
+        "A lantern works for about 7 seconds on level 1 and a little less on each level after that."
+      ],
+      "tips": [
+        "Every moth flies in its own way: one follows you, one aims ahead of you, one wanders and the last keeps its distance.",
+        "You are faster than the moths, so a long way around is better than a tight gap.",
+        "Save a lantern until two or three moths are close."
+      ],
+      "stuck": [
+        {
+          "q": "The moths turned away although I had no lantern. Why?",
+          "a": "From time to time they all fly back to their corners for a few seconds. That is a good moment to clear the middle."
+        },
+        {
+          "q": "I keep missing turns. What helps?",
+          "a": "Swipe or press before you reach the crossing. The firefly remembers the direction and turns as soon as the way is open."
+        }
+      ],
+      "shots": [
+        "Level 1: lanterns wait in the four corners while the first moths set out."
+      ],
+      "aliases": [
+        "maze game",
+        "dot maze",
+        "chase game"
+      ],
+      "seoDescription": "Collect every light in the hedge maze and stay clear of the moths. Every level has a new maze, and no path is a dead end."
+    },
+    "zh": {
+      "title": "灯笼迷宫",
+      "seoTitle": "灯笼迷宫：每关都有新迷宫的免费追逐游戏",
+      "index": true,
+      "tagline": "收集树篱迷宫里的每一点灯光，躲开飞蛾。",
+      "description": "你是夜里树篱迷宫中的一只萤火虫，灯光等着你去收集，而飞蛾想抓的是你。碰到灯笼，局面就会反过来：有几秒钟，轮到它们逃跑。",
+      "howTo": [
+        "用方向键、WASD 或滑动来控制方向，可以提前选好下一个转弯。",
+        "收集所有灯光就能进入下一关，注意躲开飞蛾。",
+        "角落里的灯笼会吓跑飞蛾，这时抓住它们能拿额外分数。"
+      ],
+      "facts": [
+        "每一关都是新迷宫，而且没有死路。",
+        "一点灯光 10 分，一个灯笼 50 分。同一个灯笼期间抓到的飞蛾依次是 200、400、800 和 1600 分。",
+        "开始有三只飞蛾，从第 3 关起有四只。",
+        "第 1 关灯笼的效果约 7 秒，之后每关稍短一点。"
+      ],
+      "tips": [
+        "每只飞蛾的飞法不同：一只跟着你，一只抢在你前面，一只到处乱飞，最后一只会保持距离。",
+        "你比飞蛾快，绕远路比钻空子更稳。",
+        "等两三只飞蛾靠近了再去碰灯笼。"
+      ],
+      "stuck": [
+        {
+          "q": "我没碰灯笼，飞蛾怎么也转头走了？",
+          "a": "它们每隔一阵都会飞回自己的角落待几秒。这是清理中间灯光的好时机。"
+        },
+        {
+          "q": "总是错过转弯，怎么办？",
+          "a": "在到达路口之前就滑动或按键。萤火虫会记住方向，路一通就转弯。"
+        }
+      ],
+      "shots": [
+        "第 1 关：四角放着灯笼，第一批飞蛾刚出发。"
+      ],
+      "aliases": [
+        "迷宫游戏",
+        "吃豆迷宫",
+        "追逐游戏"
+      ],
+      "seoDescription": "收集树篱迷宫里的每一点灯光，躲开飞蛾。每一关都是新迷宫，而且没有死路。一点灯光 10 分，一个灯笼 50 分。同一个灯笼期间抓到的飞蛾依次是 200、400、800 和 1600 分。"
+    },
+    "ja": {
+      "title": "ランタン迷路",
+      "seoTitle": "ランタン迷路：面ごとに新しい迷路の無料ゲーム",
+      "index": true,
+      "tagline": "生け垣の迷路で光をすべて集め、蛾から逃げましょう。",
+      "description": "あなたは夜の生け垣迷路を飛ぶホタル。光を集めるのがあなたで、そのあなたを追うのが蛾です。ランタンに触れると立場は逆転。数秒の間、逃げるのは蛾の方です。",
+      "howTo": [
+        "矢印キー、WASD、またはスワイプで進みます。次の曲がり角は早めに決められます。",
+        "光をすべて集めると次の面へ。蛾には近づかないようにしましょう。",
+        "すみのランタンは蛾をこわがらせます。その間につかまえるとボーナスです。"
+      ],
+      "facts": [
+        "迷路は面ごとに新しく作られ、行き止まりはありません。",
+        "光は10点、ランタンは50点。1つのランタンの間につかまえた蛾は順に200、400、800、1600点です。",
+        "蛾ははじめ3匹、3面からは4匹です。",
+        "ランタンの効き目は1面で約7秒、面が進むごとに少しずつ短くなります。"
+      ],
+      "tips": [
+        "蛾の飛び方はそれぞれ違います。追う蛾、先回りする蛾、気まぐれな蛾、距離をとる蛾がいます。",
+        "あなたの方が速いので、狭いすき間より遠回りが安全です。",
+        "ランタンは、蛾が2、3匹近づくまでとっておきましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "ランタンなしでも蛾が離れていきました。",
+          "a": "蛾はときどき、数秒だけ自分のすみに戻ります。真ん中の光を集めるチャンスです。"
+        },
+        {
+          "q": "曲がり角をよく逃します。",
+          "a": "交差点に着く前にスワイプするかキーを押しましょう。ホタルは向きを覚えていて、道が開くとすぐに曲がります。"
+        }
+      ],
+      "shots": [
+        "1面。四すみにランタンがあり、最初の蛾が飛び立ちました。"
+      ],
+      "aliases": [
+        "迷路ゲーム",
+        "ドットイート",
+        "追いかけっこ"
+      ],
+      "seoDescription": "生け垣の迷路で光をすべて集め、蛾から逃げましょう。迷路は面ごとに新しく作られ、行き止まりはありません。光は10点、ランタンは50点。1つのランタンの間につかまえた蛾は順に200、400、800、1600点です。"
+    },
+    "es": {
+      "title": "Laberinto de faroles",
+      "seoTitle": "Laberinto de faroles: persecución gratis, laberintos nuevos",
+      "index": true,
+      "tagline": "Junta todas las luces del laberinto de setos y esquiva a las polillas.",
+      "description": "Eres una luciérnaga en un laberinto de setos, de noche, y las luces son para ti. Las polillas quieren atraparte. Llega a un farol y cambian los papeles: durante unos segundos son ellas las que huyen.",
+      "howTo": [
+        "Muévete con las flechas, WASD o deslizando el dedo. Puedes elegir el próximo giro por adelantado.",
+        "Junta todas las luces para pasar de nivel, lejos de las polillas.",
+        "El farol de una esquina asusta a las polillas. Atrápalas entonces para sumar más."
+      ],
+      "facts": [
+        "Cada nivel tiene un laberinto nuevo y ningún camino es un callejón sin salida.",
+        "Una luz da 10 puntos y un farol, 50. Las polillas atrapadas con un mismo farol dan 200, 400, 800 y 1600.",
+        "Al principio hay tres polillas; desde el nivel 3, cuatro.",
+        "El farol dura unos 7 segundos en el nivel 1 y un poco menos en cada nivel siguiente."
+      ],
+      "tips": [
+        "Cada polilla vuela a su manera: una te sigue, otra se adelanta, otra vaga y la última guarda distancia.",
+        "Eres más rápida que ellas: mejor un rodeo largo que un hueco estrecho.",
+        "Guarda un farol hasta que haya dos o tres polillas cerca."
+      ],
+      "stuck": [
+        {
+          "q": "Las polillas se alejaron sin que yo tocara un farol. ¿Por qué?",
+          "a": "De vez en cuando vuelven todas a sus esquinas unos segundos. Es buen momento para limpiar el centro."
+        },
+        {
+          "q": "Siempre se me pasan los giros. ¿Qué ayuda?",
+          "a": "Desliza o pulsa antes de llegar al cruce. La luciérnaga recuerda la dirección y gira en cuanto puede."
+        }
+      ],
+      "shots": [
+        "Nivel 1: faroles en las cuatro esquinas y las primeras polillas en camino."
+      ],
+      "aliases": [
+        "juego de laberinto",
+        "comer puntos",
+        "persecución"
+      ],
+      "seoDescription": "Junta todas las luces del laberinto de setos y esquiva a las polillas. Cada nivel tiene un laberinto nuevo y ningún camino es un callejón sin salida."
+    },
+    "pt": {
+      "title": "Labirinto de lanternas",
+      "seoTitle": "Labirinto de lanternas: perseguição grátis, labirintos novos",
+      "index": true,
+      "tagline": "Junte todas as luzes do labirinto de arbustos e fuja das mariposas.",
+      "description": "Você é um vaga-lume em um labirinto de arbustos, à noite, e as luzes são suas. As mariposas querem pegar você. Chegue a uma lanterna e o jogo vira: por alguns segundos são elas que fogem.",
+      "howTo": [
+        "Mova-se com as setas, WASD ou deslizando o dedo. Dá para escolher a próxima curva com antecedência.",
+        "Junte todas as luzes para passar de nível, longe das mariposas.",
+        "A lanterna de um canto assusta as mariposas. Pegue-as nessa hora para somar mais."
+      ],
+      "facts": [
+        "Cada nível tem um labirinto novo, e nenhum caminho é sem saída.",
+        "Uma luz dá 10 pontos e uma lanterna, 50. As mariposas pegas com a mesma lanterna dão 200, 400, 800 e 1600.",
+        "No começo há três mariposas; a partir do nível 3, quatro.",
+        "A lanterna dura cerca de 7 segundos no nível 1 e um pouco menos a cada nível."
+      ],
+      "tips": [
+        "Cada mariposa voa de um jeito: uma segue você, outra se adianta, outra vagueia e a última mantém distância.",
+        "Você é mais rápido que elas: melhor uma volta longa que uma brecha apertada.",
+        "Guarde uma lanterna até haver duas ou três mariposas por perto."
+      ],
+      "stuck": [
+        {
+          "q": "As mariposas foram embora sem eu tocar em uma lanterna. Por quê?",
+          "a": "De tempos em tempos todas voltam aos seus cantos por alguns segundos. É uma boa hora para limpar o meio."
+        },
+        {
+          "q": "Sempre perco as curvas. O que ajuda?",
+          "a": "Deslize ou aperte antes de chegar ao cruzamento. O vaga-lume lembra a direção e vira assim que puder."
+        }
+      ],
+      "shots": [
+        "Nível 1: lanternas nos quatro cantos e as primeiras mariposas a caminho."
+      ],
+      "aliases": [
+        "jogo de labirinto",
+        "come pontos",
+        "perseguição"
+      ],
+      "seoDescription": "Junte todas as luzes do labirinto de arbustos e fuja das mariposas. Cada nível tem um labirinto novo, e nenhum caminho é sem saída."
+    }
+  }
+}

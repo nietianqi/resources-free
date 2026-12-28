@@ -35,6 +35,7 @@ const nav = [
   { href: path(lang, 'my-games/'), page: 'my-games/', label: t.library },
 ];
 const footer = [
+  { href: path(lang, 'daily/'), label: t.challenges },
   { href: path(lang, 'about/'), label: t.about },
   { href: path(lang, 'privacy/'), label: t.privacy },
   { href: path(lang, 'credits/'), label: t.credits },
@@ -56,6 +57,16 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
         const preferences = [...(navigator.languages || []), navigator.language, Intl.DateTimeFormat().resolvedOptions().locale];
         const known = preferences.filter(Boolean).map((l) => l.toLowerCase().split(/[-_]/)[0]).find(supported);
         window.wantedLang = supported(choice) ? choice : known || here;
+        // Many people keep their browser in English and still read another language better. English pages offer it, but never switch by a guess.
+        if (here === fallback && window.wantedLang === here && !supported(choice)) {
+          const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+          const local = /^(Asia\/(Shanghai|Chongqing|Harbin|Urumqi|Hong_Kong|Macau|Taipei)|PRC|ROC|Hongkong)$/.test(zone) ? 'zh'
+            : /^(Asia\/Tokyo|Japan)$/.test(zone) ? 'ja'
+            : /^(America\/(Sao_Paulo|Bahia|Fortaleza|Recife|Manaus|Belem|Cuiaba|Campo_Grande|Maceio|Araguaina|Santarem|Porto_Velho|Boa_Vista|Rio_Branco|Noronha)|Brazil\/.+|Europe\/Lisbon|Atlantic\/(Madeira|Azores)|Portugal)$/.test(zone) ? 'pt'
+            : /^(America\/(Mexico_City|Monterrey|Merida|Cancun|Chihuahua|Hermosillo|Mazatlan|Tijuana|Bogota|Lima|Santiago|Caracas|Buenos_Aires|Argentina\/.+|Guayaquil|La_Paz|Asuncion|Montevideo|Guatemala|El_Salvador|Tegucigalpa|Managua|Costa_Rica|Panama|Havana|Santo_Domingo)|Europe\/Madrid|Atlantic\/Canary)$/.test(zone) ? 'es' : null;
+          const others = preferences.filter(Boolean).map((l) => l.toLowerCase().split(/[-_]/)[0]);
+          window.offeredLangs = [...new Set([...others, local])].filter((l) => supported(l) && l !== here).slice(0, 2);
+        }
         const inside = document.referrer.startsWith(location.origin + '/');
         if (here === fallback && window.wantedLang !== here && !inside && location.pathname === pages[here]) {
           location.replace(pages[window.wantedLang] + location.search + location.hash);
@@ -98,7 +109,7 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
   </head>
   <body>
     <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:bg-sun focus:p-3 focus:text-sun-ink">{t.skip}</a>
-    <div id="lang-hint" class="on-bar bg-link px-4 py-2 text-center text-page" hidden><a class="underline" href="/" data-lang></a></div>
+    <div id="lang-hint" class="on-bar bg-link px-4 py-2 text-center text-page" hidden></div>
     <header class="on-bar bg-bar text-bar-ink">
       <div class="wrap flex flex-wrap lg:flex-nowrap items-center gap-x-6 gap-y-2 py-2 lg:py-3">
         <a href={path(lang)} class="flex items-center gap-2 font-display text-2xl font-bold">
@@ -135,14 +146,20 @@ const searchText = pick(t, 'search', 'searchHint', 'noResults', 'loadFailed');
         </ul>
       </div>
     </footer>
-    <script is:inline define:vars={{ here: lang, pages: Object.fromEntries(available.map((l) => [l, { href: path(l, page), text: ui[l].switchTo, lang: LANGS[l].hreflang }])) }}>
+    <script is:inline define:vars={{ here: lang, pages: Object.fromEntries(available.map((l) => [l, { href: path(l, page), text: ui[l].switchTo, lang: LANGS[l].hreflang }])), stay: t.stay }}>
       // Offers the visitor's own language on pages that did not switch by themselves.
-      const wanted = window.wantedLang;
-      if (wanted !== here && pages[wanted]) {
+      const guess = window.wantedLang === here;
+      const offers = (guess ? window.offeredLangs || [] : [window.wantedLang]).filter((l) => pages[l]);
+      if (offers.length) {
         const bar = document.getElementById('lang-hint');
-        const link = bar.firstElementChild;
-        Object.assign(link, { href: pages[wanted].href, textContent: pages[wanted].text, lang: pages[wanted].lang });
-        link.dataset.lang = wanted;
+        const add = (href, text, lang, key) => {
+          const link = Object.assign(document.createElement('a'), { href, textContent: text, lang, className: 'mx-2 inline-block underline' });
+          link.dataset.lang = key;
+          bar.append(link);
+        };
+        for (const l of offers) add(pages[l].href, pages[l].text, pages[l].lang, l);
+        // After a guess, one press ends the question for good.
+        if (guess) add(location.href, stay, pages[here].lang, here);
         bar.hidden = false;
       }
       // Whoever picks a language keeps it.

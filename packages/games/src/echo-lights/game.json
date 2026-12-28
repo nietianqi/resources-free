@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "memory",
+    "music",
+    "casual",
+    "classic"
+  ],
+  "added": "2026-12-28",
+  "rank": 50,
+  "color": "#1c1b2e",
+  "scoreUnit": "level",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Echo Lights",
+      "seoTitle": "Echo Lights: Free Memory Game with Lights and Sounds",
+      "index": true,
+      "tagline": "Watch the lights, listen to the notes and repeat the order.",
+      "description": "Lights flash one after another, each with its own note. Repeat them in the same order, and one more is added at the end. The first rounds are child’s play. Around the eighth you will notice that you are humming along.",
+      "howTo": [
+        "Watch while the lights flash.",
+        "Tap them in the same order as soon as the sign says it is your turn.",
+        "Every round adds one light. One wrong tap ends the run."
+      ],
+      "facts": [
+        "There are 4 lights on easy, 6 on medium and 9 on hard.",
+        "The lights get faster with each round until round 16.",
+        "The same light never flashes more than twice in a row.",
+        "Your result is the number of rounds you completed, and the best one is kept for each level."
+      ],
+      "tips": [
+        "Turn the sound on. A melody is easier to keep than a list of places.",
+        "Group the order into threes or fours and say it in your head.",
+        "Wait until the last light is out before you start."
+      ],
+      "stuck": [
+        {
+          "q": "My taps do nothing. Why?",
+          "a": "The order is still being shown. Taps count once the sign above changes to your turn and the lights become a little brighter."
+        },
+        {
+          "q": "Can I play with the keyboard?",
+          "a": "Yes. Each light has a number, and the number keys press it. That also works on a number pad."
+        }
+      ],
+      "shots": [
+        "Medium level with six lights, one of them flashing."
+      ],
+      "aliases": [
+        "memory lights",
+        "repeat the pattern",
+        "color memory"
+      ],
+      "seoDescription": "Watch the lights, listen to the notes and repeat the order. There are 4 lights on easy, 6 on medium and 9 on hard."
+    },
+    "zh": {
+      "title": "记忆灯光",
+      "seoTitle": "记忆灯光：看灯听音的免费记忆小游戏",
+      "index": true,
+      "tagline": "看清灯光，听准音符，按同样的顺序重复。",
+      "description": "灯一盏接一盏亮起，每盏都有自己的音符。按同样的顺序点一遍，末尾就会再加一盏。前几轮轻轻松松，大约到第八轮，你会发现自己已经在跟着哼了。",
+      "howTo": [
+        "灯亮的时候先看。",
+        "上方提示轮到你时，按同样的顺序点灯。",
+        "每一轮多一盏灯，点错一次就结束。"
+      ],
+      "facts": [
+        "简单有 4 盏灯，中等 6 盏，困难 9 盏。",
+        "每一轮灯光都会变快，到第 16 轮为止。",
+        "同一盏灯最多连续亮两次。",
+        "成绩是完成的轮数，每个难度分别记录最佳。"
+      ],
+      "tips": [
+        "打开声音，旋律比一串位置更好记。",
+        "三四个一组，在心里默念。",
+        "等最后一盏灯灭了再开始点。"
+      ],
+      "stuck": [
+        {
+          "q": "点了没有反应，怎么回事？",
+          "a": "顺序还在播放。等上方提示变成“轮到你”，灯也稍微变亮之后，点击才算数。"
+        },
+        {
+          "q": "可以用键盘玩吗？",
+          "a": "可以。每盏灯都有编号，按对应的数字键就行，小键盘也能用。"
+        }
+      ],
+      "shots": [
+        "中等难度的六盏灯，其中一盏正亮着。"
+      ],
+      "aliases": [
+        "灯光记忆",
+        "跟着灯光按",
+        "记忆音符"
+      ],
+      "seoDescription": "看清灯光，听准音符，按同样的顺序重复。简单有 4 盏灯，中等 6 盏，困难 9 盏。每一轮灯光都会变快，到第 16 轮为止。同一盏灯最多连续亮两次。成绩是完成的轮数，每个难度分别记录最佳。"
+    },
+    "ja": {
+      "title": "エコーライト",
+      "seoTitle": "エコーライト：光と音の無料記憶ゲーム",
+      "index": true,
+      "tagline": "光を見て、音を聞いて、同じ順番でくり返しましょう。",
+      "description": "光が1つずつ、それぞれの音とともに点滅します。同じ順番で押すと、最後に1つ増えます。はじめの数ラウンドは楽勝。8ラウンド目あたりで、いつのまにか口ずさんでいる自分に気づくはずです。",
+      "howTo": [
+        "点滅している間はよく見ます。",
+        "上の表示が「あなたの番」になったら、同じ順番でタップします。",
+        "ラウンドごとに1つ増えます。1回まちがえると終わりです。"
+      ],
+      "facts": [
+        "ライトの数は「かんたん」4つ、「ふつう」6つ、「むずかしい」9つです。",
+        "点滅はラウンドごとに速くなり、16ラウンド目で最速になります。",
+        "同じライトが3回続けて光ることはありません。",
+        "結果はクリアしたラウンド数で、難易度ごとに最高記録が残ります。"
+      ],
+      "tips": [
+        "音を出して遊びましょう。場所の列よりメロディーの方が覚えやすいです。",
+        "3つか4つずつに区切って、心の中でとなえましょう。",
+        "最後の光が消えてから押し始めましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "押しても反応しません。",
+          "a": "まだ順番を見せているところです。上の表示が「あなたの番」に変わり、ライトが少し明るくなってから押してください。"
+        },
+        {
+          "q": "キーボードで遊べますか？",
+          "a": "はい。ライトには番号があり、数字キーで押せます。テンキーも使えます。"
+        }
+      ],
+      "shots": [
+        "「ふつう」の6つのライト。1つが光っています。"
+      ],
+      "aliases": [
+        "記憶ゲーム",
+        "光るボタン",
+        "音の記憶"
+      ],
+      "seoDescription": "光を見て、音を聞いて、同じ順番でくり返しましょう。ライトの数は「かんたん」4つ、「ふつう」6つ、「むずかしい」9つです。点滅はラウンドごとに速くなり、16ラウンド目で最速になります。"
+    },
+    "es": {
+      "title": "Luces con eco",
+      "seoTitle": "Luces con eco: juego de memoria gratis con luz y sonido",
+      "index": true,
+      "tagline": "Mira las luces, escucha las notas y repite el orden.",
+      "description": "Las luces se encienden una tras otra, cada una con su nota. Repítelas en el mismo orden y se añade una más al final. Las primeras rondas son un juego de niños. Hacia la octava notarás que ya estás tarareando.",
+      "howTo": [
+        "Mira mientras las luces se encienden.",
+        "Tócalas en el mismo orden cuando el letrero diga que es tu turno.",
+        "Cada ronda añade una luz. Un toque equivocado termina la partida."
+      ],
+      "facts": [
+        "Hay 4 luces en fácil, 6 en medio y 9 en difícil.",
+        "Las luces van más rápido en cada ronda, hasta la 16.",
+        "La misma luz nunca se enciende más de dos veces seguidas.",
+        "Tu resultado son las rondas completadas, y se guarda la mejor marca de cada nivel."
+      ],
+      "tips": [
+        "Activa el sonido. Una melodía se recuerda mejor que una lista de lugares.",
+        "Agrupa el orden de tres en tres o de cuatro en cuatro y dilo mentalmente.",
+        "Espera a que se apague la última luz antes de empezar."
+      ],
+      "stuck": [
+        {
+          "q": "Mis toques no hacen nada. ¿Por qué?",
+          "a": "Todavía se está mostrando el orden. Los toques valen cuando el letrero cambia a tu turno y las luces se aclaran un poco."
+        },
+        {
+          "q": "¿Puedo jugar con el teclado?",
+          "a": "Sí. Cada luz tiene un número y se pulsa con las teclas numéricas, también las del teclado numérico."
+        }
+      ],
+      "shots": [
+        "Nivel medio con seis luces, una de ellas encendida."
+      ],
+      "aliases": [
+        "memoria de colores",
+        "repite la secuencia",
+        "juego de luces"
+      ],
+      "seoDescription": "Mira las luces, escucha las notas y repite el orden. Hay 4 luces en fácil, 6 en medio y 9 en difícil. Las luces van más rápido en cada ronda, hasta la 16."
+    },
+    "pt": {
+      "title": "Luzes em eco",
+      "seoTitle": "Luzes em eco: jogo da memória grátis com luz e som",
+      "index": true,
+      "tagline": "Olhe as luzes, ouça as notas e repita a ordem.",
+      "description": "As luzes acendem uma após a outra, cada uma com a sua nota. Repita na mesma ordem e mais uma entra no fim. As primeiras rodadas são brincadeira de criança. Lá pela oitava, você vai notar que já está cantarolando.",
+      "howTo": [
+        "Olhe enquanto as luzes acendem.",
+        "Toque nelas na mesma ordem quando o aviso disser que é a sua vez.",
+        "Cada rodada acrescenta uma luz. Um toque errado encerra a partida."
+      ],
+      "facts": [
+        "São 4 luzes no fácil, 6 no médio e 9 no difícil.",
+        "As luzes ficam mais rápidas a cada rodada, até a 16.",
+        "A mesma luz nunca acende mais de duas vezes seguidas.",
+        "O resultado é o número de rodadas completas, e o recorde de cada nível fica guardado."
+      ],
+      "tips": [
+        "Ligue o som. Uma melodia é mais fácil de lembrar que uma lista de lugares.",
+        "Divida a ordem em grupos de três ou quatro e repita mentalmente.",
+        "Espere a última luz apagar antes de começar."
+      ],
+      "stuck": [
+        {
+          "q": "Meus toques não fazem nada. Por quê?",
+          "a": "A ordem ainda está sendo mostrada. Os toques valem quando o aviso muda para a sua vez e as luzes ficam um pouco mais claras."
+        },
+        {
+          "q": "Dá para jogar com o teclado?",
+          "a": "Dá. Cada luz tem um número, e as teclas numéricas funcionam, inclusive as do teclado numérico."
+        }
+      ],
+      "shots": [
+        "Nível médio com seis luzes, uma delas acesa."
+      ],
+      "aliases": [
+        "memória de cores",
+        "repita a sequência",
+        "jogo das luzes"
+      ],
+      "seoDescription": "Olhe as luzes, ouça as notas e repita a ordem. São 4 luzes no fácil, 6 no médio e 9 no difícil. As luzes ficam mais rápidas a cada rodada, até a 16."
+    }
+  }
+}

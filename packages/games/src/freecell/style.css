@@ -1,0 +1,19 @@
+:root { --bg: #3c2f66; --panel: #57478c; --muted: #d5cdf0; }
+.freecell { position: relative; touch-action: none; }
+.freecell .slot, .freecell .card { position: absolute; left: calc(var(--u) * 0.035); top: 0; width: calc(var(--u) * 0.93); height: calc(var(--u) * 1.36); padding: 0; border-radius: calc(var(--u) * 0.1); }
+.freecell .slot { border: 2px solid #ffffff30; background: #0000001f; }
+.freecell .card { border: 1px solid #00000048; background: #fffdf6; color: #1a2330; transition: transform 140ms ease-out; touch-action: none; opacity: 1; overflow: hidden; }
+.freecell .card[hidden] { display: none; }
+.freecell .card.held { transition: none; box-shadow: 0 8px 18px #0006; }
+.freecell .stuck { background: #dfe3e6; }
+.freecell .red { color: #c4202f; }
+.freecell b { position: absolute; left: 6%; top: 4%; font-size: calc(var(--u) * 0.4); line-height: 1; letter-spacing: -0.06em; }
+.freecell i { position: absolute; right: 5%; top: 5%; font-size: calc(var(--u) * 0.36); line-height: 1; font-style: normal; }
+.freecell .card span { position: absolute; inset: 36% 0 0; display: grid; place-items: center; font-size: calc(var(--u) * 0.6); line-height: 1; }
+.freecell .no { animation: no 240ms; } .freecell .shine { animation: shine 1.3s; } .freecell .aim { animation: aim 1.3s; }
+
+.freecell .home { display: grid; place-items: center; font-size: calc(var(--u) * 0.6); color: #ffffff4a; }
+.freecell .free { background: #ffffff14; }
+@keyframes no { 25% { margin-left: -5px; } 75% { margin-left: 5px; } }
+@keyframes shine { 20%, 80% { outline: 4px solid #ffc933; } }
+@keyframes aim { 20%, 80% { outline: 3px dashed #fff; } }

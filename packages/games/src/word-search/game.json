@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "words",
+    "puzzle",
+    "casual"
+  ],
+  "added": "2026-12-28",
+  "rank": 41,
+  "color": "#134e4a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Word Search",
+      "seoTitle": "Word Search: Free Online Puzzles With Themes",
+      "index": true,
+      "tagline": "Find the hidden words from fruit to outer space and mark them with a swipe.",
+      "description": "A grid full of letters, and somewhere in it the words from the list. Each puzzle has its own theme and is made fresh, so no two are alike. On easy the words run only across and down. On hard they go in all eight directions, backwards too.",
+      "howTo": [
+        "Drag from the first to the last letter of a word, or tap the two letters.",
+        "Find every word on the list to finish the puzzle.",
+        "Choose the level at the top. The clock starts at once."
+      ],
+      "facts": [
+        "Easy has 6 words on 8 × 8 letters, medium 8 on 10 × 10, and hard 10 on 12 × 12.",
+        "There are six themes: fruit, animals, space, kitchen, weather and music.",
+        "The empty squares are filled with letters from the hidden words, so they do not stand out.",
+        "A hint lights up the first letter of a word and adds 15 seconds."
+      ],
+      "tips": [
+        "Look for rare letters such as K, W or Z first.",
+        "Go through the grid row by row with one first letter in mind.",
+        "On hard, read each row backwards once."
+      ],
+      "stuck": [
+        {
+          "q": "I have found a word but it is not accepted. Why?",
+          "a": "Begin and end exactly on the first and the last letter. A line one square too long does not count. Only words from the list are accepted."
+        },
+        {
+          "q": "Which directions can words run in?",
+          "a": "Easy: to the right and down. Medium: both diagonals from left to right as well. Hard: all eight directions, so words may be written backwards."
+        }
+      ],
+      "shots": [
+        "Medium level: four words found, the fifth is being marked."
+      ],
+      "aliases": [
+        "word find",
+        "find the words"
+      ],
+      "seoDescription": "Find the hidden words from fruit to outer space and mark them with a swipe. Easy has 6 words on 8 × 8 letters, medium 8 on 10 × 10, and hard 10 on 12 × 12."
+    },
+    "zh": {
+      "title": "找单词",
+      "seoTitle": "找词游戏：免费在线汉字找词，六个主题",
+      "index": true,
+      "tagline": "在满屏汉字里找出藏着的词语，从水果到成语，一划就能圈出来。",
+      "description": "一整面汉字，右边或下边列出的词语就藏在里面。每一题都有自己的主题，并且是现生成的，不会重复。简单难度的词只有横向和竖向，困难难度则八个方向都有，还会倒着写。",
+      "howTo": [
+        "从词语的第一个字划到最后一个字，或者先后点这两个字。",
+        "找齐列表里的所有词语就完成一题。",
+        "在上方选择难度，计时马上开始。"
+      ],
+      "facts": [
+        "简单是 8 × 8 的字阵找 6 个词，中等是 10 × 10 找 8 个，困难是 12 × 12 找 10 个。",
+        "共有六个主题：水果、动物、成语、城市、美食和自然。",
+        "空格用藏着的词语里的字来填，所以不会露出破绽。",
+        "每次提示会点亮一个词的第一个字，并增加 15 秒。"
+      ],
+      "tips": [
+        "先找字形特别的字，例如“鹿”或“葡”。",
+        "心里记住一个首字，一行一行扫过去。",
+        "困难难度下，每一行都倒着再读一遍。"
+      ],
+      "stuck": [
+        {
+          "q": "明明找到了，为什么不算？",
+          "a": "起点和终点必须正好是第一个字和最后一个字，多划一格都不算。另外，只有列表里的词语才有效。"
+        },
+        {
+          "q": "词语会朝哪些方向排列？",
+          "a": "简单：向右和向下。中等：再加上从左到右的两条斜线。困难：八个方向都有，所以词语可能是倒着写的。"
+        }
+      ],
+      "shots": [
+        "中等难度：已经找到四个词，正在划第五个。"
+      ],
+      "aliases": [
+        "找词语",
+        "文字搜索"
+      ],
+      "seoDescription": "在满屏汉字里找出藏着的词语，从水果到成语，一划就能圈出来。简单是 8 × 8 的字阵找 6 个词，中等是 10 × 10 找 8 个，困难是 12 × 12 找 10 个。空格用藏着的词语里的字来填，所以不会露出破绽。"
+    },
+    "ja": {
+      "title": "ことばさがし",
+      "seoTitle": "ことばさがし：無料のワードサーチ、6つのテーマ",
+      "index": true,
+      "tagline": "ひらがなの中にかくれた言葉を見つけて、なぞって囲もう。",
+      "description": "マスいっぱいのひらがなの中に、リストの言葉がかくれています。問題ごとにテーマがあり、毎回新しく作られるので同じものは出ません。「かんたん」は横と縦だけ、「むずかしい」は逆向きも含めて8方向すべてに並びます。",
+      "howTo": [
+        "言葉の最初の文字から最後の文字までなぞるか、その2文字を順にタップします。",
+        "リストの言葉をすべて見つけるとクリアです。",
+        "上のメニューで難易度を選びます。時計はすぐに動き始めます。"
+      ],
+      "facts": [
+        "「かんたん」は8×8に6語、「ふつう」は10×10に8語、「むずかしい」は12×12に10語です。",
+        "テーマはくだもの、どうぶつ、たべもの、とし、しぜん、がっきの6つです。",
+        "空いたマスはかくれた言葉の文字で埋めるので、目立ちません。",
+        "ヒントは言葉の最初の文字を光らせ、15秒加算します。"
+      ],
+      "tips": [
+        "「ぱ」や「ー」のような、めずらしい文字から探しましょう。",
+        "最初の文字を1つ決めて、1行ずつ見ていきます。",
+        "「むずかしい」では、各行を逆からも読んでみましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "見つけたのに正解になりません。",
+          "a": "最初の文字から最後の文字まで、ぴったりなぞってください。1マスでも長いと数えません。リストにない言葉も対象外です。"
+        },
+        {
+          "q": "言葉はどの向きに並びますか？",
+          "a": "「かんたん」は右と下。「ふつう」は左から右への斜め2方向も加わります。「むずかしい」は8方向すべてで、逆さに書かれた言葉もあります。"
+        }
+      ],
+      "shots": [
+        "「ふつう」の途中。4つ見つけて、5つ目をなぞっているところ。"
+      ],
+      "aliases": [
+        "ワードサーチ",
+        "文字さがし"
+      ],
+      "seoDescription": "ひらがなの中にかくれた言葉を見つけて、なぞって囲もう。「かんたん」は8×8に6語、「ふつう」は10×10に8語、「むずかしい」は12×12に10語です。空いたマスはかくれた言葉の文字で埋めるので、目立ちません。"
+    },
+    "es": {
+      "title": "Sopa de letras",
+      "seoTitle": "Sopa de letras: gratis online y con seis temas",
+      "index": true,
+      "tagline": "Encuentra las palabras ocultas, de las frutas al espacio, y márcalas con un trazo.",
+      "description": "Una cuadrícula llena de letras y, dentro, las palabras de la lista. Cada sopa tiene su tema y se crea en el momento, así que no hay dos iguales. En fácil las palabras solo van hacia la derecha y hacia abajo. En difícil van en las ocho direcciones, también al revés.",
+      "howTo": [
+        "Arrastra desde la primera hasta la última letra de una palabra, o toca esas dos letras.",
+        "Encuentra todas las palabras de la lista para terminar.",
+        "Elige el nivel arriba. El reloj empieza enseguida."
+      ],
+      "facts": [
+        "Fácil tiene 6 palabras en 8 × 8 letras; medio, 8 en 10 × 10; difícil, 10 en 12 × 12.",
+        "Hay seis temas: frutas, animales, espacio, cocina, clima y música.",
+        "Los huecos se llenan con letras de las palabras ocultas, para que no se delaten.",
+        "Una pista ilumina la primera letra de una palabra y suma 15 segundos."
+      ],
+      "tips": [
+        "Busca primero letras poco comunes, como Z, J o Ñ.",
+        "Recorre la cuadrícula fila por fila pensando en una sola letra inicial.",
+        "En difícil, lee cada fila también al revés."
+      ],
+      "stuck": [
+        {
+          "q": "Encontré una palabra y no la acepta. ¿Por qué?",
+          "a": "Empieza y termina justo en la primera y la última letra. Una casilla de más no cuenta. Solo valen las palabras de la lista, que van sin tildes."
+        },
+        {
+          "q": "¿En qué direcciones van las palabras?",
+          "a": "Fácil: a la derecha y hacia abajo. Medio: también en las dos diagonales de izquierda a derecha. Difícil: en las ocho direcciones, incluso al revés."
+        }
+      ],
+      "shots": [
+        "Nivel medio: cuatro palabras encontradas y la quinta a medio marcar."
+      ],
+      "aliases": [
+        "buscar palabras",
+        "pupiletras"
+      ],
+      "seoDescription": "Encuentra las palabras ocultas, de las frutas al espacio, y márcalas con un trazo. Hay seis temas: frutas, animales, espacio, cocina, clima y música."
+    },
+    "pt": {
+      "title": "Caça-palavras",
+      "seoTitle": "Caça-palavras: grátis online e com seis temas",
+      "index": true,
+      "tagline": "Encontre as palavras escondidas, das frutas ao espaço, e marque com um traço.",
+      "description": "Um quadro cheio de letras e, dentro dele, as palavras da lista. Cada desafio tem seu tema e é criado na hora, então não há dois iguais. No fácil as palavras só vão para a direita e para baixo. No difícil vão nas oito direções, até de trás para a frente.",
+      "howTo": [
+        "Arraste da primeira à última letra de uma palavra, ou toque nessas duas letras.",
+        "Encontre todas as palavras da lista para terminar.",
+        "Escolha o nível no alto. O relógio começa na hora."
+      ],
+      "facts": [
+        "O fácil tem 6 palavras em 8 × 8 letras; o médio, 8 em 10 × 10; o difícil, 10 em 12 × 12.",
+        "São seis temas: frutas, animais, espaço, cozinha, clima e música.",
+        "Os espaços são preenchidos com letras das palavras escondidas, para não chamar atenção.",
+        "A dica ilumina a primeira letra de uma palavra e soma 15 segundos."
+      ],
+      "tips": [
+        "Procure primeiro letras raras, como Z, J ou X.",
+        "Percorra o quadro linha por linha pensando em uma só letra inicial.",
+        "No difícil, leia cada linha também de trás para a frente."
+      ],
+      "stuck": [
+        {
+          "q": "Achei uma palavra e ela não foi aceita. Por quê?",
+          "a": "Comece e termine exatamente na primeira e na última letra. Uma casa a mais não vale. Só contam as palavras da lista, que vão sem acento."
+        },
+        {
+          "q": "Em que direções vão as palavras?",
+          "a": "Fácil: para a direita e para baixo. Médio: também nas duas diagonais da esquerda para a direita. Difícil: nas oito direções, até ao contrário."
+        }
+      ],
+      "shots": [
+        "Nível médio: quatro palavras encontradas e a quinta sendo marcada."
+      ],
+      "aliases": [
+        "procurar palavras",
+        "sopa de letras"
+      ],
+      "seoDescription": "Encontre as palavras escondidas, das frutas ao espaço, e marque com um traço. São seis temas: frutas, animais, espaço, cozinha, clima e música."
+    }
+  }
+}

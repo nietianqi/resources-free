@@ -1,0 +1,60 @@
+---
+import AdSlot from '../../components/AdSlot.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { challenges } from '../../i18n/challenges.ts';
+import { LANGS, path, toLang } from '../../i18n/config.ts';
+import { daily } from '../../i18n/daily.ts';
+import { pick, ui } from '../../i18n/ui.ts';
+import Challenges from '../../islands/Challenges.tsx';
+import Base from '../../layouts/Base.astro';
+import { GOALS, goalText, GROUPS } from '../../lib/challenges.ts';
+import { games, textOf } from '../../lib/games.ts';
+import { langPaths } from '../../lib/routes.ts';
+
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+const t = ui[lang];
+const text = challenges[lang];
+const page = 'daily/';
+const all = GROUPS.flatMap((group) => GOALS[group]);
+const titles = Object.fromEntries(all.map(({ slug }) => [slug, textOf(games.find((g) => g.slug === slug)!, lang).title]));
+const names = { action: t.goalAction, thinking: t.goalThinking, relaxed: t.goalRelaxed };
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  url: new URL(path(lang, page), Astro.site).href,
+  name: text.heading,
+  description: text.description,
+  inLanguage: LANGS[lang].hreflang,
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: all.map(({ slug }, i) => ({ '@type': 'ListItem', position: i + 1, name: titles[slug], url: new URL(path(lang, `games/${slug}/`), Astro.site).href })),
+  },
+};
+---
+<Base lang={lang} title={text.title} description={text.description} page={page} jsonLd={jsonLd}>
+  <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name: text.heading, href: path(lang, page) }]} />
+  <h1 class="mt-2 text-3xl">{text.heading}</h1>
+  <p class="mb-6 mt-1 max-w-prose text-soft">{text.lead}</p>
+  <Challenges client:load lang={lang} titles={titles} t={pick(t, 'goalScore', 'goalAtMost', 'goalWin', 'goalFinish', 'goalAction', 'goalThinking', 'goalRelaxed', 'streakDays', 'goalsTotal', 'allDone')} />
+  <div class="max-w-prose">
+    {text.sections.map((s) => (
+      <>
+        <h2 class="mb-2 mt-8 text-2xl">{s.heading}</h2>
+        <p>{s.text}</p>
+      </>
+    ))}
+    <p class="mt-6"><a class="btn-quiet h-auto py-2" href={path(lang, 'daily-sudoku/')}>{daily[lang].heading}</a></p>
+  </div>
+  <AdSlot name="home" t={t} class="mt-10" />
+  <h2 class="mb-2 mt-10 text-2xl">{text.all}</h2>
+  <p class="max-w-prose text-soft">{text.allLead}</p>
+  <div class="mt-5 grid gap-8 md:grid-cols-3">
+    {GROUPS.map((group) => (
+      <section>
+        <h3 class="mb-3 text-lg">{names[group]}</h3>
+        <ul class="space-y-2">{GOALS[group].map((goal) => <li><a class="text-link underline" href={path(lang, `games/${goal.slug}/`)}>{titles[goal.slug]}</a><span class="block text-sm text-soft">{goalText(goal, t, lang)}</span></li>)}</ul>
+      </section>
+    ))}
+  </div>
+</Base>

@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "versus-computer",
+    "two-players",
+    "reflex",
+    "ball"
+  ],
+  "added": "2026-12-28",
+  "rank": 45,
+  "color": "#16324a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Air Hockey",
+      "seoTitle": "Air Hockey: Free Game for Two or vs Computer",
+      "index": true,
+      "tagline": "Slam the puck past your rival: first to seven, alone or with two on one screen.",
+      "description": "The table from the arcade hall, now in your browser. The puck glides almost without friction and bounces off the rails, and your mallet follows your finger. Put a phone or tablet flat between you and play a friend, or train against three computer levels.",
+      "howTo": [
+        "Move the red mallet with your finger or the mouse. With keys, use the arrows.",
+        "Shoot the puck into the goal at the top and guard your own at the bottom.",
+        "For two players, choose the mode in the menu. The second player uses the top half, or W, A, S and D."
+      ],
+      "facts": [
+        "The first side with seven goals wins.",
+        "After a goal, the side that let it in gets the puck.",
+        "Neither mallet can cross the middle line.",
+        "The higher the level, the faster the computer moves and the better it aims."
+      ],
+      "tips": [
+        "Stay close to your goal and move out only for a slow puck.",
+        "Play off the rails. A shot at an angle is much harder to stop.",
+        "Swing through the puck. A moving mallet hits far harder than one standing still."
+      ],
+      "stuck": [
+        {
+          "q": "My mallet does not get past the middle. Is that right?",
+          "a": "Yes. Each side keeps to its own half. If the puck comes to rest on the line, it gets a small push after a moment."
+        },
+        {
+          "q": "Can two people really play on one phone?",
+          "a": "Yes. The game follows several fingers at once. Lay the phone flat between you, and each of you moves the mallet on your own half."
+        }
+      ],
+      "shots": [
+        "Your red mallet at the bottom, the computer in blue at the top."
+      ],
+      "aliases": [
+        "puck game",
+        "table hockey"
+      ],
+      "seoDescription": "Slam the puck past your rival: first to seven, alone or with two on one screen. The first side with seven goals wins. Neither mallet can cross the middle line."
+    },
+    "zh": {
+      "title": "桌上冰球",
+      "seoTitle": "桌上冰球：双人同屏或对战电脑，免费在线玩",
+      "index": true,
+      "tagline": "把冰球打进对方球门，先进七球获胜，一个人或两个人同屏都能玩。",
+      "description": "电玩城里的那张球桌，现在搬进了浏览器。冰球几乎没有摩擦，碰到边框就弹开，球槌跟着你的手指走。把手机或平板平放在两人中间就能对战，也可以先和三档电脑练练。",
+      "howTo": [
+        "用手指或鼠标移动红色球槌，键盘用方向键。",
+        "把球打进上方的球门，同时守好下方自己的球门。",
+        "想双人玩，就在菜单里选“双人同屏”。第二位玩家用上半场，键盘用 W、A、S、D。"
+      ],
+      "facts": [
+        "先进七球的一方获胜。",
+        "进球之后，丢球的一方先开球。",
+        "双方的球槌都不能越过中线。",
+        "难度越高，电脑移动越快，瞄得也越准。"
+      ],
+      "tips": [
+        "守在自己球门附近，球慢下来再出击。",
+        "利用边框反弹，斜着来的球难挡得多。",
+        "挥过去打球，运动中的球槌比静止的有力得多。"
+      ],
+      "stuck": [
+        {
+          "q": "球槌过不了中线，正常吗？",
+          "a": "正常，双方只能在自己的半场活动。如果球停在中线上，过一会儿会被轻轻推开。"
+        },
+        {
+          "q": "一部手机真的能两个人玩吗？",
+          "a": "可以。游戏能同时识别多根手指。把手机平放在两人中间，各自移动自己半场的球槌就行。"
+        }
+      ],
+      "shots": [
+        "下方红色是你，上方蓝色是电脑。"
+      ],
+      "aliases": [
+        "空气曲棍球",
+        "冰球游戏"
+      ],
+      "seoDescription": "把冰球打进对方球门，先进七球获胜，一个人或两个人同屏都能玩。先进七球的一方获胜。进球之后，丢球的一方先开球。双方的球槌都不能越过中线。难度越高，电脑移动越快，瞄得也越准。"
+    },
+    "ja": {
+      "title": "エアホッケー",
+      "seoTitle": "エアホッケー：2人対戦もできる無料ゲーム",
+      "index": true,
+      "tagline": "パックを相手のゴールへ。7点先取、1人でも同じ画面で2人でも遊べます。",
+      "description": "ゲームセンターの台がブラウザで遊べます。パックはほとんど摩擦なしですべり、壁ではね返り、マレットは指についてきます。スマホやタブレットを2人の間に平らに置いて対戦するか、3段階のコンピューターで練習しましょう。",
+      "howTo": [
+        "赤いマレットを指かマウスで動かします。キーボードなら矢印キーです。",
+        "上のゴールにパックを入れ、下の自分のゴールを守ります。",
+        "2人で遊ぶときはメニューで選びます。2人目は上半分、キーボードならW・A・S・Dを使います。"
+      ],
+      "facts": [
+        "先に7点取った側の勝ちです。",
+        "ゴールの後は、入れられた側からパックが始まります。",
+        "どちらのマレットも中央の線を越えられません。",
+        "難易度が上がるほど、コンピューターは速く動き、狙いも正確になります。"
+      ],
+      "tips": [
+        "自分のゴールの近くで守り、パックが遅いときだけ前に出ましょう。",
+        "壁を使うこと。斜めから来るシュートはずっと止めにくくなります。",
+        "パックを振り抜くように打ちます。動いているマレットのほうがずっと強く当たります。"
+      ],
+      "stuck": [
+        {
+          "q": "マレットが中央から先へ行きません。",
+          "a": "それで正常です。お互いに自分の側だけで動きます。パックが線の上で止まったときは、少しすると軽く押し出されます。"
+        },
+        {
+          "q": "スマホ1台で本当に2人で遊べますか？",
+          "a": "遊べます。複数の指を同時に追いかけます。スマホを2人の間に平らに置き、それぞれ自分の側のマレットを動かしてください。"
+        }
+      ],
+      "shots": [
+        "下の赤があなた、上の青がコンピューターです。"
+      ],
+      "aliases": [
+        "ホッケーゲーム",
+        "2人対戦"
+      ],
+      "seoDescription": "パックを相手のゴールへ。7点先取、1人でも同じ画面で2人でも遊べます。先に7点取った側の勝ちです。ゴールの後は、入れられた側からパックが始まります。どちらのマレットも中央の線を越えられません。"
+    },
+    "es": {
+      "title": "Hockey de aire",
+      "seoTitle": "Hockey de aire: gratis para dos o contra la máquina",
+      "index": true,
+      "tagline": "Mete el disco en la portería rival: gana quien llega a siete, a solas o en pareja.",
+      "description": "La mesa de los salones recreativos, ahora en tu navegador. El disco se desliza casi sin roce y rebota en los bordes, y tu mazo sigue a tu dedo. Pon el teléfono o la tableta entre los dos para jugar en pareja, o entrena contra tres niveles de computadora.",
+      "howTo": [
+        "Mueve el mazo rojo con el dedo o el ratón. Con teclado, usa las flechas.",
+        "Mete el disco en la portería de arriba y cuida la tuya, abajo.",
+        "Para dos jugadores, elige el modo en el menú. La otra persona usa la mitad de arriba, o W, A, S y D."
+      ],
+      "facts": [
+        "Gana quien marca primero siete goles.",
+        "Después de un gol, saca quien lo recibió.",
+        "Ningún mazo puede cruzar la línea del medio.",
+        "Cuanto más alto el nivel, más rápido se mueve la computadora y mejor apunta."
+      ],
+      "tips": [
+        "Quédate cerca de tu portería y sal solo cuando el disco va lento.",
+        "Usa los bordes: un tiro en ángulo es mucho más difícil de parar.",
+        "Golpea en movimiento. Un mazo que avanza pega mucho más fuerte que uno quieto."
+      ],
+      "stuck": [
+        {
+          "q": "Mi mazo no pasa de la mitad. ¿Es normal?",
+          "a": "Sí. Cada lado juega en su mitad. Si el disco se queda quieto en la línea, recibe un empujoncito al poco rato."
+        },
+        {
+          "q": "¿De verdad pueden jugar dos en un teléfono?",
+          "a": "Sí. El juego sigue varios dedos a la vez. Pon el teléfono plano entre los dos y que cada quien mueva el mazo de su mitad."
+        }
+      ],
+      "shots": [
+        "Tu mazo rojo abajo y la computadora en azul arriba."
+      ],
+      "aliases": [
+        "tejo",
+        "hockey de mesa"
+      ],
+      "seoDescription": "Mete el disco en la portería rival: gana quien llega a siete, a solas o en pareja. Gana quien marca primero siete goles."
+    },
+    "pt": {
+      "title": "Hóquei de mesa",
+      "seoTitle": "Hóquei de mesa: grátis para dois ou contra a máquina",
+      "index": true,
+      "tagline": "Mande o disco para o gol rival: vence quem faz sete, só ou em dupla na mesma tela.",
+      "description": "A mesa dos fliperamas, agora no navegador. O disco desliza quase sem atrito e rebate nas bordas, e o seu rebatedor segue o dedo. Ponha o celular ou o tablet entre vocês para jogar em dupla, ou treine contra três níveis de computador.",
+      "howTo": [
+        "Mova o rebatedor vermelho com o dedo ou o mouse. No teclado, use as setas.",
+        "Mande o disco para o gol de cima e proteja o seu, embaixo.",
+        "Para dois jogadores, escolha o modo no menu. A outra pessoa usa a metade de cima, ou W, A, S e D."
+      ],
+      "facts": [
+        "Vence quem faz sete gols primeiro.",
+        "Depois de um gol, quem levou fica com o disco.",
+        "Nenhum rebatedor pode cruzar a linha do meio.",
+        "Quanto mais alto o nível, mais rápido o computador se move e melhor ele mira."
+      ],
+      "tips": [
+        "Fique perto do seu gol e saia só quando o disco estiver lento.",
+        "Use as bordas: um chute em ângulo é bem mais difícil de parar.",
+        "Bata em movimento. Um rebatedor que avança bate muito mais forte que um parado."
+      ],
+      "stuck": [
+        {
+          "q": "Meu rebatedor não passa do meio. É normal?",
+          "a": "É. Cada lado joga na sua metade. Se o disco parar na linha, ele leva um empurrãozinho depois de um instante."
+        },
+        {
+          "q": "Dá mesmo para dois jogarem em um celular?",
+          "a": "Dá. O jogo acompanha vários dedos ao mesmo tempo. Ponha o celular deitado entre vocês, e cada um move o rebatedor da sua metade."
+        }
+      ],
+      "shots": [
+        "Seu rebatedor vermelho embaixo e o computador em azul em cima."
+      ],
+      "aliases": [
+        "air hockey",
+        "hóquei de ar"
+      ],
+      "seoDescription": "Mande o disco para o gol rival: vence quem faz sete, só ou em dupla na mesma tela. Vence quem faz sete gols primeiro."
+    }
+  }
+}

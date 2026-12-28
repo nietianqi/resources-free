@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "golf",
+    "physics",
+    "ball",
+    "casual"
+  ],
+  "added": "2026-12-28",
+  "rank": 44,
+  "color": "#2c4a2e",
+  "scoreUnit": "moves",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Mini Golf",
+      "seoTitle": "Mini Golf: Free Nine-Hole Game Online",
+      "index": true,
+      "tagline": "Bank the ball off the walls and finish nine holes in as few strokes as you can.",
+      "description": "Nine short holes with walls, bumpers, sand, water and sliding gates. Pull back, let go and watch the ball bounce. Most holes can be done in one or two strokes once you find the right angle, and that search is what makes you play again.",
+      "howTo": [
+        "Drag back anywhere on the course and let go. The farther you pull, the harder you hit.",
+        "With the keyboard, aim with left and right, set the power with up and down, and hit with Space.",
+        "Get the ball into the hole. After nine holes your strokes are added up."
+      ],
+      "facts": [
+        "The course has nine holes and a par of 24.",
+        "A ball in the water goes back to where it was and costs one extra stroke.",
+        "A hole ends after 8 strokes at the latest.",
+        "A ball that is too fast rolls over the hole, so do not always hit at full power."
+      ],
+      "tips": [
+        "Use the walls. The dotted line shows the direction, and the ball leaves a wall at the same angle.",
+        "Avoid sand. The ball stops there almost at once.",
+        "At a sliding gate, wait and hit when it moves out of the way."
+      ],
+      "stuck": [
+        {
+          "q": "Why does my ball roll over the hole?",
+          "a": "It is too fast. Hit more softly, or let the ball lose speed at a wall behind the hole."
+        },
+        {
+          "q": "I cannot find a way around the corner.",
+          "a": "Do not try it in one stroke. Put the first ball in front of the gap and the second one through it. That usually makes par."
+        }
+      ],
+      "shots": [
+        "The second hole: go around the wall and past the sand."
+      ],
+      "aliases": [
+        "golf game",
+        "putting"
+      ],
+      "seoDescription": "Bank the ball off the walls and finish nine holes in as few strokes as you can. The course has nine holes and a par of 24."
+    },
+    "zh": {
+      "title": "迷你高尔夫",
+      "seoTitle": "迷你高尔夫：免费在线九洞小游戏",
+      "index": true,
+      "tagline": "借着墙壁反弹，用尽量少的杆数打完九个球洞。",
+      "description": "九个小球场，有墙壁、弹柱、沙坑、水池和来回移动的挡板。向后一拖再松手，看球怎么弹。找到合适的角度后，多数球洞一两杆就能进，也正是这个寻找的过程让人想再来一局。",
+      "howTo": [
+        "在球场任意位置向后拖，然后松手。拖得越远，打得越重。",
+        "用键盘时，左右键瞄准，上下键调力度，空格击球。",
+        "把球打进洞里。九洞打完后统计总杆数。"
+      ],
+      "facts": [
+        "全场九洞，标准杆共 24 杆。",
+        "球落水会回到原处，并多算一杆。",
+        "每个洞最多打 8 杆就结束。",
+        "球速太快会从洞口上滚过去，所以不要每次都用全力。"
+      ],
+      "tips": [
+        "多利用墙壁。虚线标出方向，球碰墙后会以同样的角度弹开。",
+        "避开沙坑，球一进去几乎马上就停。",
+        "遇到移动的挡板，等它让开时再打。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么球从洞口上滚过去了？",
+          "a": "球速太快。打轻一点，或者让球先碰到洞后面的墙减速。"
+        },
+        {
+          "q": "拐角怎么也绕不过去。",
+          "a": "不要想着一杆解决。第一杆把球停在缺口前，第二杆再穿过去，通常就能打平标准杆。"
+        }
+      ],
+      "shots": [
+        "第二洞：绕过挡墙，再避开沙坑。"
+      ],
+      "aliases": [
+        "小型高尔夫",
+        "推杆游戏"
+      ],
+      "seoDescription": "借着墙壁反弹，用尽量少的杆数打完九个球洞。全场九洞，标准杆共 24 杆。球落水会回到原处，并多算一杆。每个洞最多打 8 杆就结束。球速太快会从洞口上滚过去，所以不要每次都用全力。"
+    },
+    "ja": {
+      "title": "ミニゴルフ",
+      "seoTitle": "ミニゴルフ：無料で遊べる全9ホール",
+      "index": true,
+      "tagline": "壁のはね返りを使って、9つのホールをできるだけ少ない打数で回ろう。",
+      "description": "壁、バンパー、砂場、池、動くゲートのある短い9ホール。後ろに引いて離し、ボールのはね方を楽しみましょう。角度さえ見つかれば、ほとんどのホールは1打か2打で入ります。その角度を探すのが、もう一度遊びたくなる理由です。",
+      "howTo": [
+        "コースの好きな場所で後ろに引いて離します。長く引くほど強く打ちます。",
+        "キーボードでは左右で狙い、上下で強さを決め、スペースで打ちます。",
+        "ボールをカップに入れましょう。9ホールの打数を合計します。"
+      ],
+      "facts": [
+        "全9ホールで、パーは合計24です。",
+        "池に落ちると元の場所に戻り、1打加算されます。",
+        "1ホールは最大8打で終わります。",
+        "速すぎるボールはカップの上を通りすぎます。いつも全力で打たないようにしましょう。"
+      ],
+      "tips": [
+        "壁を使いましょう。点線が方向を示し、ボールは同じ角度ではね返ります。",
+        "砂場は避けること。ボールがほとんどすぐに止まります。",
+        "動くゲートでは待って、開いたときに打ちます。"
+      ],
+      "stuck": [
+        {
+          "q": "ボールがカップの上を通りすぎます。",
+          "a": "速すぎるからです。もっと弱く打つか、カップの奥の壁に当てて速度を落としましょう。"
+        },
+        {
+          "q": "角を回る方法が見つかりません。",
+          "a": "1打で決めようとしないこと。1打目はすき間の手前に止め、2打目で通します。それでたいていパーになります。"
+        }
+      ],
+      "shots": [
+        "2番ホール。壁を回りこみ、砂場を避けて進みます。"
+      ],
+      "aliases": [
+        "パターゴルフ",
+        "パットゴルフ"
+      ],
+      "seoDescription": "壁のはね返りを使って、9つのホールをできるだけ少ない打数で回ろう。全9ホールで、パーは合計24です。池に落ちると元の場所に戻り、1打加算されます。1ホールは最大8打で終わります。"
+    },
+    "es": {
+      "title": "Minigolf",
+      "seoTitle": "Minigolf: juego gratis de nueve hoyos online",
+      "index": true,
+      "tagline": "Haz rebotar la bola en las paredes y termina nueve hoyos con los menos golpes posibles.",
+      "description": "Nueve hoyos cortos con paredes, topes, arena, agua y puertas que se deslizan. Tira hacia atrás, suelta y mira cómo rebota la bola. Casi todos salen en uno o dos golpes cuando das con el ángulo, y buscarlo es lo que te hace volver a jugar.",
+      "howTo": [
+        "Arrastra hacia atrás en cualquier parte y suelta. Cuanto más lejos, más fuerte.",
+        "Con el teclado, apunta con izquierda y derecha, ajusta la fuerza con arriba y abajo, y golpea con Espacio.",
+        "Mete la bola en el hoyo. Tras nueve hoyos se suman tus golpes."
+      ],
+      "facts": [
+        "El campo tiene nueve hoyos y un par de 24.",
+        "Si la bola cae al agua vuelve a donde estaba y cuesta un golpe más.",
+        "Cada hoyo termina como máximo a los 8 golpes.",
+        "Una bola demasiado rápida pasa por encima del hoyo: no golpees siempre con toda la fuerza."
+      ],
+      "tips": [
+        "Usa las paredes. La línea de puntos marca la dirección y la bola rebota con el mismo ángulo.",
+        "Evita la arena: la bola se detiene casi al instante.",
+        "Ante una puerta que se desliza, espera y golpea cuando se aparte."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué la bola pasa por encima del hoyo?",
+          "a": "Va demasiado rápido. Golpea más suave o deja que pierda velocidad en una pared detrás del hoyo."
+        },
+        {
+          "q": "No encuentro cómo pasar la esquina.",
+          "a": "No lo intentes de un solo golpe. Deja la primera bola frente al hueco y pasa con la segunda. Así sueles hacer el par."
+        }
+      ],
+      "shots": [
+        "El segundo hoyo: rodea la pared y evita la arena."
+      ],
+      "aliases": [
+        "mini golf",
+        "golf"
+      ],
+      "seoDescription": "Haz rebotar la bola en las paredes y termina nueve hoyos con los menos golpes posibles. El campo tiene nueve hoyos y un par de 24."
+    },
+    "pt": {
+      "title": "Minigolfe",
+      "seoTitle": "Minigolfe: jogo grátis de nove buracos online",
+      "index": true,
+      "tagline": "Rebata a bola nas paredes e termine nove buracos com o mínimo de tacadas.",
+      "description": "Nove buracos curtos com paredes, batentes, areia, água e portões que deslizam. Puxe para trás, solte e veja a bola quicar. Quase todos saem em uma ou duas tacadas quando você acha o ângulo, e procurar por ele é o que faz jogar de novo.",
+      "howTo": [
+        "Arraste para trás em qualquer lugar e solte. Quanto mais longe, mais forte.",
+        "No teclado, mire com esquerda e direita, ajuste a força com cima e baixo e bata com Espaço.",
+        "Ponha a bola no buraco. Depois de nove buracos, as tacadas são somadas."
+      ],
+      "facts": [
+        "O campo tem nove buracos e par 24.",
+        "A bola que cai na água volta para onde estava e custa uma tacada a mais.",
+        "Cada buraco acaba no máximo em 8 tacadas.",
+        "Uma bola rápida demais passa por cima do buraco: não bata sempre com força total."
+      ],
+      "tips": [
+        "Use as paredes. A linha pontilhada mostra a direção, e a bola rebate no mesmo ângulo.",
+        "Evite a areia: a bola para quase na hora.",
+        "Diante de um portão que desliza, espere e bata quando ele sair da frente."
+      ],
+      "stuck": [
+        {
+          "q": "Por que a bola passa por cima do buraco?",
+          "a": "Ela está rápida demais. Bata mais fraco ou deixe que perca velocidade em uma parede atrás do buraco."
+        },
+        {
+          "q": "Não acho jeito de passar pela esquina.",
+          "a": "Não tente em uma tacada só. Deixe a primeira bola em frente à abertura e passe com a segunda. Assim você costuma fazer o par."
+        }
+      ],
+      "shots": [
+        "O segundo buraco: contorne a parede e desvie da areia."
+      ],
+      "aliases": [
+        "mini golf",
+        "golfe"
+      ],
+      "seoDescription": "Rebata a bola nas paredes e termine nove buracos com o mínimo de tacadas. O campo tem nove buracos e par 24. Cada buraco acaba no máximo em 8 tacadas."
+    }
+  }
+}

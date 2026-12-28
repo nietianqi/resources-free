@@ -20,6 +20,16 @@ const TONES = {
   hit: { notes: [120], length: 0.09, wave: 'noise', volume: 0.3 },
   win: { notes: [523, 659, 784, 1047], length: 0.12, wave: 'triangle', volume: 0.45 },
   lose: { notes: [330, 262, 196], length: 0.16, wave: 'triangle', volume: 0.4 },
+  // Nine notes that sound well in any order, for games that play melodies.
+  pad1: { notes: [262], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad2: { notes: [294], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad3: { notes: [330], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad4: { notes: [392], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad5: { notes: [440], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad6: { notes: [523], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad7: { notes: [587], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad8: { notes: [659], length: 0.3, wave: 'triangle', volume: 0.45 },
+  pad9: { notes: [784], length: 0.3, wave: 'triangle', volume: 0.45 },
 } satisfies Record<string, Tone>;
 
 export type SoundName = keyof typeof TONES;

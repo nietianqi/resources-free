@@ -29,7 +29,7 @@ const jsonLd = {
   operatingSystem: 'Any',
   offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
 };
-const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen', 'exitFullscreen', 'favorite', 'unfavorite', 'share', 'copied');
+const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen', 'exitFullscreen', 'favorite', 'unfavorite', 'share', 'copied', 'goalToday', 'goalDone', 'goalScore', 'goalAtMost', 'goalWin', 'goalFinish');
 ---
 <Base lang={lang} title={text.title} description={text.description} page={page} image="/og/sudoku.png" jsonLd={jsonLd}>
   <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name: sudoku.title, href: path(lang, 'games/sudoku/') }, { name: text.heading, href: path(lang, page) }]} />
@@ -47,6 +47,6 @@ const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen'
         {i === 0 && <AdSlot name="gameBelow" t={t} class="mt-10" />}
       </>
     ))}
-    <p class="mt-8"><a class="btn-quiet h-auto py-2" href={path(lang, 'games/sudoku/')}>{text.free}</a></p>
+    <p class="mt-8"><a class="btn-quiet h-auto py-2" href={path(lang, 'games/sudoku/')}>{text.free}</a> <a class="btn-quiet h-auto py-2" href={path(lang, 'daily/')}>{t.challenges}</a></p>
   </div>
 </Base>

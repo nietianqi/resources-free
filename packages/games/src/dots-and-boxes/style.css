@@ -1,0 +1,14 @@
+:root { --bg: #20404f; --panel: #35606f; --muted: #c5dde4; }
+.dab { --s: min(100cqw, 100cqh, 600px); --d: calc(var(--s) * 0.045); display: grid; grid-template: repeat(5, var(--d) 1fr) var(--d) / repeat(5, var(--d) 1fr) var(--d); width: var(--s); height: var(--s); padding: calc(var(--s) * 0.02); border-radius: 14px; background: #fbf7ea; }
+.dab .dot { z-index: 2; border-radius: 50%; background: #20404f; pointer-events: none; transform: scale(0.8); }
+.dab .edge { position: relative; z-index: 1; min-width: 0; min-height: 0; padding: 0; border: 0; background: none; }
+/* The part that can be pressed is wider than the line itself. */
+.dab .edge::before { content: ''; position: absolute; } .dab .flat::before { inset: calc(var(--s) * -0.045) calc(var(--s) * 0.01); } .dab .tall::before { inset: calc(var(--s) * 0.01) calc(var(--s) * -0.045); }
+.dab .edge::after { content: ''; position: absolute; border-radius: 4px; background: #d9d3bf; } .dab .flat::after { inset: 32% -8%; } .dab .tall::after { inset: -8% 32%; }
+.dab .p1::after { background: #ef7d22; } .dab .p2::after { background: #2f86d6; } .dab .p1.flat::after, .dab .p2.flat::after { inset: 20% -8%; } .dab .p1.tall::after, .dab .p2.tall::after { inset: -8% 20%; } .dab .last::after { box-shadow: 0 0 0 3px #20404f55; }
+.dab .edge.p1, .dab .edge.p2 { cursor: default; }
+.dab .box { display: grid; place-items: center; } .dab .box.p1 { background: #ffd9b8; } .dab .box.p2 { background: #c4e0f8; }
+.dab .box.p1::after, .dab .box.p2::after { content: ''; width: 34%; height: 34%; border-radius: 14%; background: #ef7d22; animation: pop 200ms; } .dab .box.p2::after { border-radius: 50%; background: #2f86d6; }
+@media (hover: hover) { .dab[data-turn='1'] .edge:not(.p1, .p2):hover::after { background: #f5b98a; } .dab[data-turn='2'] .edge:not(.p1, .p2):hover::after { background: #93c3ee; } }
+@keyframes pop { from { transform: scale(0); } }
+.gp-bar .gp-select { max-width: 132px; }

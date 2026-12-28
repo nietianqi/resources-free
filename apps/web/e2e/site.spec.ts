@@ -55,7 +55,7 @@ for (const slug of slugs)
     expect(problems).toEqual([]);
   });
 
-for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/pt/category/logic/', '/es/collections/', '/pt/collections/save-and-resume/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/collections/one-thumb/', '/es/collections/brain-training/', '/es/my-games/', '/ja/games/picture-logic/'])
+for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/pt/category/logic/', '/es/collections/', '/pt/collections/save-and-resume/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/pt/daily/', '/zh/daily/', '/es/collections/two-players/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/collections/one-thumb/', '/es/collections/brain-training/', '/es/my-games/', '/ja/games/picture-logic/'])
   test(`page ${path} loads without overflow`, async ({ page }, info) => {
     const problems = watch(page);
     await page.goto(path);
@@ -88,7 +88,7 @@ test('search suggests, and the full list filters', async ({ page }) => {
   await expect(page.locator('main .game-grid:visible li').first()).toContainText('Sudoku');
   await page.locator('main input[type=search]').fill('');
   await page.locator('main select').first().selectOption('arcade');
-  await expect(page.locator('main .game-grid:visible li')).toHaveCount(6);
+  await expect(page.locator('main .game-grid:visible li')).toHaveCount(11);
   await expect(page).toHaveURL('/games/?category=arcade');
   await page.locator('main input[type=search]').fill('zzzzzz');
   await expect(page.locator('main [role=status]')).toContainText('No game matches');
@@ -272,9 +272,9 @@ test('browser fallback and manual switch retain filters and anchors', async ({ p
 
 test('collection hub and localized game aliases lead to playable games', async ({ page }) => {
   await page.goto('/ja/collections/');
-  await expect(page.locator('main a[href^="/ja/collections/"]')).toHaveCount(6);
+  await expect(page.locator('main a[href^="/ja/collections/"]')).toHaveCount(8);
   await page.locator('main a[href="/ja/collections/vs-computer/"]').click();
-  await expect(page.locator('main ul').first().locator('li')).toHaveCount(3);
+  await expect(page.locator('main ul').first().locator('li')).toHaveCount(8);
   await page.goto('/ja/games/');
   await page.getByRole('searchbox').fill('ナンプレ');
   await expect(page.locator('main a[href*="/games/"]').first()).toHaveAttribute('href', '/ja/games/sudoku/');

@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "versus-computer",
+    "strategy",
+    "board",
+    "two-players"
+  ],
+  "added": "2026-12-28",
+  "rank": 38,
+  "color": "#2b3d33",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Chess",
+      "seoTitle": "Chess: Free Online Game vs Computer or for Two",
+      "index": true,
+      "tagline": "Play chess against a computer with three levels, or against a friend on one screen.",
+      "description": "The full game with every rule: castling, capturing in passing and promotion. Tap a piece and the board shows where it may go, so beginners can learn by playing. Three computer levels are there when you are alone. With two players, you share one screen and take turns.",
+      "howTo": [
+        "Tap one of your pieces, then one of the marked squares. You play White against the computer.",
+        "Give check and leave the king no way out: that is checkmate and wins the game.",
+        "When a pawn reaches the far side, choose the piece it turns into."
+      ],
+      "facts": [
+        "On easy the computer looks one move ahead, on medium two, on hard up to five.",
+        "On hard it thinks for less than a second per move.",
+        "The game is a draw by stalemate, by the third repetition, after 50 moves without a capture or pawn move, or when too few pieces are left.",
+        "Your game is saved in this browser after every move, and you can take back as many moves as you like."
+      ],
+      "tips": [
+        "Bring out knights and bishops first, and castle within the first ten moves.",
+        "Before every move ask what your opponent attacks now.",
+        "With an extra queen, use your king as well. A queen alone cannot give checkmate."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not make a move that looks allowed?",
+          "a": "Your king would be in check afterwards. You must end every move with a safe king, so block the check, capture the attacker or step aside."
+        },
+        {
+          "q": "The game ended in a draw although I was far ahead. Why?",
+          "a": "Your opponent had no legal move and was not in check. That is stalemate. When you are ahead, always leave the other king one free square until you can give checkmate."
+        }
+      ],
+      "shots": [
+        "After seven moves: the white knight is picked up and the board shows where it may go."
+      ],
+      "aliases": [
+        "chess online",
+        "chess for two"
+      ],
+      "seoDescription": "Play chess against a computer with three levels, or against a friend on one screen. On hard it thinks for less than a second per move."
+    },
+    "zh": {
+      "title": "国际象棋",
+      "seoTitle": "国际象棋：免费在线人机对弈与双人同屏",
+      "index": true,
+      "tagline": "和三种难度的电脑下国际象棋，也可以和朋友在同一块屏幕上对局。",
+      "description": "规则完整的国际象棋，包括王车易位、吃过路兵和兵的升变。点一下棋子，棋盘会标出它能走的格子，新手边下边学就行。一个人时有三档电脑对手，两个人时共用一块屏幕，轮流走棋。",
+      "howTo": [
+        "先点自己的棋子，再点标出的格子。和电脑对局时你执白棋。",
+        "将军并让对方的王无路可逃，就是将杀，赢下这一局。",
+        "兵走到对面底线时，选择要升变成哪种棋子。"
+      ],
+      "facts": [
+        "简单难度的电脑只看一步，中等看两步，困难最多看五步。",
+        "困难难度每步思考不到一秒。",
+        "无子可动、同一局面出现三次、连续 50 回合没有吃子也没有动兵，或剩余棋子不足以将杀时，判为和棋。",
+        "每走一步都会把棋局存在本浏览器里，悔棋次数不限。"
+      ],
+      "tips": [
+        "先出动马和象，争取在前十步内完成王车易位。",
+        "每走一步之前，先看看对方现在在攻击什么。",
+        "多一个后的时候，把王也用上，单靠一个后是将不死的。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么有的走法看起来可以却走不了？",
+          "a": "因为走完之后自己的王会被将军。每一步走完，王都必须安全：挡住、吃掉攻击的棋子，或者把王移开。"
+        },
+        {
+          "q": "明明大优，为什么变成了和棋？",
+          "a": "对方没有合法的走法，又没有被将军，这叫逼和。领先时要给对方的王留一个能走的格子，直到能够将杀为止。"
+        }
+      ],
+      "shots": [
+        "走了七个回合：拿起白马后，棋盘标出它能去的格子。"
+      ],
+      "aliases": [
+        "西洋棋",
+        "双人象棋"
+      ],
+      "seoDescription": "和三种难度的电脑下国际象棋，也可以和朋友在同一块屏幕上对局。简单难度的电脑只看一步，中等看两步，困难最多看五步。困难难度每步思考不到一秒。每走一步都会把棋局存在本浏览器里，悔棋次数不限。"
+    },
+    "ja": {
+      "title": "チェス",
+      "seoTitle": "チェス：無料で遊べるコンピューター対戦と2人対戦",
+      "index": true,
+      "tagline": "3段階のコンピューターと対戦、または1つの画面で友だちと対局。",
+      "description": "キャスリング、アンパッサン、昇格まで、すべてのルールに対応したチェスです。駒をタップすると動けるマスが示されるので、初めてでも遊びながら覚えられます。1人なら3段階のコンピューター、2人なら同じ画面で交互に指せます。",
+      "howTo": [
+        "自分の駒をタップし、印のついたマスをタップします。コンピューター戦ではあなたが白です。",
+        "チェックをかけ、キングの逃げ道をなくせばチェックメイトで勝ちです。",
+        "ポーンがいちばん奥まで進んだら、どの駒に昇格するか選びます。"
+      ],
+      "facts": [
+        "コンピューターは「かんたん」で1手、「ふつう」で2手、「むずかしい」で最大5手先まで読みます。",
+        "「むずかしい」でも1手にかかる時間は1秒未満です。",
+        "ステイルメイト、同じ局面の3回目、駒取りもポーンの動きもない50手、駒不足で引き分けになります。",
+        "対局は1手ごとにこのブラウザに保存され、何手でも戻せます。"
+      ],
+      "tips": [
+        "最初にナイトとビショップを出し、10手以内にキャスリングしましょう。",
+        "指す前に、相手が今どこを狙っているか確かめましょう。",
+        "クイーンの分だけ勝っているときはキングも使います。クイーンだけでは詰みません。"
+      ],
+      "stuck": [
+        {
+          "q": "動かせそうなのに動かせないのはなぜ？",
+          "a": "動かすと自分のキングがチェックされるからです。どの手の後もキングは安全でなければなりません。間に入る、攻撃している駒を取る、逃げる、のどれかを選びます。"
+        },
+        {
+          "q": "大差で勝っていたのに引き分けになりました。",
+          "a": "相手に指せる手がなく、チェックもかかっていない状態、ステイルメイトです。詰められるまでは、相手のキングに動けるマスを1つ残しておきましょう。"
+        }
+      ],
+      "shots": [
+        "7手ずつ進んだところ。白のナイトを選ぶと、動けるマスが示されます。"
+      ],
+      "aliases": [
+        "西洋将棋",
+        "2人対戦"
+      ],
+      "seoDescription": "3段階のコンピューターと対戦、または1つの画面で友だちと対局。コンピューターは「かんたん」で1手、「ふつう」で2手、「むずかしい」で最大5手先まで読みます。「むずかしい」でも1手にかかる時間は1秒未満です。"
+    },
+    "es": {
+      "title": "Ajedrez",
+      "seoTitle": "Ajedrez: gratis contra la computadora o para dos",
+      "index": true,
+      "tagline": "Juega al ajedrez contra una computadora de tres niveles o con alguien en la misma pantalla.",
+      "description": "El juego completo, con todas sus reglas: enroque, captura al paso y coronación. Toca una pieza y el tablero muestra adónde puede ir, así que se aprende jugando. Si estás a solas hay tres niveles de computadora. Si son dos, comparten la pantalla y se turnan.",
+      "howTo": [
+        "Toca una de tus piezas y luego una casilla marcada. Contra la computadora juegas con blancas.",
+        "Da jaque y deja al rey sin salida: eso es jaque mate y gana la partida.",
+        "Cuando un peón llega al otro lado, elige en qué pieza se convierte."
+      ],
+      "facts": [
+        "En fácil la computadora mira una jugada; en medio, dos; en difícil, hasta cinco.",
+        "En difícil piensa menos de un segundo por jugada.",
+        "Son tablas por ahogado, por la tercera repetición, tras 50 jugadas sin capturas ni avances de peón, o si quedan muy pocas piezas.",
+        "La partida se guarda en este navegador tras cada jugada y puedes deshacer todas las que quieras."
+      ],
+      "tips": [
+        "Saca primero caballos y alfiles, y enroca en las primeras diez jugadas.",
+        "Antes de mover, pregúntate qué está atacando tu rival.",
+        "Con una dama de ventaja, usa también el rey: la dama sola no da mate."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo hacer una jugada que parece válida?",
+          "a": "Porque tu rey quedaría en jaque. Al terminar tu jugada el rey debe estar a salvo: tapa el jaque, captura a quien ataca o mueve el rey."
+        },
+        {
+          "q": "Iba ganando y terminó en tablas. ¿Por qué?",
+          "a": "Tu rival no tenía jugadas legales y no estaba en jaque. Eso es rey ahogado. Cuando ganes, deja siempre una casilla libre al otro rey hasta poder dar mate."
+        }
+      ],
+      "shots": [
+        "Tras siete jugadas: el caballo blanco elegido y las casillas adonde puede ir."
+      ],
+      "aliases": [
+        "ajedrez online",
+        "ajedrez para dos"
+      ],
+      "seoDescription": "Juega al ajedrez contra una computadora de tres niveles o con alguien en la misma pantalla. En difícil piensa menos de un segundo por jugada."
+    },
+    "pt": {
+      "title": "Xadrez",
+      "seoTitle": "Xadrez: grátis contra o computador ou para dois",
+      "index": true,
+      "tagline": "Jogue xadrez contra um computador de três níveis ou com alguém na mesma tela.",
+      "description": "O jogo completo, com todas as regras: roque, captura en passant e promoção. Toque em uma peça e o tabuleiro mostra para onde ela pode ir, então dá para aprender jogando. Sozinho, há três níveis de computador. Em dupla, vocês dividem a tela e jogam em turnos.",
+      "howTo": [
+        "Toque em uma peça sua e depois em uma casa marcada. Contra o computador você joga de brancas.",
+        "Dê xeque e deixe o rei sem saída: isso é xeque-mate e vence a partida.",
+        "Quando um peão chega ao outro lado, escolha em que peça ele se transforma."
+      ],
+      "facts": [
+        "No fácil o computador olha uma jogada; no médio, duas; no difícil, até cinco.",
+        "No difícil ele pensa menos de um segundo por jogada.",
+        "Há empate por afogamento, na terceira repetição, após 50 lances sem captura nem peão, ou com peças de menos.",
+        "A partida fica salva neste navegador a cada lance, e dá para desfazer quantos quiser."
+      ],
+      "tips": [
+        "Tire primeiro cavalos e bispos, e faça o roque nos dez primeiros lances.",
+        "Antes de cada lance, veja o que o adversário está atacando.",
+        "Com uma dama a mais, use também o rei: a dama sozinha não dá mate."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não consigo fazer um lance que parece válido?",
+          "a": "Porque o seu rei ficaria em xeque. No fim de cada lance o rei precisa estar seguro: bloqueie, capture quem ataca ou mova o rei."
+        },
+        {
+          "q": "Eu estava ganhando e deu empate. Por quê?",
+          "a": "O adversário não tinha lance legal e não estava em xeque. Isso é afogamento. Quando estiver na frente, deixe sempre uma casa livre para o outro rei até poder dar mate."
+        }
+      ],
+      "shots": [
+        "Depois de sete lances: o cavalo branco escolhido e as casas para onde ele pode ir."
+      ],
+      "aliases": [
+        "xadrez online",
+        "xadrez para dois"
+      ],
+      "seoDescription": "Jogue xadrez contra um computador de três níveis ou com alguém na mesma tela. No fácil o computador olha uma jogada; no médio, duas; no difícil, até cinco."
+    }
+  }
+}

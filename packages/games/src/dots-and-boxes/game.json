@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "versus-computer",
+    "two-players",
+    "strategy",
+    "classic"
+  ],
+  "added": "2026-12-28",
+  "rank": 47,
+  "color": "#20404f",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Dots and Boxes",
+      "seoTitle": "Dots and Boxes: Free Online, vs Computer or for Two",
+      "index": true,
+      "tagline": "Draw lines between dots and close more boxes than the other side.",
+      "description": "The game from the back page of every school notebook. Take turns drawing a line, and whoever draws the fourth side of a box owns it and goes again. The first half is calm. Then every line gives something away, and the question is how little.",
+      "howTo": [
+        "Tap the space between two neighboring dots to draw a line.",
+        "Close the fourth side of a box to own it, and draw again.",
+        "When all 25 boxes are taken, the side with more of them wins."
+      ],
+      "facts": [
+        "The board has 36 dots and 25 boxes, so a game can never end in a draw.",
+        "The easy computer closes boxes when it can and otherwise draws anywhere.",
+        "On medium it avoids the third side of a box while it can. On hard it also counts how many boxes each line gives away.",
+        "The first move changes hands after every game."
+      ],
+      "tips": [
+        "Do not draw the third side of a box as long as another line is free.",
+        "When you must give something away, open the shortest chain.",
+        "Count the safe lines that are left to see who runs out first."
+      ],
+      "stuck": [
+        {
+          "q": "Why does the other side move several times in a row?",
+          "a": "Every closed box earns another line. In a long chain each box opens the next one, so one careless line can cost the whole row."
+        },
+        {
+          "q": "It is hard to hit a line on my phone. What helps?",
+          "a": "You do not have to hit the thin line. The area around it counts too, so tap the middle between two dots."
+        }
+      ],
+      "shots": [
+        "Orange squares are yours, blue circles belong to the computer."
+      ],
+      "aliases": [
+        "boxes game",
+        "pen and paper game",
+        "squares"
+      ],
+      "seoDescription": "Draw lines between dots and close more boxes than the other side. The board has 36 dots and 25 boxes, so a game can never end in a draw."
+    },
+    "zh": {
+      "title": "点格棋",
+      "seoTitle": "点格棋：免费在线人机对弈与双人同屏",
+      "index": true,
+      "tagline": "在点与点之间画线，围住比对方更多的格子。",
+      "description": "小时候在作业本背面玩过的游戏。双方轮流画一条线，谁画上格子的第四条边，格子就归谁，还能再画一条。前半局风平浪静，到了后面每条线都会送出些什么，就看谁送得少。",
+      "howTo": [
+        "点两个相邻圆点之间的位置，就能画一条线。",
+        "画上格子的第四条边，格子归你，并且再画一次。",
+        "25 个格子全部占完后，格子多的一方获胜。"
+      ],
+      "facts": [
+        "棋盘有 36 个点、25 个格子，所以不会出现平局。",
+        "简单难度的电脑能围就围，其余时候随意画。",
+        "中等难度会尽量不画格子的第三条边，困难难度还会计算每条线会送出几个格子。",
+        "每局结束后交换先手。"
+      ],
+      "tips": [
+        "只要还有别的线可画，就不要画格子的第三条边。",
+        "不得不送的时候，打开最短的一串。",
+        "数一数还剩几条安全的线，看谁先用完。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么对方能连续画好几次？",
+          "a": "每围住一个格子就能再画一条。格子连成长串时，围住一个就打开下一个，所以一条不小心的线可能丢掉整串。"
+        },
+        {
+          "q": "手机上不容易点中线，怎么办？",
+          "a": "不用点中那条细线，周围一片也算，点两个圆点的正中间就行。"
+        }
+      ],
+      "shots": [
+        "橙色方块是你的格子，蓝色圆点是电脑的格子。"
+      ],
+      "aliases": [
+        "围格子",
+        "连点成格",
+        "画线占格"
+      ],
+      "seoDescription": "在点与点之间画线，围住比对方更多的格子。棋盘有 36 个点、25 个格子，所以不会出现平局。简单难度的电脑能围就围，其余时候随意画。中等难度会尽量不画格子的第三条边，困难难度还会计算每条线会送出几个格子。"
+    },
+    "ja": {
+      "title": "ドット＆ボックス",
+      "seoTitle": "ドット＆ボックス：無料のコンピューター対戦と2人対戦",
+      "index": true,
+      "tagline": "点と点を線でつなぎ、相手より多くの四角を囲みましょう。",
+      "description": "ノートのすみで遊んだ、あの陣取りゲームです。交互に線を1本引き、四角の4辺目を引いた人がその四角を取り、もう1本引けます。前半は静かですが、やがてどの線を引いても何かを渡すことに。どれだけ少なく済ませるかの勝負です。",
+      "howTo": [
+        "となり合う2つの点の間をタップすると線が引けます。",
+        "四角の4辺目を引くとその四角が自分のものになり、もう1本引けます。",
+        "25個の四角がすべて埋まったとき、多い方の勝ちです。"
+      ],
+      "facts": [
+        "点は36個、四角は25個なので、引き分けはありません。",
+        "「かんたん」は囲めるときに囲み、それ以外は気ままに線を引きます。",
+        "「ふつう」はできるだけ3辺目を避け、「むずかしい」は線ごとに何個渡すことになるかも数えます。",
+        "先手は1局ごとに入れ替わります。"
+      ],
+      "tips": [
+        "ほかに引ける線があるうちは、3辺目を引かないようにしましょう。",
+        "渡すしかないときは、いちばん短い列を開けます。",
+        "安全な線があと何本か数えると、先に困る側がわかります。"
+      ],
+      "stuck": [
+        {
+          "q": "相手が続けて何本も引くのはなぜ？",
+          "a": "四角を1つ囲むたびにもう1本引けるからです。四角が列になっていると次々に開くので、不注意な1本で列ごと取られることもあります。"
+        },
+        {
+          "q": "スマホで線を押しにくいのですが。",
+          "a": "細い線そのものを押す必要はありません。まわりも反応するので、2つの点の真ん中あたりをタップしてください。"
+        }
+      ],
+      "shots": [
+        "オレンジの四角があなた、青い丸がコンピューターです。"
+      ],
+      "aliases": [
+        "点と線",
+        "陣取りゲーム",
+        "四角取り"
+      ],
+      "seoDescription": "点と点を線でつなぎ、相手より多くの四角を囲みましょう。点は36個、四角は25個なので、引き分けはありません。「かんたん」は囲めるときに囲み、それ以外は気ままに線を引きます。先手は1局ごとに入れ替わります。"
+    },
+    "es": {
+      "title": "Puntos y cajas",
+      "seoTitle": "Puntos y cajas: gratis contra la máquina o para dos",
+      "index": true,
+      "tagline": "Traza líneas entre los puntos y cierra más cajas que el otro lado.",
+      "description": "El juego de la última página de todos los cuadernos. Por turnos se traza una línea, y quien pone el cuarto lado de una caja se la queda y sigue. La primera mitad es tranquila. Después cada línea regala algo, y la cuestión es regalar poco.",
+      "howTo": [
+        "Toca el espacio entre dos puntos vecinos para trazar una línea.",
+        "Cierra el cuarto lado de una caja para quedártela y traza otra línea.",
+        "Cuando las 25 cajas tienen dueño, gana quien tenga más."
+      ],
+      "facts": [
+        "El tablero tiene 36 puntos y 25 cajas, así que nunca hay empate.",
+        "En fácil la computadora cierra cajas cuando puede y, si no, traza al azar.",
+        "En medio evita el tercer lado de una caja mientras puede. En difícil cuenta además cuántas cajas regala cada línea.",
+        "El primer turno cambia de lado en cada partida."
+      ],
+      "tips": [
+        "No pongas el tercer lado de una caja mientras quede otra línea libre.",
+        "Si tienes que regalar algo, abre la cadena más corta.",
+        "Cuenta las líneas seguras que quedan para ver a quién se le acaban antes."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué el otro lado juega varias veces seguidas?",
+          "a": "Cada caja cerrada da otra línea. En una cadena larga cada caja abre la siguiente, así que un descuido puede costar la fila entera."
+        },
+        {
+          "q": "Me cuesta acertar a las líneas en el teléfono. ¿Qué hago?",
+          "a": "No hace falta tocar la línea fina. La zona de alrededor también cuenta: toca el punto medio entre dos puntos."
+        }
+      ],
+      "shots": [
+        "Los cuadros naranjas son tuyos; los círculos azules, de la computadora."
+      ],
+      "aliases": [
+        "timbiriche",
+        "cuadritos",
+        "el juego de los puntos"
+      ],
+      "seoDescription": "Traza líneas entre los puntos y cierra más cajas que el otro lado. El tablero tiene 36 puntos y 25 cajas, así que nunca hay empate."
+    },
+    "pt": {
+      "title": "Pontinhos",
+      "seoTitle": "Jogo dos pontinhos: grátis contra o computador ou para dois",
+      "index": true,
+      "tagline": "Trace linhas entre os pontos e feche mais quadrados que o outro lado.",
+      "description": "O jogo da última página de todo caderno. Cada um traça uma linha por vez, e quem faz o quarto lado de um quadrado fica com ele e joga de novo. A primeira metade é calma. Depois cada linha entrega alguma coisa, e a questão é entregar pouco.",
+      "howTo": [
+        "Toque no espaço entre dois pontos vizinhos para traçar uma linha.",
+        "Feche o quarto lado de um quadrado para ficar com ele e trace outra linha.",
+        "Quando os 25 quadrados têm dono, vence quem tem mais."
+      ],
+      "facts": [
+        "O tabuleiro tem 36 pontos e 25 quadrados, então nunca há empate.",
+        "No fácil o computador fecha quadrados quando pode e, se não, traça ao acaso.",
+        "No médio ele evita o terceiro lado enquanto pode. No difícil também conta quantos quadrados cada linha entrega.",
+        "O primeiro turno troca de lado a cada partida."
+      ],
+      "tips": [
+        "Não faça o terceiro lado de um quadrado enquanto houver outra linha livre.",
+        "Se for preciso entregar algo, abra a cadeia mais curta.",
+        "Conte as linhas seguras que restam para ver de quem acabam primeiro."
+      ],
+      "stuck": [
+        {
+          "q": "Por que o outro lado joga várias vezes seguidas?",
+          "a": "Cada quadrado fechado dá mais uma linha. Em uma cadeia longa cada um abre o próximo, então um descuido pode custar a fileira toda."
+        },
+        {
+          "q": "É difícil acertar as linhas no celular. O que ajuda?",
+          "a": "Não é preciso acertar a linha fina. A área em volta também conta: toque no meio entre dois pontos."
+        }
+      ],
+      "shots": [
+        "Os quadrados laranja são seus; os círculos azuis, do computador."
+      ],
+      "aliases": [
+        "jogo dos pontinhos",
+        "ligue os pontos",
+        "timbiriche"
+      ],
+      "seoDescription": "Trace linhas entre os pontos e feche mais quadrados que o outro lado. O tabuleiro tem 36 pontos e 25 quadrados, então nunca há empate."
+    }
+  }
+}

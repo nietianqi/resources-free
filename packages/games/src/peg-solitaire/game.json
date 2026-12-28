@@ -1,0 +1,232 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "puzzle",
+    "classic",
+    "brain"
+  ],
+  "added": "2026-12-28",
+  "rank": 48,
+  "color": "#41331f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Peg Solitaire",
+      "seoTitle": "Peg Solitaire: Free Online Puzzle with Three Boards",
+      "index": true,
+      "tagline": "Jump peg over peg until only one is left.",
+      "description": "A wooden board, a set of pegs and one rule: jump over a neighbor and it comes off. Ending with a single peg sounds easy until you are stuck with four, far apart from each other. Two smaller boards lead up to the famous one with 32 pegs.",
+      "howTo": [
+        "Tap a peg that can jump. If it has several ways to go, tap the hole you want.",
+        "A peg jumps straight over a neighbor into the empty hole behind it, and that neighbor is removed.",
+        "Leave a single peg to solve the board."
+      ],
+      "facts": [
+        "The easy board has 9 pegs, the medium one 16 and the hard one 32.",
+        "Pegs jump up, down, left and right, never diagonally.",
+        "All three boards have been solved by the computer, so one peg is always possible.",
+        "You can take back every move, and your best time is kept for each board."
+      ],
+      "tips": [
+        "Move the outer pegs toward the middle early on.",
+        "Look for groups you can clear completely before you go on to the next.",
+        "When you are stuck, go back several moves, not just one."
+      ],
+      "stuck": [
+        {
+          "q": "Nothing moves any more, but there are pegs left. What now?",
+          "a": "Press Undo and try another order. The last few jumps are rarely the mistake. It usually lies where a peg was left alone at the edge."
+        },
+        {
+          "q": "Why does a peg jump as soon as I tap it?",
+          "a": "It had only one possible jump, so there was nothing to choose. Undo brings it back if you did not mean it."
+        }
+      ],
+      "shots": [
+        "The hard board after a few jumps. The yellow peg is held, and its holes are marked."
+      ],
+      "aliases": [
+        "solo noble",
+        "marble solitaire",
+        "brainvita"
+      ],
+      "seoDescription": "Jump peg over peg until only one is left. The easy board has 9 pegs, the medium one 16 and the hard one 32."
+    },
+    "zh": {
+      "title": "孔明棋",
+      "seoTitle": "孔明棋（单人跳棋）：三种棋盘，免费在线玩",
+      "index": true,
+      "tagline": "一颗跳过一颗，直到棋盘上只剩一颗。",
+      "description": "一块木棋盘，一把棋子，一条规则：跳过相邻的棋子，就把它拿走。只剩一颗听起来不难，直到你剩下四颗，而且彼此离得很远。两个较小的棋盘带你一步步走向著名的 32 子棋盘。",
+      "howTo": [
+        "点一颗能跳的棋子。如果有几个方向可跳，再点想去的空位。",
+        "棋子直线跳过相邻的一颗，落到它后面的空位，被跳过的那颗拿走。",
+        "最后只剩一颗就算解开。"
+      ],
+      "facts": [
+        "简单棋盘有 9 颗棋子，中等 16 颗，困难 32 颗。",
+        "只能上下左右跳，不能斜跳。",
+        "三个棋盘都由电脑验证过，一定能剩到一颗。",
+        "每一步都能撤销，每个棋盘分别记录最快用时。"
+      ],
+      "tips": [
+        "早点把外圈的棋子往中间带。",
+        "先找能整组清掉的棋子，再处理下一组。",
+        "卡住时多退几步，不要只退一步。"
+      ],
+      "stuck": [
+        {
+          "q": "没有棋子能动了，却还剩好几颗，怎么办？",
+          "a": "点撤销，换个顺序再试。问题很少出在最后几步，多半是更早的时候把某颗棋子孤零零留在了边上。"
+        },
+        {
+          "q": "为什么一点棋子就直接跳了？",
+          "a": "因为它只有一种跳法，不需要选择。如果不是你想要的，点撤销就能退回来。"
+        }
+      ],
+      "shots": [
+        "困难棋盘跳了几步之后，黄色棋子已选中，能去的空位也标了出来。"
+      ],
+      "aliases": [
+        "独立钻石",
+        "单身贵族",
+        "独粒钻石"
+      ],
+      "seoDescription": "一颗跳过一颗，直到棋盘上只剩一颗。简单棋盘有 9 颗棋子，中等 16 颗，困难 32 颗。只能上下左右跳，不能斜跳。三个棋盘都由电脑验证过，一定能剩到一颗。每一步都能撤销，每个棋盘分别记录最快用时。"
+    },
+    "ja": {
+      "title": "ペグソリティア",
+      "seoTitle": "ペグソリティア：3つの盤で遊べる無料パズル",
+      "index": true,
+      "tagline": "ペグを飛び越えて取り除き、最後の1本を目指しましょう。",
+      "description": "木の盤にペグ、ルールは1つだけ。となりを飛び越えたら、そのペグを取り除きます。最後の1本にするのは簡単そうですが、離ればなれの4本が残って手が止まるはず。小さな2つの盤から、有名な32本の盤へと進めます。",
+      "howTo": [
+        "動かせるペグをタップします。行き先がいくつかあるときは、入れたい穴をタップします。",
+        "ペグはとなりの1本をまっすぐ飛び越えて、その先の空いた穴に入り、飛び越えられたペグは取り除かれます。",
+        "最後の1本になればクリアです。"
+      ],
+      "facts": [
+        "ペグの数は「かんたん」9本、「ふつう」16本、「むずかしい」32本です。",
+        "動けるのは上下左右だけで、斜めには動けません。",
+        "3つの盤はどれもコンピューターで解いてあり、必ず1本にできます。",
+        "どの手も戻せます。最短時間は盤ごとに記録されます。"
+      ],
+      "tips": [
+        "外側のペグは早めに中央へ寄せましょう。",
+        "まとめて片づけられるかたまりを見つけてから、次へ進みましょう。",
+        "行きづまったら、1手ではなく数手戻しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "まだ残っているのに動かせません。",
+          "a": "「元に戻す」で別の順番を試してください。原因は最後の数手ではなく、もっと前に端に1本だけ残してしまったことが多いです。"
+        },
+        {
+          "q": "タップしただけで動いてしまいます。",
+          "a": "行き先が1つしかないときは、選ぶ必要がないのですぐに動きます。違ったら「元に戻す」で戻せます。"
+        }
+      ],
+      "shots": [
+        "「むずかしい」の盤で数手進めたところ。黄色が選んだペグで、入れる穴に印がつきます。"
+      ],
+      "aliases": [
+        "ソリテール",
+        "一人ダイヤモンド"
+      ],
+      "seoDescription": "ペグを飛び越えて取り除き、最後の1本を目指しましょう。ペグの数は「かんたん」9本、「ふつう」16本、「むずかしい」32本です。動けるのは上下左右だけで、斜めには動けません。"
+    },
+    "es": {
+      "title": "Senku",
+      "seoTitle": "Senku, el solitario de fichas: tres tableros gratis",
+      "index": true,
+      "tagline": "Salta una ficha sobre otra hasta que quede solo una.",
+      "description": "Un tablero de madera, unas fichas y una regla: si saltas sobre la vecina, sale del tablero. Terminar con una sola parece fácil, hasta que te quedan cuatro muy lejos unas de otras. Dos tableros pequeños preparan para el famoso de 32 fichas.",
+      "howTo": [
+        "Toca una ficha que pueda saltar. Si tiene varios destinos, toca el hueco que quieras.",
+        "La ficha salta en línea recta sobre su vecina hasta el hueco de detrás, y la vecina se retira.",
+        "Deja una sola ficha para resolver el tablero."
+      ],
+      "facts": [
+        "El tablero fácil tiene 9 fichas; el medio, 16; el difícil, 32.",
+        "Se salta hacia arriba, abajo, izquierda o derecha, nunca en diagonal.",
+        "La computadora ha resuelto los tres tableros: siempre se puede llegar a una ficha.",
+        "Puedes deshacer todas las jugadas, y se guarda tu mejor tiempo en cada tablero."
+      ],
+      "tips": [
+        "Lleva pronto las fichas de fuera hacia el centro.",
+        "Busca grupos que puedas quitar enteros antes de pasar al siguiente.",
+        "Si te atascas, retrocede varias jugadas, no solo una."
+      ],
+      "stuck": [
+        {
+          "q": "Ya nada se mueve y quedan fichas. ¿Qué hago?",
+          "a": "Pulsa Deshacer y prueba otro orden. El error rara vez está al final: suele venir de una ficha que quedó sola en el borde."
+        },
+        {
+          "q": "¿Por qué la ficha salta en cuanto la toco?",
+          "a": "Solo tenía un salto posible, así que no había nada que elegir. Con Deshacer vuelve a su sitio."
+        }
+      ],
+      "shots": [
+        "El tablero difícil tras unos saltos. La ficha amarilla está elegida y sus huecos, marcados."
+      ],
+      "aliases": [
+        "solitario de clavijas",
+        "come solo",
+        "uno solo"
+      ],
+      "seoDescription": "Salta una ficha sobre otra hasta que quede solo una. El tablero fácil tiene 9 fichas; el medio, 16; el difícil, 32."
+    },
+    "pt": {
+      "title": "Resta Um",
+      "seoTitle": "Resta Um: grátis online, com três tabuleiros",
+      "index": true,
+      "tagline": "Pule um pino sobre o outro até restar só um.",
+      "description": "Um tabuleiro de madeira, alguns pinos e uma regra: quem é pulado sai do jogo. Terminar com um só parece fácil, até sobrarem quatro bem longe uns dos outros. Dois tabuleiros menores preparam para o famoso, com 32 pinos.",
+      "howTo": [
+        "Toque em um pino que possa pular. Se houver mais de um destino, toque no buraco que quiser.",
+        "O pino pula em linha reta sobre o vizinho até o buraco vazio atrás dele, e o vizinho é retirado.",
+        "Deixe um único pino para resolver o tabuleiro."
+      ],
+      "facts": [
+        "O tabuleiro fácil tem 9 pinos; o médio, 16; o difícil, 32.",
+        "Os pulos são para cima, para baixo e para os lados, nunca na diagonal.",
+        "O computador resolveu os três tabuleiros: sempre dá para chegar a um pino.",
+        "Você pode desfazer todas as jogadas, e o melhor tempo de cada tabuleiro fica guardado."
+      ],
+      "tips": [
+        "Leve cedo os pinos de fora para o meio.",
+        "Procure grupos que possa limpar por inteiro antes de passar ao próximo.",
+        "Se travar, volte várias jogadas, não só uma."
+      ],
+      "stuck": [
+        {
+          "q": "Nada mais se move e ainda há pinos. E agora?",
+          "a": "Toque em Desfazer e tente outra ordem. O erro raramente está no fim: costuma vir de um pino que ficou sozinho na borda."
+        },
+        {
+          "q": "Por que o pino pula assim que eu toco nele?",
+          "a": "Ele só tinha um pulo possível, então não havia o que escolher. Desfazer traz o pino de volta."
+        }
+      ],
+      "shots": [
+        "O tabuleiro difícil depois de alguns pulos. O pino amarelo está escolhido, com os destinos marcados."
+      ],
+      "aliases": [
+        "resta 1",
+        "solitário de pinos"
+      ],
+      "seoDescription": "Pule um pino sobre o outro até restar só um. O tabuleiro fácil tem 9 pinos; o médio, 16; o difícil, 32."
+    }
+  }
+}

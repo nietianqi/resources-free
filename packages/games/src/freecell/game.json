@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "cards",
+    "classic",
+    "puzzle"
+  ],
+  "added": "2026-12-28",
+  "rank": 40,
+  "color": "#3c2f66",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "FreeCell",
+      "seoTitle": "FreeCell Solitaire: Free Online, Every Deal Solvable",
+      "index": true,
+      "tagline": "All cards face up and four free cells: a solitaire that skill decides, not luck.",
+      "description": "Nothing is hidden in this solitaire. All 52 cards lie open from the start, and four free cells hold a card each while you sort. Every deal is worked through to the end by the computer before you see it, so there is always a way to win.",
+      "howTo": [
+        "Build the columns downwards in alternating colors: a black 9 goes on a red 10.",
+        "Park single cards in the four cells at the top left.",
+        "Move each suit home from ace to king at the top right. Tap a card to send it to its best place, or drag it."
+      ],
+      "facts": [
+        "Every deal has at least one solution, checked before it is dealt.",
+        "You can move one card more than you have empty cells, and each empty column doubles that number.",
+        "The hint looks for a full solution from where you are and shows its first step.",
+        "Your table is saved after every move, and undo has no limit."
+      ],
+      "tips": [
+        "Keep at least one cell empty for as long as you can.",
+        "Free the aces and twos first. Look where they lie before your first move.",
+        "An empty column is worth more than an empty cell, so do not fill it in a hurry."
+      ],
+      "stuck": [
+        {
+          "q": "Why will a whole sequence not move?",
+          "a": "You do not have enough room. With two empty cells you can move three cards, with one empty column as well it is six. Clear a cell first."
+        },
+        {
+          "q": "The hint finds nothing. Is the game lost?",
+          "a": "Probably. The hint searches many positions and found no way to the end. Take back a few moves and ask again, because the deal itself can be solved."
+        }
+      ],
+      "shots": [
+        "The first cards are home, and all four free cells are empty."
+      ],
+      "aliases": [
+        "free cell",
+        "patience"
+      ],
+      "seoDescription": "All cards face up and four free cells: a solitaire that skill decides, not luck. Every deal has at least one solution, checked before it is dealt."
+    },
+    "zh": {
+      "title": "空当接龙",
+      "seoTitle": "空当接龙：免费在线玩，每副牌都有解",
+      "index": true,
+      "tagline": "所有牌都亮着，再加四个空当：这款接龙靠的是思考，不是运气。",
+      "description": "这种接龙没有暗牌。52 张牌从一开始就全部摊开，四个空当各能暂放一张牌，方便你整理。每副牌发出来之前，电脑都已经从头解到尾，所以一定有办法通关。",
+      "howTo": [
+        "在牌列上按红黑相间、点数递减的顺序接牌，例如黑 9 接在红 10 下面。",
+        "单张牌可以暂放到左上角的四个空当里。",
+        "在右上角把每种花色从 A 收到 K。点一下牌，它会去到最合适的位置，也可以拖动。"
+      ],
+      "facts": [
+        "每副牌至少有一种解法，发牌前已经验证。",
+        "一次能移动的张数等于空着的空当数加一，每多一个空列再翻倍。",
+        "提示会从当前局面寻找完整解法，并指出第一步。",
+        "每走一步都会保存牌局，撤销次数不限。"
+      ],
+      "tips": [
+        "尽量一直留着至少一个空当。",
+        "先把 A 和 2 解放出来，动手之前先看清它们压在哪里。",
+        "空列比空当更值钱，不要急着填上。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么整串牌移不动？",
+          "a": "因为地方不够。空着两个空当时能移三张，再加一个空列就能移六张。先腾出一个空当。"
+        },
+        {
+          "q": "提示说找不到解法，是不是输了？",
+          "a": "多半是。提示搜索了很多局面，没有找到通关的路。撤销几步再问一次，因为这副牌本身是有解的。"
+        }
+      ],
+      "shots": [
+        "第一批牌已经收好，四个空当都还空着。"
+      ],
+      "aliases": [
+        "自由接龙",
+        "新接龙"
+      ],
+      "seoDescription": "所有牌都亮着，再加四个空当：这款接龙靠的是思考，不是运气。每副牌至少有一种解法，发牌前已经验证。一次能移动的张数等于空着的空当数加一，每多一个空列再翻倍。提示会从当前局面寻找完整解法，并指出第一步。"
+    },
+    "ja": {
+      "title": "フリーセル",
+      "seoTitle": "フリーセル：必ず解ける配置の無料トランプゲーム",
+      "index": true,
+      "tagline": "カードは全部表向き、空きは4つ。運ではなく考える力で決まるソリティア。",
+      "description": "このソリティアに伏せ札はありません。52枚すべてが最初から見えていて、4つのフリーセルに1枚ずつ仮置きできます。どの配置もコンピューターが最後まで解いてから配るので、必ずクリアする道があります。",
+      "howTo": [
+        "列には赤と黒を交互に、数字を1つずつ小さくして重ねます。赤の10の上には黒の9です。",
+        "1枚のカードなら、左上の4つのセルに仮置きできます。",
+        "右上にマークごとにAからKまで集めます。カードはタップで最適な場所へ、ドラッグでも動かせます。"
+      ],
+      "facts": [
+        "どの配置にも必ず解き方があり、配る前に確かめています。",
+        "一度に動かせる枚数は空いているセルの数プラス1で、空の列が1つあるごとに2倍になります。",
+        "ヒントは今の状態から最後までの解き方を探し、最初の1手を示します。",
+        "1手ごとに保存され、何手でも元に戻せます。"
+      ],
+      "tips": [
+        "セルはできるだけ1つは空けておきましょう。",
+        "まずAと2を出すこと。始める前に、どこにあるか確かめましょう。",
+        "空の列は空のセルより価値があります。あわてて埋めないように。"
+      ],
+      "stuck": [
+        {
+          "q": "並んだカードをまとめて動かせません。",
+          "a": "場所が足りないからです。空きセルが2つなら3枚、さらに空の列が1つあれば6枚動かせます。先にセルを空けましょう。"
+        },
+        {
+          "q": "ヒントで解き方が見つかりません。負けですか？",
+          "a": "おそらくそうです。多くの局面を調べても最後まで行く道がありませんでした。何手か戻してもう一度試してください。配置そのものは必ず解けます。"
+        }
+      ],
+      "shots": [
+        "最初の数枚が上がり、4つのセルはまだ空いています。"
+      ],
+      "aliases": [
+        "トランプ",
+        "ソリティア フリーセル"
+      ],
+      "seoDescription": "カードは全部表向き、空きは4つ。運ではなく考える力で決まるソリティア。どの配置にも必ず解き方があり、配る前に確かめています。一度に動かせる枚数は空いているセルの数プラス1で、空の列が1つあるごとに2倍になります。"
+    },
+    "es": {
+      "title": "FreeCell",
+      "seoTitle": "FreeCell: solitario gratis en el que todo tiene solución",
+      "index": true,
+      "tagline": "Todas las cartas a la vista y cuatro celdas libres: un solitario de habilidad, no de suerte.",
+      "description": "En este solitario no hay nada oculto. Las 52 cartas están a la vista desde el principio y cuatro celdas guardan una carta cada una mientras ordenas. La computadora resuelve cada reparto hasta el final antes de mostrarlo, así que siempre hay una forma de ganar.",
+      "howTo": [
+        "Arma las columnas de mayor a menor alternando colores: un 9 negro va sobre un 10 rojo.",
+        "Deja cartas sueltas en las cuatro celdas de arriba a la izquierda.",
+        "Lleva cada palo del as al rey arriba a la derecha. Toca una carta para enviarla a su mejor lugar, o arrástrala."
+      ],
+      "facts": [
+        "Cada reparto tiene al menos una solución, comprobada antes de repartir.",
+        "Puedes mover una carta más que las celdas vacías que tengas, y cada columna vacía duplica esa cantidad.",
+        "La pista busca una solución completa desde tu posición y muestra el primer paso.",
+        "La mesa se guarda tras cada jugada y puedes deshacer sin límite."
+      ],
+      "tips": [
+        "Mantén al menos una celda vacía todo el tiempo que puedas.",
+        "Libera primero los ases y los doses. Mira dónde están antes de empezar.",
+        "Una columna vacía vale más que una celda vacía: no la llenes con prisa."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no se mueve toda la serie?",
+          "a": "No tienes espacio. Con dos celdas vacías mueves tres cartas, y con una columna vacía además, seis. Vacía antes una celda."
+        },
+        {
+          "q": "La pista no encuentra nada. ¿Perdí?",
+          "a": "Probablemente. La pista revisó muchas posiciones y no halló salida. Deshaz algunas jugadas y vuelve a pedirla, porque el reparto sí tiene solución."
+        }
+      ],
+      "shots": [
+        "Las primeras cartas ya están arriba y las cuatro celdas siguen vacías."
+      ],
+      "aliases": [
+        "carta blanca",
+        "solitario"
+      ],
+      "seoDescription": "Todas las cartas a la vista y cuatro celdas libres: un solitario de habilidad, no de suerte. La mesa se guarda tras cada jugada y puedes deshacer sin límite."
+    },
+    "pt": {
+      "title": "FreeCell",
+      "seoTitle": "FreeCell: paciência grátis em que toda mesa tem solução",
+      "index": true,
+      "tagline": "Todas as cartas abertas e quatro células livres: uma paciência de habilidade, não de sorte.",
+      "description": "Nesta paciência nada fica escondido. As 52 cartas estão abertas desde o começo, e quatro células guardam uma carta cada enquanto você organiza. O computador resolve cada mesa até o fim antes de mostrá-la, então sempre existe um jeito de vencer.",
+      "howTo": [
+        "Monte as colunas do maior para o menor alternando as cores: um 9 preto vai sobre um 10 vermelho.",
+        "Deixe cartas soltas nas quatro células do canto superior esquerdo.",
+        "Leve cada naipe do ás ao rei no canto superior direito. Toque na carta para mandá-la ao melhor lugar, ou arraste."
+      ],
+      "facts": [
+        "Toda mesa tem pelo menos uma solução, conferida antes de as cartas saírem.",
+        "Você pode mover uma carta a mais que as células vazias, e cada coluna vazia dobra esse número.",
+        "A dica procura uma solução completa a partir da sua posição e mostra o primeiro passo.",
+        "A mesa é salva a cada jogada, e dá para desfazer sem limite."
+      ],
+      "tips": [
+        "Mantenha pelo menos uma célula vazia enquanto puder.",
+        "Solte primeiro os ases e os dois. Veja onde estão antes de começar.",
+        "Uma coluna vazia vale mais que uma célula vazia: não a preencha com pressa."
+      ],
+      "stuck": [
+        {
+          "q": "Por que a sequência inteira não se move?",
+          "a": "Falta espaço. Com duas células vazias você move três cartas e, com mais uma coluna vazia, seis. Libere uma célula antes."
+        },
+        {
+          "q": "A dica não acha nada. Perdi?",
+          "a": "Provavelmente. A dica examinou muitas posições e não encontrou saída. Desfaça algumas jogadas e peça de novo, porque a mesa em si tem solução."
+        }
+      ],
+      "shots": [
+        "As primeiras cartas já subiram e as quatro células continuam vazias."
+      ],
+      "aliases": [
+        "paciência",
+        "free cell"
+      ],
+      "seoDescription": "Todas as cartas abertas e quatro células livres: uma paciência de habilidade, não de sorte. A mesa é salva a cada jogada, e dá para desfazer sem limite."
+    }
+  }
+}

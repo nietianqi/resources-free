@@ -1,9 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { localDate } from '@gp/game-sdk/daily';
 import { GameHost } from '@gp/game-sdk/host';
-import type { Lang } from '../i18n/config.ts';
+import { path, type Lang } from '../i18n/config.ts';
 import type { UI } from '../i18n/ui.ts';
 import { showGameAd } from '../lib/ads.ts';
-import { isFavorite, loadBests, loadSave, recordPlay, recordScore, setFavorite, writeSave } from '../lib/db.ts';
+import { goalsFor, goalText, reached, type Goal, type Result } from '../lib/challenges.ts';
+import { isFavorite, loadBests, loadGoals, loadSave, recordGoal, recordPlay, recordScore, setFavorite, writeSave } from '../lib/db.ts';
 import { track } from '../lib/track.ts';
 
 interface Props {
@@ -18,7 +20,7 @@ interface Props {
   /** The game speaks the SDK protocol. Other games count as ready once their page has loaded. */
   sdk: boolean;
   scoreOrder: 'high' | 'low';
-  t: Pick<UI, 'play' | 'loading' | 'gameError' | 'retry' | 'fullscreen' | 'exitFullscreen' | 'favorite' | 'unfavorite' | 'share' | 'copied'>;
+  t: Pick<UI, 'play' | 'loading' | 'gameError' | 'retry' | 'fullscreen' | 'exitFullscreen' | 'favorite' | 'unfavorite' | 'share' | 'copied' | 'goalToday' | 'goalDone' | 'goalScore' | 'goalAtMost' | 'goalWin' | 'goalFinish'>;
 }
 type State = 'idle' | 'loading' | 'running' | 'error';
 const TIMEOUT = 25_000;
@@ -46,9 +48,31 @@ export default function Player({ slug, title, playLabel, coverAlt, mode, lang, s
   const [favorite, setFav] = useState(false);
   const [full, setFull] = useState(false);
   const [copied, setCopied] = useState(false);
+  /** Today's goal for this game, if it has one, and how many goals are done once it is reached. */
+  const [goal, setGoal] = useState<Goal | null>(null);
+  const [done, setDone] = useState(0);
   const open = state === 'loading' || state === 'running';
 
   useEffect(() => void isFavorite(slug).then(setFav), [slug]);
+
+  useEffect(() => {
+    const today = localDate();
+    const mine = goalsFor(today).find((g) => g.slug === slug);
+    if (!mine) return;
+    setGoal(mine);
+    void loadGoals(today).then((progress) => progress.done.includes(slug) && setDone(progress.done.length));
+  }, [slug]);
+  const judge = useCallback(async (result: Result) => {
+    const today = localDate();
+    const mine = goalsFor(today).find((g) => g.slug === slug);
+    if (!mine || !reached(mine, result)) return;
+    const before = await loadGoals(today);
+    const progress = await recordGoal(slug, today);
+    setGoal(mine);
+    if (!progress) return;
+    setDone(progress.done.length);
+    if (!before.done.includes(slug)) track('goal_done', slug, { kind: mine.kind });
+  }, [slug]);
 
   const play = () => {
     settled.current = false;
@@ -90,8 +114,14 @@ export default function Player({ slug, title, playLabel, coverAlt, mode, lang, s
       ready,
       error: () => fail('sdk'),
       start: () => track('game_start', slug),
-      over: (mode, won) => track('game_over', slug, { mode, won }),
-      score: (mode, score) => void recordScore(slug, mode, score, scoreOrder),
+      over: (mode, won) => {
+        track('game_over', slug, { mode, won });
+        void judge({ type: 'over', mode, won });
+      },
+      score: (mode, score) => {
+        void recordScore(slug, mode, score, scoreOrder);
+        void judge({ type: 'score', mode, score });
+      },
       save: (data) => void writeSave(slug, data),
       muted: (muted) => {
         try {
@@ -104,7 +134,7 @@ export default function Player({ slug, title, playLabel, coverAlt, mode, lang, s
     });
     frame.current.src = src.startsWith('/') ? withMode(src, mode) : src;
     return () => host.destroy();
-  }, [open, sdk, attemptNo, slug, src, mode, lang, scoreOrder, ready, fail]);
+  }, [open, sdk, attemptNo, slug, src, mode, lang, scoreOrder, ready, fail, judge]);
 
   useEffect(() => {
     if (state !== 'loading') return;
@@ -194,6 +224,12 @@ export default function Player({ slug, title, playLabel, coverAlt, mode, lang, s
         <span role="status" className="text-sm text-soft">{copied && t.copied}</span>
         <button type="button" className="btn-quiet ml-auto" disabled={!open} hidden={!open} onClick={() => void toggleFull()}>{full ? t.exitFullscreen : t.fullscreen}</button>
       </div>
+      {goal && !full && (
+        <a data-goal href={path(lang, 'daily/')} className="mt-3 flex min-h-11 items-center gap-3 rounded-xl border border-line bg-surface px-3 py-2 text-sm hover:border-link">
+          <span aria-hidden="true" className={`grid size-6 shrink-0 place-items-center rounded-full border-2 ${done ? 'border-link bg-link text-page' : 'border-soft'}`}>{done ? '✓' : ''}</span>
+          <span role="status">{done ? t.goalDone.replace('{n}', String(done)) : <><strong>{t.goalToday}:</strong> {goalText(goal, t, lang)}</>}</span>
+        </a>
+      )}
     </div>
   );
 }

@@ -6,7 +6,7 @@ import { path, type Lang } from '../i18n/config.ts';
 import type { UI } from '../i18n/ui.ts';
 import type { Card } from '../lib/card.ts';
 import { createBackup, readBackup, restoreBackup } from '../lib/backup.ts';
-import { attempt, clearAll, db, recentPlays, type Best } from '../lib/db.ts';
+import { attempt, clearAll, db, GOALS_ROW, recentPlays, type Best } from '../lib/db.ts';
 import { loadCards } from '../lib/search.ts';
 
 interface Props {
@@ -61,9 +61,9 @@ export default function Library({ lang, t }: Props) {
     if (!file) return;
     const done = await attempt(async () => {
       const cards = new Map((await loadCards(lang)).map((card) => [card.slug, card]));
-      const backup = readBackup(await file.text(), new Set(cards.keys()));
+      const backup = readBackup(await file.text(), new Set([...cards.keys(), GOALS_ROW]));
       if (!backup) return false;
-      await restoreBackup(backup, (slug) => cards.get(slug)!.scoreOrder === 'low');
+      await restoreBackup(backup, (slug) => cards.get(slug)?.scoreOrder === 'low');
       return true;
     }, false);
     setMessage(done ? t.restored : t.restoreFailed);

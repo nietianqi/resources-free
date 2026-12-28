@@ -1,4 +1,5 @@
 import { Dexie, type EntityTable, type Table } from 'dexie';
+import { complete, progressOn, type Progress } from './challenges.ts';
 
 export interface Favorite { slug: string; addedAt: number }
 export interface History { slug: string; plays: number; lastPlayed: number }
@@ -68,6 +69,19 @@ export const writeSave = (slug: string, data: unknown) =>
     if (data === null) await db.saves.delete(slug);
     else await db.saves.put({ slug, data, at: Date.now() });
   }, undefined);
+
+/** The goals of the day live next to the saved games, so backup and deletion include them. No game has this name. */
+export const GOALS_ROW = '_goals';
+
+/** Marks today's goal of a game as done and returns the new state. */
+export const recordGoal = (slug: string, date: string) =>
+  attempt(() => db.transaction('rw', db.saves, async () => {
+    const next = complete(progressOn((await db.saves.get(GOALS_ROW))?.data ?? null, date), slug);
+    await db.saves.put({ slug: GOALS_ROW, data: next, at: Date.now() });
+    return next;
+  }), null);
+
+export const loadGoals = async (date: string): Promise<Progress> => progressOn(await loadSave(GOALS_ROW), date);
 
 export const clearAll = () =>
   attempt(async () => {

@@ -1,0 +1,12 @@
+:root { --bg: #2d4b2a; --panel: #46703f; --muted: #cfe6c9; }
+.garden { --s: min(100cqw, 100cqh, 620px); display: grid; grid-template: repeat(var(--n), 1fr) / repeat(var(--n), 1fr); gap: 2px; width: var(--s); height: var(--s); padding: 4px; border-radius: 12px; background: #5b3d22; }
+.garden button { position: relative; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 4px; background: #8a6038; }
+.garden .wet { background: #6fae57; }
+.garden svg { display: block; width: 100%; height: 100%; fill: none; stroke-linecap: round; transition: transform 160ms ease-out; }
+.garden .rim { stroke: #3e464f; stroke-width: 34; } .garden .flow { stroke: #a9b4bd; stroke-width: 22; } .garden .wet .flow { stroke: #49b6f2; }
+.garden i { position: absolute; inset: 24%; border-radius: 50%; pointer-events: none; }
+.garden .tap { inset: 20%; background: #ffc933; box-shadow: inset 0 0 0 calc(var(--s) / var(--n) * 0.07) #b8860b, 0 0 0 2px #3e464f; }
+.garden .bloom { background: radial-gradient(circle, #8a6038 28%, #6b4a2b 30%); box-shadow: 0 0 0 2px #3e464f; }
+.garden .wet .bloom { inset: 16%; border-radius: 0; background: radial-gradient(circle at 50% 50%, #ffd34d 20%, transparent 22%), radial-gradient(circle at 50% 22%, #ff7fa5 21%, transparent 23%), radial-gradient(circle at 78% 42%, #ff7fa5 21%, transparent 23%), radial-gradient(circle at 67% 75%, #ff7fa5 21%, transparent 23%), radial-gradient(circle at 33% 75%, #ff7fa5 21%, transparent 23%), radial-gradient(circle at 22% 42%, #ff7fa5 21%, transparent 23%); box-shadow: none; animation: bloom 260ms ease-out; }
+.garden.done .bloom { animation: sway 700ms ease-in-out infinite alternate; }
+@keyframes bloom { from { transform: scale(0.3); } } @keyframes sway { from { transform: rotate(-12deg); } to { transform: rotate(12deg); } }

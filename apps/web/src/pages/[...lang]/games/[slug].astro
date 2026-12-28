@@ -57,7 +57,7 @@ const jsonLd = {
   author: { '@type': 'Organization', name: external?.author ?? site.name },
   offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' },
 };
-const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen', 'exitFullscreen', 'favorite', 'unfavorite', 'share', 'copied');
+const playerText = pick(t, 'play', 'loading', 'gameError', 'retry', 'fullscreen', 'exitFullscreen', 'favorite', 'unfavorite', 'share', 'copied', 'goalToday', 'goalDone', 'goalScore', 'goalAtMost', 'goalWin', 'goalFinish');
 ---
 <Base lang={lang} title={text.seoTitle ?? fill(t.gameTitle, { title: text.title })} description={text.seoDescription ?? text.tagline} page={page} available={available} indexed={listed} noindex={!listed.includes(contentLang)} image={`/og/${game.slug}.png`} jsonLd={jsonLd}>
   <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name: category.name, href: path(lang, `category/${game.category}/`) }, { name: text.title, href: path(lang, page) }]} />

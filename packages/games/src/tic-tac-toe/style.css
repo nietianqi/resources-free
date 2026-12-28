@@ -1,0 +1,11 @@
+:root { --bg: #2b2d5b; --panel: #43467f; --muted: #cfd1f2; }
+.ttt { --s: min(100cqw, 100cqh, 560px); position: relative; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); gap: calc(var(--s) * 0.022); width: var(--s); height: var(--s); }
+.ttt button { min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: calc(var(--s) * 0.04); background: #393c72; }
+.ttt svg { display: block; width: 100%; height: 100%; fill: none; stroke-width: 13; stroke-linecap: round; }
+.ttt [data-mark] path, .ttt circle { stroke-dasharray: 1; animation: draw 220ms ease-out both; } .ttt path + path { animation-delay: 140ms; }
+.ttt .x { color: #ffc933; } .ttt .o { color: #5fd3c4; } .ttt button svg { stroke: currentColor; }
+.ttt .x, .ttt .o { cursor: default; background: #34376a; }
+.ttt i { position: absolute; inset: 0; pointer-events: none; } .ttt i svg { stroke: #fff; stroke-width: 9; } .ttt i path { stroke-dasharray: 1; animation: draw 380ms 180ms ease-out both; }
+@media (hover: hover) { .ttt[data-turn='1'] button:not(.x, .o):hover { background: #4d4a6b; } .ttt[data-turn='2'] button:not(.x, .o):hover { background: #3a5a80; } }
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.gp-bar .gp-select { max-width: 132px; }

@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "puzzle",
+    "classic"
+  ],
+  "added": "2026-12-28",
+  "rank": 43,
+  "color": "#3a2a4d",
+  "scoreUnit": "moves",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Code Breaker",
+      "seoTitle": "Code Breaker: Free Color Code Logic Game",
+      "index": true,
+      "tagline": "Work out the secret row of colors from small clues, in as few tries as you can.",
+      "description": "The computer hides a row of colors. You propose one, and it answers only how many colors are in the right place and how many belong somewhere else. Everything after that is reasoning, and a counter shows how many codes are still possible.",
+      "howTo": [
+        "Tap colors to fill the bright row, then press Check. Tap a hole to change it.",
+        "A green peg means: right color, right hole. A white ring means: right color, wrong hole.",
+        "Crack the code before the rows run out."
+      ],
+      "facts": [
+        "Easy: 6 colors, 4 holes, no color twice, 10 tries. That makes 360 possible codes.",
+        "Medium: colors may repeat and you have 8 tries for 1,296 codes.",
+        "Hard: 8 colors, 5 holes and 10 tries for 32,768 codes.",
+        "Codes left counts every code that fits all your clues so far."
+      ],
+      "tips": [
+        "Start with four different colors on easy. On medium, two pairs tell you more.",
+        "Before you check, see whether your row fits all earlier clues.",
+        "Change only one or two holes at a time when you test a guess."
+      ],
+      "stuck": [
+        {
+          "q": "Which peg belongs to which hole?",
+          "a": "None in particular. The pegs only give numbers: green ones first, then rings. Finding out which color is meant is the puzzle."
+        },
+        {
+          "q": "What does it mean when no peg appears?",
+          "a": "Good news: none of these colors is in the code. Leave them all out from now on, and far fewer codes remain."
+        }
+      ],
+      "shots": [
+        "Easy level: three rows checked and only a few codes left."
+      ],
+      "aliases": [
+        "crack the code",
+        "color code game"
+      ],
+      "seoDescription": "Work out the secret row of colors from small clues, in as few tries as you can. Medium: colors may repeat and you have 8 tries for 1,296 codes."
+    },
+    "zh": {
+      "title": "猜密码",
+      "seoTitle": "猜密码：免费在线颜色推理游戏",
+      "index": true,
+      "tagline": "根据小小的线索推出隐藏的颜色顺序，次数越少越好。",
+      "description": "电脑藏起一排颜色。你给出一排，它只回答有几个颜色位置正确，几个颜色有但位置不对。剩下的全靠推理，上方的计数器会告诉你还有多少种可能。",
+      "howTo": [
+        "点颜色填满亮着的那一行，再按“验证”。点已填的孔可以更换。",
+        "绿点表示颜色和位置都对，白圈表示颜色对但位置不对。",
+        "在行数用完之前破解密码。"
+      ],
+      "facts": [
+        "简单：6 种颜色、4 个孔、颜色不重复、10 次机会，共有 360 种可能。",
+        "中等：颜色可以重复，8 次机会，1296 种可能。",
+        "困难：8 种颜色、5 个孔、10 次机会，32768 种可能。",
+        "“剩余可能”会数出符合目前全部线索的密码有多少种。"
+      ],
+      "tips": [
+        "简单难度先用四种不同的颜色，中等难度先用两对颜色能得到更多信息。",
+        "验证之前，先检查这一行是否符合之前所有线索。",
+        "试探时一次只改一两个孔。"
+      ],
+      "stuck": [
+        {
+          "q": "哪个点对应哪个孔？",
+          "a": "没有对应关系。点只表示数量，先排绿点，再排白圈。弄清楚指的是哪个颜色，正是这个游戏的乐趣。"
+        },
+        {
+          "q": "一个点都没有是什么意思？",
+          "a": "是好消息：这些颜色都不在密码里。以后都不用它们，可能的密码一下子就少了很多。"
+        }
+      ],
+      "shots": [
+        "简单难度：已经验证三行，只剩下几种可能。"
+      ],
+      "aliases": [
+        "猜颜色",
+        "密码破译"
+      ],
+      "seoDescription": "根据小小的线索推出隐藏的颜色顺序，次数越少越好。简单：6 种颜色、4 个孔、颜色不重复、10 次机会，共有 360 种可能。中等：颜色可以重复，8 次机会，1296 种可能。"
+    },
+    "ja": {
+      "title": "暗号やぶり",
+      "seoTitle": "暗号やぶり：色の並びを当てる無料推理ゲーム",
+      "index": true,
+      "tagline": "小さな手がかりから、かくされた色の並びをできるだけ少ない回数で当てよう。",
+      "description": "コンピューターが色の並びをかくします。あなたが1列答えると、返ってくるのは「色も場所も正しい数」と「色だけ正しい数」だけ。あとはすべて推理です。残りの候補がいくつあるかは、いつも上に表示されます。",
+      "howTo": [
+        "色をタップして明るい列を埋め、「判定」を押します。穴をタップすれば変えられます。",
+        "緑の点は色も場所も正解、白い輪は色は正しいが場所が違うという意味です。",
+        "列がなくなる前に暗号を当てましょう。"
+      ],
+      "facts": [
+        "「かんたん」は6色、穴4つ、同じ色は使わず、10回まで。候補は360通りです。",
+        "「ふつう」は同じ色が重なることがあり、8回まで。候補は1,296通りです。",
+        "「むずかしい」は8色、穴5つ、10回まで。候補は32,768通りです。",
+        "「残りの候補」は、これまでの手がかりすべてに合う並びの数です。"
+      ],
+      "tips": [
+        "「かんたん」では4つの違う色から始めます。「ふつう」では2色を2つずつ使うと多くのことがわかります。",
+        "判定の前に、これまでの手がかりすべてに合っているか確かめましょう。",
+        "試すときは、一度に変える穴を1つか2つにします。"
+      ],
+      "stuck": [
+        {
+          "q": "どの点がどの穴のものですか？",
+          "a": "決まっていません。点は数だけを表し、緑、白い輪の順に並びます。どの色のことかを突き止めるのがこのゲームです。"
+        },
+        {
+          "q": "点が1つも出ないときは？",
+          "a": "よい知らせです。その列の色はどれも暗号に入っていません。以後使わなければ、候補が一気に減ります。"
+        }
+      ],
+      "shots": [
+        "「かんたん」の途中。3列を判定し、残りの候補はわずかです。"
+      ],
+      "aliases": [
+        "色当てゲーム",
+        "ヒットアンドブロー"
+      ],
+      "seoDescription": "小さな手がかりから、かくされた色の並びをできるだけ少ない回数で当てよう。「かんたん」は6色、穴4つ、同じ色は使わず、10回まで。候補は360通りです。「むずかしい」は8色、穴5つ、10回まで。候補は32,768通りです。"
+    },
+    "es": {
+      "title": "Descifra el código",
+      "seoTitle": "Descifra el código: juego gratis de lógica y colores",
+      "index": true,
+      "tagline": "Deduce la fila secreta de colores con pequeñas pistas y en los menos intentos posibles.",
+      "description": "La computadora esconde una fila de colores. Tú propones otra y ella solo responde cuántos colores están en su lugar y cuántos van en otro. Lo demás es razonar, y un contador muestra cuántos códigos siguen siendo posibles.",
+      "howTo": [
+        "Toca colores para llenar la fila iluminada y pulsa Probar. Toca un hueco para cambiarlo.",
+        "Un punto verde significa color y lugar correctos. Un aro blanco, color correcto en lugar equivocado.",
+        "Descifra el código antes de que se acaben las filas."
+      ],
+      "facts": [
+        "Fácil: 6 colores, 4 huecos, sin repetir y 10 intentos. Son 360 códigos posibles.",
+        "Medio: los colores pueden repetirse y tienes 8 intentos para 1296 códigos.",
+        "Difícil: 8 colores, 5 huecos y 10 intentos para 32 768 códigos.",
+        "Códigos posibles cuenta todos los que encajan con tus pistas hasta ahora."
+      ],
+      "tips": [
+        "En fácil empieza con cuatro colores distintos. En medio, dos parejas dan más información.",
+        "Antes de probar, mira si tu fila encaja con todas las pistas anteriores.",
+        "Cambia solo uno o dos huecos a la vez."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué punto corresponde a cada hueco?",
+          "a": "Ninguno en particular. Los puntos solo dan cantidades: primero los verdes, luego los aros. Averiguar de qué color hablan es el juego."
+        },
+        {
+          "q": "¿Y si no aparece ningún punto?",
+          "a": "Buena noticia: ninguno de esos colores está en el código. No los uses más y quedarán muchos menos códigos."
+        }
+      ],
+      "shots": [
+        "Nivel fácil: tres filas probadas y solo quedan unos pocos códigos."
+      ],
+      "aliases": [
+        "adivina el código",
+        "juego de colores"
+      ],
+      "seoDescription": "Deduce la fila secreta de colores con pequeñas pistas y en los menos intentos posibles. Difícil: 8 colores, 5 huecos y 10 intentos para 32 768 códigos."
+    },
+    "pt": {
+      "title": "Decifre o código",
+      "seoTitle": "Decifre o código: jogo grátis de lógica e cores",
+      "index": true,
+      "tagline": "Descubra a fileira secreta de cores com pequenas pistas e no menor número de tentativas.",
+      "description": "O computador esconde uma fileira de cores. Você propõe outra, e ele só responde quantas cores estão no lugar certo e quantas pertencem a outro. O resto é raciocínio, e um contador mostra quantos códigos ainda são possíveis.",
+      "howTo": [
+        "Toque nas cores para preencher a fileira iluminada e aperte Testar. Toque em um furo para trocar.",
+        "Um ponto verde quer dizer cor e lugar certos. Um aro branco, cor certa no lugar errado.",
+        "Decifre o código antes que as fileiras acabem."
+      ],
+      "facts": [
+        "Fácil: 6 cores, 4 furos, sem repetição e 10 tentativas. São 360 códigos possíveis.",
+        "Médio: as cores podem se repetir e você tem 8 tentativas para 1.296 códigos.",
+        "Difícil: 8 cores, 5 furos e 10 tentativas para 32.768 códigos.",
+        "O contador de códigos inclui todos os que combinam com as suas pistas até agora."
+      ],
+      "tips": [
+        "No fácil, comece com quatro cores diferentes. No médio, dois pares dizem mais.",
+        "Antes de testar, veja se a sua fileira combina com todas as pistas anteriores.",
+        "Mude só um ou dois furos por vez."
+      ],
+      "stuck": [
+        {
+          "q": "Qual ponto é de qual furo?",
+          "a": "Nenhum em especial. Os pontos só dão quantidades: primeiro os verdes, depois os aros. Descobrir de que cor se trata é o jogo."
+        },
+        {
+          "q": "E se não aparecer nenhum ponto?",
+          "a": "Boa notícia: nenhuma dessas cores está no código. Deixe todas de fora e restam bem menos códigos."
+        }
+      ],
+      "shots": [
+        "Nível fácil: três fileiras testadas e restam poucos códigos."
+      ],
+      "aliases": [
+        "adivinhe o código",
+        "jogo das cores"
+      ],
+      "seoDescription": "Descubra a fileira secreta de cores com pequenas pistas e no menor número de tentativas. Difícil: 8 cores, 5 furos e 10 tentativas para 32.768 códigos."
+    }
+  }
+}

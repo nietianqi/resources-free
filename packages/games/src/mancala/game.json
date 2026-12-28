@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "versus-computer",
+    "two-players",
+    "board",
+    "strategy"
+  ],
+  "added": "2026-12-28",
+  "rank": 46,
+  "color": "#3b2a1e",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Mancala",
+      "seoTitle": "Mancala: Free Online Board Game vs Computer or for Two",
+      "index": true,
+      "tagline": "Sow your seeds around the board, earn extra turns and fill your store first.",
+      "description": "One of the oldest board games in the world, in the version with six pits a side. Pick up all the seeds of one pit and drop them one by one along the board. It takes a minute to learn, and then you start to see chains of extra turns and traps for the other side.",
+      "howTo": [
+        "Tap one of your pits in the lower row. Its seeds are sown one by one, counterclockwise.",
+        "If the last seed lands in your store on the right, you move again.",
+        "If it lands in an empty pit of yours, you capture it and all the seeds facing it."
+      ],
+      "facts": [
+        "Each side has six pits with four seeds each, 48 seeds in all.",
+        "Sowing skips the store of the other side.",
+        "When one side has no seeds left, the other side keeps those in its own pits.",
+        "The first move changes hands after every game."
+      ],
+      "tips": [
+        "Look first for a pit whose seeds end exactly in your store.",
+        "Keep an empty pit opposite a full one of the other side.",
+        "A pile close to your store is safe for longer than one far away."
+      ],
+      "stuck": [
+        {
+          "q": "Why did I get another turn?",
+          "a": "Your last seed fell into your own store. You may do that several times in a row, so count the seeds before you pick a pit."
+        },
+        {
+          "q": "The game ended while I still had seeds. Who gets them?",
+          "a": "You do. As soon as one row is empty, the seeds in the other row go to the store of that side, and then the stores are compared."
+        }
+      ],
+      "shots": [
+        "A game on the easy level after a few moves."
+      ],
+      "aliases": [
+        "kalah",
+        "kalaha",
+        "seed game"
+      ],
+      "seoDescription": "Sow your seeds around the board, earn extra turns and fill your store first. Each side has six pits with four seeds each, 48 seeds in all."
+    },
+    "zh": {
+      "title": "播棋",
+      "seoTitle": "播棋（曼卡拉）：免费在线人机对弈与双人同屏",
+      "index": true,
+      "tagline": "沿着棋盘播撒种子，争取连走，先把自己的粮仓装满。",
+      "description": "世界上最古老的棋类之一，这里采用每边六个坑的玩法。拿起一个坑里的全部种子，沿着棋盘一颗一颗放下去。一分钟就能学会，之后你会慢慢看出怎样连续多走几次，又怎样给对方设圈套。",
+      "howTo": [
+        "点下方自己的一个坑，里面的种子会按逆时针方向一颗颗播下去。",
+        "最后一颗落进右边自己的粮仓，就能再走一次。",
+        "最后一颗落进自己的空坑，就能把它和对面坑里的种子一起收走。"
+      ],
+      "facts": [
+        "每边六个坑，每坑四颗，一共 48 颗种子。",
+        "播种时会跳过对方的粮仓。",
+        "一边的坑全空时，另一边坑里剩下的种子归另一边。",
+        "每局结束后交换先手。"
+      ],
+      "tips": [
+        "先找最后一颗正好落进粮仓的坑。",
+        "在对方种子多的坑对面留一个空坑。",
+        "离自己粮仓近的一堆，比离得远的更安全。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么我又能走一次？",
+          "a": "因为最后一颗种子落进了你的粮仓。这样可以连续多次，所以选坑之前先数一数种子。"
+        },
+        {
+          "q": "我还有种子，棋局怎么就结束了？",
+          "a": "只要有一边的坑全空，棋局就结束，另一边剩下的种子归它自己的粮仓，然后比较两边的总数。"
+        }
+      ],
+      "shots": [
+        "简单难度下走了几步之后的棋盘。"
+      ],
+      "aliases": [
+        "曼卡拉",
+        "非洲棋",
+        "宝石棋"
+      ],
+      "seoDescription": "沿着棋盘播撒种子，争取连走，先把自己的粮仓装满。每边六个坑，每坑四颗，一共 48 颗种子。播种时会跳过对方的粮仓。一边的坑全空时，另一边坑里剩下的种子归另一边。每局结束后交换先手。"
+    },
+    "ja": {
+      "title": "マンカラ",
+      "seoTitle": "マンカラ：無料で遊べるコンピューター対戦と2人対戦",
+      "index": true,
+      "tagline": "種をまいて回り、もう1回の手番を重ねて、自分のゴールを満たしましょう。",
+      "description": "世界でもっとも古いボードゲームのひとつを、片側6つの穴のルールで。1つの穴の種をすべて持ち、盤に沿って1つずつ落としていきます。覚えるのは1分。慣れてくると、続けて動く手順や相手へのわなが見えてきます。",
+      "howTo": [
+        "下の列にある自分の穴をタップすると、種が反時計回りに1つずつまかれます。",
+        "最後の種が右側の自分のゴールに入ると、もう1回動けます。",
+        "最後の種が自分の空の穴に入ると、その種と向かいの穴の種をすべて取れます。"
+      ],
+      "facts": [
+        "穴は片側に6つ、種は4つずつで、全部で48個です。",
+        "種をまくとき、相手のゴールは飛ばします。",
+        "片側の穴が空になると、もう片側に残った種はその持ち主のものになります。",
+        "先手は1局ごとに入れ替わります。"
+      ],
+      "tips": [
+        "最後の種がちょうどゴールに入る穴をまず探しましょう。",
+        "種の多い相手の穴の向かいに、空の穴を用意しましょう。",
+        "ゴールに近い種の山は、遠い山より長く安全です。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜもう1回動けたのですか？",
+          "a": "最後の種が自分のゴールに入ったからです。続けて何度でもできるので、穴を選ぶ前に種を数えてみましょう。"
+        },
+        {
+          "q": "種が残っているのに終わりました。",
+          "a": "片側の穴がすべて空になると終局です。もう片側に残った種は持ち主のゴールに入り、その合計で勝敗が決まります。"
+        }
+      ],
+      "shots": [
+        "「かんたん」で数手進んだ盤面。"
+      ],
+      "aliases": [
+        "カラハ",
+        "種まきゲーム"
+      ],
+      "seoDescription": "種をまいて回り、もう1回の手番を重ねて、自分のゴールを満たしましょう。穴は片側に6つ、種は4つずつで、全部で48個です。種をまくとき、相手のゴールは飛ばします。先手は1局ごとに入れ替わります。"
+    },
+    "es": {
+      "title": "Mancala",
+      "seoTitle": "Mancala: gratis contra la computadora o para dos",
+      "index": true,
+      "tagline": "Siembra tus semillas por el tablero, gana turnos extra y llena tu granero.",
+      "description": "Uno de los juegos de tablero más antiguos del mundo, en la versión de seis hoyos por lado. Toma todas las semillas de un hoyo y déjalas caer una a una por el tablero. Se aprende en un minuto, y luego empiezas a ver cadenas de turnos y trampas para el otro lado.",
+      "howTo": [
+        "Toca uno de tus hoyos en la fila de abajo. Sus semillas se siembran una a una hacia la derecha y dan la vuelta.",
+        "Si la última cae en tu granero, a la derecha, juegas otra vez.",
+        "Si cae en un hoyo tuyo vacío, te la llevas junto con las semillas de enfrente."
+      ],
+      "facts": [
+        "Cada lado tiene seis hoyos con cuatro semillas: 48 en total.",
+        "Al sembrar se salta el granero del rival.",
+        "Cuando un lado se queda sin semillas, el otro conserva las de sus hoyos.",
+        "El primer turno cambia de lado en cada partida."
+      ],
+      "tips": [
+        "Busca primero un hoyo cuya última semilla caiga justo en tu granero.",
+        "Deja un hoyo vacío frente a uno lleno del rival.",
+        "Un montón cerca de tu granero está a salvo más tiempo que uno lejano."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué me tocó jugar otra vez?",
+          "a": "Tu última semilla cayó en tu granero. Puede pasar varias veces seguidas, así que cuenta las semillas antes de elegir."
+        },
+        {
+          "q": "La partida terminó y yo aún tenía semillas. ¿De quién son?",
+          "a": "Tuyas. En cuanto una fila queda vacía, las semillas de la otra van al granero de su lado y se comparan los totales."
+        }
+      ],
+      "shots": [
+        "Una partida en nivel fácil tras unas cuantas jugadas."
+      ],
+      "aliases": [
+        "kalaha",
+        "awalé",
+        "juego de semillas"
+      ],
+      "seoDescription": "Siembra tus semillas por el tablero, gana turnos extra y llena tu granero. Cada lado tiene seis hoyos con cuatro semillas: 48 en total."
+    },
+    "pt": {
+      "title": "Mancala",
+      "seoTitle": "Mancala: grátis contra o computador ou para dois",
+      "index": true,
+      "tagline": "Semeie as sementes pelo tabuleiro, ganhe turnos extras e encha o seu celeiro.",
+      "description": "Um dos jogos de tabuleiro mais antigos do mundo, na versão com seis buracos de cada lado. Pegue todas as sementes de um buraco e solte uma a uma pelo tabuleiro. Aprende-se em um minuto, e logo você começa a ver sequências de turnos e armadilhas para o outro lado.",
+      "howTo": [
+        "Toque em um buraco seu na fileira de baixo. As sementes são semeadas uma a uma para a direita e dão a volta.",
+        "Se a última cair no seu celeiro, à direita, você joga de novo.",
+        "Se cair em um buraco seu vazio, você leva essa semente e todas as da frente."
+      ],
+      "facts": [
+        "Cada lado tem seis buracos com quatro sementes: 48 no total.",
+        "Ao semear, o celeiro do adversário é pulado.",
+        "Quando um lado fica sem sementes, o outro fica com as dos seus buracos.",
+        "O primeiro turno troca de lado a cada partida."
+      ],
+      "tips": [
+        "Procure primeiro um buraco cuja última semente caia exatamente no seu celeiro.",
+        "Deixe um buraco vazio em frente a um cheio do adversário.",
+        "Um monte perto do seu celeiro fica seguro por mais tempo que um distante."
+      ],
+      "stuck": [
+        {
+          "q": "Por que joguei outra vez?",
+          "a": "A última semente caiu no seu celeiro. Isso pode acontecer várias vezes seguidas, então conte as sementes antes de escolher."
+        },
+        {
+          "q": "A partida acabou e eu ainda tinha sementes. De quem são?",
+          "a": "Suas. Assim que uma fileira fica vazia, as sementes da outra vão para o celeiro do seu lado, e os totais são comparados."
+        }
+      ],
+      "shots": [
+        "Uma partida no nível fácil depois de algumas jogadas."
+      ],
+      "aliases": [
+        "kalah",
+        "jogo das sementes"
+      ],
+      "seoDescription": "Semeie as sementes pelo tabuleiro, ganhe turnos extras e encha o seu celeiro. Cada lado tem seis buracos com quatro sementes: 48 no total."
+    }
+  }
+}

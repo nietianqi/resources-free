@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "versus-computer",
+    "strategy",
+    "ships"
+  ],
+  "added": "2026-12-28",
+  "rank": 42,
+  "color": "#0e2f4a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Sea Battle",
+      "seoTitle": "Sea Battle: Free Ships Game Against the Computer",
+      "index": true,
+      "tagline": "Search the grid for six hidden ships and sink them before the computer finds yours.",
+      "description": "The pencil-and-paper game from school, with no squared paper needed. Two fleets hide on two grids, and both sides fire in turn. A hit earns another shot, so a good hunch can turn a whole round around.",
+      "howTo": [
+        "Tap a square in the enemy waters to fire there.",
+        "After a hit you shoot again. After a miss it is the computer’s turn.",
+        "Do you dislike where your ships lie? Press Place anew before your first shot."
+      ],
+      "facts": [
+        "Each fleet has six ships: one of four squares, two of three and three of two.",
+        "Ships never touch, not even at the corners, so the water around a sunk ship is marked for you.",
+        "On hard the computer works out where your remaining ships fit in most ways and fires there.",
+        "In our trial games the computer needed about 65 shots to sink a whole fleet on easy, 54 on medium and 44 on hard."
+      ],
+      "tips": [
+        "Fire in a checkerboard pattern. Even the smallest ship covers one square of each color.",
+        "After a hit, try the four squares next to it. Ships never lie diagonally.",
+        "Look for large open areas first. The ship of four needs room."
+      ],
+      "stuck": [
+        {
+          "q": "Why are some squares marked that I never fired at?",
+          "a": "They lie next to a ship you have sunk. No other ship can be there, so the game crosses them out and saves you shots."
+        },
+        {
+          "q": "Does the computer know where my ships are?",
+          "a": "No. It uses only what you would see as well: misses, hits and sunk ships. The higher levels simply draw better conclusions from that."
+        }
+      ],
+      "shots": [
+        "The large grid is the enemy sea, the small one shows your own fleet."
+      ],
+      "aliases": [
+        "ships game",
+        "naval battle"
+      ],
+      "seoDescription": "Search the grid for six hidden ships and sink them before the computer finds yours."
+    },
+    "zh": {
+      "title": "海战棋",
+      "seoTitle": "海战棋：免费在线人机对战，击沉隐藏舰队",
+      "index": true,
+      "tagline": "在格子海面上搜出六艘隐藏的船，抢在电脑找到你之前全部击沉。",
+      "description": "上学时用方格纸玩的那个游戏，现在不用纸笔了。两支舰队各自藏在一片海里，双方轮流开火。打中可以再打一次，所以一个好直觉就能扭转整局。",
+      "howTo": [
+        "点敌方海域里的一格开火。",
+        "打中了接着打，打空了轮到电脑。",
+        "不满意自己船的位置？第一次开火前按“重新布阵”。"
+      ],
+      "facts": [
+        "每支舰队有六艘船：一艘占四格，两艘占三格，三艘占两格。",
+        "船与船之间不会相邻，斜角也不会，所以击沉后周围的水面会自动标出。",
+        "困难难度的电脑会推算你剩下的船最可能在哪里，再朝那里开火。",
+        "我们试跑的对局里，电脑击沉整支舰队平均需要的炮数：简单约 65，中等约 54，困难约 44。"
+      ],
+      "tips": [
+        "像国际象棋的棋盘那样隔格开火，再小的船也会占到每种颜色各一格。",
+        "打中之后试相邻的四格，船不会斜着放。",
+        "先搜大片空白，四格的船需要地方。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么有些没打过的格子也被标出来了？",
+          "a": "它们挨着一艘已经击沉的船，那里不可能再有别的船，游戏替你划掉，省几发炮弹。"
+        },
+        {
+          "q": "电脑知道我的船在哪里吗？",
+          "a": "不知道。它只用你也能看到的信息：打空、打中和击沉。难度越高，只是推理得越好。"
+        }
+      ],
+      "shots": [
+        "大格子是敌方海域，小格子是你自己的舰队。"
+      ],
+      "aliases": [
+        "战舰游戏",
+        "海战游戏"
+      ],
+      "seoDescription": "在格子海面上搜出六艘隐藏的船，抢在电脑找到你之前全部击沉。每支舰队有六艘船：一艘占四格，两艘占三格，三艘占两格。船与船之间不会相邻，斜角也不会，所以击沉后周围的水面会自动标出。"
+    },
+    "ja": {
+      "title": "海戦ゲーム",
+      "seoTitle": "海戦ゲーム：無料でコンピューターと艦隊対決",
+      "index": true,
+      "tagline": "マス目の海にかくれた6隻を探し、自分の船が見つかる前にすべて沈めよう。",
+      "description": "学校で方眼紙を使って遊んだあのゲームを、紙も鉛筆もなしで。2つの艦隊が2つの海にかくれ、交互に撃ち合います。当たればもう1発撃てるので、ひとつの勘で流れが大きく変わります。",
+      "howTo": [
+        "敵の海域のマスをタップして撃ちます。",
+        "当たれば続けて撃てます。外れるとコンピューターの番です。",
+        "船の並びが気に入らなければ、最初の1発の前に「配置し直す」を押しましょう。"
+      ],
+      "facts": [
+        "艦隊はどちらも6隻。4マスが1隻、3マスが2隻、2マスが3隻です。",
+        "船どうしは角でも接しないので、沈めた船のまわりは自動で印がつきます。",
+        "「むずかしい」のコンピューターは、残りの船が最も多くの置き方で入るマスを計算して撃ちます。",
+        "試しに対戦させたところ、艦隊を全滅させるまでの平均は「かんたん」約65発、「ふつう」約54発、「むずかしい」約44発でした。"
+      ],
+      "tips": [
+        "市松模様に撃ちましょう。いちばん小さい船でも、必ず両方の色にかかります。",
+        "当たったら隣の4マスを試します。船が斜めに並ぶことはありません。",
+        "まず広く空いた場所を探すこと。4マスの船には場所が必要です。"
+      ],
+      "stuck": [
+        {
+          "q": "撃っていないマスに印があるのはなぜ？",
+          "a": "沈めた船の隣だからです。そこに別の船がいることはないので、むだ撃ちを防ぐために印をつけています。"
+        },
+        {
+          "q": "コンピューターは私の船の場所を知っていますか？",
+          "a": "知りません。使うのは、外れ、命中、撃沈という、あなたにも見える情報だけです。上の難易度ほど、そこからの推理がうまくなります。"
+        }
+      ],
+      "shots": [
+        "大きい方が敵の海、小さい方が自分の艦隊です。"
+      ],
+      "aliases": [
+        "軍艦ゲーム",
+        "船ゲーム"
+      ],
+      "seoDescription": "マス目の海にかくれた6隻を探し、自分の船が見つかる前にすべて沈めよう。艦隊はどちらも6隻。4マスが1隻、3マスが2隻、2マスが3隻です。船どうしは角でも接しないので、沈めた船のまわりは自動で印がつきます。"
+    },
+    "es": {
+      "title": "Batalla naval",
+      "seoTitle": "Batalla naval: gratis contra la computadora",
+      "index": true,
+      "tagline": "Busca seis barcos ocultos en la cuadrícula y húndelos antes de que encuentren los tuyos.",
+      "description": "El juego de lápiz y papel de la escuela, sin necesidad de hojas cuadriculadas. Dos flotas se esconden en dos mares y cada lado dispara por turnos. Un acierto da otro disparo, así que una buena corazonada puede cambiar toda la partida.",
+      "howTo": [
+        "Toca una casilla de las aguas enemigas para disparar.",
+        "Si aciertas, vuelves a disparar. Si fallas, le toca a la computadora.",
+        "¿No te gusta cómo quedaron tus barcos? Pulsa Colocar de nuevo antes de tu primer disparo."
+      ],
+      "facts": [
+        "Cada flota tiene seis barcos: uno de cuatro casillas, dos de tres y tres de dos.",
+        "Los barcos nunca se tocan, ni en las esquinas, así que el agua alrededor de uno hundido queda marcada.",
+        "En difícil la computadora calcula dónde caben de más formas tus barcos restantes y dispara ahí.",
+        "En nuestras partidas de prueba necesitó unos 65 disparos para hundir la flota en fácil, 54 en medio y 44 en difícil."
+      ],
+      "tips": [
+        "Dispara como en un tablero de ajedrez: hasta el barco más pequeño ocupa una casilla de cada color.",
+        "Tras un acierto, prueba las cuatro casillas vecinas. Los barcos nunca van en diagonal.",
+        "Busca primero las zonas amplias. El barco de cuatro necesita espacio."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué hay casillas marcadas a las que no disparé?",
+          "a": "Están junto a un barco hundido. Ahí no puede haber otro, así que el juego las tacha y te ahorra disparos."
+        },
+        {
+          "q": "¿La computadora sabe dónde están mis barcos?",
+          "a": "No. Usa solo lo que tú también verías: agua, tocado y hundido. En los niveles altos simplemente saca mejores conclusiones."
+        }
+      ],
+      "shots": [
+        "La cuadrícula grande es el mar enemigo; la pequeña, tu propia flota."
+      ],
+      "aliases": [
+        "hundir barcos",
+        "guerra naval"
+      ],
+      "seoDescription": "Busca seis barcos ocultos en la cuadrícula y húndelos antes de que encuentren los tuyos."
+    },
+    "pt": {
+      "title": "Batalha de navios",
+      "seoTitle": "Batalha de navios: grátis contra o computador",
+      "index": true,
+      "tagline": "Procure seis navios escondidos no quadro e afunde todos antes que achem os seus.",
+      "description": "O jogo de lápis e papel da escola, sem precisar de folha quadriculada. Duas frotas se escondem em dois mares, e cada lado atira na sua vez. Um acerto dá outro tiro, então um bom palpite pode virar a partida inteira.",
+      "howTo": [
+        "Toque em uma casa das águas inimigas para atirar.",
+        "Se acertar, atire de novo. Se errar, é a vez do computador.",
+        "Não gostou de como ficaram os seus navios? Toque em Posicionar de novo antes do primeiro tiro."
+      ],
+      "facts": [
+        "Cada frota tem seis navios: um de quatro casas, dois de três e três de duas.",
+        "Os navios nunca se tocam, nem pelos cantos, por isso a água em volta de um navio afundado já fica marcada.",
+        "No difícil o computador calcula onde os seus navios restantes cabem de mais maneiras e atira ali.",
+        "Em nossas partidas de teste ele precisou de uns 65 tiros para afundar a frota no fácil, 54 no médio e 44 no difícil."
+      ],
+      "tips": [
+        "Atire como em um tabuleiro de xadrez: até o menor navio ocupa uma casa de cada cor.",
+        "Depois de um acerto, tente as quatro casas vizinhas. Os navios nunca ficam na diagonal.",
+        "Procure primeiro as áreas abertas. O navio de quatro casas precisa de espaço."
+      ],
+      "stuck": [
+        {
+          "q": "Por que há casas marcadas em que não atirei?",
+          "a": "Elas ficam ao lado de um navio afundado. Ali não pode haver outro, então o jogo risca essas casas e poupa seus tiros."
+        },
+        {
+          "q": "O computador sabe onde estão os meus navios?",
+          "a": "Não. Ele usa só o que você também veria: água, acertou e afundou. Nos níveis altos, ele apenas tira conclusões melhores."
+        }
+      ],
+      "shots": [
+        "O quadro grande é o mar inimigo; o pequeno mostra a sua frota."
+      ],
+      "aliases": [
+        "guerra naval",
+        "jogo de navios"
+      ],
+      "seoDescription": "Procure seis navios escondidos no quadro e afunde todos antes que achem os seus. Cada frota tem seis navios: um de quatro casas, dois de três e três de duas."
+    }
+  }
+}

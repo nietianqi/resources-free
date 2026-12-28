@@ -8,7 +8,7 @@ const en = {
   undo: 'Undo', erase: 'Erase', notes: 'Notes', hint: 'Hint', flag: 'Flag', dig: 'Dig',
   wave: 'Wave', gold: 'Gold', fill: 'Fill', mark: 'Mark', upgrade: 'Upgrade', sell: 'Sell', you: 'You', computer: 'Computer', nextWave: 'Next wave', speed: 'Speed', restart: 'Restart level', brake: 'Brake',
   daily: 'Daily', dailyDone: "Today's puzzle is done", dayStreak: 'Day streak', freePlay: 'Free play', share: 'Share result', copied: 'Result copied',
-  mute: 'Mute sound', unmute: 'Turn sound on', yourTurn: 'Your turn', thinking: 'Computer is thinking',
+  mute: 'Mute sound', unmute: 'Turn sound on', twoPlayers: 'Two players', player1: 'Player 1', player2: 'Player 2', yourTurn: 'Your turn', thinking: 'Computer is thinking',
 };
 export type StringKey = keyof typeof en;
 type Strings = Record<StringKey, string>;
@@ -22,7 +22,7 @@ const zh: Strings = {
   undo: '撤销', erase: '擦除', notes: '笔记', hint: '提示', flag: '插旗', dig: '翻开',
   wave: '波次', gold: '金币', fill: '填色', mark: '打叉', upgrade: '升级', sell: '出售', you: '你', computer: '电脑', nextWave: '下一波', speed: '速度', restart: '重玩本关', brake: '刹车',
   daily: '每日一题', dailyDone: '今天的题目已完成', dayStreak: '连续天数', freePlay: '自由模式', share: '分享成绩', copied: '成绩已复制',
-  mute: '静音', unmute: '打开声音', yourTurn: '轮到你了', thinking: '电脑思考中',
+  mute: '静音', unmute: '打开声音', twoPlayers: '双人同屏', player1: '玩家 1', player2: '玩家 2', yourTurn: '轮到你了', thinking: '电脑思考中',
 };
 const ja: Strings = {
   score: 'スコア', best: 'ベスト', moves: '手数', time: 'タイム', lives: 'ライフ', level: 'レベル',
@@ -33,7 +33,7 @@ const ja: Strings = {
   undo: '元に戻す', erase: '消す', notes: 'メモ', hint: 'ヒント', flag: '旗', dig: '開く',
   wave: 'ウェーブ', gold: 'ゴールド', fill: '塗る', mark: '×印', upgrade: '強化', sell: '売却', you: 'あなた', computer: 'コンピューター', nextWave: '次のウェーブ', speed: '速さ', restart: 'レベルをやり直す', brake: 'ブレーキ',
   daily: '今日の問題', dailyDone: '今日の問題はクリア済み', dayStreak: '連続日数', freePlay: 'フリープレイ', share: '結果を共有', copied: '結果をコピーしました',
-  mute: '音を消す', unmute: '音を出す', yourTurn: 'あなたの番です', thinking: 'コンピューターが考え中',
+  mute: '音を消す', unmute: '音を出す', twoPlayers: '2人で対戦', player1: 'プレイヤー1', player2: 'プレイヤー2', yourTurn: 'あなたの番です', thinking: 'コンピューターが考え中',
 };
 const es: Strings = {
   score: 'Puntos', best: 'Récord', moves: 'Movimientos', time: 'Tiempo', lives: 'Vidas', level: 'Nivel',
@@ -44,7 +44,7 @@ const es: Strings = {
   undo: 'Deshacer', erase: 'Borrar', notes: 'Notas', hint: 'Pista', flag: 'Bandera', dig: 'Abrir',
   wave: 'Oleada', gold: 'Oro', fill: 'Rellenar', mark: 'Marcar', upgrade: 'Mejorar', sell: 'Vender', you: 'Tú', computer: 'Computadora', nextWave: 'Siguiente oleada', speed: 'Velocidad', restart: 'Reiniciar nivel', brake: 'Frenar',
   daily: 'Diario', dailyDone: 'Ya resolviste el de hoy', dayStreak: 'Días seguidos', freePlay: 'Modo libre', share: 'Compartir resultado', copied: 'Resultado copiado',
-  mute: 'Silenciar', unmute: 'Activar sonido', yourTurn: 'Tu turno', thinking: 'La computadora está pensando',
+  mute: 'Silenciar', unmute: 'Activar sonido', twoPlayers: 'Dos jugadores', player1: 'Jugador 1', player2: 'Jugador 2', yourTurn: 'Tu turno', thinking: 'La computadora está pensando',
 };
 const pt: Strings = {
   score: 'Pontos', best: 'Recorde', moves: 'Movimentos', time: 'Tempo', lives: 'Vidas', level: 'Nível',
@@ -55,7 +55,7 @@ const pt: Strings = {
   undo: 'Desfazer', erase: 'Apagar', notes: 'Notas', hint: 'Dica', flag: 'Bandeira', dig: 'Abrir',
   wave: 'Onda', gold: 'Ouro', fill: 'Preencher', mark: 'Marcar', upgrade: 'Melhorar', sell: 'Vender', you: 'Você', computer: 'Computador', nextWave: 'Próxima onda', speed: 'Velocidade', restart: 'Reiniciar nível', brake: 'Frear',
   daily: 'Diário', dailyDone: 'Você já resolveu o de hoje', dayStreak: 'Dias seguidos', freePlay: 'Modo livre', share: 'Compartilhar resultado', copied: 'Resultado copiado',
-  mute: 'Silenciar', unmute: 'Ativar som', yourTurn: 'Sua vez', thinking: 'O computador está pensando',
+  mute: 'Silenciar', unmute: 'Ativar som', twoPlayers: 'Dois jogadores', player1: 'Jogador 1', player2: 'Jogador 2', yourTurn: 'Sua vez', thinking: 'O computador está pensando',
 };
 
 const table: Record<string, Strings> = { en, zh, ja, es, pt };

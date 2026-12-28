@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "reflex",
+    "casual",
+    "classic"
+  ],
+  "added": "2026-12-28",
+  "rank": 51,
+  "color": "#3c6b2f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Mole Garden",
+      "seoTitle": "Mole Garden: Free Whack-a-Mole Style Reflex Game",
+      "index": true,
+      "tagline": "Tap the moles before they duck, and leave the hedgehog alone.",
+      "description": "Forty-five seconds, nine holes and a lawn that will never be the same again. Moles pop up faster and faster. The golden one is worth three, and the hedgehog is a friend: hit it and you lose points.",
+      "howTo": [
+        "Tap a mole while it is out of its hole.",
+        "Leave the hedgehog alone. It costs points.",
+        "Collect as many points as you can in 45 seconds."
+      ],
+      "facts": [
+        "A mole gives 10 points and a golden mole 30. A hedgehog costs 20.",
+        "Every fifth hit in a row brings 10 extra points. An empty hole or a hedgehog ends the row.",
+        "At first a guest stays for about 1.3 seconds, at the end for about 0.7.",
+        "Your score never drops below zero."
+      ],
+      "tips": [
+        "Keep your eyes on the middle hole. You will see the others from there.",
+        "Do not tap at random: a miss ends your row.",
+        "On a phone, use both thumbs."
+      ],
+      "stuck": [
+        {
+          "q": "I hit the mole, but got nothing. Why?",
+          "a": "It was already on its way down. Towards the end moles stay for less than a second, so tap as soon as you see the head."
+        },
+        {
+          "q": "How do I play with the keyboard?",
+          "a": "The keys 1 to 9 stand for the holes from top left to bottom right. On a number pad the keys lie just like the holes."
+        }
+      ],
+      "shots": [
+        "A mole and the hedgehog are out at the same time."
+      ],
+      "aliases": [
+        "whack a mole",
+        "hit the mole",
+        "reaction game"
+      ],
+      "seoDescription": "Tap the moles before they duck, and leave the hedgehog alone. A mole gives 10 points and a golden mole 30. A hedgehog costs 20."
+    },
+    "zh": {
+      "title": "打地鼠花园",
+      "seoTitle": "打地鼠花园：免费在线反应小游戏",
+      "index": true,
+      "tagline": "趁地鼠缩回去之前点中它，别碰刺猬。",
+      "description": "四十五秒，九个洞，一片再也回不到从前的草坪。地鼠冒头越来越快。金色地鼠一只顶三只，刺猬是朋友：点到它就要扣分。",
+      "howTo": [
+        "地鼠从洞里冒出来时点它。",
+        "不要点刺猬，会扣分。",
+        "在 45 秒内拿到尽可能多的分数。"
+      ],
+      "facts": [
+        "地鼠 10 分，金色地鼠 30 分，点到刺猬扣 20 分。",
+        "每连续点中五只，额外加 10 分。点空或点到刺猬，连击就断了。",
+        "刚开始它们停留约 1.3 秒，快结束时只有约 0.7 秒。",
+        "分数不会低于零。"
+      ],
+      "tips": [
+        "眼睛盯住中间的洞，余光就能看到其他洞。",
+        "不要乱点，点空会断掉连击。",
+        "用手机玩时，两个拇指一起上。"
+      ],
+      "stuck": [
+        {
+          "q": "明明点到了却没得分，为什么？",
+          "a": "它已经在往回缩了。快结束时地鼠停留不到一秒，看到头就要点。"
+        },
+        {
+          "q": "怎么用键盘玩？",
+          "a": "数字键 1 到 9 对应从左上到右下的洞。用小键盘时，按键的位置和洞的位置一样。"
+        }
+      ],
+      "shots": [
+        "地鼠和刺猬同时冒头。"
+      ],
+      "aliases": [
+        "打地鼠",
+        "敲地鼠",
+        "反应力游戏"
+      ],
+      "seoDescription": "趁地鼠缩回去之前点中它，别碰刺猬。地鼠 10 分，金色地鼠 30 分，点到刺猬扣 20 分。每连续点中五只，额外加 10 分。点空或点到刺猬，连击就断了。刚开始它们停留约 1.3 秒，快结束时只有约 0.7 秒。"
+    },
+    "ja": {
+      "title": "もぐらたたきガーデン",
+      "seoTitle": "もぐらたたきガーデン：無料の反射神経ゲーム",
+      "index": true,
+      "tagline": "もぐらが引っこむ前にタップ。ハリネズミはそっとしておきましょう。",
+      "description": "45秒、9つの穴、そしてもう元には戻らない芝生。もぐらの出るペースはどんどん速くなります。金色のもぐらは3匹分。ハリネズミは友だちなので、たたくと点が減ります。",
+      "howTo": [
+        "もぐらが穴から出ている間にタップします。",
+        "ハリネズミはたたかないでください。点が減ります。",
+        "45秒でできるだけ多くの点を集めましょう。"
+      ],
+      "facts": [
+        "もぐらは10点、金色は30点、ハリネズミはマイナス20点です。",
+        "5匹続けてたたくたびに10点のおまけ。空の穴かハリネズミで連続は途切れます。",
+        "出ている時間は、はじめは約1.3秒、終わりごろは約0.7秒です。",
+        "点数が0より下がることはありません。"
+      ],
+      "tips": [
+        "真ん中の穴を見ていると、ほかの穴も目に入ります。",
+        "でたらめに押さないこと。空振りで連続が途切れます。",
+        "スマホなら両手の親指を使いましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "たたいたのに点が入りません。",
+          "a": "もう引っこみ始めていました。終わりごろは1秒も出ていないので、頭が見えたらすぐにタップしましょう。"
+        },
+        {
+          "q": "キーボードではどう遊びますか？",
+          "a": "1から9のキーが左上から右下までの穴に対応します。テンキーなら、キーの並びが穴の並びと同じです。"
+        }
+      ],
+      "shots": [
+        "もぐらとハリネズミが同時に出たところ。"
+      ],
+      "aliases": [
+        "もぐらたたき",
+        "モグラ叩き",
+        "反射神経"
+      ],
+      "seoDescription": "もぐらが引っこむ前にタップ。ハリネズミはそっとしておきましょう。もぐらは10点、金色は30点、ハリネズミはマイナス20点です。5匹続けてたたくたびに10点のおまけ。空の穴かハリネズミで連続は途切れます。"
+    },
+    "es": {
+      "title": "Jardín de topos",
+      "seoTitle": "Jardín de topos: golpea al topo, juego de reflejos gratis",
+      "index": true,
+      "tagline": "Toca los topos antes de que se escondan y deja en paz al erizo.",
+      "description": "Cuarenta y cinco segundos, nueve agujeros y un césped que ya no volverá a ser el mismo. Los topos salen cada vez más rápido. El dorado vale por tres, y el erizo es un amigo: si le das, pierdes puntos.",
+      "howTo": [
+        "Toca un topo mientras esté fuera de su agujero.",
+        "Deja en paz al erizo: te quita puntos.",
+        "Consigue todos los puntos que puedas en 45 segundos."
+      ],
+      "facts": [
+        "Un topo da 10 puntos y uno dorado, 30. El erizo quita 20.",
+        "Cada quinto acierto seguido suma 10 puntos extra. Un agujero vacío o un erizo corta la serie.",
+        "Al principio se quedan fuera unos 1,3 segundos; al final, unos 0,7.",
+        "Tu puntuación nunca baja de cero."
+      ],
+      "tips": [
+        "Mira el agujero del centro: desde ahí ves los demás.",
+        "No toques al azar, porque fallar corta la serie.",
+        "En el teléfono usa los dos pulgares."
+      ],
+      "stuck": [
+        {
+          "q": "Le di al topo y no sumé nada. ¿Por qué?",
+          "a": "Ya se estaba escondiendo. Al final salen menos de un segundo, así que toca en cuanto veas la cabeza."
+        },
+        {
+          "q": "¿Cómo se juega con el teclado?",
+          "a": "Las teclas del 1 al 9 son los agujeros, de arriba a la izquierda a abajo a la derecha. En el teclado numérico están colocadas igual que los agujeros."
+        }
+      ],
+      "shots": [
+        "Un topo y el erizo salen al mismo tiempo."
+      ],
+      "aliases": [
+        "golpea al topo",
+        "aplasta topos",
+        "juego de reacción"
+      ],
+      "seoDescription": "Toca los topos antes de que se escondan y deja en paz al erizo. Un topo da 10 puntos y uno dorado, 30. El erizo quita 20. Tu puntuación nunca baja de cero."
+    },
+    "pt": {
+      "title": "Jardim de toupeiras",
+      "seoTitle": "Jardim de toupeiras: jogo de reflexo grátis online",
+      "index": true,
+      "tagline": "Toque nas toupeiras antes que se escondam e deixe o ouriço em paz.",
+      "description": "Quarenta e cinco segundos, nove buracos e um gramado que nunca mais será o mesmo. As toupeiras aparecem cada vez mais rápido. A dourada vale por três, e o ouriço é amigo: se acertar nele, você perde pontos.",
+      "howTo": [
+        "Toque em uma toupeira enquanto ela estiver fora do buraco.",
+        "Deixe o ouriço em paz: ele tira pontos.",
+        "Faça o máximo de pontos em 45 segundos."
+      ],
+      "facts": [
+        "Uma toupeira dá 10 pontos e a dourada, 30. O ouriço tira 20.",
+        "Cada quinto acerto seguido soma 10 pontos extras. Um buraco vazio ou um ouriço quebra a série.",
+        "No começo elas ficam fora cerca de 1,3 segundo; no fim, cerca de 0,7.",
+        "A pontuação nunca fica abaixo de zero."
+      ],
+      "tips": [
+        "Olhe para o buraco do meio: dali você vê os outros.",
+        "Não toque ao acaso, porque errar quebra a série.",
+        "No celular, use os dois polegares."
+      ],
+      "stuck": [
+        {
+          "q": "Acertei a toupeira e não ganhei nada. Por quê?",
+          "a": "Ela já estava se escondendo. No fim elas ficam menos de um segundo, então toque assim que vir a cabeça."
+        },
+        {
+          "q": "Como se joga com o teclado?",
+          "a": "As teclas de 1 a 9 são os buracos, do alto à esquerda até embaixo à direita. No teclado numérico elas ficam na mesma posição dos buracos."
+        }
+      ],
+      "shots": [
+        "Uma toupeira e o ouriço aparecem ao mesmo tempo."
+      ],
+      "aliases": [
+        "acerte a toupeira",
+        "bate na toupeira",
+        "jogo de reação"
+      ],
+      "seoDescription": "Toque nas toupeiras antes que se escondam e deixe o ouriço em paz. Uma toupeira dá 10 pontos e a dourada, 30. O ouriço tira 20."
+    }
+  }
+}

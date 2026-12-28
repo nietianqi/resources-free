@@ -1,0 +1,7 @@
+:root { --bg: #3a2748; --panel: #5a4170; --muted: #e0d0ee; }
+.spill { --s: min(100cqw, 84cqh, 600px); display: grid; justify-items: center; gap: calc(var(--s) * 0.03); }
+.flood { display: grid; grid-template: repeat(var(--n), 1fr) / repeat(var(--n), 1fr); width: var(--s); height: var(--s); overflow: hidden; border-radius: 12px; cursor: pointer; }
+.flood i { background: var(--c); transition: background 180ms; } .flood .mine { background-image: linear-gradient(#ffffff26, #ffffff26); }
+.colors { display: flex; gap: calc(var(--s) * 0.02); }
+.colors button { width: calc(var(--s) * 0.115); height: calc(var(--s) * 0.115); min-width: 0; padding: 0; border: 3px solid #fff; border-radius: 50%; background: var(--c); color: #22162c; font-size: calc(var(--s) * 0.05); font-weight: 800; } .colors button:disabled { border-color: transparent; opacity: 0.35; }
+.f0 { --c: #ff6b6b; } .f1 { --c: #ffd34d; } .f2 { --c: #4fc98a; } .f3 { --c: #4fb0f5; } .f4 { --c: #b487f0; } .f5 { --c: #f5f0e6; }

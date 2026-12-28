@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "puzzle",
+    "casual",
+    "brain"
+  ],
+  "added": "2026-12-28",
+  "rank": 52,
+  "color": "#3a2748",
+  "scoreUnit": "moves",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Color Flood",
+      "seoTitle": "Color Flood: Free Puzzle, Fill the Board in One Color",
+      "index": true,
+      "tagline": "Spread from the corner and turn the whole board into one color.",
+      "description": "You own the top left corner. Choose a color, and your area takes it on and swallows every neighbor of that color. The board fills up quickly, but the moves are counted, and the last few cells always hide in the farthest corner.",
+      "howTo": [
+        "Tap a color below the board, or a cell of that color.",
+        "Your area starts at the top left, changes color and takes in all neighbors that match.",
+        "Fill the whole board before you run out of moves."
+      ],
+      "facts": [
+        "The board is 8 by 8 with 5 colors on easy, 12 by 12 with 6 on medium and 16 by 16 with 6 on hard.",
+        "Before you start, the computer solves the board and then grants extra moves: 4 on easy, 3 on medium and 1 on hard.",
+        "Your area is shown a little brighter than the rest.",
+        "You can repeat the same board as often as you like."
+      ],
+      "tips": [
+        "Head for the opposite corner first, then fill the sides.",
+        "Prefer the color that opens the way to large areas, not only the one that wins the most cells now.",
+        "Near the end, look for a color that can be removed completely in one move."
+      ],
+      "stuck": [
+        {
+          "q": "I am always one move short. What can I change?",
+          "a": "Restart the same board and take a more direct way through the middle. Early moves that only win a few cells along the edge are the usual reason."
+        },
+        {
+          "q": "Why is one of the color buttons grey?",
+          "a": "It is the color your area already has. Choosing it again would change nothing, so it does not cost you a move."
+        }
+      ],
+      "shots": [
+        "Medium level: the brighter area at the top left has reached the middle."
+      ],
+      "aliases": [
+        "flood it",
+        "flood fill",
+        "color fill"
+      ],
+      "seoDescription": "Spread from the corner and turn the whole board into one color. Your area is shown a little brighter than the rest."
+    },
+    "zh": {
+      "title": "颜色扩散",
+      "seoTitle": "颜色扩散：把棋盘染成一种颜色的免费益智游戏",
+      "index": true,
+      "tagline": "从角落开始扩散，把整个棋盘变成一种颜色。",
+      "description": "左上角是你的地盘。选一种颜色，你的地盘就会变成这个颜色，并吞并所有相邻的同色格子。棋盘很快就能填满，但步数有限，最后几格总是藏在最远的角落。",
+      "howTo": [
+        "点棋盘下方的颜色，或者直接点那种颜色的格子。",
+        "你的地盘从左上角开始，会变色并并入所有相邻的同色格子。",
+        "在步数用完之前染满整个棋盘。"
+      ],
+      "facts": [
+        "简单是 8×8、5 种颜色，中等 12×12、6 种颜色，困难 16×16、6 种颜色。",
+        "开局前电脑会先解一遍，再多给你几步：简单 4 步，中等 3 步，困难 1 步。",
+        "你的地盘比其他格子稍亮一些。",
+        "同一个棋盘可以反复重来。"
+      ],
+      "tips": [
+        "先朝对角冲过去，再填两边。",
+        "优先选能通向大片区域的颜色，不只看眼前多占几格。",
+        "快结束时，找一种能一次清干净的颜色。"
+      ],
+      "stuck": [
+        {
+          "q": "总是差一步，怎么改进？",
+          "a": "重来同一个棋盘，从中间走更直接的路线。通常是前几步只在边上多占了几格，浪费了步数。"
+        },
+        {
+          "q": "为什么有一个颜色按钮是灰的？",
+          "a": "那是你的地盘现在的颜色，再选一次不会有变化，所以不能点，也不会扣步数。"
+        }
+      ],
+      "shots": [
+        "中等难度：左上角较亮的地盘已经扩散到中间。"
+      ],
+      "aliases": [
+        "染色游戏",
+        "泛洪填色",
+        "颜色吞噬"
+      ],
+      "seoDescription": "从角落开始扩散，把整个棋盘变成一种颜色。简单是 8×8、5 种颜色，中等 12×12、6 种颜色，困难 16×16、6 种颜色。开局前电脑会先解一遍，再多给你几步：简单 4 步，中等 3 步，困难 1 步。"
+    },
+    "ja": {
+      "title": "カラーフラッド",
+      "seoTitle": "カラーフラッド：盤を1色にする無料パズル",
+      "index": true,
+      "tagline": "左上から広げて、盤全体を1つの色に染めましょう。",
+      "description": "左上の角があなたの陣地です。色を選ぶと陣地がその色に変わり、となりの同じ色のマスを取りこみます。盤はどんどん埋まりますが、手数には限りがあり、最後の数マスはいつも遠い角にかくれています。",
+      "howTo": [
+        "盤の下の色、またはその色のマスをタップします。",
+        "陣地は左上から始まり、色が変わると、となり合う同じ色のマスがすべて加わります。",
+        "手数がなくなる前に、盤全体を1色にしましょう。"
+      ],
+      "facts": [
+        "「かんたん」は8×8で5色、「ふつう」は12×12で6色、「むずかしい」は16×16で6色です。",
+        "始まる前にコンピューターが解き、その手数に「かんたん」4手、「ふつう」3手、「むずかしい」1手の余裕を足します。",
+        "陣地はほかのマスより少し明るく表示されます。",
+        "同じ盤に何度でも挑戦できます。"
+      ],
+      "tips": [
+        "まず反対の角へ向かい、それから両側を埋めましょう。",
+        "今いちばん多く取れる色だけでなく、広い場所への道を開く色を選びましょう。",
+        "終わりが近づいたら、1手で消せる色を探しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "いつも1手足りません。",
+          "a": "同じ盤をやり直して、真ん中をまっすぐ進んでみましょう。端の数マスだけを取る序盤の手が原因のことが多いです。"
+        },
+        {
+          "q": "色のボタンが1つだけ薄いのはなぜ？",
+          "a": "陣地が今その色だからです。もう一度選んでも何も変わらないので押せず、手数も減りません。"
+        }
+      ],
+      "shots": [
+        "「ふつう」の途中。左上の明るい陣地が真ん中まで広がりました。"
+      ],
+      "aliases": [
+        "色塗りパズル",
+        "塗りつぶし",
+        "フラッドイット"
+      ],
+      "seoDescription": "左上から広げて、盤全体を1つの色に染めましょう。「かんたん」は8×8で5色、「ふつう」は12×12で6色、「むずかしい」は16×16で6色です。陣地はほかのマスより少し明るく表示されます。同じ盤に何度でも挑戦できます。"
+    },
+    "es": {
+      "title": "Marea de color",
+      "seoTitle": "Marea de color: llena el tablero, puzle gratis",
+      "index": true,
+      "tagline": "Avanza desde la esquina y pinta todo el tablero de un solo color.",
+      "description": "La esquina de arriba a la izquierda es tuya. Elige un color: tu zona lo toma y absorbe a todos los vecinos de ese color. El tablero se llena rápido, pero las jugadas están contadas, y las últimas casillas siempre se esconden en la esquina más lejana.",
+      "howTo": [
+        "Toca un color debajo del tablero o una casilla de ese color.",
+        "Tu zona empieza arriba a la izquierda, cambia de color y absorbe a los vecinos iguales.",
+        "Llena todo el tablero antes de quedarte sin jugadas."
+      ],
+      "facts": [
+        "El tablero es de 8 por 8 con 5 colores en fácil, 12 por 12 con 6 en medio y 16 por 16 con 6 en difícil.",
+        "Antes de empezar, la computadora resuelve el tablero y te regala jugadas: 4 en fácil, 3 en medio y 1 en difícil.",
+        "Tu zona se ve un poco más clara que el resto.",
+        "Puedes repetir el mismo tablero cuantas veces quieras."
+      ],
+      "tips": [
+        "Ve primero hacia la esquina opuesta y luego llena los lados.",
+        "Prefiere el color que abre camino a zonas grandes, no solo el que suma más casillas ahora.",
+        "Cerca del final, busca un color que puedas quitar entero de una vez."
+      ],
+      "stuck": [
+        {
+          "q": "Siempre me falta una jugada. ¿Qué cambio?",
+          "a": "Repite el tablero y cruza el centro por un camino más directo. Lo habitual es haber gastado jugadas al principio en unas pocas casillas del borde."
+        },
+        {
+          "q": "¿Por qué un botón de color está apagado?",
+          "a": "Es el color que ya tiene tu zona. Elegirlo otra vez no cambiaría nada, así que no gasta jugada."
+        }
+      ],
+      "shots": [
+        "Nivel medio: la zona clara de arriba a la izquierda ya llegó al centro."
+      ],
+      "aliases": [
+        "inundar de color",
+        "llenar de color",
+        "flood it"
+      ],
+      "seoDescription": "Avanza desde la esquina y pinta todo el tablero de un solo color. Tu zona se ve un poco más clara que el resto."
+    },
+    "pt": {
+      "title": "Maré de cores",
+      "seoTitle": "Maré de cores: preencha o tabuleiro, jogo grátis",
+      "index": true,
+      "tagline": "Avance a partir do canto e deixe o tabuleiro inteiro de uma só cor.",
+      "description": "O canto de cima à esquerda é seu. Escolha uma cor: a sua área fica com ela e engole todos os vizinhos dessa cor. O tabuleiro enche depressa, mas as jogadas são contadas, e as últimas casas sempre se escondem no canto mais distante.",
+      "howTo": [
+        "Toque em uma cor abaixo do tabuleiro ou em uma casa dessa cor.",
+        "A sua área começa no alto à esquerda, muda de cor e engole os vizinhos iguais.",
+        "Preencha o tabuleiro inteiro antes que as jogadas acabem."
+      ],
+      "facts": [
+        "O tabuleiro é de 8 por 8 com 5 cores no fácil, 12 por 12 com 6 no médio e 16 por 16 com 6 no difícil.",
+        "Antes de começar, o computador resolve o tabuleiro e dá jogadas a mais: 4 no fácil, 3 no médio e 1 no difícil.",
+        "A sua área aparece um pouco mais clara que o resto.",
+        "Você pode repetir o mesmo tabuleiro quantas vezes quiser."
+      ],
+      "tips": [
+        "Vá primeiro para o canto oposto e depois preencha os lados.",
+        "Prefira a cor que abre caminho para áreas grandes, não só a que ganha mais casas agora.",
+        "Perto do fim, procure uma cor que dê para eliminar inteira de uma vez."
+      ],
+      "stuck": [
+        {
+          "q": "Sempre falta uma jogada. O que mudar?",
+          "a": "Repita o tabuleiro e atravesse o meio por um caminho mais direto. O comum é gastar jogadas no começo com poucas casas da borda."
+        },
+        {
+          "q": "Por que um botão de cor está apagado?",
+          "a": "É a cor que a sua área já tem. Escolher de novo não mudaria nada, então não gasta jogada."
+        }
+      ],
+      "shots": [
+        "Nível médio: a área mais clara no alto à esquerda já chegou ao meio."
+      ],
+      "aliases": [
+        "inundar de cor",
+        "preencher cores",
+        "flood it"
+      ],
+      "seoDescription": "Avance a partir do canto e deixe o tabuleiro inteiro de uma só cor. A sua área aparece um pouco mais clara que o resto."
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "puzzle",
+    "casual",
+    "brain"
+  ],
+  "added": "2026-12-28",
+  "rank": 49,
+  "color": "#2d4b2a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Pipe Garden",
+      "seoTitle": "Pipe Garden: Free Pipe Puzzle, Turn the Pipes Online",
+      "index": true,
+      "tagline": "Turn the pipes until water reaches every flower.",
+      "description": "The garden has pipes everywhere, but someone has turned them all the wrong way. Each tap turns a piece by a quarter. Water flows from the tap in the middle as far as the pipes are joined, and every flower it reaches opens up.",
+      "howTo": [
+        "Tap a piece to turn it a quarter turn clockwise.",
+        "Join the pieces to the yellow tap in the middle. Watered pieces turn green.",
+        "The garden is done when water reaches every single piece."
+      ],
+      "facts": [
+        "The garden is 5 by 5 on easy, 7 by 7 on medium and 9 by 9 on hard.",
+        "Every garden is made fresh from a finished network, so it can always be solved.",
+        "A finished garden has no loose ends and no loops.",
+        "At the start less than half of the garden has water. Your best time is kept for each size."
+      ],
+      "tips": [
+        "Begin at the edges: a pipe there may not point out of the garden.",
+        "Two flowers never point at each other, because that would cut them off.",
+        "A straight piece at the edge can only run along it."
+      ],
+      "stuck": [
+        {
+          "q": "All flowers are open, but the garden is not finished. Why?",
+          "a": "Water has to reach every piece, not only the flowers. Look for a piece that is still brown and turn it toward a green neighbor."
+        },
+        {
+          "q": "Can I turn a piece the other way?",
+          "a": "Pieces only turn clockwise. Three taps have the same effect as one turn to the left, and extra taps cost nothing but time."
+        }
+      ],
+      "shots": [
+        "Medium level: green pieces already have water."
+      ],
+      "aliases": [
+        "plumber game",
+        "water pipes",
+        "connect the pipes"
+      ],
+      "seoDescription": "Turn the pipes until water reaches every flower. The garden is 5 by 5 on easy, 7 by 7 on medium and 9 by 9 on hard."
+    },
+    "zh": {
+      "title": "接水管花园",
+      "seoTitle": "接水管花园：免费转水管益智游戏",
+      "index": true,
+      "tagline": "转动水管，让水流到每一朵花。",
+      "description": "花园里到处都是水管，可是每一节都被转错了方向。每点一下，水管转四分之一圈。水从中间的水龙头流出来，接到哪里就流到哪里，流到的花会马上开放。",
+      "howTo": [
+        "点一节水管，它会顺时针转四分之一圈。",
+        "把水管和中间的黄色水龙头接起来，通了水的格子会变绿。",
+        "每一格都有水，花园就完成了。"
+      ],
+      "facts": [
+        "简单是 5×5，中等 7×7，困难 9×9。",
+        "每座花园都由一张完整的管网打乱而来，所以一定有解。",
+        "完成后的管网没有漏口，也没有环路。",
+        "开局时有水的格子不到一半。每种大小分别记录最快用时。"
+      ],
+      "tips": [
+        "从边上开始：边上的水管不能朝花园外面。",
+        "两朵花不会互相对着，那样它们就和水源断开了。",
+        "边上的直管只能沿着边走。"
+      ],
+      "stuck": [
+        {
+          "q": "花都开了，为什么还没完成？",
+          "a": "水要流到每一格，不只是花。找出还是棕色的那一格，把它转向旁边绿色的格子。"
+        },
+        {
+          "q": "能往反方向转吗？",
+          "a": "水管只会顺时针转。点三下就等于向左转一次，多点几下除了时间没有别的代价。"
+        }
+      ],
+      "shots": [
+        "中等难度：绿色的格子已经有水。"
+      ],
+      "aliases": [
+        "接水管",
+        "水管工",
+        "管道连接"
+      ],
+      "seoDescription": "转动水管，让水流到每一朵花。简单是 5×5，中等 7×7，困难 9×9。每座花园都由一张完整的管网打乱而来，所以一定有解。完成后的管网没有漏口，也没有环路。开局时有水的格子不到一半。每种大小分别记录最快用时。"
+    },
+    "ja": {
+      "title": "水道管ガーデン",
+      "seoTitle": "水道管ガーデン：管を回してつなぐ無料パズル",
+      "index": true,
+      "tagline": "管を回して、すべての花に水を届けましょう。",
+      "description": "庭じゅうに水道管が通っているのに、向きがばらばらになっています。タップするたびに4分の1回転。水は中央の蛇口から、つながっているところまで流れ、水が届いた花はその場で開きます。",
+      "howTo": [
+        "管をタップすると、時計回りに4分の1回転します。",
+        "中央の黄色い蛇口につなげましょう。水が届いたマスは緑になります。",
+        "すべてのマスに水が届けば完成です。"
+      ],
+      "facts": [
+        "広さは「かんたん」5×5、「ふつう」7×7、「むずかしい」9×9です。",
+        "どの庭も完成した配管を回して作るので、必ず解けます。",
+        "完成した配管には、水のもれる口も輪になった部分もありません。",
+        "はじめに水が届いているのは半分未満です。最短時間は広さごとに記録されます。"
+      ],
+      "tips": [
+        "端から始めましょう。端の管が庭の外を向くことはありません。",
+        "花どうしが向き合うことはありません。蛇口から切り離されてしまうからです。",
+        "端にあるまっすぐな管は、端に沿う向きしかありません。"
+      ],
+      "stuck": [
+        {
+          "q": "花は全部咲いたのに完成しません。",
+          "a": "花だけでなく、すべてのマスに水が必要です。茶色のままのマスを探して、となりの緑のマスに向けて回しましょう。"
+        },
+        {
+          "q": "逆向きに回せますか？",
+          "a": "管は時計回りにしか回りません。3回タップすれば左に1回回したのと同じで、時間以外に損はありません。"
+        }
+      ],
+      "shots": [
+        "「ふつう」の途中。緑のマスには水が届いています。"
+      ],
+      "aliases": [
+        "水道管ゲーム",
+        "パイプつなぎ",
+        "配管パズル"
+      ],
+      "seoDescription": "管を回して、すべての花に水を届けましょう。広さは「かんたん」5×5、「ふつう」7×7、「むずかしい」9×9です。どの庭も完成した配管を回して作るので、必ず解けます。"
+    },
+    "es": {
+      "title": "Jardín de tuberías",
+      "seoTitle": "Jardín de tuberías: gira y conecta los tubos gratis",
+      "index": true,
+      "tagline": "Gira los tubos hasta que el agua llegue a todas las flores.",
+      "description": "El jardín está lleno de tuberías, pero alguien las ha girado todas mal. Cada toque gira una pieza un cuarto de vuelta. El agua sale de la llave del centro y llega hasta donde los tubos están unidos, y cada flor que alcanza se abre.",
+      "howTo": [
+        "Toca una pieza para girarla un cuarto de vuelta a la derecha.",
+        "Une las piezas con la llave amarilla del centro. Las que tienen agua se ponen verdes.",
+        "El jardín está listo cuando el agua llega a todas las piezas."
+      ],
+      "facts": [
+        "El jardín mide 5 por 5 en fácil, 7 por 7 en medio y 9 por 9 en difícil.",
+        "Cada jardín se crea a partir de una red terminada, así que siempre tiene solución.",
+        "La red terminada no tiene salidas sueltas ni círculos cerrados.",
+        "Al empezar hay agua en menos de la mitad. Se guarda tu mejor tiempo por tamaño."
+      ],
+      "tips": [
+        "Empieza por los bordes: ahí ningún tubo puede apuntar hacia fuera.",
+        "Dos flores nunca se miran entre sí, porque quedarían sin agua.",
+        "Una pieza recta en el borde solo puede ir a lo largo de él."
+      ],
+      "stuck": [
+        {
+          "q": "Todas las flores están abiertas, pero no termina. ¿Por qué?",
+          "a": "El agua debe llegar a todas las piezas, no solo a las flores. Busca una que siga marrón y gírala hacia una vecina verde."
+        },
+        {
+          "q": "¿Puedo girar una pieza al revés?",
+          "a": "Las piezas solo giran a la derecha. Tres toques equivalen a un giro a la izquierda, y tocar de más solo cuesta tiempo."
+        }
+      ],
+      "shots": [
+        "Nivel medio: las piezas verdes ya tienen agua."
+      ],
+      "aliases": [
+        "conectar tuberías",
+        "juego del plomero",
+        "fontanero"
+      ],
+      "seoDescription": "Gira los tubos hasta que el agua llegue a todas las flores. El jardín mide 5 por 5 en fácil, 7 por 7 en medio y 9 por 9 en difícil."
+    },
+    "pt": {
+      "title": "Jardim de canos",
+      "seoTitle": "Jardim de canos: gire e ligue os canos, jogo grátis",
+      "index": true,
+      "tagline": "Gire os canos até a água chegar a todas as flores.",
+      "description": "O jardim está cheio de canos, mas alguém virou todos para o lado errado. Cada toque gira uma peça um quarto de volta. A água sai da torneira do centro e vai até onde os canos estão ligados, e cada flor que ela alcança se abre.",
+      "howTo": [
+        "Toque em uma peça para girá-la um quarto de volta para a direita.",
+        "Ligue as peças à torneira amarela do centro. As que têm água ficam verdes.",
+        "O jardim está pronto quando a água chega a todas as peças."
+      ],
+      "facts": [
+        "O jardim tem 5 por 5 no fácil, 7 por 7 no médio e 9 por 9 no difícil.",
+        "Cada jardim é criado a partir de uma rede pronta, então sempre tem solução.",
+        "A rede pronta não tem pontas soltas nem voltas fechadas.",
+        "No começo há água em menos da metade. O melhor tempo de cada tamanho fica guardado."
+      ],
+      "tips": [
+        "Comece pelas bordas: ali nenhum cano pode apontar para fora.",
+        "Duas flores nunca ficam de frente uma para a outra, pois ficariam sem água.",
+        "Uma peça reta na borda só pode seguir ao longo dela."
+      ],
+      "stuck": [
+        {
+          "q": "Todas as flores abriram, mas não terminou. Por quê?",
+          "a": "A água precisa chegar a todas as peças, não só às flores. Procure uma que ainda esteja marrom e gire-a para uma vizinha verde."
+        },
+        {
+          "q": "Dá para girar ao contrário?",
+          "a": "As peças só giram para a direita. Três toques equivalem a um giro para a esquerda, e tocar a mais só custa tempo."
+        }
+      ],
+      "shots": [
+        "Nível médio: as peças verdes já têm água."
+      ],
+      "aliases": [
+        "conectar canos",
+        "jogo do encanador",
+        "ligar canos"
+      ],
+      "seoDescription": "Gire os canos até a água chegar a todas as flores. O jardim tem 5 por 5 no fácil, 7 por 7 no médio e 9 por 9 no difícil."
+    }
+  }
+}

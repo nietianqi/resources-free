@@ -8,11 +8,12 @@ export interface ArcadeOptions {
   /** Always called with the same small time step, so a slow screen does not change the rules. */
   update(dt: number): void;
   draw(g: CanvasRenderingContext2D, seconds: number): void;
-  pointer?(kind: 'down' | 'move' | 'up', x: number, y: number): void;
+  /** id tells several fingers apart. */
+  pointer?(kind: 'down' | 'move' | 'up', x: number, y: number, id: number): void;
   /** Returns true when the key belongs to the game. */
   key?(code: string, down: boolean): boolean;
 }
-export interface Ending { won?: boolean; mode?: string; detail?: string; delay?: number }
+export interface Ending { won?: boolean; mode?: string; title?: string; detail?: string; delay?: number }
 
 const STEP = 1 / 120;
 
@@ -77,7 +78,7 @@ export function arcade(shell: Shell, options: ArcadeOptions) {
     playing = false;
     shell.show({ title: t('paused'), actions: [{ label: 'resume', run: () => (playing = true) }, { label: 'newGame', run: start }] });
   };
-  const end = (score: number, { won = false, mode = 'classic', detail, delay = 550 }: Ending = {}) => {
+  const end = (score: number, { won = false, mode = 'classic', title, detail, delay = 550 }: Ending = {}) => {
     if (!playing) return;
     playing = false;
     redraw(delay);
@@ -88,14 +89,14 @@ export function arcade(shell: Shell, options: ArcadeOptions) {
     setTimeout(() => {
       if (current !== round) return;
       if (!won) shell.sound('lose');
-      shell.show({ title: t(isBest ? 'newBest' : won ? 'win' : 'lose'), detail: detail ?? `${t('score')}: ${score}`, actions: [{ label: 'again', run: start }] });
+      shell.show({ title: title ?? t(isBest ? 'newBest' : won ? 'win' : 'lose'), detail: detail ?? `${t('score')}: ${score}`, actions: [{ label: 'again', run: start }] });
     }, delay);
   };
 
   const point = (kind: 'down' | 'move' | 'up') => (event: PointerEvent) => {
     if (!playing || !options.pointer) return;
     const box = canvas.getBoundingClientRect();
-    options.pointer(kind, ((event.clientX - box.left) / box.width) * width, ((event.clientY - box.top) / box.height) * height);
+    options.pointer(kind, ((event.clientX - box.left) / box.width) * width, ((event.clientY - box.top) / box.height) * height, event.pointerId);
   };
   canvas.addEventListener('pointerdown', (event) => {
     canvas.setPointerCapture(event.pointerId);

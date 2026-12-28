@@ -1,0 +1,9 @@
+:root { --bg: #1c1b2e; --panel: #3a385c; --muted: #cbc9e8; }
+.echo { --s: min(100cqw, 88cqh, 560px); display: grid; justify-items: center; gap: 8px; }
+.sign { margin: 0; min-height: 1.4em; color: #ffc933; font-size: clamp(16px, 4cqmin, 24px); font-weight: 800; line-height: 1.4; }
+.pads { display: grid; gap: calc(var(--s) * 0.03); width: var(--s); height: var(--s); grid-template: repeat(2, 1fr) / repeat(2, 1fr); } .pads.n6 { grid-template: repeat(3, 1fr) / repeat(2, 1fr); } .pads.n9 { grid-template: repeat(3, 1fr) / repeat(3, 1fr); }
+.pads button { min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: calc(var(--s) * 0.06); background: color-mix(in srgb, var(--c) 38%, #1c1b2e); color: #ffffff80; font-size: calc(var(--s) * 0.07); font-weight: 800; cursor: default; }
+.pads.open button { background: color-mix(in srgb, var(--c) 55%, #1c1b2e); cursor: pointer; }
+.pads .lit, .pads.open .lit { background: var(--c); color: #1c1b2e; box-shadow: 0 0 calc(var(--s) * 0.08) var(--c); }
+.pads .missed { outline: 6px solid #fff; background: var(--c); }
+.c0 { --c: #ff6b6b; } .c1 { --c: #5cc8ff; } .c2 { --c: #ffd34d; } .c3 { --c: #6fe08a; } .c4 { --c: #c792ff; } .c5 { --c: #ff9f4a; } .c6 { --c: #ff8fc7; } .c7 { --c: #4fe3d0; } .c8 { --c: #f2f2f2; }

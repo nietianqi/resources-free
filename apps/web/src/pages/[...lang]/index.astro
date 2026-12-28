@@ -68,16 +68,21 @@ const jsonLd = {
       {rest.slice(0, 4).map((game) => <li><GameCard game={game} lang={lang} eager /></li>)}
     </ul>
   </div>
-  {games.filter((game) => game.daily).map((game) => (
-    <a class="mt-5 flex items-center gap-4 rounded-2xl bg-bar p-3 text-bar-ink hover:bg-bar-field md:px-5" href={path(lang, dailyHref(game))}>
-      <img class="w-16 rounded-lg md:w-24" src={`/covers/${game.slug}.svg`} alt="" width="112" height="70" loading="lazy" />
-      <span class="min-w-0">
-        <strong class="block font-display text-xl">{fill(t.dailyTitle, { title: toCard(game, lang).title })}</strong>
-        <span class="text-sm text-bar-soft">{t.dailyLead}</span>
-      </span>
-      <svg class="ml-auto mr-1 shrink-0 text-sun" aria-hidden="true" width="22" height="22" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 10h15m-6-6 6 6-6 6"/></svg>
-    </a>
-  ))}
+  <div class="mt-5 grid gap-3 md:grid-cols-2 md:gap-4">
+    {[
+      { href: 'daily/', cover: 'air-hockey', name: t.challenges, lead: t.challengesLead },
+      ...games.filter((game) => game.daily).map((game) => ({ href: dailyHref(game), cover: game.slug, name: fill(t.dailyTitle, { title: toCard(game, lang).title }), lead: t.dailyLead })),
+    ].map((item) => (
+      <a class="flex items-center gap-4 rounded-2xl bg-bar p-3 text-bar-ink hover:bg-bar-field md:px-5" href={path(lang, item.href)}>
+        <img class="w-16 rounded-lg md:w-24" src={`/covers/${item.cover}.svg`} alt="" width="112" height="70" loading="lazy" />
+        <span class="min-w-0">
+          <strong class="block font-display text-xl">{item.name}</strong>
+          <span class="text-sm text-bar-soft">{item.lead}</span>
+        </span>
+        <svg class="ml-auto mr-1 shrink-0 text-sun" aria-hidden="true" width="22" height="22" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 10h15m-6-6 6 6-6 6"/></svg>
+      </a>
+    ))}
+  </div>
   <PlayerRails client:idle lang={lang} t={pick(t, 'recent', 'forYou')} />
   <section class="mt-10">
     <div class="mb-4 flex items-center justify-between gap-3">

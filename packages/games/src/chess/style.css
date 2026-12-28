@@ -1,0 +1,19 @@
+:root { --bg: #263a30; --panel: #3b5647; --muted: #c4d8cb; }
+.table { position: relative; }
+.chess { --s: min(100cqw, 100cqh, 660px); display: grid; grid-template: repeat(8, 1fr) / repeat(8, 1fr); width: var(--s); height: var(--s); border-radius: 8px; overflow: hidden; box-shadow: 0 0 0 calc(var(--s) * 0.008) #17251e; }
+.chess button { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; cursor: default; }
+.chess.mine button { cursor: pointer; }
+.chess .light { background: #ecead2; } .chess .dark { background: #6f9a77; }
+.chess .trail.light { background: #f4e58a; } .chess .trail.dark { background: #b9b84a; }
+.chess .held { background: #ffc933; } .chess .check { background: #e8705f; }
+.chess svg, .picker svg { display: block; width: 92%; height: 92%; stroke-width: 1.5; stroke-linejoin: round; }
+.white svg { fill: #fffdf5; stroke: #2b2a26; } .black svg { fill: #33312e; stroke: #100f0e; }
+.white .eye, .white .line { fill: #2b2a26; stroke: #2b2a26; } .black .eye, .black .line { fill: #f3efe2; stroke: #f3efe2; }
+.black svg path, .black svg circle { paint-order: stroke; }
+.chess .next::after { content: ''; position: absolute; width: 30%; height: 30%; border-radius: 50%; background: #1b2a10a0; }
+.chess .take::after { content: ''; position: absolute; inset: 4%; border-radius: 50%; border: calc(var(--s) * 0.009) solid #b3261eb0; }
+.chess button:focus-visible { outline-offset: -3px; outline-color: #0b57d0; }
+.picker { position: absolute; left: 50%; top: 50%; z-index: 5; transform: translate(-50%, -50%); display: flex; gap: 6px; padding: 10px; border-radius: 12px; background: var(--panel); box-shadow: 0 8px 28px #000a; }
+.picker[hidden] { display: none; }
+.picker button { width: min(68px, 19cqw); height: min(68px, 19cqw); display: grid; place-items: center; padding: 0; border: 0; border-radius: 8px; background: #b8cdbd; }
+.gp-bar .gp-select { max-width: 132px; }

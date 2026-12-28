@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "versus-computer",
+    "two-players",
+    "classic"
+  ],
+  "added": "2026-12-28",
+  "rank": 39,
+  "color": "#2b2d5b",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Tic-Tac-Toe",
+      "seoTitle": "Tic-Tac-Toe: Free, for Two Players or vs Computer",
+      "index": true,
+      "tagline": "Three in a row wins: play a friend on one screen, or try to outwit the computer.",
+      "description": "Everyone knows how it goes: X and O take turns, and three in a line win. What few people know is that a careful player never loses. Beat the easy level, set traps for the medium one, and find out on hard what perfect play looks like.",
+      "howTo": [
+        "Tap a free square to put your mark there. You are X.",
+        "Get three marks in a row, column or diagonal.",
+        "Choose two players in the menu to share the screen with a friend."
+      ],
+      "facts": [
+        "The side that begins changes after every round.",
+        "On medium the computer plays a random square about one time in three.",
+        "On hard it never makes a mistake, so a draw is the best result there.",
+        "A draw keeps your win streak, a loss ends it."
+      ],
+      "tips": [
+        "Take the center if it is free. Four of the eight lines run through it.",
+        "If the other side begins in a corner, answer in the center.",
+        "Look for a mark that opens two lines at once. Only one of them can be blocked."
+      ],
+      "stuck": [
+        {
+          "q": "Can I beat the hard level?",
+          "a": "No. It checks every possible continuation, and with careful play on both sides the game always ends in a draw. Use it to test your defense."
+        },
+        {
+          "q": "How do I set a trap?",
+          "a": "Take two opposite corners while your rival holds the center. If the answer is another corner, the fourth corner gives you two open lines."
+        }
+      ],
+      "shots": [
+        "Two players in the middle of a round: O has to watch the middle column."
+      ],
+      "aliases": [
+        "noughts and crosses",
+        "xo game"
+      ],
+      "seoDescription": "Three in a row wins: play a friend on one screen, or try to outwit the computer. The side that begins changes after every round."
+    },
+    "zh": {
+      "title": "井字棋",
+      "seoTitle": "井字棋：双人同屏或挑战电脑，免费在线玩",
+      "index": true,
+      "tagline": "三子连成一线就赢，和朋友同屏对战，或者挑战电脑。",
+      "description": "规则人人都会：X 和 O 轮流落子，先连成三个的获胜。但不是人人都知道，只要够仔细就永远不会输。先赢下简单难度，再给中等难度设圈套，最后到困难难度看看什么叫滴水不漏。",
+      "howTo": [
+        "点一个空格落子，你是 X。",
+        "横、竖、斜任意方向连成三个就赢。",
+        "在菜单里选“双人同屏”，就能和朋友共用一块屏幕。"
+      ],
+      "facts": [
+        "每一局结束后，先手会轮换。",
+        "中等难度的电脑大约每三步有一步是随便下的。",
+        "困难难度从不出错，能下成平局就是最好的结果。",
+        "平局不影响连胜，输一局连胜就归零。"
+      ],
+      "tips": [
+        "中间空着就先占中间，八条线里有四条经过它。",
+        "对方先占角时，就回应在中间。",
+        "找一步能同时形成两条线的棋，对方只挡得住一条。"
+      ],
+      "stuck": [
+        {
+          "q": "困难难度能赢吗？",
+          "a": "赢不了。它会算完所有可能的走法，双方都不出错时一定是平局。可以用它来检验自己的防守。"
+        },
+        {
+          "q": "怎样设圈套？",
+          "a": "对方占了中间时，你占住一对对角。如果对方接着又占角，你再占最后一个角，就同时有了两条线。"
+        }
+      ],
+      "shots": [
+        "双人对局进行到一半：O 要当心中间那一列。"
+      ],
+      "aliases": [
+        "圈圈叉叉",
+        "XO游戏"
+      ],
+      "seoDescription": "三子连成一线就赢，和朋友同屏对战，或者挑战电脑。每一局结束后，先手会轮换。中等难度的电脑大约每三步有一步是随便下的。困难难度从不出错，能下成平局就是最好的结果。平局不影响连胜，输一局连胜就归零。"
+    },
+    "ja": {
+      "title": "三目並べ",
+      "seoTitle": "三目並べ：2人対戦とコンピューター対戦の無料ゲーム",
+      "index": true,
+      "tagline": "3つ並べたら勝ち。1つの画面で友だちと、またはコンピューターと勝負。",
+      "description": "ルールはだれでも知っています。XとOを交互に置き、先に3つ並べれば勝ち。けれども、慎重に打てば決して負けないことは意外と知られていません。「かんたん」に勝ち、「ふつう」に罠をしかけ、「むずかしい」で完璧な打ち方を確かめましょう。",
+      "howTo": [
+        "空いているマスをタップして印を置きます。あなたはXです。",
+        "縦、横、斜めのどれかに3つ並べましょう。",
+        "メニューで2人対戦を選ぶと、同じ画面で友だちと遊べます。"
+      ],
+      "facts": [
+        "先手は1回ごとに交代します。",
+        "「ふつう」のコンピューターは、およそ3回に1回でたらめに置きます。",
+        "「むずかしい」は決して間違えないので、引き分けが最高の結果です。",
+        "引き分けなら連勝は続き、負けると0に戻ります。"
+      ],
+      "tips": [
+        "真ん中が空いていれば取りましょう。8本の線のうち4本が通ります。",
+        "相手が角から始めたら、真ん中で受けます。",
+        "1手で2本の線ができる場所を探しましょう。相手が防げるのは1本だけです。"
+      ],
+      "stuck": [
+        {
+          "q": "「むずかしい」に勝てますか？",
+          "a": "勝てません。あらゆる続きを調べているうえ、お互いに間違えなければ必ず引き分けになります。守りの練習相手にしてください。"
+        },
+        {
+          "q": "罠はどう作りますか？",
+          "a": "相手が真ん中にいるとき、向かい合う2つの角を取ります。相手が次も角に置いたら、最後の角を取れば2本の線が同時にできます。"
+        }
+      ],
+      "shots": [
+        "2人対戦の途中。Oは真ん中の列に注意が必要です。"
+      ],
+      "aliases": [
+        "マルバツゲーム",
+        "まるばつ"
+      ],
+      "seoDescription": "3つ並べたら勝ち。1つの画面で友だちと、またはコンピューターと勝負。先手は1回ごとに交代します。「ふつう」のコンピューターは、およそ3回に1回でたらめに置きます。引き分けなら連勝は続き、負けると0に戻ります。"
+    },
+    "es": {
+      "title": "Tres en raya",
+      "seoTitle": "Tres en raya: gratis para dos o contra la computadora",
+      "index": true,
+      "tagline": "Tres seguidas y ganas: juega con alguien en la misma pantalla o reta a la computadora.",
+      "description": "Las reglas las conoce todo el mundo: X y O se turnan y gana quien junta tres en línea. Lo que pocos saben es que quien juega con cuidado nunca pierde. Gana en fácil, tiende trampas en medio y descubre en difícil cómo es el juego perfecto.",
+      "howTo": [
+        "Toca una casilla libre para poner tu marca. Tú eres X.",
+        "Junta tres en una fila, una columna o una diagonal.",
+        "Elige dos jugadores en el menú para compartir la pantalla."
+      ],
+      "facts": [
+        "El turno de empezar cambia después de cada ronda.",
+        "En medio, la computadora juega al azar más o menos una de cada tres veces.",
+        "En difícil nunca se equivoca: el empate es el mejor resultado posible.",
+        "Un empate conserva tu racha; una derrota la termina."
+      ],
+      "tips": [
+        "Ocupa el centro si está libre: por él pasan cuatro de las ocho líneas.",
+        "Si el rival empieza en una esquina, responde en el centro.",
+        "Busca una marca que abra dos líneas a la vez. Solo se puede tapar una."
+      ],
+      "stuck": [
+        {
+          "q": "¿Se puede ganar en difícil?",
+          "a": "No. Revisa todas las continuaciones, y si nadie se equivoca la partida siempre acaba en empate. Úsalo para probar tu defensa."
+        },
+        {
+          "q": "¿Cómo tiendo una trampa?",
+          "a": "Toma dos esquinas opuestas mientras el rival tiene el centro. Si responde en otra esquina, la cuarta te da dos líneas abiertas."
+        }
+      ],
+      "shots": [
+        "Dos jugadores a mitad de ronda: O debe cuidar la columna del medio."
+      ],
+      "aliases": [
+        "gato",
+        "ta te ti"
+      ],
+      "seoDescription": "Tres seguidas y ganas: juega con alguien en la misma pantalla o reta a la computadora. El turno de empezar cambia después de cada ronda."
+    },
+    "pt": {
+      "title": "Jogo da velha",
+      "seoTitle": "Jogo da velha: grátis para dois ou contra o computador",
+      "index": true,
+      "tagline": "Três em linha vence: jogue com alguém na mesma tela ou desafie o computador.",
+      "description": "As regras todo mundo conhece: X e O se alternam e vence quem junta três em linha. O que pouca gente sabe é que quem joga com cuidado nunca perde. Vença no fácil, arme ciladas no médio e descubra no difícil como é o jogo perfeito.",
+      "howTo": [
+        "Toque em uma casa livre para pôr a sua marca. Você é o X.",
+        "Junte três em uma linha, coluna ou diagonal.",
+        "Escolha dois jogadores no menu para dividir a tela."
+      ],
+      "facts": [
+        "Quem começa muda depois de cada rodada.",
+        "No médio, o computador joga ao acaso cerca de uma vez em três.",
+        "No difícil ele nunca erra: o empate é o melhor resultado possível.",
+        "Um empate mantém a sua sequência; uma derrota acaba com ela."
+      ],
+      "tips": [
+        "Ocupe o centro se estiver livre: quatro das oito linhas passam por ele.",
+        "Se o adversário começa em um canto, responda no centro.",
+        "Procure uma marca que abra duas linhas de uma vez. Só dá para bloquear uma."
+      ],
+      "stuck": [
+        {
+          "q": "Dá para vencer no difícil?",
+          "a": "Não. Ele confere todas as continuações, e sem erros a partida sempre dá velha. Use esse nível para testar a sua defesa."
+        },
+        {
+          "q": "Como armo uma cilada?",
+          "a": "Pegue dois cantos opostos enquanto o adversário tem o centro. Se ele responder em outro canto, o quarto canto dá a você duas linhas abertas."
+        }
+      ],
+      "shots": [
+        "Dois jogadores no meio da rodada: O precisa cuidar da coluna do meio."
+      ],
+      "aliases": [
+        "velha",
+        "jogo do galo"
+      ],
+      "seoDescription": "Três em linha vence: jogue com alguém na mesma tela ou desafie o computador. Quem começa muda depois de cada rodada."
+    }
+  }
+}
