@@ -1,0 +1,27 @@
+:root { --bg: #fdf0cf; --panel: #f5dc9d; --ink: #3a2618; --muted: #75593a; --accent: #a5452b; --accent-ink: #fff; }
+.apiary { display: grid; grid-template-rows: minmax(210px, 5fr) 6fr; gap: 8px; width: min(100cqw, 480px); height: min(100cqh, 760px); }
+.yard { position: relative; display: grid; grid-template-rows: auto 1fr auto; justify-items: center; min-height: 0; padding: 8px 12px 10px; border-radius: 14px; background: linear-gradient(#bfe6f2 0 72%, #a3d38b 72%); overflow: hidden; }
+.honey { display: grid; justify-items: center; line-height: 1.15; }
+.honey strong { font-size: 34px; font-variant-numeric: tabular-nums; }
+.honey span { font-size: 14px; }
+.hive { min-height: 0; padding: 0; border: 0; background: none; touch-action: manipulation; transition: transform 70ms; }
+.hive svg { display: block; height: 100%; max-height: 200px; max-width: 100%; filter: drop-shadow(0 5px 0 #0002); }
+.hive:hover { transform: scale(1.03); } .hive:active { transform: scale(0.95); }
+.bloom { position: absolute; width: 52px; height: 52px; padding: 0; border: 0; border-radius: 50%; background: #fff8; animation: bob 700ms ease-in-out infinite alternate; }
+.bloom svg { display: block; width: 100%; }
+@keyframes bob { to { transform: scale(1.14) rotate(12deg); } }
+.goal { width: 100%; text-align: center; }
+.goal div { height: 10px; margin-bottom: 3px; border-radius: 5px; background: #ffffffa0; overflow: hidden; }
+.goal i { display: block; height: 100%; background: #e08a00; }
+.goal small { font-size: 13px; }
+.pop { position: absolute; margin: -34px 0 0 -14px; font-weight: 800; font-size: 20px; color: #8a3c00; pointer-events: none; animation: pop 800ms forwards; }
+@keyframes pop { to { transform: translateY(-46px); opacity: 0; } }
+.makers { display: grid; align-content: start; gap: 6px; min-height: 0; overflow-y: auto; }
+.maker { display: grid; grid-template-columns: 40px 1fr auto 44px; align-items: center; gap: 10px; min-height: 52px; padding: 4px 12px 4px 8px; border: 0; border-radius: 10px; background: #fffaf0; text-align: left; line-height: 1.2; }
+.maker[hidden] { display: none; }
+.maker svg { display: block; width: 40px; height: 40px; }
+.maker .name { font-weight: 700; } .maker small { display: block; font-weight: 400; font-size: 12px; color: #6b5140; }
+.maker em { padding: 5px 10px; border-radius: 8px; background: #2f7d4a; color: #fff; font-style: normal; font-weight: 700; font-variant-numeric: tabular-nums; }
+.maker.poor em { background: #cdbf9f; color: #4e3d28; }
+.maker b { text-align: right; font-size: 20px; color: #75593a; }
+@container (min-width: 720px) { .apiary { grid-template: 1fr / 1fr 1fr; width: min(100cqw, 860px); height: min(100cqh, 540px); } }

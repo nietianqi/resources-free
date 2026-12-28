@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "simulation",
+  "tags": [
+    "idle",
+    "business",
+    "casual"
+  ],
+  "added": "2026-12-28",
+  "rank": 33,
+  "color": "#a86a10",
+  "scoreUnit": "level",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Honey Hive",
+      "seoTitle": "Honey Hive: Free Idle Clicker Game Online",
+      "index": true,
+      "tagline": "Tap the hive, hire bees and watch the honey flow, even while you are away.",
+      "description": "It begins with a single tap and one spoon of honey. Soon worker bees collect for you, then flower beds, hives, an orchard and in the end a whole valley. Every purchase makes the next one possible, and the hive goes on working when you close the page.",
+      "howTo": [
+        "Tap the hive to collect honey.",
+        "Spend honey on helpers in the list. They keep producing by themselves.",
+        "Reach the next hive level by the total amount of honey you have ever made."
+      ],
+      "facts": [
+        "There are seven kinds of helpers. Each purchase makes that kind 15% dearer.",
+        "Every 25 of one kind doubles what that kind makes.",
+        "While you are away the hive runs at half speed, for up to eight hours.",
+        "Each level needs three times as much honey as the one before."
+      ],
+      "tips": [
+        "Compare price and honey per second. The newest helper is not always the best buy.",
+        "Push a kind to 25 when it is close. Doubling all of them beats a few new ones.",
+        "Catch the golden flower. It brings as much as 30 seconds of production."
+      ],
+      "stuck": [
+        {
+          "q": "Does the hive lose honey when I close the page?",
+          "a": "No. The state is saved in this browser about every eight seconds and after each purchase. When you return, you get the honey made in the meantime."
+        },
+        {
+          "q": "Is tapping still worth it later on?",
+          "a": "A little. Each tap adds 4% of a second’s production, so quick tapping helps while you wait for a big purchase, but the helpers do most of the work."
+        }
+      ],
+      "shots": [
+        "Level 8: bees, flower beds and hives work together, and a golden flower has appeared."
+      ],
+      "aliases": [
+        "idle game",
+        "clicker"
+      ],
+      "seoDescription": "Tap the hive, hire bees and watch the honey flow, even while you are away. There are seven kinds of helpers. Each purchase makes that kind 15% dearer."
+    },
+    "zh": {
+      "title": "蜂巢养成",
+      "seoTitle": "蜂巢养成：免费在线点击放置小游戏",
+      "index": true,
+      "tagline": "点击蜂巢采蜜，雇来工蜂，离开时蜂蜜也在增加。",
+      "description": "一开始只是点一下，得一勺蜂蜜。很快工蜂会替你采蜜，接着是花圃、蜂箱、果园，最后是一整片山谷。每次购买都让下一次更快到来，关掉网页后蜂巢还会继续干活。",
+      "howTo": [
+        "点击蜂巢采集蜂蜜。",
+        "用蜂蜜购买列表里的帮手，它们会自动产蜜。",
+        "累计产蜜量达到目标，蜂巢就会升级。"
+      ],
+      "facts": [
+        "一共有七种帮手，每买一个，同种价格上涨 15%。",
+        "同一种每满 25 个，这一种的产量就翻一倍。",
+        "离开期间蜂巢以一半速度生产，最多计算八小时。",
+        "每升一级需要的累计蜂蜜是上一级的三倍。"
+      ],
+      "tips": [
+        "对比价格和每秒产量，最新解锁的不一定最划算。",
+        "快到 25 个时先凑满，全部翻倍比多买几个新的更值。",
+        "看到金色花朵就点，它相当于 30 秒的产量。"
+      ],
+      "stuck": [
+        {
+          "q": "关掉网页会丢蜂蜜吗？",
+          "a": "不会。进度大约每八秒保存一次，每次购买后也会保存，都存在这个浏览器里。回来时会补上这段时间的产量。"
+        },
+        {
+          "q": "后期还需要点击吗？",
+          "a": "有一点用。每次点击会加上每秒产量的 4%，等着买贵的东西时可以快点几下，不过主要还是靠帮手。"
+        }
+      ],
+      "shots": [
+        "8 级蜂巢：工蜂、花圃和蜂箱一起工作，旁边还开了一朵金色花朵。"
+      ],
+      "aliases": [
+        "放置",
+        "点击",
+        "挂机"
+      ],
+      "seoDescription": "点击蜂巢采蜜，雇来工蜂，离开时蜂蜜也在增加。一共有七种帮手，每买一个，同种价格上涨 15%。同一种每满 25 个，这一种的产量就翻一倍。离开期间蜂巢以一半速度生产，最多计算八小时。每升一级需要的累计蜂蜜是上一级的三倍。"
+    },
+    "ja": {
+      "title": "はちみつの巣",
+      "seoTitle": "はちみつの巣：無料の放置クリッカーゲーム",
+      "index": true,
+      "tagline": "巣をタップしてはちみつを集め、ハチを増やそう。留守の間も増えます。",
+      "description": "最初は1回のタップでスプーン1杯のはちみつ。やがて働きバチが集めてくれるようになり、花壇、巣箱、果樹園、最後には谷全体へと広がります。買い物をするたびに次が近づき、ページを閉じても巣は働き続けます。",
+      "howTo": [
+        "巣をタップしてはちみつを集めます。",
+        "はちみつでリストの仲間を増やすと、自動で作ってくれます。",
+        "これまでに作ったはちみつの合計が目標に届くと、巣のレベルが上がります。"
+      ],
+      "facts": [
+        "仲間は7種類。1つ買うごとに、その種類の値段が15%上がります。",
+        "同じ種類が25個そろうたびに、その種類の生産量が2倍になります。",
+        "留守の間は半分の速さで、最大8時間分まで作ります。",
+        "次のレベルには、前のレベルの3倍のはちみつが必要です。"
+      ],
+      "tips": [
+        "値段と毎秒の量を比べましょう。新しい仲間がいつもお得とは限りません。",
+        "25個に近い種類は先にそろえましょう。全部が2倍になるほうが得です。",
+        "金の花は必ずタップ。30秒分の生産量がもらえます。"
+      ],
+      "stuck": [
+        {
+          "q": "ページを閉じるとはちみつは消えますか？",
+          "a": "消えません。約8秒ごとと買い物のたびに、このブラウザに保存されます。戻ると留守の間の分も受け取れます。"
+        },
+        {
+          "q": "後半もタップする意味はありますか？",
+          "a": "少しあります。1回のタップで毎秒の生産量の4%が加わります。高い買い物を待つ間には役立ちますが、主役は仲間たちです。"
+        }
+      ],
+      "shots": [
+        "レベル8。働きバチと花壇と巣箱が力を合わせ、金の花も咲いています。"
+      ],
+      "aliases": [
+        "放置ゲーム",
+        "クリッカー"
+      ],
+      "seoDescription": "巣をタップしてはちみつを集め、ハチを増やそう。留守の間も増えます。仲間は7種類。1つ買うごとに、その種類の値段が15%上がります。同じ種類が25個そろうたびに、その種類の生産量が2倍になります。"
+    },
+    "es": {
+      "title": "Colmena de Miel",
+      "seoTitle": "Colmena de Miel: juego idle gratis de hacer clic",
+      "index": true,
+      "tagline": "Toca la colmena, suma abejas y mira crecer la miel, incluso cuando no estás.",
+      "description": "Todo empieza con un toque y una cucharada de miel. Pronto las abejas obreras juntan por ti, y después llegan los canteros, las colmenas, el huerto y al final un valle entero. Cada compra acerca la siguiente, y la colmena sigue trabajando cuando cierras la página.",
+      "howTo": [
+        "Toca la colmena para recoger miel.",
+        "Gasta la miel en ayudantes de la lista. Producen solos todo el tiempo.",
+        "Subes de nivel según el total de miel que hayas producido en la partida."
+      ],
+      "facts": [
+        "Hay siete tipos de ayudantes. Con cada compra, ese tipo sube un 15% de precio.",
+        "Cada 25 de un mismo tipo se duplica lo que produce ese tipo.",
+        "Cuando no estás, la colmena trabaja a media velocidad, hasta ocho horas.",
+        "Cada nivel pide el triple de miel que el anterior."
+      ],
+      "tips": [
+        "Compara precio y miel por segundo. El ayudante más nuevo no siempre conviene.",
+        "Si un tipo está cerca de 25, complétalo: duplicar todos rinde más que unos pocos nuevos.",
+        "Atrapa la flor dorada. Vale lo mismo que 30 segundos de producción."
+      ],
+      "stuck": [
+        {
+          "q": "¿Pierdo miel si cierro la página?",
+          "a": "No. La partida se guarda en este navegador cada ocho segundos más o menos y después de cada compra. Al volver recibes la miel de ese tiempo."
+        },
+        {
+          "q": "¿Sirve seguir tocando más adelante?",
+          "a": "Un poco. Cada toque suma el 4% de la producción por segundo: ayuda mientras esperas una compra grande, pero casi todo lo hacen los ayudantes."
+        }
+      ],
+      "shots": [
+        "Nivel 8: abejas, canteros y colmenas trabajan juntos, y apareció una flor dorada."
+      ],
+      "aliases": [
+        "idle",
+        "clicker"
+      ],
+      "seoDescription": "Toca la colmena, suma abejas y mira crecer la miel, incluso cuando no estás. Hay siete tipos de ayudantes. Con cada compra, ese tipo sube un 15% de precio."
+    },
+    "pt": {
+      "title": "Colmeia de Mel",
+      "seoTitle": "Colmeia de Mel: jogo idle grátis de clicar",
+      "index": true,
+      "tagline": "Toque na colmeia, junte abelhas e veja o mel crescer, até quando você não está.",
+      "description": "Tudo começa com um toque e uma colher de mel. Logo as abelhas operárias coletam por você, depois vêm canteiros, colmeias, um pomar e no fim um vale inteiro. Cada compra aproxima a seguinte, e a colmeia continua trabalhando quando você fecha a página.",
+      "howTo": [
+        "Toque na colmeia para coletar mel.",
+        "Gaste o mel em ajudantes da lista. Eles produzem sozinhos o tempo todo.",
+        "A colmeia sobe de nível conforme o total de mel que você já produziu."
+      ],
+      "facts": [
+        "Há sete tipos de ajudantes. A cada compra, aquele tipo fica 15% mais caro.",
+        "A cada 25 do mesmo tipo, a produção dele dobra.",
+        "Quando você está fora, a colmeia trabalha à metade da velocidade, por até oito horas.",
+        "Cada nível pede o triplo de mel do anterior."
+      ],
+      "tips": [
+        "Compare o preço e o mel por segundo. O ajudante mais novo nem sempre compensa.",
+        "Se um tipo está perto de 25, complete: dobrar todos rende mais que alguns novos.",
+        "Pegue a flor dourada. Ela vale 30 segundos de produção."
+      ],
+      "stuck": [
+        {
+          "q": "Perco mel se fechar a página?",
+          "a": "Não. O jogo é salvo neste navegador a cada oito segundos, mais ou menos, e depois de cada compra. Ao voltar você recebe o mel desse tempo."
+        },
+        {
+          "q": "Ainda vale a pena tocar mais adiante?",
+          "a": "Um pouco. Cada toque soma 4% da produção por segundo: ajuda enquanto você espera uma compra grande, mas quem trabalha mesmo são os ajudantes."
+        }
+      ],
+      "shots": [
+        "Nível 8: abelhas, canteiros e colmeias trabalham juntos, e surgiu uma flor dourada."
+      ],
+      "aliases": [
+        "idle",
+        "clicker"
+      ],
+      "seoDescription": "Toque na colmeia, junte abelhas e veja o mel crescer, até quando você não está. Há sete tipos de ajudantes. A cada compra, aquele tipo fica 15% mais caro."
+    }
+  }
+}

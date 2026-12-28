@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "board",
+    "strategy",
+    "versus-computer"
+  ],
+  "added": "2026-12-28",
+  "rank": 32,
+  "color": "#6d4636",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Checkers",
+      "seoTitle": "Checkers: Play Free Against the Computer, 3 Levels",
+      "index": true,
+      "tagline": "Jump, crown your men and leave the computer without a move.",
+      "description": "The classic board game, also known as draughts, on eight by eight squares. Captures are compulsory, so a good sacrifice can pull the computer’s men where you want them. Three levels are ready for you, from a careless beginner to an opponent that thinks seven moves ahead.",
+      "howTo": [
+        "Tap one of the ringed pieces, then the yellow dot where it should go.",
+        "Men move forward one square diagonally. They capture by jumping over a piece onto the free square behind it.",
+        "You win when the computer has no pieces left or cannot move."
+      ],
+      "facts": [
+        "Each side has twelve men on the dark squares, and you move first.",
+        "Capturing is compulsory, and a jump goes on as long as another piece can be taken.",
+        "A man that reaches the far row becomes a king. Kings move one square in all four directions.",
+        "After 80 moves in a row without a capture or a move by a man, the game is a draw."
+      ],
+      "tips": [
+        "Keep your back row in place for a while. It stops the computer from getting kings.",
+        "Offer one piece if you can take two in return. The computer has to accept.",
+        "When you are ahead, trade piece for piece. The lead weighs more on an empty board."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I only move one certain piece?",
+          "a": "Because it can capture, and captures are compulsory. Only the pieces with a yellow ring may move in that turn."
+        },
+        {
+          "q": "My man could jump on but stopped on the last row. Why?",
+          "a": "A man that becomes a king ends its move there. From the next turn on it may move and capture backwards."
+        }
+      ],
+      "shots": [
+        "White has to capture: the yellow dot shows where the ringed man lands."
+      ],
+      "aliases": [
+        "draughts",
+        "board game"
+      ],
+      "seoDescription": "Jump, crown your men and leave the computer without a move. Each side has twelve men on the dark squares, and you move first."
+    },
+    "zh": {
+      "title": "西洋跳棋",
+      "seoTitle": "西洋跳棋：免费在线人机对战，三档难度",
+      "index": true,
+      "tagline": "跳吃、升王，让电脑无棋可走。",
+      "description": "经典棋类游戏，8×8 棋盘。有子可吃时必须吃，所以送出一子往往能把电脑的棋引到你想要的位置。三档难度，从粗心的新手到能往后算七步的对手。",
+      "howTo": [
+        "点一枚带黄圈的棋子，再点它要去的黄点。",
+        "普通棋子斜着向前走一格，跳过对方棋子落到后面的空格就能吃掉它。",
+        "电脑的棋子被吃光或无法移动，你就赢了。"
+      ],
+      "facts": [
+        "双方各有 12 枚棋子，都放在深色格上，由你先走。",
+        "能吃必须吃，只要还能接着吃，就要继续跳。",
+        "棋子走到对面底线就升为王，王可以朝四个斜方向各走一格。",
+        "连续 80 步没有吃子，也没有普通棋子移动，算和棋。"
+      ],
+      "tips": [
+        "底线的棋子先别急着动，能防止电脑升王。",
+        "送一子能换回两子就送，电脑必须吃。",
+        "领先时多兑子，棋盘越空，优势越明显。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么只能走某一枚棋子？",
+          "a": "因为它可以吃子，而吃子是强制的。这一回合只有带黄圈的棋子能动。"
+        },
+        {
+          "q": "棋子明明还能接着跳，为什么停在底线了？",
+          "a": "普通棋子升王后，这一步就结束了。从下一回合起，它就可以向后走、向后吃。"
+        }
+      ],
+      "shots": [
+        "白方必须吃子，黄点就是带圈棋子的落点。"
+      ],
+      "aliases": [
+        "跳棋",
+        "国际跳棋"
+      ],
+      "seoDescription": "跳吃、升王，让电脑无棋可走。双方各有 12 枚棋子，都放在深色格上，由你先走。能吃必须吃，只要还能接着吃，就要继续跳。棋子走到对面底线就升为王，王可以朝四个斜方向各走一格。"
+    },
+    "ja": {
+      "title": "チェッカー",
+      "seoTitle": "チェッカー：無料でコンピューターと対戦、3段階",
+      "index": true,
+      "tagline": "駒を飛び越えて取り、キングを作り、相手を動けなくしよう。",
+      "description": "8×8マスで遊ぶ定番のボードゲームです。取れるときは必ず取るのが決まりなので、1つ差し出して相手の駒を思いどおりの場所へ誘えます。強さは3段階で、うっかりの多い初心者から7手先を読む相手までそろっています。",
+      "howTo": [
+        "黄色い輪のついた駒をタップし、行き先の黄色い点をタップします。",
+        "普通の駒は斜め前に1マス進みます。相手の駒を飛び越え、その先の空きマスに降りると取れます。",
+        "相手の駒がなくなるか、動けなくなれば勝ちです。"
+      ],
+      "facts": [
+        "駒は12個ずつで濃い色のマスに並び、あなたが先手です。",
+        "取れるときは必ず取り、続けて取れる限り飛び続けます。",
+        "一番奥の列に着いた駒はキングになり、斜め4方向に1マスずつ動けます。",
+        "駒を取ることも普通の駒の移動もないまま80手続くと引き分けです。"
+      ],
+      "tips": [
+        "一番手前の列はしばらく動かさないこと。相手のキングを防げます。",
+        "1つ渡して2つ取れるなら渡しましょう。相手は必ず取ります。",
+        "リードしたら駒を交換しましょう。盤が空くほど差が効きます。"
+      ],
+      "stuck": [
+        {
+          "q": "決まった駒しか動かせないのはなぜ？",
+          "a": "その駒で相手を取れるからです。取るのは必須なので、その番は黄色い輪の駒だけが動けます。"
+        },
+        {
+          "q": "まだ飛べるのに奥の列で止まりました。",
+          "a": "普通の駒はキングになるとその手が終わります。次の番からは後ろへの移動も、後ろの駒を取ることもできます。"
+        }
+      ],
+      "shots": [
+        "白は取らなければなりません。黄色い点が、輪のついた駒の行き先です。"
+      ],
+      "aliases": [
+        "ボードゲーム",
+        "対戦"
+      ],
+      "seoDescription": "駒を飛び越えて取り、キングを作り、相手を動けなくしよう。駒は12個ずつで濃い色のマスに並び、あなたが先手です。取れるときは必ず取り、続けて取れる限り飛び続けます。"
+    },
+    "es": {
+      "title": "Damas",
+      "seoTitle": "Damas: juega gratis contra la computadora",
+      "index": true,
+      "tagline": "Salta, corona tus fichas y deja a la computadora sin jugadas.",
+      "description": "El clásico juego de tablero de ocho por ocho casillas. Capturar es obligatorio, así que un buen sacrificio lleva las fichas de la computadora adonde tú quieres. Hay tres niveles, desde un principiante distraído hasta un rival que piensa siete jugadas por adelantado.",
+      "howTo": [
+        "Toca una de las fichas con anillo y luego el punto amarillo adonde debe ir.",
+        "Las fichas avanzan una casilla en diagonal. Capturan saltando sobre otra hasta la casilla libre de atrás.",
+        "Ganas cuando la computadora se queda sin fichas o no puede mover."
+      ],
+      "facts": [
+        "Cada lado tiene doce fichas en las casillas oscuras, y empiezas tú.",
+        "Capturar es obligatorio, y el salto sigue mientras se pueda tomar otra ficha.",
+        "La ficha que llega a la última fila se corona. La dama mueve una casilla en las cuatro diagonales.",
+        "Tras 80 jugadas seguidas sin captura ni avance de una ficha simple, la partida es tablas."
+      ],
+      "tips": [
+        "Deja quieta tu última fila un tiempo. Así la computadora no corona.",
+        "Entrega una ficha si a cambio tomas dos. La computadora está obligada a aceptar.",
+        "Si vas ganando, cambia ficha por ficha. La ventaja pesa más con el tablero vacío."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué solo puedo mover una ficha determinada?",
+          "a": "Porque puede capturar, y capturar es obligatorio. En ese turno solo se mueven las fichas con anillo amarillo."
+        },
+        {
+          "q": "Mi ficha podía seguir saltando pero paró en la última fila. ¿Por qué?",
+          "a": "Al coronarse termina su jugada. Desde el turno siguiente ya puede mover y capturar hacia atrás."
+        }
+      ],
+      "shots": [
+        "Las blancas deben capturar: el punto amarillo marca dónde cae la ficha con anillo."
+      ],
+      "aliases": [
+        "tablero",
+        "juego de damas"
+      ],
+      "seoDescription": "Salta, corona tus fichas y deja a la computadora sin jugadas. Cada lado tiene doce fichas en las casillas oscuras, y empiezas tú."
+    },
+    "pt": {
+      "title": "Damas",
+      "seoTitle": "Damas: jogue grátis contra o computador",
+      "index": true,
+      "tagline": "Pule, faça damas e deixe o computador sem jogadas.",
+      "description": "O clássico jogo de tabuleiro de oito por oito casas. Capturar é obrigatório, então um bom sacrifício leva as peças do computador para onde você quer. São três níveis, de um iniciante distraído a um rival que pensa sete jogadas à frente.",
+      "howTo": [
+        "Toque numa das peças com anel e depois no ponto amarelo aonde ela deve ir.",
+        "As peças andam uma casa na diagonal, para a frente. Capturam pulando sobre outra até a casa livre atrás dela.",
+        "Você vence quando o computador fica sem peças ou não pode mover."
+      ],
+      "facts": [
+        "Cada lado tem doze peças nas casas escuras, e você começa.",
+        "Capturar é obrigatório, e o pulo continua enquanto der para tomar outra peça.",
+        "A peça que chega à última fileira vira dama. Aqui a dama anda uma casa nas quatro diagonais.",
+        "Depois de 80 jogadas seguidas sem captura nem avanço de peça comum, a partida empata."
+      ],
+      "tips": [
+        "Deixe sua última fileira parada por um tempo. Assim o computador não faz dama.",
+        "Entregue uma peça se puder tomar duas em troca. O computador é obrigado a aceitar.",
+        "Na frente no placar, troque peça por peça. A vantagem pesa mais no tabuleiro vazio."
+      ],
+      "stuck": [
+        {
+          "q": "Por que só posso mover uma certa peça?",
+          "a": "Porque ela pode capturar, e capturar é obrigatório. Nessa vez só se movem as peças com anel amarelo."
+        },
+        {
+          "q": "Minha peça podia continuar pulando, mas parou na última fileira. Por quê?",
+          "a": "Ao virar dama, a jogada termina ali. A partir da vez seguinte ela pode andar e capturar para trás."
+        }
+      ],
+      "shots": [
+        "As brancas precisam capturar: o ponto amarelo mostra onde a peça com anel vai cair."
+      ],
+      "aliases": [
+        "tabuleiro",
+        "jogo de damas"
+      ],
+      "seoDescription": "Pule, faça damas e deixe o computador sem jogadas. Cada lado tem doze peças nas casas escuras, e você começa."
+    }
+  }
+}

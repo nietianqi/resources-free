@@ -187,10 +187,11 @@ test('SEO output is consistent', async ({ page, request }) => {
   const paths = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
   expect(new Set(paths).size).toBe(paths.length);
   // verify-dist checks every page on disk. Keep HTTP probes bounded as the catalog grows.
-  // Categories with one game stay out of search engines until they grow.
-  expect(paths).not.toContain('/category/racing/');
+  // Every category has at least four games now, so search engines may list all of them.
+  for (const category of ['racing', 'defense', 'simulation']) expect(paths).toContain(`/category/${category}/`);
   await page.goto('/zh/category/racing/');
-  await expect(page.locator('meta[name=robots]')).toHaveAttribute('content', 'noindex');
+  await expect(page.locator('meta[name=robots][content*=noindex]')).toHaveCount(0);
+  await expect(page.locator('main .game-grid li')).toHaveCount(4);
   for (const p of paths.filter((_, i) => i % Math.ceil(paths.length / 20) === 0)) {
     const response = await request.get(p);
     expect(response.status(), p).toBe(200);

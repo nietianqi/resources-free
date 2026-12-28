@@ -1,0 +1,26 @@
+:root { --bg: #dff0c4; --panel: #c3dfa0; --ink: #2b3a1a; --muted: #566b3b; --accent: #a5452b; --accent-ink: #fff; }
+.farm { --w: min(100cqw, 430px); display: grid; grid-template: auto minmax(0, 1fr) auto / minmax(0, 1fr); gap: 8px; width: var(--w); height: min(100cqh, calc(var(--w) + 158px)); }
+.farm .art svg { display: block; width: 100%; height: 100%; }
+.orders { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.order { display: grid; grid-template-columns: 34px 1fr; align-items: center; column-gap: 6px; height: 54px; padding: 4px 8px; border: 2px solid #d8c48d; border-radius: 10px; background: #fffaf0; line-height: 1.15; text-align: left; font-size: 14px; }
+.order .art { grid-row: 1 / 3; width: 34px; height: 34px; }
+.order b { color: #a5452b; }
+.order.ready { border-color: #2f8a4d; background: #d9f5d0; animation: ready 600ms infinite alternate; }
+@keyframes ready { to { box-shadow: 0 0 0 3px #2f8a4d50; } }
+.fields { display: grid; grid-template: repeat(4, minmax(0, 1fr)) / repeat(4, minmax(0, 1fr)); gap: 6px; padding: 8px; border-radius: 14px; background: #8fbf62; touch-action: none; }
+.field { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 10px; background: repeating-linear-gradient(0deg, #8a5a36 0 7px, #7b4e2d 7px 14px); line-height: 1.15; overflow: hidden; }
+.field.half .art { width: 46%; height: 46%; opacity: 0.85; } .field.young .art { width: 50%; height: 50%; }
+.field.ripe .art { width: 74%; height: 74%; animation: ripe 500ms ease-in-out infinite alternate; }
+@keyframes ripe { to { transform: translateY(-3px); } }
+.field i { position: absolute; left: 8%; bottom: 7%; width: 84%; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #ffd23f var(--grown), #0006 var(--grown)); }
+.field.sale { align-content: center; background: #b9d98f; color: #2b3a1a; border: 2px dashed #5b7d3a; font-size: 16px; } .field.sale small { font-size: 11px; padding: 0 2px; }
+.field.sale.poor { color: #5b6b45; }
+.field.locked { background: #7fae55; opacity: 0.6; }
+.seeds { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.crop { display: grid; gap: 4px; }
+.seed { display: grid; grid-template-columns: 32px 1fr; column-gap: 4px; align-items: center; height: 50px; padding: 2px 6px; border: 3px solid transparent; border-radius: 10px; background: #fffaf0; line-height: 1.15; font-size: 14px; }
+.seed .art { grid-row: 1 / 3; width: 32px; } .seed small { font-size: 12px; white-space: nowrap; color: #566b3b; }
+.seed[aria-pressed=true] { border-color: #a5452b; } .seed.poor b { color: #b3261e; }
+.sell { height: 34px; padding: 0 4px; border: 0; border-radius: 8px; background: #2f7d4a; color: #fff; font-size: 13px; font-weight: 700; } .sell em { font-style: normal; }
+.sell:disabled { background: #b7cf98; color: #40522a; }
+@container (max-width: 390px) { .seed { grid-template-columns: 24px 1fr; padding: 2px 4px; } .seed .art { width: 24px; } .order { padding: 4px 5px; column-gap: 4px; } }

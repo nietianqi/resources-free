@@ -1,0 +1,228 @@
+{
+  "status": "published",
+  "category": "simulation",
+  "tags": [
+    "management",
+    "farming",
+    "timing"
+  ],
+  "added": "2026-12-28",
+  "rank": 35,
+  "color": "#5b8a3a",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Pocket Farm",
+      "seoTitle": "Pocket Farm: Free 5-Minute Farming Game",
+      "index": true,
+      "tagline": "Sow, harvest and deliver orders. How rich is your farm after one season?",
+      "description": "One season lasts five minutes. Radishes are ready in seconds, pumpkins take almost a minute but sell for far more. Three customers are always waiting for a certain crop and pay well for it. Buy more land early, plan what ripens when, and keep every field busy.",
+      "howTo": [
+        "Choose a seed, then tap an empty field to sow. Stroke across several fields to work them all.",
+        "Tap a ripe crop to harvest it into the barn.",
+        "Deliver complete orders at the top, or sell the barn below."
+      ],
+      "facts": [
+        "Radishes take 6 seconds, carrots 14, corn 28 and pumpkins 55.",
+        "An order pays 75% more than selling the same crops.",
+        "You start with 6 fields and can own 16. The first extra field costs 15 coins, each further one 12 more.",
+        "When the season ends, everything in the barn is sold at the normal price."
+      ],
+      "tips": [
+        "Buy fields in the first two minutes. After that they hardly pay off.",
+        "Keep part of the harvest for orders instead of selling it at once.",
+        "Stop planting pumpkins in the last minute. What is not ripe is lost."
+      ],
+      "stuck": [
+        {
+          "q": "I have no coins and an empty farm. What now?",
+          "a": "Sell what is in the barn. One radish pays for two new seeds, so a single one is enough to start again."
+        },
+        {
+          "q": "Which crop earns the most?",
+          "a": "Per second and field, pumpkins earn the most, then corn, then carrots, and radishes the least. Quick crops only win while money is short."
+        }
+      ],
+      "shots": [
+        "Carrots are ripe, the corn needs a moment, and the radish order can be delivered."
+      ],
+      "aliases": [
+        "farm game",
+        "farming"
+      ],
+      "seoDescription": "Sow, harvest and deliver orders. How rich is your farm after one season? Radishes take 6 seconds, carrots 14, corn 28 and pumpkins 55."
+    },
+    "zh": {
+      "title": "口袋农场",
+      "seoTitle": "口袋农场：免费五分钟种田经营小游戏",
+      "index": true,
+      "tagline": "播种、收获、交订单，一季过后你的农场能赚多少？",
+      "description": "一季只有五分钟。小萝卜几秒就熟，南瓜要将近一分钟，但价格高得多。随时有三位顾客等着某种作物，出价也更高。早点买地，安排好成熟时间，别让任何一块地闲着。",
+      "howTo": [
+        "先选种子，再点空地播种；按住划过多块地可以一起操作。",
+        "点击成熟的作物，收进仓库。",
+        "上方的订单凑齐就能交货，也可以在下方直接卖掉库存。"
+      ],
+      "facts": [
+        "萝卜 6 秒成熟，胡萝卜 14 秒，玉米 28 秒，南瓜 55 秒。",
+        "交订单比直接卖掉同样的作物多赚 75%。",
+        "开局 6 块地，最多 16 块。第一块新地 15 金币，之后每块贵 12 金币。",
+        "一季结束时，仓库里的作物按普通价格全部卖出。"
+      ],
+      "tips": [
+        "前两分钟就把地买好，之后就很难回本了。",
+        "收成留一部分给订单，别急着全卖。",
+        "最后一分钟别再种南瓜，没熟的作物不算钱。"
+      ],
+      "stuck": [
+        {
+          "q": "没钱了，地也空着，怎么办？",
+          "a": "把仓库里的卖掉。一个萝卜的钱够买两粒新种子，有一个就能重新开始。"
+        },
+        {
+          "q": "哪种作物最赚钱？",
+          "a": "按每块地每秒算，南瓜最高，其次是玉米、胡萝卜，萝卜最低。只有缺钱的时候，快熟的作物才更合适。"
+        }
+      ],
+      "shots": [
+        "胡萝卜熟了，玉米还要等一会儿，萝卜订单可以交货。"
+      ],
+      "aliases": [
+        "种田",
+        "农场"
+      ],
+      "seoDescription": "播种、收获、交订单，一季过后你的农场能赚多少？萝卜 6 秒成熟，胡萝卜 14 秒，玉米 28 秒，南瓜 55 秒。交订单比直接卖掉同样的作物多赚 75%。一季结束时，仓库里的作物按普通价格全部卖出。"
+    },
+    "ja": {
+      "title": "ポケットファーム",
+      "seoTitle": "ポケットファーム：無料の5分間農場ゲーム",
+      "index": true,
+      "tagline": "種をまき、収穫し、注文を届けよう。1シーズンでどれだけ稼げる？",
+      "description": "1シーズンは5分です。ラディッシュは数秒で育ち、カボチャは1分近くかかりますがずっと高く売れます。いつも3人のお客さんが特定の作物を待っていて、高めに買ってくれます。早めに畑を増やし、育つ時間を考えて、畑を休ませないようにしましょう。",
+      "howTo": [
+        "種を選び、空いた畑をタップしてまきます。なぞるとまとめて作業できます。",
+        "実った作物をタップすると、納屋に入ります。",
+        "上の注文がそろったら納品し、余りは下のボタンで売りましょう。"
+      ],
+      "facts": [
+        "ラディッシュは6秒、ニンジンは14秒、トウモロコシは28秒、カボチャは55秒で育ちます。",
+        "注文なら、同じ作物を売るより75%多くもらえます。",
+        "畑は6つから始まり、最大16です。最初の追加は15コインで、その後は12コインずつ上がります。",
+        "シーズンが終わると、納屋の作物は通常の値段で全部売れます。"
+      ],
+      "tips": [
+        "畑は最初の2分で買いましょう。その後はほとんど元が取れません。",
+        "収穫をすぐ全部売らず、注文用に少し残しておきましょう。",
+        "最後の1分にカボチャは植えないこと。実らなかった分は無駄になります。"
+      ],
+      "stuck": [
+        {
+          "q": "コインがなく、畑も空です。",
+          "a": "納屋の作物を売りましょう。ラディッシュ1つで種が2つ買えるので、1つあればやり直せます。"
+        },
+        {
+          "q": "一番もうかる作物は？",
+          "a": "畑1つの1秒あたりでは、カボチャが一番で、トウモロコシ、ニンジン、ラディッシュの順です。早く育つ作物が有利なのは、お金が足りない間だけです。"
+        }
+      ],
+      "shots": [
+        "ニンジンが実り、トウモロコシはもう少し。ラディッシュの注文は納品できます。"
+      ],
+      "aliases": [
+        "農場",
+        "畑"
+      ],
+      "seoDescription": "種をまき、収穫し、注文を届けよう。1シーズンでどれだけ稼げる？ラディッシュは6秒、ニンジンは14秒、トウモロコシは28秒、カボチャは55秒で育ちます。注文なら、同じ作物を売るより75%多くもらえます。"
+    },
+    "es": {
+      "title": "Granja de Bolsillo",
+      "seoTitle": "Granja de Bolsillo: juego gratis de cultivar",
+      "index": true,
+      "tagline": "Siembra, cosecha y entrega pedidos. ¿Cuánto gana tu granja en una temporada?",
+      "description": "La temporada dura cinco minutos. Los rábanos están listos en segundos; las calabazas tardan casi un minuto, pero valen mucho más. Siempre hay tres clientes que esperan un cultivo y lo pagan bien. Compra tierra pronto, calcula cuándo madura cada cosa y no dejes ninguna parcela vacía.",
+      "howTo": [
+        "Elige una semilla y toca una parcela vacía para sembrar. Desliza el dedo para trabajar varias a la vez.",
+        "Toca un cultivo maduro para guardarlo en el granero.",
+        "Entrega arriba los pedidos completos, o vende abajo lo que tienes guardado."
+      ],
+      "facts": [
+        "El rábano tarda 6 segundos, la zanahoria 14, el maíz 28 y la calabaza 55.",
+        "Un pedido paga un 75% más que vender lo mismo por separado.",
+        "Empiezas con 6 parcelas y puedes tener 16. La primera extra cuesta 15 monedas y cada una de las siguientes, 12 más.",
+        "Al final de la temporada se vende todo el granero al precio normal."
+      ],
+      "tips": [
+        "Compra parcelas en los primeros dos minutos. Después casi no se pagan.",
+        "Guarda parte de la cosecha para los pedidos en vez de venderla enseguida.",
+        "No siembres calabazas en el último minuto: lo que no madura se pierde."
+      ],
+      "stuck": [
+        {
+          "q": "No tengo monedas y la granja está vacía. ¿Qué hago?",
+          "a": "Vende lo que haya en el granero. Un rábano paga dos semillas nuevas, así que con uno solo ya puedes volver a empezar."
+        },
+        {
+          "q": "¿Qué cultivo rinde más?",
+          "a": "Por segundo y parcela, la calabaza es la que más rinde; siguen el maíz, la zanahoria y, al final, el rábano. Los rápidos solo convienen cuando falta dinero."
+        }
+      ],
+      "shots": [
+        "Las zanahorias están maduras, al maíz le falta un poco y el pedido de rábanos se puede entregar."
+      ],
+      "aliases": [
+        "granja",
+        "cultivar"
+      ],
+      "seoDescription": "Siembra, cosecha y entrega pedidos. ¿Cuánto gana tu granja en una temporada? El rábano tarda 6 segundos, la zanahoria 14, el maíz 28 y la calabaza 55."
+    },
+    "pt": {
+      "title": "Fazendinha de Bolso",
+      "seoTitle": "Fazendinha de Bolso: jogo grátis de fazenda",
+      "index": true,
+      "tagline": "Plante, colha e entregue pedidos. Quanto sua fazenda ganha numa temporada?",
+      "description": "A temporada dura cinco minutos. Os rabanetes ficam prontos em segundos; as abóboras levam quase um minuto, mas valem muito mais. Sempre há três clientes esperando um certo produto e pagando bem por ele. Compre terra cedo, planeje o que amadurece quando e não deixe nenhum canteiro parado.",
+      "howTo": [
+        "Escolha uma semente e toque num canteiro vazio para plantar. Deslize o dedo para cuidar de vários de uma vez.",
+        "Toque no que está maduro para guardar no celeiro.",
+        "Entregue em cima os pedidos completos, ou venda embaixo o que está guardado."
+      ],
+      "facts": [
+        "O rabanete leva 6 segundos, a cenoura 14, o milho 28 e a abóbora 55.",
+        "Um pedido paga 75% a mais do que vender os mesmos produtos.",
+        "Você começa com 6 canteiros e pode ter 16. O primeiro extra custa 15 moedas e cada um dos seguintes, 12 a mais.",
+        "No fim da temporada, todo o celeiro é vendido pelo preço normal."
+      ],
+      "tips": [
+        "Compre canteiros nos dois primeiros minutos. Depois eles quase não se pagam.",
+        "Guarde parte da colheita para os pedidos em vez de vender tudo na hora.",
+        "Não plante abóboras no último minuto: o que não amadurece se perde."
+      ],
+      "stuck": [
+        {
+          "q": "Estou sem moedas e com a fazenda vazia. E agora?",
+          "a": "Venda o que estiver no celeiro. Um rabanete paga duas sementes novas, então um só já basta para recomeçar."
+        },
+        {
+          "q": "Qual produto rende mais?",
+          "a": "Por segundo e por canteiro, a abóbora é a que mais rende; depois vêm o milho, a cenoura e, por último, o rabanete. Os rápidos só compensam quando falta dinheiro."
+        }
+      ],
+      "shots": [
+        "As cenouras estão maduras, o milho precisa de mais um pouco e o pedido de rabanetes já pode ser entregue."
+      ],
+      "aliases": [
+        "fazenda",
+        "plantar"
+      ],
+      "seoDescription": "Plante, colha e entregue pedidos. Quanto sua fazenda ganha numa temporada? O rabanete leva 6 segundos, a cenoura 14, o milho 28 e a abóbora 55."
+    }
+  }
+}

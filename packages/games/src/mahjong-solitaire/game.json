@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "tiles",
+    "classic",
+    "brain"
+  ],
+  "added": "2026-12-28",
+  "rank": 27,
+  "color": "#1d4a48",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Mahjong Solitaire",
+      "seoTitle": "Mahjong Solitaire: Free Tile Matching, 3 Layouts",
+      "index": true,
+      "tagline": "Take the pile apart pair by pair until the table is empty.",
+      "description": "Stacked tiles, always in pairs. You may take a tile when nothing lies on it and its left or right side is open. That sounds easy until the one you need is buried under two others. Every deal is built so that it can be solved, and the small figures in the corner help if you do not read the characters.",
+      "howTo": [
+        "Tap a bright tile, then a second one with the same picture.",
+        "A tile is free when nothing lies on it and one of its long sides is open.",
+        "Clear the whole table. The clock runs, and the best time counts for each layout."
+      ],
+      "facts": [
+        "The easy pile has 68 tiles in three layers, the medium 102 and the hard one 120 in four.",
+        "Every deal has at least one full solution.",
+        "There are 34 pictures: circles, sticks and characters from 1 to 9, four winds and three dragons.",
+        "A hint adds 10 seconds to your time, a shuffle 30."
+      ],
+      "tips": [
+        "Take pairs that free other tiles, above all from the top and from long rows.",
+        "If four equal tiles are free, take them all. If three are free, think about which one blocks the most.",
+        "Look at the counter for free pairs before you make a doubtful move."
+      ],
+      "stuck": [
+        {
+          "q": "No pair is left. Did I lose?",
+          "a": "No. Take back some moves with undo, or shuffle. After a shuffle the tiles that are left can always be solved again."
+        },
+        {
+          "q": "Why can I not tap some tiles?",
+          "a": "They are blocked: something lies on them, or there are neighbours on both sides. Blocked tiles are shown darker."
+        }
+      ],
+      "shots": [
+        "The bright tiles are free. One of them is chosen and waits for its partner."
+      ],
+      "aliases": [
+        "mahjong",
+        "tile matching"
+      ],
+      "seoDescription": "Take the pile apart pair by pair until the table is empty. The easy pile has 68 tiles in three layers, the medium 102 and the hard one 120 in four."
+    },
+    "zh": {
+      "title": "麻将连连看",
+      "seoTitle": "麻将连连看：免费在线麻将消除，三种牌型",
+      "index": true,
+      "tagline": "一对一对地拆掉牌堆，直到桌面清空。",
+      "description": "叠起来的麻将牌，每次拿走一对。上面没有压着牌，并且左边或右边空着，这张牌才能拿。听起来简单，直到你要的那张压在两张牌下面。每一局都按可以解开的方式生成。",
+      "howTo": [
+        "先点一张亮色的牌，再点另一张图案相同的。",
+        "上面没有牌、左右至少一侧空着的牌才能拿。",
+        "清空整张桌子。全程计时，每种牌型分别记录最佳时间。"
+      ],
+      "facts": [
+        "简单牌型 68 张三层，中等 102 张，困难 120 张，后两种都是四层。",
+        "每一局至少有一种完整的解法。",
+        "共有 34 种图案：筒、条、万各一到九，加上四张风牌和三张箭牌。",
+        "提示加 10 秒，洗牌加 30 秒。"
+      ],
+      "tips": [
+        "优先拿能解放其他牌的对子，尤其是顶层和长排两端的。",
+        "四张相同的都能拿时就全拿走；只有三张时，想想哪一张挡得最多。",
+        "拿不准时，先看看上方还剩几对可消。"
+      ],
+      "stuck": [
+        {
+          "q": "没有能消的对子，算输了吗？",
+          "a": "不算。可以撤销几步，或者洗牌。洗牌后剩下的牌一定又能解开。"
+        },
+        {
+          "q": "为什么有些牌点不了？",
+          "a": "它们被挡住了：上面压着牌，或者左右两边都有牌。被挡住的牌颜色更暗。"
+        }
+      ],
+      "shots": [
+        "亮色的牌可以拿，其中一张已经选中，正等着另一半。"
+      ],
+      "aliases": [
+        "麻将",
+        "连连看"
+      ],
+      "seoDescription": "一对一对地拆掉牌堆，直到桌面清空。简单牌型 68 张三层，中等 102 张，困难 120 张，后两种都是四层。每一局至少有一种完整的解法。共有 34 种图案：筒、条、万各一到九，加上四张风牌和三张箭牌。"
+    },
+    "ja": {
+      "title": "麻雀ソリティア",
+      "seoTitle": "麻雀ソリティア：無料の牌合わせパズル、全3配置",
+      "index": true,
+      "tagline": "積まれた牌を1組ずつ取り、場をすべて空にしよう。",
+      "description": "積まれた牌を、いつも2枚1組で取っていきます。上に何も乗っておらず、左か右が空いている牌だけが取れます。簡単そうですが、ほしい牌が2枚の下に埋まっていることもあります。どの配置も必ず解けるように作られています。",
+      "howTo": [
+        "明るい牌をタップし、同じ絵柄のもう1枚をタップします。",
+        "上に牌がなく、左右のどちらかが空いている牌が取れます。",
+        "全部取ればクリア。配置ごとに最高タイムが残ります。"
+      ],
+      "facts": [
+        "初級は68枚の3段、中級は102枚、上級は120枚で、どちらも4段です。",
+        "どの配置にも、最後まで取れる手順が必ず1つはあります。",
+        "絵柄は34種類。筒子、索子、萬子の1から9と、四風牌、三元牌です。",
+        "ヒントで10秒、まぜると30秒がタイムに加わります。"
+      ],
+      "tips": [
+        "ほかの牌を自由にする組から取りましょう。上の段と長い列の端が先です。",
+        "同じ牌が4枚とも取れるなら全部取りましょう。3枚なら、一番じゃまな牌を考えて選びます。",
+        "迷ったときは、取れる組の残り数を確かめましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "取れる組がなくなりました。負けですか？",
+          "a": "いいえ。何手か戻すか、まぜてください。まぜた後の残りの牌は、必ずまた解ける並びになります。"
+        },
+        {
+          "q": "タップできない牌があるのはなぜ？",
+          "a": "上に牌が乗っているか、左右の両方に牌があるからです。取れない牌は暗く表示されます。"
+        }
+      ],
+      "shots": [
+        "明るい牌が取れる牌です。1枚を選び、相手を探しているところ。"
+      ],
+      "aliases": [
+        "麻雀",
+        "牌合わせ"
+      ],
+      "seoDescription": "積まれた牌を1組ずつ取り、場をすべて空にしよう。初級は68枚の3段、中級は102枚、上級は120枚で、どちらも4段です。どの配置にも、最後まで取れる手順が必ず1つはあります。"
+    },
+    "es": {
+      "title": "Mahjong Solitario",
+      "seoTitle": "Mahjong Solitario gratis con 3 tableros",
+      "index": true,
+      "tagline": "Desarma la pila de a pares hasta dejar la mesa vacía.",
+      "description": "Fichas apiladas que se sacan siempre de a dos. Puedes tomar una ficha si no tiene nada encima y su lado izquierdo o derecho está libre. Parece fácil hasta que la que necesitas está debajo de otras dos. Cada partida se arma de modo que tenga solución, y los números de la esquina ayudan si no lees los caracteres.",
+      "howTo": [
+        "Toca una ficha clara y luego otra con el mismo dibujo.",
+        "Una ficha está libre si no tiene nada encima y uno de sus lados largos está abierto.",
+        "Vacía toda la mesa. El reloj corre y se guarda el mejor tiempo de cada tablero."
+      ],
+      "facts": [
+        "La pila fácil tiene 68 fichas en tres capas; la media, 102, y la difícil, 120, ambas en cuatro.",
+        "Cada partida tiene al menos una solución completa.",
+        "Hay 34 dibujos: círculos, bambúes y caracteres del 1 al 9, cuatro vientos y tres dragones.",
+        "Una pista suma 10 segundos a tu tiempo; mezclar, 30."
+      ],
+      "tips": [
+        "Saca parejas que liberen otras fichas, sobre todo de arriba y de las filas largas.",
+        "Si hay cuatro iguales libres, sácalas todas. Si hay tres, piensa cuál estorba más.",
+        "Antes de una jugada dudosa, mira cuántas parejas libres quedan."
+      ],
+      "stuck": [
+        {
+          "q": "No queda ninguna pareja. ¿Perdí?",
+          "a": "No. Deshaz algunas jugadas o mezcla. Después de mezclar, las fichas que quedan siempre se pueden resolver."
+        },
+        {
+          "q": "¿Por qué no puedo tocar algunas fichas?",
+          "a": "Están bloqueadas: tienen algo encima o vecinas a los dos lados. Las bloqueadas se ven más oscuras."
+        }
+      ],
+      "shots": [
+        "Las fichas claras están libres. Una está elegida y espera a su pareja."
+      ],
+      "aliases": [
+        "mahjong",
+        "fichas"
+      ],
+      "seoDescription": "Desarma la pila de a pares hasta dejar la mesa vacía. La pila fácil tiene 68 fichas en tres capas; la media, 102, y la difícil, 120, ambas en cuatro."
+    },
+    "pt": {
+      "title": "Mahjong Solitário",
+      "seoTitle": "Mahjong Solitário grátis com 3 tabuleiros",
+      "index": true,
+      "tagline": "Desmonte a pilha par a par até deixar a mesa vazia.",
+      "description": "Peças empilhadas que saem sempre de duas em duas. Você pode pegar uma peça se não houver nada em cima e o lado esquerdo ou direito estiver livre. Parece fácil até a que você precisa estar debaixo de outras duas. Cada partida é montada para ter solução, e os números no canto ajudam quem não lê os caracteres.",
+      "howTo": [
+        "Toque numa peça clara e depois noutra com o mesmo desenho.",
+        "Uma peça está livre se não há nada em cima e um dos lados compridos está aberto.",
+        "Esvazie a mesa toda. O relógio corre e o melhor tempo de cada tabuleiro fica salvo."
+      ],
+      "facts": [
+        "A pilha fácil tem 68 peças em três camadas; a média, 102, e a difícil, 120, ambas em quatro.",
+        "Toda partida tem pelo menos uma solução completa.",
+        "São 34 desenhos: círculos, bambus e caracteres de 1 a 9, quatro ventos e três dragões.",
+        "Uma dica soma 10 segundos ao seu tempo; embaralhar, 30."
+      ],
+      "tips": [
+        "Tire pares que liberem outras peças, principalmente do topo e das fileiras longas.",
+        "Se houver quatro iguais livres, tire todas. Se houver três, pense em qual atrapalha mais.",
+        "Antes de uma jogada duvidosa, veja quantos pares livres restam."
+      ],
+      "stuck": [
+        {
+          "q": "Não sobrou nenhum par. Perdi?",
+          "a": "Não. Desfaça algumas jogadas ou embaralhe. Depois de embaralhar, as peças que restam sempre têm solução."
+        },
+        {
+          "q": "Por que não consigo tocar em algumas peças?",
+          "a": "Elas estão bloqueadas: há algo em cima ou vizinhas dos dois lados. As bloqueadas aparecem mais escuras."
+        }
+      ],
+      "shots": [
+        "As peças claras estão livres. Uma foi escolhida e espera o seu par."
+      ],
+      "aliases": [
+        "mahjong",
+        "peças"
+      ],
+      "seoDescription": "Desmonte a pilha par a par até deixar a mesa vazia. A pilha fácil tem 68 peças em três camadas; a média, 102, e a difícil, 120, ambas em quatro."
+    }
+  }
+}

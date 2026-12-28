@@ -1,0 +1,228 @@
+{
+  "status": "published",
+  "category": "simulation",
+  "tags": [
+    "cooking",
+    "timing",
+    "restaurant"
+  ],
+  "added": "2026-12-28",
+  "rank": 31,
+  "color": "#8e453b",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Burger Counter",
+      "seoTitle": "Burger Counter: Free Burger Cooking Game",
+      "index": true,
+      "tagline": "Stack each burger exactly as ordered before the guests lose patience.",
+      "description": "Guests step up to the counter and show you the burger they want. You stack it from the bottom to the top and hand it over. At first there are three ingredients, later six, the burgers get taller and the guests come faster. Lose three of them and the shift is over.",
+      "howTo": [
+        "Look at the picture above the guest and tap the ingredients from the bottom to the top.",
+        "Press Serve. The burger goes to the guest who ordered it and has waited longest.",
+        "On a keyboard, 1 to 6 are the ingredients, Space serves and Backspace clears the plate."
+      ],
+      "facts": [
+        "Up to three guests wait at once, each with a patience bar.",
+        "A burger pays 5 coins, 5 more per layer and up to 10 as a tip for quick service.",
+        "From the third correct burger in a row on, each one brings 5 extra.",
+        "A new ingredient arrives after 4, 8 and 12 burgers."
+      ],
+      "tips": [
+        "Read from the bottom. The layer on the lower bun goes first.",
+        "Do not always serve from left to right. The shortest bar comes first.",
+        "If you make a mistake, clear the plate at once. A wrong burger costs more than a new start."
+      ],
+      "stuck": [
+        {
+          "q": "What happens when I serve the wrong burger?",
+          "a": "It is thrown away, every waiting guest loses three seconds of patience, and your row of correct burgers starts again at zero."
+        },
+        {
+          "q": "Two guests want the same burger. Who gets it?",
+          "a": "Always the one with less patience left. So you can build the same burger twice in a row without choosing anybody."
+        }
+      ],
+      "shots": [
+        "The burger on the plate matches the order, so it is time to serve."
+      ],
+      "aliases": [
+        "cooking",
+        "restaurant"
+      ],
+      "seoDescription": "Stack each burger exactly as ordered before the guests lose patience. Up to three guests wait at once, each with a patience bar."
+    },
+    "zh": {
+      "title": "汉堡柜台",
+      "seoTitle": "汉堡柜台：免费在线做汉堡经营小游戏",
+      "index": true,
+      "tagline": "照着订单一层层叠好汉堡，别让客人等到没耐心。",
+      "description": "客人来到柜台前，亮出想要的汉堡。你从下往上一层层叠好，再端上去。一开始只有三种配料，后来有六种，汉堡越来越高，客人来得越来越快。气走三位客人，这一班就结束了。",
+      "howTo": [
+        "看客人头上的图，从下往上依次点配料。",
+        "按“上餐”，汉堡会交给点了这一款、耐心剩得最少的客人。",
+        "用键盘时，1 到 6 是配料，空格上餐，退格键清空盘子。"
+      ],
+      "facts": [
+        "最多同时有三位客人，每人都有一条耐心条。",
+        "每个汉堡 5 金币，每层再加 5，上得快还有最多 10 的小费。",
+        "连续做对，从第三个起每个多得 5 金币。",
+        "做完 4 个、8 个和 12 个汉堡后，各增加一种新配料。"
+      ],
+      "tips": [
+        "从最下面看起，贴着下层面包的配料先放。",
+        "别总按从左到右的顺序，先照顾耐心条最短的。",
+        "放错了就马上清空，送错汉堡的代价比重做更大。"
+      ],
+      "stuck": [
+        {
+          "q": "送错汉堡会怎样？",
+          "a": "汉堡会被扔掉，所有等待的客人都减少三秒耐心，连续做对的次数也会清零。"
+        },
+        {
+          "q": "两位客人点了同样的汉堡，给谁？",
+          "a": "总是给耐心剩得少的那位。所以同一款可以连做两个，不用自己挑客人。"
+        }
+      ],
+      "shots": [
+        "盘子里的汉堡和订单一样，可以上餐了。"
+      ],
+      "aliases": [
+        "做饭",
+        "餐厅"
+      ],
+      "seoDescription": "照着订单一层层叠好汉堡，别让客人等到没耐心。最多同时有三位客人，每人都有一条耐心条。每个汉堡 5 金币，每层再加 5，上得快还有最多 10 的小费。连续做对，从第三个起每个多得 5 金币。"
+    },
+    "ja": {
+      "title": "バーガーカウンター",
+      "seoTitle": "バーガーカウンター：無料のハンバーガー作りゲーム",
+      "index": true,
+      "tagline": "注文どおりに具を重ねて、お客さんが待ちくたびれる前に渡そう。",
+      "description": "お客さんがカウンターに来て、ほしいハンバーガーを見せます。下から順に重ねて渡しましょう。最初の具は3種類、あとで6種類になり、バーガーは高く、お客さんは早く来るようになります。3人に帰られたら営業終了です。",
+      "howTo": [
+        "お客さんの上の絵を見て、下から順に具をタップします。",
+        "「渡す」を押すと、それを注文した中で一番待ちきれないお客さんに渡ります。",
+        "キーボードでは1から6が具、スペースで渡し、バックスペースで皿を空にします。"
+      ],
+      "facts": [
+        "同時に待つのは最大3人で、それぞれに待ち時間のゲージがあります。",
+        "1個5コイン、具1枚ごとに5コイン、早ければ最大10コインのチップがつきます。",
+        "続けて正しく作ると、3個目から1個につき5コイン多くもらえます。",
+        "4個、8個、12個作ると、新しい具が1つずつ増えます。"
+      ],
+      "tips": [
+        "絵は下から読みましょう。下のバンズに乗る具が最初です。",
+        "左から順とは限りません。ゲージの短い人を先にしましょう。",
+        "間違えたらすぐに皿を空に。違うものを渡すほうが損です。"
+      ],
+      "stuck": [
+        {
+          "q": "違うバーガーを渡すとどうなりますか？",
+          "a": "そのバーガーは捨てられ、待っている全員のゲージが3秒分減り、連続正解も0に戻ります。"
+        },
+        {
+          "q": "2人が同じものを注文したら？",
+          "a": "必ず待ち時間の残りが少ない人に渡ります。相手を選ばずに、同じものを2つ続けて作れます。"
+        }
+      ],
+      "shots": [
+        "皿のバーガーが注文と同じになりました。渡すなら今です。"
+      ],
+      "aliases": [
+        "料理",
+        "レストラン"
+      ],
+      "seoDescription": "注文どおりに具を重ねて、お客さんが待ちくたびれる前に渡そう。同時に待つのは最大3人で、それぞれに待ち時間のゲージがあります。1個5コイン、具1枚ごとに5コイン、早ければ最大10コインのチップがつきます。"
+    },
+    "es": {
+      "title": "Mostrador de Hamburguesas",
+      "seoTitle": "Mostrador de Hamburguesas: juego de cocina gratis",
+      "index": true,
+      "tagline": "Arma cada hamburguesa tal como la pidieron antes de que se cansen de esperar.",
+      "description": "Los clientes llegan al mostrador y muestran la hamburguesa que quieren. Tú la armas de abajo hacia arriba y la entregas. Al principio hay tres ingredientes, después seis, las hamburguesas crecen y los clientes llegan más rápido. Si se te van tres, termina el turno.",
+      "howTo": [
+        "Mira el dibujo sobre el cliente y toca los ingredientes de abajo hacia arriba.",
+        "Pulsa Servir. La hamburguesa va a quien la pidió y tiene menos paciencia.",
+        "Con teclado, del 1 al 6 son los ingredientes, Espacio sirve y Retroceso vacía el plato."
+      ],
+      "facts": [
+        "Esperan hasta tres clientes a la vez, cada uno con su barra de paciencia.",
+        "Una hamburguesa paga 5 monedas, 5 más por capa y hasta 10 de propina si eres rápido.",
+        "Desde la tercera correcta seguida, cada una suma 5 extra.",
+        "Llega un ingrediente nuevo después de 4, 8 y 12 hamburguesas."
+      ],
+      "tips": [
+        "Lee el dibujo desde abajo. Primero va lo que toca el pan inferior.",
+        "No sirvas siempre de izquierda a derecha. Primero, la barra más corta.",
+        "Si te equivocas, vacía el plato enseguida. Una hamburguesa equivocada cuesta más que empezar de nuevo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué pasa si sirvo la hamburguesa equivocada?",
+          "a": "Se tira, todos los que esperan pierden tres segundos de paciencia y tu racha de aciertos vuelve a cero."
+        },
+        {
+          "q": "Dos clientes quieren la misma. ¿A quién le toca?",
+          "a": "Siempre a quien le queda menos paciencia. Puedes hacer dos iguales seguidas sin elegir a nadie."
+        }
+      ],
+      "shots": [
+        "La hamburguesa del plato coincide con el pedido: es hora de servir."
+      ],
+      "aliases": [
+        "cocina",
+        "restaurante"
+      ],
+      "seoDescription": "Arma cada hamburguesa tal como la pidieron antes de que se cansen de esperar. Esperan hasta tres clientes a la vez, cada uno con su barra de paciencia."
+    },
+    "pt": {
+      "title": "Balcão de Hambúrguer",
+      "seoTitle": "Balcão de Hambúrguer: jogo de cozinha grátis",
+      "index": true,
+      "tagline": "Monte cada hambúrguer igual ao pedido antes que os clientes percam a paciência.",
+      "description": "Os clientes chegam ao balcão e mostram o hambúrguer que querem. Você monta de baixo para cima e entrega. No começo são três ingredientes, depois seis, os hambúrgueres crescem e os clientes chegam mais rápido. Se três forem embora, o turno acaba.",
+      "howTo": [
+        "Olhe o desenho acima do cliente e toque nos ingredientes de baixo para cima.",
+        "Aperte Servir. O hambúrguer vai para quem o pediu e tem menos paciência.",
+        "No teclado, de 1 a 6 são os ingredientes, Espaço serve e Backspace limpa o prato."
+      ],
+      "facts": [
+        "Até três clientes esperam ao mesmo tempo, cada um com sua barra de paciência.",
+        "Um hambúrguer paga 5 moedas, mais 5 por camada e até 10 de gorjeta pela rapidez.",
+        "A partir do terceiro certo em seguida, cada um rende 5 a mais.",
+        "Um ingrediente novo chega depois de 4, 8 e 12 hambúrgueres."
+      ],
+      "tips": [
+        "Leia o desenho de baixo. O que encosta no pão inferior vai primeiro.",
+        "Não sirva sempre da esquerda para a direita. A barra mais curta vem antes.",
+        "Errou? Limpe o prato na hora. Um hambúrguer errado custa mais que recomeçar."
+      ],
+      "stuck": [
+        {
+          "q": "O que acontece se eu servir o hambúrguer errado?",
+          "a": "Ele é jogado fora, todos que esperam perdem três segundos de paciência e sua sequência de acertos volta a zero."
+        },
+        {
+          "q": "Dois clientes querem o mesmo. Quem recebe?",
+          "a": "Sempre quem tem menos paciência sobrando. Dá para fazer dois iguais em seguida sem escolher ninguém."
+        }
+      ],
+      "shots": [
+        "O hambúrguer no prato é igual ao pedido: hora de servir."
+      ],
+      "aliases": [
+        "cozinha",
+        "restaurante"
+      ],
+      "seoDescription": "Monte cada hambúrguer igual ao pedido antes que os clientes percam a paciência. Até três clientes esperam ao mesmo tempo, cada um com sua barra de paciência."
+    }
+  }
+}

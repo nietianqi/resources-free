@@ -29,9 +29,14 @@ export function arcade(shell: Shell, options: ArcadeOptions) {
   let rest = 0;
   let clock = 0;
   let drawUntil = 0;
+  let stale = true;
   let round = 0;
 
-  const redraw = (ms = 0) => (drawUntil = Math.max(drawUntil, performance.now() + ms));
+  /** Draws at least one more frame, however late it comes. */
+  const redraw = (ms = 0) => {
+    stale = true;
+    drawUntil = Math.max(drawUntil, performance.now() + ms);
+  };
   const fit = () => {
     const scale = Math.max(0.5, (canvas.clientWidth * Math.min(devicePixelRatio || 1, 2)) / width);
     canvas.width = Math.round(width * scale);
@@ -50,7 +55,8 @@ export function arcade(shell: Shell, options: ArcadeOptions) {
       clock += STEP;
       options.update(STEP);
     }
-    if (!playing && now > drawUntil) return;
+    if (!playing && !stale && now > drawUntil) return;
+    stale = false;
     g.setTransform(canvas.width / width, 0, 0, canvas.height / height, 0, 0);
     g.clearRect(0, 0, width, height);
     options.draw(g, clock);

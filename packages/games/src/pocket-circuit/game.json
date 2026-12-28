@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "racing",
+  "tags": [
+    "cars",
+    "circuit",
+    "versus-computer"
+  ],
+  "added": "2026-12-28",
+  "rank": 37,
+  "color": "#2b4a2f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Pocket Circuit",
+      "seoTitle": "Pocket Circuit: Free Top-Down Racing, 3 Tracks",
+      "index": true,
+      "tagline": "Five laps on a track that fits on one screen, against three computer cars.",
+      "description": "The whole track is in view from above, just like on the old arcade tables. You start from the last place, the three rivals know the ideal line, and the tyres let go when you turn too hard at speed. Three tracks, from a round one to a twisty one, and your best time is kept for each.",
+      "howTo": [
+        "The car speeds up by itself. Steer with the left and right arrows, or hold the left or right half of the picture.",
+        "Brake with the down arrow, with Space or with the Brake button.",
+        "Finish five laps. First place wins the race, and the time counts for your record."
+      ],
+      "facts": [
+        "A race has five laps against three rivals, and you start last on the grid.",
+        "On the grass the top speed drops to about a third.",
+        "Your car is a little faster than the best rival, so clean driving is enough to win.",
+        "Progress counts only along the road. Cutting across the grass never gains a lap."
+      ],
+      "tips": [
+        "Left and right are seen from the driver. When the car comes towards you, they are swapped on the screen.",
+        "Steer in short taps. A held key turns the car around within a second.",
+        "Overtake on the straights. Contact in a bend throws both cars off their line."
+      ],
+      "stuck": [
+        {
+          "q": "I keep turning the wrong way. What can I do?",
+          "a": "Imagine sitting in the car instead of looking at the screen. The first track is almost a circle, so you turn mostly one way there and get used to it."
+        },
+        {
+          "q": "Do I have to brake at all?",
+          "a": "Hardly ever on the first track. On the other two, a short tap before the tight bends keeps you off the grass, which costs far more time than braking."
+        }
+      ],
+      "shots": [
+        "The middle track just after the start. The red car with the arrow is yours."
+      ],
+      "aliases": [
+        "top-down racing",
+        "circuit"
+      ],
+      "seoDescription": "Five laps on a track that fits on one screen, against three computer cars. A race has five laps against three rivals, and you start last on the grid."
+    },
+    "zh": {
+      "title": "口袋赛道",
+      "seoTitle": "口袋赛道：免费俯视角赛车游戏，三条赛道",
+      "index": true,
+      "tagline": "整条赛道都在一个画面里，和三辆电脑赛车跑五圈。",
+      "description": "从上方看到整条赛道，就像老式街机台那样。你从最后一位出发，三个对手都熟悉最佳路线，高速急转时轮胎还会打滑。三条赛道从近似圆形到弯弯曲曲，每条都会记录你的最好成绩。",
+      "howTo": [
+        "车子会自动加速。用左右方向键转向，或按住画面的左半边或右半边。",
+        "按下方向键、空格或“刹车”按钮减速。",
+        "跑完五圈。第一名获胜，用时计入你的纪录。"
+      ],
+      "facts": [
+        "每场比赛五圈，三个对手，你从最后一位发车。",
+        "开上草地后，最高速度只剩大约三分之一。",
+        "你的车比最快的对手还快一点，只要跑得干净就能赢。",
+        "只有沿着赛道前进才算进度，从草地抄近路不会多算圈数。"
+      ],
+      "tips": [
+        "左右是从司机的角度看的。车朝你开来时，画面上的方向正好相反。",
+        "轻点转向。一直按住的话，一秒左右车就掉头了。",
+        "在直道上超车。弯道里碰撞会让两辆车都偏离路线。"
+      ],
+      "stuck": [
+        {
+          "q": "总是转错方向怎么办？",
+          "a": "想象自己坐在车里，而不是看着屏幕。第一条赛道接近圆形，基本只往一个方向转，适合用来习惯操作。"
+        },
+        {
+          "q": "需要刹车吗？",
+          "a": "第一条赛道几乎不用。另外两条在急弯前点一下刹车，就不会冲上草地，而草地浪费的时间比刹车多得多。"
+        }
+      ],
+      "shots": [
+        "中等赛道刚发车，带箭头的红车是你的。"
+      ],
+      "aliases": [
+        "俯视角赛车",
+        "赛道"
+      ],
+      "seoDescription": "整条赛道都在一个画面里，和三辆电脑赛车跑五圈。每场比赛五圈，三个对手，你从最后一位发车。开上草地后，最高速度只剩大约三分之一。你的车比最快的对手还快一点，只要跑得干净就能赢。"
+    },
+    "ja": {
+      "title": "ポケットサーキット",
+      "seoTitle": "ポケットサーキット：無料の見下ろし型レース、全3コース",
+      "index": true,
+      "tagline": "1画面に収まるコースを5周。コンピューターの車3台と競争しよう。",
+      "description": "昔のテーブル型ゲーム機のように、コース全体を上から見て走ります。スタートは最後尾で、3台のライバルは理想のラインを知っています。速いまま強く曲がるとタイヤが滑ります。丸いコースから曲がりくねったコースまで3つあり、それぞれ最高タイムが残ります。",
+      "howTo": [
+        "車は自動で加速します。左右の矢印キー、または画面の左半分か右半分を押して曲がります。",
+        "下矢印キー、スペース、「ブレーキ」ボタンで減速します。",
+        "5周走りきりましょう。1位なら勝ちで、タイムは記録に残ります。"
+      ],
+      "facts": [
+        "レースは5周で相手は3台。スタートは最後尾からです。",
+        "芝生に出ると最高速度が約3分の1に落ちます。",
+        "あなたの車は一番速いライバルより少しだけ速いので、丁寧に走れば勝てます。",
+        "進んだ距離は道に沿って数えます。芝生を横切っても周回は増えません。"
+      ],
+      "tips": [
+        "左右は運転手から見た向きです。車がこちらへ向かうときは画面上で逆になります。",
+        "短く区切って曲がりましょう。押し続けると約1秒で逆向きになります。",
+        "追い抜きは直線で。カーブで接触すると両方ともラインを外れます。"
+      ],
+      "stuck": [
+        {
+          "q": "いつも逆に曲がってしまいます。",
+          "a": "画面を見るのではなく、車に乗っているつもりで考えましょう。最初のコースはほぼ円形で、だいたい同じ向きに曲がるので慣れるのに最適です。"
+        },
+        {
+          "q": "ブレーキは必要ですか？",
+          "a": "最初のコースではほとんどいりません。ほかの2つでは、きついカーブの前に軽く踏むと芝生に出ずに済みます。芝生のほうがずっと時間を失います。"
+        }
+      ],
+      "shots": [
+        "中級コースのスタート直後。矢印のついた赤い車があなたです。"
+      ],
+      "aliases": [
+        "見下ろしレース",
+        "サーキット"
+      ],
+      "seoDescription": "1画面に収まるコースを5周。コンピューターの車3台と競争しよう。レースは5周で相手は3台。スタートは最後尾からです。芝生に出ると最高速度が約3分の1に落ちます。"
+    },
+    "es": {
+      "title": "Minicircuito",
+      "seoTitle": "Minicircuito: carreras gratis vistas desde arriba",
+      "index": true,
+      "tagline": "Cinco vueltas en una pista que cabe en la pantalla, contra tres autos de la computadora.",
+      "description": "Ves toda la pista desde arriba, como en las viejas mesas de arcade. Sales último, los tres rivales conocen la mejor trazada y las ruedas patinan si giras fuerte a gran velocidad. Hay tres pistas, de una casi redonda a una llena de curvas, y se guarda tu mejor tiempo en cada una.",
+      "howTo": [
+        "El auto acelera solo. Gira con las flechas izquierda y derecha, o mantén pulsada la mitad izquierda o derecha de la imagen.",
+        "Frena con la flecha abajo, con Espacio o con el botón Frenar.",
+        "Completa cinco vueltas. El primer puesto gana y el tiempo cuenta para tu récord."
+      ],
+      "facts": [
+        "La carrera tiene cinco vueltas contra tres rivales, y sales desde el último lugar.",
+        "En el pasto la velocidad máxima baja a más o menos un tercio.",
+        "Tu auto es un poco más rápido que el mejor rival: si manejas limpio, puedes ganar.",
+        "El avance solo cuenta a lo largo de la pista. Cortar por el pasto nunca suma una vuelta."
+      ],
+      "tips": [
+        "Izquierda y derecha son las del conductor. Cuando el auto viene hacia ti, en la pantalla están al revés.",
+        "Gira con toques cortos. Si mantienes la tecla, el auto da media vuelta en un segundo.",
+        "Pasa en las rectas. Un toque en plena curva saca a los dos autos de su línea."
+      ],
+      "stuck": [
+        {
+          "q": "Siempre giro para el lado equivocado. ¿Qué hago?",
+          "a": "Imagina que estás sentado en el auto en vez de mirar la pantalla. La primera pista es casi un círculo: casi siempre giras hacia el mismo lado y te acostumbras."
+        },
+        {
+          "q": "¿Hace falta frenar?",
+          "a": "En la primera pista casi nunca. En las otras dos, un toque antes de las curvas cerradas te mantiene fuera del pasto, que hace perder mucho más tiempo."
+        }
+      ],
+      "shots": [
+        "La pista intermedia justo después de la salida. El auto rojo con la flecha es el tuyo."
+      ],
+      "aliases": [
+        "carreras",
+        "circuito"
+      ],
+      "seoDescription": "Cinco vueltas en una pista que cabe en la pantalla, contra tres autos de la computadora. En el pasto la velocidad máxima baja a más o menos un tercio."
+    },
+    "pt": {
+      "title": "Minicircuito",
+      "seoTitle": "Minicircuito: corrida grátis vista de cima, 3 pistas",
+      "index": true,
+      "tagline": "Cinco voltas numa pista que cabe na tela, contra três carros do computador.",
+      "description": "A pista inteira aparece de cima, como nas antigas mesas de fliperama. Você larga em último, os três rivais conhecem o melhor traçado e os pneus escorregam quando você vira forte em alta velocidade. São três pistas, de uma quase redonda a uma cheia de curvas, e o melhor tempo fica salvo em cada uma.",
+      "howTo": [
+        "O carro acelera sozinho. Vire com as setas para a esquerda e a direita, ou segure a metade esquerda ou direita da imagem.",
+        "Freie com a seta para baixo, com Espaço ou com o botão Frear.",
+        "Complete cinco voltas. O primeiro lugar vence e o tempo vale para o seu recorde."
+      ],
+      "facts": [
+        "A corrida tem cinco voltas contra três rivais, e você larga da última posição.",
+        "Na grama a velocidade máxima cai para cerca de um terço.",
+        "Seu carro é um pouco mais rápido que o melhor rival: dirigindo limpo, dá para vencer.",
+        "O avanço só conta ao longo da pista. Cortar pela grama nunca soma uma volta."
+      ],
+      "tips": [
+        "Esquerda e direita são as do motorista. Quando o carro vem na sua direção, na tela elas ficam trocadas.",
+        "Vire com toques curtos. Segurando a tecla, o carro dá meia-volta em um segundo.",
+        "Ultrapasse nas retas. Um toque no meio da curva tira os dois carros do traçado."
+      ],
+      "stuck": [
+        {
+          "q": "Eu sempre viro para o lado errado. O que fazer?",
+          "a": "Imagine que está sentado no carro, em vez de olhar para a tela. A primeira pista é quase um círculo: você vira quase sempre para o mesmo lado e se acostuma."
+        },
+        {
+          "q": "Preciso frear?",
+          "a": "Na primeira pista, quase nunca. Nas outras duas, um toque antes das curvas fechadas mantém você fora da grama, que custa muito mais tempo."
+        }
+      ],
+      "shots": [
+        "A pista média logo após a largada. O carro vermelho com a seta é o seu."
+      ],
+      "aliases": [
+        "corrida",
+        "circuito"
+      ],
+      "seoDescription": "Cinco voltas numa pista que cabe na tela, contra três carros do computador. A corrida tem cinco voltas contra três rivais, e você larga da última posição."
+    }
+  }
+}

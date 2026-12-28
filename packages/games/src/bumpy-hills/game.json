@@ -1,0 +1,228 @@
+{
+  "status": "published",
+  "category": "racing",
+  "tags": [
+    "cars",
+    "physics",
+    "endless"
+  ],
+  "added": "2026-12-28",
+  "rank": 30,
+  "color": "#2f5a4c",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Bumpy Hills",
+      "seoTitle": "Bumpy Hills: Free Hill Driving Game Online",
+      "index": true,
+      "tagline": "Balance a small truck over ever steeper hills and grab fuel before the tank runs dry.",
+      "description": "Two pedals are all you need: gas and brake. On the ground they drive the truck, in the air they tilt it. The hills start gently and grow higher, the fuel cans stand farther and farther apart, and landing on the driver’s head ends the trip.",
+      "howTo": [
+        "Hold the right arrow or the Gas button to drive.",
+        "Hold the left arrow or the Brake button to slow down and to roll backwards.",
+        "In the air, gas lifts the nose and the brake lowers it."
+      ],
+      "facts": [
+        "Each metre is worth one point, and each full flip that lands on the wheels adds 25.",
+        "A full tank lasts 29 seconds with a pedal pressed, and about 70 seconds rolling freely.",
+        "The first can stands 61 metres from the start, and each gap is longer than the one before.",
+        "The hills keep growing until about 560 metres. After that they stay that high."
+      ],
+      "tips": [
+        "Let go of the gas just before the top of a hill. The truck then lands on both wheels.",
+        "Take a run-up. A steep slope cannot be climbed from a standstill.",
+        "Roll downhill without gas. That saves more than half of the fuel."
+      ],
+      "stuck": [
+        {
+          "q": "The truck tips over backwards on steep slopes. What helps?",
+          "a": "Full gas lifts the front wheels. Release the pedal for a moment as soon as the nose rises, or tap the brake, which pushes it down again."
+        },
+        {
+          "q": "I am stuck in a dip. How do I get out?",
+          "a": "Hold the brake to roll back up the slope behind you, then give full gas. The extra speed carries you over the top."
+        }
+      ],
+      "shots": [
+        "Past the 250 metre sign with plenty of fuel left."
+      ],
+      "aliases": [
+        "hill driving",
+        "truck"
+      ],
+      "seoDescription": "Balance a small truck over ever steeper hills and grab fuel before the tank runs dry."
+    },
+    "zh": {
+      "title": "颠簸山丘",
+      "seoTitle": "颠簸山丘：免费在线爬坡开车游戏",
+      "index": true,
+      "tagline": "开着小卡车翻过越来越陡的山坡，在油箱见底前捡到油桶。",
+      "description": "只有两个踏板：油门和刹车。在地面上它们控制前进后退，在空中则控制车身倾斜。山坡一开始很平缓，后来越来越高，油桶之间也越隔越远。司机脑袋着地，旅程就结束了。",
+      "howTo": [
+        "按住右方向键或“油门”按钮前进。",
+        "按住左方向键或“刹车”按钮减速，也可以倒车。",
+        "在空中，油门让车头抬起，刹车让车头压低。"
+      ],
+      "facts": [
+        "每米得 1 分，空翻一整圈并用车轮着地再加 25 分。",
+        "踩着踏板时一箱油能用 29 秒，松开滑行约 70 秒。",
+        "第一个油桶在起点后 61 米，之后的间隔一次比一次长。",
+        "山坡会一直升高到 560 米左右，之后保持那个高度。"
+      ],
+      "tips": [
+        "快到坡顶时松开油门，车子就能两轮同时落地。",
+        "先助跑再上坡，陡坡从静止是爬不上去的。",
+        "下坡时松开油门滑行，能省下一半以上的油。"
+      ],
+      "stuck": [
+        {
+          "q": "上陡坡时车总往后翻，怎么办？",
+          "a": "油门踩死会让前轮抬起。车头一翘就松一下油门，或者点一下刹车，把车头压回去。"
+        },
+        {
+          "q": "卡在坑里出不来怎么办？",
+          "a": "按住刹车，倒回身后的坡上，再踩满油门。多出来的速度能带你冲过坡顶。"
+        }
+      ],
+      "shots": [
+        "驶过 250 米路牌，油还很充足。"
+      ],
+      "aliases": [
+        "爬坡",
+        "越野车"
+      ],
+      "seoDescription": "开着小卡车翻过越来越陡的山坡，在油箱见底前捡到油桶。每米得 1 分，空翻一整圈并用车轮着地再加 25 分。踩着踏板时一箱油能用 29 秒，松开滑行约 70 秒。第一个油桶在起点后 61 米，之后的间隔一次比一次长。"
+    },
+    "ja": {
+      "title": "でこぼこヒルズ",
+      "seoTitle": "でこぼこヒルズ：無料の坂道ドライブゲーム",
+      "index": true,
+      "tagline": "小さなトラックでどんどん急になる丘を越え、燃料が切れる前に缶を取ろう。",
+      "description": "使うのはアクセルとブレーキの2つだけ。地面では前後に進み、空中では車体を傾けます。丘は最初なだらかですが次第に高くなり、燃料缶の間隔も広がっていきます。運転手の頭が地面につくと終わりです。",
+      "howTo": [
+        "右矢印キーか「アクセル」ボタンを押し続けると進みます。",
+        "左矢印キーか「ブレーキ」ボタンで減速し、そのまま後ろにも進めます。",
+        "空中ではアクセルで前が上がり、ブレーキで前が下がります。"
+      ],
+      "facts": [
+        "1メートルで1点。空中で1回転してタイヤで着地すると25点増えます。",
+        "満タンの燃料は、ペダルを踏み続けると29秒、惰性なら約70秒もちます。",
+        "最初の缶はスタートから61メートル。間隔は毎回長くなります。",
+        "丘は約560メートルまで高くなり、その後は同じ高さが続きます。"
+      ],
+      "tips": [
+        "丘の頂上の少し手前でアクセルを離すと、両輪で着地できます。",
+        "助走をつけましょう。急な坂は止まった状態からは登れません。",
+        "下り坂ではアクセルを離しましょう。燃料を半分以上節約できます。"
+      ],
+      "stuck": [
+        {
+          "q": "急な坂で後ろにひっくり返ります。どうすれば？",
+          "a": "アクセル全開だと前輪が浮きます。前が上がり始めたら少し離すか、ブレーキを軽く踏んで前を下げましょう。"
+        },
+        {
+          "q": "くぼみから出られません。",
+          "a": "ブレーキを押し続けて後ろの坂を少し登り、それからアクセルを全開にします。勢いで頂上を越えられます。"
+        }
+      ],
+      "shots": [
+        "250メートルの看板を通過。燃料はまだ十分です。"
+      ],
+      "aliases": [
+        "坂道",
+        "ドライブ"
+      ],
+      "seoDescription": "小さなトラックでどんどん急になる丘を越え、燃料が切れる前に缶を取ろう。1メートルで1点。空中で1回転してタイヤで着地すると25点増えます。満タンの燃料は、ペダルを踏み続けると29秒、惰性なら約70秒もちます。"
+    },
+    "es": {
+      "title": "Colinas Locas",
+      "seoTitle": "Colinas Locas: juego gratis de manejar en colinas",
+      "index": true,
+      "tagline": "Lleva una camioneta por colinas cada vez más altas y junta gasolina antes de quedarte sin nada.",
+      "description": "Solo hay dos pedales: acelerador y freno. En el suelo mueven la camioneta; en el aire la inclinan. Las colinas empiezan suaves y luego crecen, los bidones están cada vez más lejos, y si el conductor cae de cabeza se termina el viaje.",
+      "howTo": [
+        "Mantén la flecha derecha o el botón Acelerar para avanzar.",
+        "Mantén la flecha izquierda o el botón Frenar para bajar la velocidad y también para retroceder.",
+        "En el aire, acelerar levanta la trompa y frenar la baja."
+      ],
+      "facts": [
+        "Cada metro vale un punto, y cada vuelta completa que cae sobre las ruedas suma 25.",
+        "Un tanque lleno dura 29 segundos con un pedal pisado y unos 70 si dejas rodar la camioneta.",
+        "El primer bidón está a 61 metros de la salida, y cada tramo es más largo que el anterior.",
+        "Las colinas crecen hasta los 560 metros más o menos. Después se quedan así de altas."
+      ],
+      "tips": [
+        "Suelta el acelerador justo antes de la cima. Así caes sobre las dos ruedas.",
+        "Toma impulso: una cuesta empinada no se sube desde parado.",
+        "Baja sin acelerar. Ahorras más de la mitad de la gasolina."
+      ],
+      "stuck": [
+        {
+          "q": "La camioneta se da vuelta hacia atrás en las cuestas. ¿Qué hago?",
+          "a": "Acelerar a fondo levanta las ruedas delanteras. Suelta el pedal un momento apenas suba la trompa, o toca el freno para bajarla."
+        },
+        {
+          "q": "Me quedé en un pozo. ¿Cómo salgo?",
+          "a": "Mantén el freno para retroceder por la cuesta de atrás y luego acelera a fondo. Ese impulso te lleva por encima de la cima."
+        }
+      ],
+      "shots": [
+        "Pasando el cartel de 250 metros con gasolina de sobra."
+      ],
+      "aliases": [
+        "colinas",
+        "camioneta"
+      ],
+      "seoDescription": "Lleva una camioneta por colinas cada vez más altas y junta gasolina antes de quedarte sin nada."
+    },
+    "pt": {
+      "title": "Morros Malucos",
+      "seoTitle": "Morros Malucos: jogo grátis de dirigir nos morros",
+      "index": true,
+      "tagline": "Leve uma caminhonete por morros cada vez mais altos e pegue gasolina antes que o tanque seque.",
+      "description": "São só dois pedais: acelerador e freio. No chão eles movem a caminhonete; no ar, inclinam. Os morros começam suaves e depois crescem, os galões ficam cada vez mais distantes, e se o motorista cair de cabeça a viagem acaba.",
+      "howTo": [
+        "Segure a seta para a direita ou o botão Acelerar para andar.",
+        "Segure a seta para a esquerda ou o botão Frear para reduzir e também para dar ré.",
+        "No ar, acelerar levanta a frente e frear abaixa."
+      ],
+      "facts": [
+        "Cada metro vale um ponto, e cada volta completa que termina sobre as rodas dá mais 25.",
+        "Um tanque cheio dura 29 segundos com um pedal pressionado e cerca de 70 deixando rolar.",
+        "O primeiro galão fica a 61 metros da largada, e cada intervalo é maior que o anterior.",
+        "Os morros crescem até uns 560 metros. Depois ficam sempre dessa altura."
+      ],
+      "tips": [
+        "Solte o acelerador pouco antes do topo. Assim você cai sobre as duas rodas.",
+        "Pegue embalo: não dá para subir uma ladeira íngreme saindo do zero.",
+        "Desça sem acelerar. Isso poupa mais da metade da gasolina."
+      ],
+      "stuck": [
+        {
+          "q": "A caminhonete vira para trás nas ladeiras. O que fazer?",
+          "a": "Acelerar tudo levanta as rodas da frente. Solte o pedal por um instante quando a frente subir, ou toque no freio para abaixá-la."
+        },
+        {
+          "q": "Fiquei preso num buraco. Como saio?",
+          "a": "Segure o freio para subir de ré a ladeira de trás e depois acelere tudo. O embalo leva você por cima do topo."
+        }
+      ],
+      "shots": [
+        "Passando da placa de 250 metros com gasolina de sobra."
+      ],
+      "aliases": [
+        "morros",
+        "caminhonete"
+      ],
+      "seoDescription": "Leve uma caminhonete por morros cada vez mais altos e pegue gasolina antes que o tanque seque."
+    }
+  }
+}

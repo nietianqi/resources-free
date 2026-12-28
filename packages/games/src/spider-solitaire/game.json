@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "cards",
+    "classic",
+    "solitaire"
+  ],
+  "added": "2026-12-28",
+  "rank": 26,
+  "color": "#1f3d63",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Spider Solitaire",
+      "seoTitle": "Spider Solitaire: Free, with 1, 2 or 4 Suits",
+      "index": true,
+      "tagline": "Build eight runs from king to ace. Start with one suit, dare four later.",
+      "description": "The well-known patience with two decks and ten columns. Cards go on any card one higher, but only a run of a single suit moves as a whole. A full run from king to ace leaves the table. With one suit most deals can be won, with four it takes real planning. Undo works as far back as you like, and the game is saved while you play.",
+      "howTo": [
+        "Tap a card to send it to the best place, or drag it onto a card one higher.",
+        "Several cards move together only when they are one suit in order.",
+        "No move left? Tap the pile at the top right to deal one new card on every column."
+      ],
+      "facts": [
+        "104 cards are in play: 54 lie on the table, 50 wait in the pile for five more rows.",
+        "A new row can only be dealt while no column is empty.",
+        "Easy uses one suit, medium two and hard four.",
+        "The hint button first shows moves that join a suit or turn up a card."
+      ],
+      "tips": [
+        "Uncover the hidden cards first, starting with the shortest columns.",
+        "Fill an empty column with care. It is your best tool for sorting mixed runs.",
+        "Prefer moves within one suit, even when another card fits as well."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not move the whole row of cards?",
+          "a": "Because it mixes suits. Such cards are shown in grey. Move the lower part to a matching card or an empty column first."
+        },
+        {
+          "q": "The pile does not deal. What is wrong?",
+          "a": "One of the columns is empty. Put any card there, a king is best, and tap the pile again."
+        }
+      ],
+      "shots": [
+        "One suit after three moves: the 6 lies on its 7 and the jack on its queen."
+      ],
+      "aliases": [
+        "patience",
+        "card game"
+      ],
+      "seoDescription": "Build eight runs from king to ace. Start with one suit, dare four later. 104 cards are in play: 54 lie on the table, 50 wait in the pile for five more rows."
+    },
+    "zh": {
+      "title": "蜘蛛纸牌",
+      "seoTitle": "蜘蛛纸牌：免费在线玩，单色、双色、四色可选",
+      "index": true,
+      "tagline": "从 K 到 A 凑齐八组。先玩单色，再挑战四色。",
+      "description": "大家熟悉的纸牌接龙，两副牌、十列。牌可以放在任何大一点的牌上，但只有同花色的顺子才能整组移动。从 K 到 A 凑齐一组就会收走。单色大多能通关，四色则要认真规划。撤销可以一路退回去，进度也会自动保存。",
+      "howTo": [
+        "点一张牌，它会去最合适的位置；也可以拖到大一点的牌上。",
+        "几张牌只有同花色且连续时才能一起移动。",
+        "没有可走的牌时，点右上角的牌堆，给每列各发一张新牌。"
+      ],
+      "facts": [
+        "一共 104 张牌，54 张在桌上，50 张在牌堆里，还能发五次。",
+        "只要有空列，就不能发新牌。",
+        "简单是单色，中等是双色，困难是四色。",
+        "“提示”会优先指出能接成同花色或翻开暗牌的走法。"
+      ],
+      "tips": [
+        "先从最短的列开始，尽快翻开暗牌。",
+        "空列要慎用，它是整理混色牌的最好工具。",
+        "同花色能接时优先接，哪怕别的牌也放得下。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么整串牌移不动？",
+          "a": "因为里面混了不同花色，这些牌会显示成灰色。先把下面那部分移到合适的牌上或空列里。"
+        },
+        {
+          "q": "点牌堆没反应，怎么回事？",
+          "a": "有一列是空的。先放一张牌过去，最好是 K，再点牌堆。"
+        }
+      ],
+      "shots": [
+        "单色局走了三步：6 接在 7 上，J 接在 Q 上。"
+      ],
+      "aliases": [
+        "纸牌",
+        "接龙"
+      ],
+      "seoDescription": "从 K 到 A 凑齐八组。先玩单色，再挑战四色。一共 104 张牌，54 张在桌上，50 张在牌堆里，还能发五次。只要有空列，就不能发新牌。简单是单色，中等是双色，困难是四色。"
+    },
+    "ja": {
+      "title": "スパイダーソリティア",
+      "seoTitle": "スパイダーソリティア：無料、1・2・4スート対応",
+      "index": true,
+      "tagline": "KからAまでの列を8組作ろう。まずは1スート、慣れたら4スートへ。",
+      "description": "2組のトランプと10列で遊ぶ、おなじみのひとり遊びです。カードは1つ大きいカードの上なら何にでも置けますが、まとめて動かせるのは同じスートの続きだけ。KからAまでそろうと場から消えます。1スートならほとんどの配置で勝てますが、4スートはよく考える必要があります。何手でも戻せて、途中経過も保存されます。",
+      "howTo": [
+        "カードをタップすると最適な場所へ動きます。1つ大きいカードの上へドラッグもできます。",
+        "複数枚をまとめて動かせるのは、同じスートで順に並んでいるときだけです。",
+        "動かせなくなったら右上の山札をタップし、各列に1枚ずつ配ります。"
+      ],
+      "facts": [
+        "カードは104枚。54枚が場に、50枚が山札にあり、あと5回配れます。",
+        "空の列があるあいだは、新しく配れません。",
+        "初級は1スート、中級は2スート、上級は4スートです。",
+        "ヒントは、同じスートをつなぐ手や伏せ札を開く手を優先して示します。"
+      ],
+      "tips": [
+        "まず短い列から伏せ札を開いていきましょう。",
+        "空の列は大切に。混ざった列を整理する一番の道具です。",
+        "ほかに置けるカードがあっても、同じスートへの移動を優先しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "続いているのにまとめて動かせません。",
+          "a": "スートが混ざっているからです。そのカードは灰色で表示されます。先に下の部分を別のカードか空の列へ移しましょう。"
+        },
+        {
+          "q": "山札をタップしても配られません。",
+          "a": "空の列があります。どれか1枚、できればKを置いてから、もう一度山札をタップしてください。"
+        }
+      ],
+      "shots": [
+        "1スートで3手進んだところ。6は7の上、JはQの上に並びました。"
+      ],
+      "aliases": [
+        "トランプ",
+        "カードゲーム"
+      ],
+      "seoDescription": "KからAまでの列を8組作ろう。まずは1スート、慣れたら4スートへ。カードは104枚。54枚が場に、50枚が山札にあり、あと5回配れます。空の列があるあいだは、新しく配れません。"
+    },
+    "es": {
+      "title": "Solitario Spider",
+      "seoTitle": "Solitario Spider gratis con 1, 2 o 4 palos",
+      "index": true,
+      "tagline": "Arma ocho escaleras de rey a as. Empieza con un palo y atrévete con cuatro.",
+      "description": "El conocido solitario de dos mazos y diez columnas. Una carta va sobre cualquiera que sea un punto mayor, pero solo una escalera del mismo palo se mueve entera. Al completarla de rey a as, sale de la mesa. Con un palo se gana casi siempre; con cuatro hay que planear de verdad. Puedes deshacer cuantas jugadas quieras y la partida se guarda sola.",
+      "howTo": [
+        "Toca una carta para mandarla al mejor lugar, o arrástrala sobre una carta un punto mayor.",
+        "Varias cartas se mueven juntas solo si son del mismo palo y van en orden.",
+        "¿No hay jugadas? Toca el mazo de arriba a la derecha para repartir una carta en cada columna."
+      ],
+      "facts": [
+        "Se juega con 104 cartas: 54 en la mesa y 50 en el mazo, para cinco filas más.",
+        "No se puede repartir mientras haya una columna vacía.",
+        "Fácil usa un palo, medio dos y difícil cuatro.",
+        "La pista muestra primero jugadas que unen un palo o descubren una carta."
+      ],
+      "tips": [
+        "Descubre primero las cartas tapadas, empezando por las columnas más cortas.",
+        "Cuida las columnas vacías. Son la mejor herramienta para ordenar escaleras mezcladas.",
+        "Prefiere las jugadas del mismo palo, aunque otra carta también sirva."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo mover toda la escalera?",
+          "a": "Porque mezcla palos. Esas cartas se ven en gris. Primero lleva la parte de abajo a otra carta que sirva o a una columna vacía."
+        },
+        {
+          "q": "El mazo no reparte. ¿Qué pasa?",
+          "a": "Hay una columna vacía. Pon ahí cualquier carta, mejor un rey, y toca el mazo otra vez."
+        }
+      ],
+      "shots": [
+        "Un palo, tres jugadas: el 6 quedó sobre el 7 y la J sobre la Q."
+      ],
+      "aliases": [
+        "cartas",
+        "solitario araña"
+      ],
+      "seoDescription": "Arma ocho escaleras de rey a as. Empieza con un palo y atrévete con cuatro. Se juega con 104 cartas: 54 en la mesa y 50 en el mazo, para cinco filas más."
+    },
+    "pt": {
+      "title": "Paciência Spider",
+      "seoTitle": "Paciência Spider grátis com 1, 2 ou 4 naipes",
+      "index": true,
+      "tagline": "Monte oito sequências de rei a ás. Comece com um naipe e depois encare quatro.",
+      "description": "A conhecida paciência com dois baralhos e dez colunas. Uma carta vai sobre qualquer outra um ponto maior, mas só uma sequência do mesmo naipe anda inteira. Completa de rei a ás, ela sai da mesa. Com um naipe quase sempre dá para vencer; com quatro é preciso planejar de verdade. Dá para desfazer quantas jogadas quiser, e o jogo se salva sozinho.",
+      "howTo": [
+        "Toque numa carta para mandá-la ao melhor lugar, ou arraste-a para uma carta um ponto maior.",
+        "Várias cartas andam juntas só quando são do mesmo naipe e estão em ordem.",
+        "Sem jogadas? Toque no monte no alto à direita para dar uma carta nova a cada coluna."
+      ],
+      "facts": [
+        "São 104 cartas: 54 na mesa e 50 no monte, para mais cinco fileiras.",
+        "Não dá para distribuir enquanto houver uma coluna vazia.",
+        "O fácil usa um naipe, o médio dois e o difícil quatro.",
+        "A dica mostra primeiro jogadas que juntam um naipe ou viram uma carta."
+      ],
+      "tips": [
+        "Vire primeiro as cartas fechadas, começando pelas colunas mais curtas.",
+        "Use bem a coluna vazia. É a melhor ferramenta para arrumar sequências misturadas.",
+        "Prefira jogadas do mesmo naipe, mesmo quando outra carta também serve."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não consigo mover a sequência inteira?",
+          "a": "Porque ela mistura naipes. Essas cartas aparecem em cinza. Leve primeiro a parte de baixo para outra carta que sirva ou para uma coluna vazia."
+        },
+        {
+          "q": "O monte não distribui. O que houve?",
+          "a": "Há uma coluna vazia. Ponha ali qualquer carta, de preferência um rei, e toque no monte de novo."
+        }
+      ],
+      "shots": [
+        "Um naipe, três jogadas: o 6 ficou sobre o 7 e o J sobre a Q."
+      ],
+      "aliases": [
+        "cartas",
+        "paciência aranha"
+      ],
+      "seoDescription": "Monte oito sequências de rei a ás. Comece com um naipe e depois encare quatro. São 104 cartas: 54 na mesa e 50 no monte, para mais cinco fileiras."
+    }
+  }
+}

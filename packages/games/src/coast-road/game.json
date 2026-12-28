@@ -1,0 +1,228 @@
+{
+  "status": "published",
+  "category": "racing",
+  "tags": [
+    "cars",
+    "retro",
+    "reflex"
+  ],
+  "added": "2026-12-28",
+  "rank": 28,
+  "color": "#1d3a5c",
+  "scoreOrder": "high",
+  "input": [
+    "keyboard",
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Coast Road",
+      "seoTitle": "Coast Road: Free Retro Racing Game Against the Clock",
+      "index": true,
+      "tagline": "Race along the sea, slip past the traffic and reach the next checkpoint in time.",
+      "description": "A road race in the style of the old arcades, seen from behind the car. The road bends and rolls along the coast, slower cars are in the way, and the clock runs down. Every checkpoint gives you new seconds, but fewer each time, so the clean line through the bends decides how far you get.",
+      "howTo": [
+        "The car speeds up by itself. Steer with the left and right arrows, or hold a finger to the left or right of the middle.",
+        "Brake with the down arrow, with Space or with the Brake button.",
+        "Cross the white line at each checkpoint before the time is up."
+      ],
+      "facts": [
+        "You start with 40 seconds, and there is a checkpoint every 1,200 metres.",
+        "The first checkpoint adds 26 seconds. From the seventh on it is always 20.",
+        "Each metre is worth one point, each car you pass twenty.",
+        "The road is the same on every drive. Only the traffic changes."
+      ],
+      "tips": [
+        "Move to the inside before the bend begins, because the car is pushed outwards at speed.",
+        "Keep off the sand. It takes most of your speed within a second or two.",
+        "Learn the first stages by heart. The bends always come in the same order."
+      ],
+      "stuck": [
+        {
+          "q": "Why does the car slide out of the bend?",
+          "a": "The faster you drive, the harder a bend pushes you outwards. Steer early towards the inside, and tap the brake in the tightest bends."
+        },
+        {
+          "q": "How much does a crash cost?",
+          "a": "You drop well below the speed of the car you hit and need a few seconds to recover. For a second and a half after that nothing can hit you, so use the time to change lanes."
+        }
+      ],
+      "shots": [
+        "Flat out on the first stage, with slower traffic ahead."
+      ],
+      "aliases": [
+        "racing game",
+        "retro racer"
+      ],
+      "seoDescription": "Race along the sea, slip past the traffic and reach the next checkpoint in time. You start with 40 seconds, and there is a checkpoint every 1,200 metres."
+    },
+    "zh": {
+      "title": "海岸公路",
+      "seoTitle": "海岸公路：免费在线复古限时赛车游戏",
+      "index": true,
+      "tagline": "沿着海边飞驰，超过前车，赶在时间用完前冲过下一个检查点。",
+      "description": "老街机风格的公路赛车，视角在车后。公路沿着海岸转弯起伏，前面有慢车挡路，倒计时一直在走。每过一个检查点都会加时间，但一次比一次少，能跑多远就看弯道走得干不干净。",
+      "howTo": [
+        "车子会自动加速。用左右方向键转向，或把手指按在画面中线的左侧或右侧。",
+        "按下方向键、空格或“刹车”按钮减速。",
+        "在时间用完前冲过每个检查点的白线。"
+      ],
+      "facts": [
+        "开局有 40 秒，每 1200 米有一个检查点。",
+        "第一个检查点加 26 秒，从第七个起固定加 20 秒。",
+        "每米得 1 分，每超一辆车得 20 分。",
+        "每次的路线完全相同，只有车流会变。"
+      ],
+      "tips": [
+        "入弯前先靠内侧，因为高速时车会被甩向外侧。",
+        "别开上沙地，一两秒就会丢掉大半速度。",
+        "把前几段路背下来，弯道的顺序永远不变。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么转弯时车总往外滑？",
+          "a": "车速越快，弯道把车往外推的力就越大。提前往内侧打方向，遇到最急的弯点一下刹车。"
+        },
+        {
+          "q": "撞车会损失多少？",
+          "a": "车速会降到比被撞的车还慢得多，要几秒才能恢复。之后一秒半内不会再被撞，趁这段时间换车道。"
+        }
+      ],
+      "shots": [
+        "第一赛段全速前进，前方有慢车。"
+      ],
+      "aliases": [
+        "赛车",
+        "复古赛车"
+      ],
+      "seoDescription": "沿着海边飞驰，超过前车，赶在时间用完前冲过下一个检查点。开局有 40 秒，每 1200 米有一个检查点。第一个检查点加 26 秒，从第七个起固定加 20 秒。每米得 1 分，每超一辆车得 20 分。"
+    },
+    "ja": {
+      "title": "コーストロード",
+      "seoTitle": "コーストロード：無料レトロレースゲーム",
+      "index": true,
+      "tagline": "海沿いを走り、車を追い抜き、時間内に次のチェックポイントを目指そう。",
+      "description": "昔のゲームセンター風の、車を後ろから見るレースゲームです。海岸の道は曲がりくねって上下し、遅い車が行く手をふさぎ、時間は減り続けます。チェックポイントごとに時間が増えますが、その量はだんだん少なくなります。カーブをきれいに抜けられるかが勝負です。",
+      "howTo": [
+        "車は自動で加速します。左右の矢印キーで曲がるか、画面中央より左か右に指を置きます。",
+        "下矢印キー、スペース、「ブレーキ」ボタンで減速します。",
+        "時間が切れる前に、チェックポイントの白い線を越えましょう。"
+      ],
+      "facts": [
+        "最初の持ち時間は40秒で、1,200メートルごとにチェックポイントがあります。",
+        "最初のチェックポイントで26秒増え、7つ目からはいつも20秒です。",
+        "1メートルで1点、1台追い抜くと20点です。",
+        "道は毎回同じです。変わるのはほかの車だけです。"
+      ],
+      "tips": [
+        "速いほど外へ押されるので、カーブの前に内側へ寄りましょう。",
+        "砂地には入らないこと。1、2秒で速度の大半を失います。",
+        "最初の区間は覚えてしまいましょう。カーブの順番はいつも同じです。"
+      ],
+      "stuck": [
+        {
+          "q": "カーブで外へふくらむのはなぜ？",
+          "a": "速度が高いほど、カーブで外へ押す力が強くなります。早めに内側へハンドルを切り、きついカーブでは軽くブレーキをかけましょう。"
+        },
+        {
+          "q": "ぶつかるとどれくらい損をしますか？",
+          "a": "ぶつかった車よりずっと遅くなり、戻るまで数秒かかります。その後1秒半はぶつからないので、その間に車線を変えましょう。"
+        }
+      ],
+      "shots": [
+        "最初の区間を全速力で走行中。前には遅い車がいます。"
+      ],
+      "aliases": [
+        "レース",
+        "レトロレース"
+      ],
+      "seoDescription": "海沿いを走り、車を追い抜き、時間内に次のチェックポイントを目指そう。最初の持ち時間は40秒で、1,200メートルごとにチェックポイントがあります。最初のチェックポイントで26秒増え、7つ目からはいつも20秒です。"
+    },
+    "es": {
+      "title": "Ruta Costera",
+      "seoTitle": "Ruta Costera: juego de carreras retro gratis",
+      "index": true,
+      "tagline": "Corre junto al mar, esquiva el tráfico y llega a tiempo al siguiente control.",
+      "description": "Una carrera de carretera al estilo de los viejos arcades, vista desde atrás del auto. La ruta gira y ondula junto a la costa, hay autos más lentos en el camino y el reloj no se detiene. Cada control te da segundos nuevos, pero cada vez menos, así que todo depende de tomar bien las curvas.",
+      "howTo": [
+        "El auto acelera solo. Gira con las flechas izquierda y derecha, o apoya el dedo a la izquierda o a la derecha del centro.",
+        "Frena con la flecha abajo, con Espacio o con el botón Frenar.",
+        "Cruza la línea blanca de cada control antes de que se acabe el tiempo."
+      ],
+      "facts": [
+        "Empiezas con 40 segundos y hay un control cada 1200 metros.",
+        "El primer control suma 26 segundos. Desde el séptimo siempre son 20.",
+        "Cada metro vale un punto y cada auto que pasas, veinte.",
+        "La ruta es igual en cada partida. Solo cambia el tráfico."
+      ],
+      "tips": [
+        "Ponte del lado interior antes de la curva, porque a gran velocidad el auto se va hacia afuera.",
+        "No pises la arena: en uno o dos segundos pierdes casi toda la velocidad.",
+        "Aprende de memoria las primeras etapas. Las curvas siempre vienen en el mismo orden."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué el auto se sale en las curvas?",
+          "a": "Cuanto más rápido vas, más te empuja la curva hacia afuera. Gira temprano hacia adentro y toca el freno en las más cerradas."
+        },
+        {
+          "q": "¿Cuánto cuesta un choque?",
+          "a": "Quedas mucho más lento que el auto que chocaste y tardas unos segundos en recuperarte. Durante un segundo y medio nada te puede golpear: úsalo para cambiar de carril."
+        }
+      ],
+      "shots": [
+        "A fondo en la primera etapa, con tráfico más lento adelante."
+      ],
+      "aliases": [
+        "carreras",
+        "autos"
+      ],
+      "seoDescription": "Corre junto al mar, esquiva el tráfico y llega a tiempo al siguiente control. Empiezas con 40 segundos y hay un control cada 1200 metros."
+    },
+    "pt": {
+      "title": "Estrada Costeira",
+      "seoTitle": "Estrada Costeira: jogo de corrida retrô grátis",
+      "index": true,
+      "tagline": "Corra à beira-mar, passe pelo trânsito e chegue a tempo ao próximo posto.",
+      "description": "Uma corrida de estrada no estilo dos fliperamas antigos, vista de trás do carro. A pista faz curvas e ondula junto ao mar, há carros lentos no caminho e o relógio não para. Cada posto de controle dá mais segundos, só que cada vez menos, então tudo depende de fazer bem as curvas.",
+      "howTo": [
+        "O carro acelera sozinho. Vire com as setas para a esquerda e a direita, ou segure o dedo à esquerda ou à direita do centro.",
+        "Freie com a seta para baixo, com Espaço ou com o botão Frear.",
+        "Cruze a linha branca de cada posto antes que o tempo acabe."
+      ],
+      "facts": [
+        "Você começa com 40 segundos e há um posto a cada 1.200 metros.",
+        "O primeiro posto dá 26 segundos. Do sétimo em diante são sempre 20.",
+        "Cada metro vale um ponto e cada carro ultrapassado, vinte.",
+        "A estrada é igual em toda partida. Só o trânsito muda."
+      ],
+      "tips": [
+        "Vá para o lado de dentro antes da curva, porque em alta velocidade o carro é jogado para fora.",
+        "Fique longe da areia: em um ou dois segundos ela tira quase toda a velocidade.",
+        "Decore as primeiras etapas. As curvas vêm sempre na mesma ordem."
+      ],
+      "stuck": [
+        {
+          "q": "Por que o carro escapa nas curvas?",
+          "a": "Quanto mais rápido você anda, mais a curva empurra o carro para fora. Vire cedo para dentro e toque no freio nas mais fechadas."
+        },
+        {
+          "q": "Quanto custa uma batida?",
+          "a": "Você fica bem mais lento que o carro em que bateu e leva alguns segundos para se recuperar. Por um segundo e meio nada pode atingir você: aproveite para trocar de faixa."
+        }
+      ],
+      "shots": [
+        "Pé na tábua na primeira etapa, com trânsito mais lento à frente."
+      ],
+      "aliases": [
+        "corrida",
+        "carros"
+      ],
+      "seoDescription": "Corra à beira-mar, passe pelo trânsito e chegue a tempo ao próximo posto. Você começa com 40 segundos e há um posto a cada 1.200 metros."
+    }
+  }
+}

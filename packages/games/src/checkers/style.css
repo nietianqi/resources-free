@@ -1,0 +1,14 @@
+:root { --bg: #4a2f24; --panel: #6d4636; --muted: #ecd3c0; }
+.checkers { --s: min(100cqw, 100cqh, 640px); display: grid; grid-template: repeat(8, 1fr) / repeat(8, 1fr); width: var(--s); height: var(--s); padding: calc(var(--s) * 0.014); border-radius: 10px; background: #2c1a13; }
+.checkers button { position: relative; display: grid; place-items: center; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; background: #f3ddb8; cursor: default; }
+.checkers .dark { background: #a2673f; }
+.checkers .trail { background: #bf8a50; }
+.checkers .can, .checkers .next, .checkers .held { cursor: pointer; }
+.checkers i { width: 78%; height: 78%; border-radius: 50%; display: grid; place-items: center; font-style: normal; }
+.checkers .mine i { background: radial-gradient(circle, #fff8ea 0 38%, #dccba8 39% 46%, #fff8ea 47%); box-shadow: 0 calc(var(--s) * 0.007) 0 #b39c70, 0 calc(var(--s) * 0.012) 4px #0007; }
+.checkers .theirs i { background: radial-gradient(circle, #c93a32 0 38%, #8f211c 39% 46%, #c93a32 47%); box-shadow: 0 calc(var(--s) * 0.007) 0 #6f1512, 0 calc(var(--s) * 0.012) 4px #0007; }
+.checkers .king i::after { content: '♛'; font-size: calc(var(--s) * 0.062); line-height: 1; color: #a5650c; } .checkers .theirs.king i::after { color: #ffd75f; }
+.checkers .can i { outline: calc(var(--s) * 0.006) solid #ffc933; }
+.checkers .held i { transform: translateY(-6%) scale(1.06); outline: calc(var(--s) * 0.009) solid #ffc933; }
+.checkers .next i { width: 34%; height: 34%; background: #ffc933; box-shadow: none; }
+.checkers button:focus-visible { outline-offset: -3px; }

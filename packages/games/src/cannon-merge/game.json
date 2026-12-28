@@ -1,0 +1,227 @@
+{
+  "status": "published",
+  "category": "defense",
+  "tags": [
+    "merging",
+    "strategy",
+    "waves"
+  ],
+  "added": "2026-12-28",
+  "rank": 34,
+  "color": "#2f4f3b",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Cannon Merge",
+      "seoTitle": "Cannon Merge: Free Merge Tower Defense Online",
+      "index": true,
+      "tagline": "Buy cannons, join equal ones and stop endless waves on the road around your field.",
+      "description": "Twelve places, one road around them and a new wave every few seconds. Two equal cannons become one of the next level, which hits harder than both together and frees a place. Buy more, or save up? Strong cannons in the middle, or close to the entrance? The waves never end, so see how far your field holds.",
+      "howTo": [
+        "Buy a cannon with the button, or tap a free place.",
+        "Drag a cannon onto an equal one to join them. On a different one they swap places.",
+        "Instead of dragging, you can tap one cannon and then the other."
+      ],
+      "facts": [
+        "A cannon deals 2.3 times the damage of the level below, and level 12 is the highest.",
+        "The first cannon costs 20 gold. Each one after that costs 3 more.",
+        "You have ten lives. An enemy that gets through costs one, a boss five.",
+        "A boss comes at the end of every fifth wave."
+      ],
+      "tips": [
+        "Join as soon as you can. The new cannon is stronger than the two it was made of.",
+        "Put your best cannons on the right, where they reach the upper and the lower road.",
+        "Keep one or two places free, so there is always room for a new cannon."
+      ],
+      "stuck": [
+        {
+          "q": "My field is full and nothing matches. What now?",
+          "a": "You cannot buy without a free place, so the cannons you have must hold. That is why the last place is best kept for a cannon that already has a partner."
+        },
+        {
+          "q": "Is it better to buy or to join?",
+          "a": "Both. Buy while the price is low, and join each pair right away. Twelve single cannons fall around wave 14, joined ones last much longer."
+        }
+      ],
+      "shots": [
+        "Two cannons of level 2 and a single one cover the upper road in wave 3."
+      ],
+      "aliases": [
+        "merge game",
+        "cannons"
+      ],
+      "seoDescription": "Buy cannons, join equal ones and stop endless waves on the road around your field. The first cannon costs 20 gold. Each one after that costs 3 more."
+    },
+    "zh": {
+      "title": "炮塔合成",
+      "seoTitle": "炮塔合成：免费在线合成塔防游戏",
+      "index": true,
+      "tagline": "购买炮塔，合并同级炮塔，挡住沿路走来的无尽敌人。",
+      "description": "十二个位置，一条绕着它们的路，每隔几秒来一波敌人。两座同级炮塔能合成一座更高级的，比两座加起来还强，还能空出一个位置。继续买还是先攒钱？强炮放中间还是靠近入口？敌人没有尽头，看看你的阵地能守多久。",
+      "howTo": [
+        "点按钮购买炮塔，或直接点一个空位。",
+        "把炮塔拖到同级炮塔上合成；拖到不同级的炮塔上则交换位置。",
+        "不想拖动的话，先点一座炮塔，再点另一座也行。"
+      ],
+      "facts": [
+        "每升一级，伤害是上一级的 2.3 倍，最高 12 级。",
+        "第一座炮塔 20 金币，之后每座贵 3 金币。",
+        "你有十条命。漏过一个敌人扣一条，漏过首领扣五条。",
+        "每五波的末尾会来一个首领。"
+      ],
+      "tips": [
+        "能合成就马上合成，新炮塔比原来的两座加起来更强。",
+        "最强的炮塔放在右侧，上下两段路都能打到。",
+        "留一两个空位，随时有地方放新炮塔。"
+      ],
+      "stuck": [
+        {
+          "q": "位置满了又没有能合成的，怎么办？",
+          "a": "这时买不了新炮塔，只能靠现有的撑住。所以最后一个空位不要随便占掉，要留给能马上配对的炮塔。"
+        },
+        {
+          "q": "应该多买还是多合成？",
+          "a": "两样都要。价格低时多买，凑成一对就立刻合成。十二座一级炮塔大约在第 14 波失守，合成后的能守得久得多。"
+        }
+      ],
+      "shots": [
+        "第 3 波：两座 2 级炮塔和一座 1 级炮塔守着上方的路。"
+      ],
+      "aliases": [
+        "合成",
+        "大炮"
+      ],
+      "seoDescription": "购买炮塔，合并同级炮塔，挡住沿路走来的无尽敌人。每升一级，伤害是上一级的 2.3 倍，最高 12 级。第一座炮塔 20 金币，之后每座贵 3 金币。你有十条命。漏过一个敌人扣一条，漏过首领扣五条。"
+    },
+    "ja": {
+      "title": "大砲マージ",
+      "seoTitle": "大砲マージ：無料の合成タワーディフェンス",
+      "index": true,
+      "tagline": "大砲を買い、同じレベルを合体させて、終わりのない敵の波を止めよう。",
+      "description": "置ける場所は12か所、その周りを1本の道が囲み、数秒ごとに新しい波が来ます。同じレベルの大砲2つは1つ上のレベルに合体し、2つ合わせたより強くなって場所も空きます。買い足すか、ためるか。敵に終わりはないので、どこまで守れるか試しましょう。",
+      "howTo": [
+        "ボタンで大砲を買うか、空いた場所をタップします。",
+        "同じレベルの大砲に重ねると合体し、違うレベルなら場所が入れ替わります。",
+        "ドラッグの代わりに、大砲を1つずつ順にタップしてもかまいません。"
+      ],
+      "facts": [
+        "攻撃力は1つ下のレベルの2.3倍で、最高はレベル12です。",
+        "最初の大砲は20ゴールドで、買うたびに3ゴールドずつ高くなります。",
+        "ライフは10。敵を通すと1つ、ボスなら5つ減ります。",
+        "5ウェーブごとに、最後にボスが来ます。"
+      ],
+      "tips": [
+        "合体できるならすぐに。新しい大砲は元の2つより強くなります。",
+        "一番強い大砲は右側へ。上の道にも下の道にも届きます。",
+        "いつでも買えるように、1、2か所は空けておきましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "場所がいっぱいで、同じ大砲もありません。",
+          "a": "空きがないと買えないので、今の大砲で耐えるしかありません。最後の1か所は、すぐ合体できる大砲のために残しておきましょう。"
+        },
+        {
+          "q": "買うのと合体するのはどちらが大事？",
+          "a": "両方です。安いうちに買い、2つそろったらすぐ合体。レベル1が12台だけだとウェーブ14あたりで崩れますが、合体すればずっと長くもちます。"
+        }
+      ],
+      "shots": [
+        "ウェーブ3。レベル2が2台とレベル1が1台で上の道を守っています。"
+      ],
+      "aliases": [
+        "マージ",
+        "大砲"
+      ],
+      "seoDescription": "大砲を買い、同じレベルを合体させて、終わりのない敵の波を止めよう。攻撃力は1つ下のレベルの2.3倍で、最高はレベル12です。最初の大砲は20ゴールドで、買うたびに3ゴールドずつ高くなります。"
+    },
+    "es": {
+      "title": "Fusión de Cañones",
+      "seoTitle": "Fusión de Cañones: defensa de torres gratis",
+      "index": true,
+      "tagline": "Compra cañones, une los iguales y frena oleadas sin fin en el camino que rodea tu campo.",
+      "description": "Doce lugares, un camino alrededor y una oleada nueva cada pocos segundos. Dos cañones iguales forman uno del nivel siguiente, que pega más fuerte que los dos juntos y deja un lugar libre. ¿Comprar o ahorrar? Las oleadas no terminan: mira hasta dónde aguanta tu campo.",
+      "howTo": [
+        "Compra un cañón con el botón o toca un lugar libre.",
+        "Arrastra un cañón sobre otro igual para unirlos. Si son distintos, cambian de lugar.",
+        "En vez de arrastrar, puedes tocar un cañón y después el otro."
+      ],
+      "facts": [
+        "Cada nivel hace 2,3 veces el daño del anterior, y el máximo es el 12.",
+        "El primer cañón cuesta 20 de oro. Cada uno de los siguientes, 3 más.",
+        "Tienes diez vidas. Un enemigo que pasa cuesta una; un jefe, cinco.",
+        "Cada cinco oleadas llega un jefe al final."
+      ],
+      "tips": [
+        "Une apenas puedas. El cañón nuevo es más fuerte que los dos de los que salió.",
+        "Pon los mejores a la derecha, donde alcanzan el camino de arriba y el de abajo.",
+        "Deja uno o dos lugares libres para tener siempre dónde poner un cañón nuevo."
+      ],
+      "stuck": [
+        {
+          "q": "El campo está lleno y no hay dos iguales. ¿Qué hago?",
+          "a": "Sin un lugar libre no puedes comprar, así que toca resistir con lo que hay. Por eso conviene guardar el último lugar para un cañón que ya tenga pareja."
+        },
+        {
+          "q": "¿Es mejor comprar o unir?",
+          "a": "Las dos cosas. Compra mientras es barato y une cada pareja enseguida. Doce cañones sueltos caen cerca de la oleada 14; unidos duran mucho más."
+        }
+      ],
+      "shots": [
+        "Dos cañones de nivel 2 y uno suelto cubren el camino de arriba en la oleada 3."
+      ],
+      "aliases": [
+        "fusionar",
+        "cañones"
+      ],
+      "seoDescription": "Compra cañones, une los iguales y frena oleadas sin fin en el camino que rodea tu campo. Cada nivel hace 2,3 veces el daño del anterior, y el máximo es el 12."
+    },
+    "pt": {
+      "title": "Fusão de Canhões",
+      "seoTitle": "Fusão de Canhões: defesa de torres grátis",
+      "index": true,
+      "tagline": "Compre canhões, junte os iguais e segure ondas sem fim na estrada em volta do campo.",
+      "description": "Doze lugares, uma estrada em volta e uma onda nova a cada poucos segundos. Dois canhões iguais viram um do nível seguinte, que bate mais forte que os dois juntos e libera um lugar. Comprar ou economizar? As ondas não acabam: veja até onde seu campo aguenta.",
+      "howTo": [
+        "Compre um canhão pelo botão ou toque num lugar livre.",
+        "Arraste um canhão sobre outro igual para juntá-los. Se forem diferentes, eles trocam de lugar.",
+        "Em vez de arrastar, você pode tocar num canhão e depois no outro."
+      ],
+      "facts": [
+        "Cada nível causa 2,3 vezes o dano do anterior, e o máximo é o 12.",
+        "O primeiro canhão custa 20 de ouro. Cada um dos seguintes custa 3 a mais.",
+        "Você tem dez vidas. Um inimigo que passa custa uma; um chefe, cinco.",
+        "A cada cinco ondas vem um chefe no final."
+      ],
+      "tips": [
+        "Junte assim que der. O canhão novo é mais forte que os dois que o formaram.",
+        "Ponha os melhores à direita, onde alcançam a estrada de cima e a de baixo.",
+        "Deixe um ou dois lugares livres para sempre caber um canhão novo."
+      ],
+      "stuck": [
+        {
+          "q": "O campo está cheio e não há dois iguais. E agora?",
+          "a": "Sem lugar livre não dá para comprar, então é resistir com o que há. Por isso, guarde o último lugar para um canhão que já tenha par."
+        },
+        {
+          "q": "É melhor comprar ou juntar?",
+          "a": "Os dois. Compre enquanto está barato e junte cada par na hora. Doze canhões soltos caem perto da onda 14; juntos, duram muito mais."
+        }
+      ],
+      "shots": [
+        "Dois canhões de nível 2 e um solto cobrem a estrada de cima na onda 3."
+      ],
+      "aliases": [
+        "juntar",
+        "canhões"
+      ],
+      "seoDescription": "Compre canhões, junte os iguais e segure ondas sem fim na estrada em volta do campo. Cada nível causa 2,3 vezes o dano do anterior, e o máximo é o 12."
+    }
+  }
+}

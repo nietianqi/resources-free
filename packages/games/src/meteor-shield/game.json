@@ -1,0 +1,228 @@
+{
+  "status": "published",
+  "category": "defense",
+  "tags": [
+    "shooting",
+    "retro",
+    "waves"
+  ],
+  "added": "2026-12-28",
+  "rank": 36,
+  "color": "#0f1530",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Meteor Shield",
+      "seoTitle": "Meteor Shield: Free Retro Defense Game Online",
+      "index": true,
+      "tagline": "Tap the sky, let rockets burst in front of the meteors and save six houses.",
+      "description": "Meteors fall towards a small town at night. Tap a spot, and the nearest base sends a rocket there. The blast grows, hangs in the air for a moment and takes every meteor that touches it. Rockets are limited, so one well-placed blast is worth more than five hasty ones.",
+      "howTo": [
+        "Tap or click where a rocket should burst.",
+        "On a keyboard, move the cross with the arrows and fire with Space.",
+        "The game goes on as long as one of the six houses is standing."
+      ],
+      "facts": [
+        "Each of the three bases has ten rockets per wave. The nearest one that still has rockets fires.",
+        "A blast lasts one second, and every meteor caught in it sets off a blast of its own.",
+        "A meteor is worth 25 points. After the wave each house brings 100 and each rocket left 5.",
+        "From wave 3 on, some meteors split into three. After every third wave one house is rebuilt."
+      ],
+      "tips": [
+        "Aim ahead of the meteor. The rocket needs time to get there.",
+        "Wait until two meteors come close to each other, then take both with one blast.",
+        "Protect the outer bases. When one is hit, its rockets are gone until the next wave."
+      ],
+      "stuck": [
+        {
+          "q": "My rockets always burst behind the meteor. Why?",
+          "a": "The rocket flies to the point you tapped, and the meteor moves on meanwhile. Tap about a finger’s width further along its path, more for high targets."
+        },
+        {
+          "q": "I run out of rockets in the later waves. What helps?",
+          "a": "Thirty rockets have to last for the whole wave. Leave meteors alone that fall on rubble, and shoot where several paths cross."
+        }
+      ],
+      "shots": [
+        "Three blasts hang in the sky while the next rocket climbs to its mark."
+      ],
+      "aliases": [
+        "missile defense",
+        "meteors"
+      ],
+      "seoDescription": "Tap the sky, let rockets burst in front of the meteors and save six houses."
+    },
+    "zh": {
+      "title": "流星护盾",
+      "seoTitle": "流星护盾：免费在线复古拦截防御游戏",
+      "index": true,
+      "tagline": "点击夜空，让火箭在流星前方爆开，保住六座小屋。",
+      "description": "夜里，流星朝小镇落下。点一个位置，最近的基地就会往那里发射火箭。爆炸会张开并停留片刻，碰到它的流星都会被消灭。火箭数量有限，一次放得准的爆炸胜过五次慌乱的射击。",
+      "howTo": [
+        "点击希望火箭爆开的位置。",
+        "用键盘时，方向键移动准星，空格发射。",
+        "六座小屋只要还有一座没倒，游戏就继续。"
+      ],
+      "facts": [
+        "三个基地每波各有十枚火箭，由最近且还有火箭的基地发射。",
+        "爆炸持续一秒，被击中的流星会再引发一次爆炸。",
+        "每颗流星 25 分。每波结束后，每座小屋 100 分，每枚剩余火箭 5 分。",
+        "从第 3 波起，有些流星会一分为三。每过三波会重建一座小屋。"
+      ],
+      "tips": [
+        "瞄准流星的前方，火箭飞过去需要时间。",
+        "等两颗流星靠近时，用一次爆炸一起消灭。",
+        "保护两侧的基地。基地被击中后，火箭要到下一波才会补上。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么火箭总在流星后面爆炸？",
+          "a": "火箭会飞向你点的位置，而流星在这段时间里继续移动。沿它的路线再往前点大约一指宽，目标越高就要提前越多。"
+        },
+        {
+          "q": "后面几波火箭不够用怎么办？",
+          "a": "三十枚火箭要撑完整波。落向废墟的流星不用管，尽量打在几条路线交汇的地方。"
+        }
+      ],
+      "shots": [
+        "三团爆炸停在空中，下一枚火箭正飞向目标。"
+      ],
+      "aliases": [
+        "拦截",
+        "流星"
+      ],
+      "seoDescription": "点击夜空，让火箭在流星前方爆开，保住六座小屋。三个基地每波各有十枚火箭，由最近且还有火箭的基地发射。爆炸持续一秒，被击中的流星会再引发一次爆炸。每颗流星 25 分。每波结束后，每座小屋 100 分，每枚剩余火箭 5 分。"
+    },
+    "ja": {
+      "title": "メテオシールド",
+      "seoTitle": "メテオシールド：無料のレトロ迎撃ゲーム",
+      "index": true,
+      "tagline": "夜空をタップしてロケットを流星の前で爆発させ、6軒の家を守ろう。",
+      "description": "夜の小さな町に流星が落ちてきます。場所をタップすると、一番近い基地からロケットが飛びます。爆発は広がって少しの間とどまり、触れた流星をすべて消します。ロケットには限りがあるので、あわてた5発より狙いすました1発が大切です。",
+      "howTo": [
+        "ロケットを爆発させたい場所をタップかクリックします。",
+        "キーボードでは矢印キーで照準を動かし、スペースで発射します。",
+        "6軒の家が1軒でも残っていればゲームは続きます。"
+      ],
+      "facts": [
+        "3つの基地には毎ウェーブ10発ずつロケットがあり、残弾のある一番近い基地が撃ちます。",
+        "爆発は1秒続き、巻き込まれた流星も新しい爆発を起こします。",
+        "流星は1つ25点。ウェーブ後に家1軒につき100点、残ったロケット1発につき5点入ります。",
+        "ウェーブ3からは3つに分かれる流星も登場。3ウェーブごとに家が1軒建て直されます。"
+      ],
+      "tips": [
+        "流星の少し先を狙いましょう。ロケットが届くまで時間がかかります。",
+        "2つの流星が近づくのを待ち、1回の爆発でまとめて消しましょう。",
+        "両端の基地を守りましょう。壊されると次のウェーブまで撃てません。"
+      ],
+      "stuck": [
+        {
+          "q": "いつも流星の後ろで爆発してしまいます。",
+          "a": "ロケットはタップした場所へ飛び、その間も流星は進みます。進む先を指1本分ほど余分に、高い目標ならさらに先を狙いましょう。"
+        },
+        {
+          "q": "後半でロケットが足りなくなります。",
+          "a": "1ウェーブを30発でしのぐ必要があります。がれきに落ちる流星は放っておき、道筋が交わる場所を狙いましょう。"
+        }
+      ],
+      "shots": [
+        "3つの爆発が空に残り、次のロケットが目標へ向かっています。"
+      ],
+      "aliases": [
+        "迎撃",
+        "流星"
+      ],
+      "seoDescription": "夜空をタップしてロケットを流星の前で爆発させ、6軒の家を守ろう。3つの基地には毎ウェーブ10発ずつロケットがあり、残弾のある一番近い基地が撃ちます。爆発は1秒続き、巻き込まれた流星も新しい爆発を起こします。"
+    },
+    "es": {
+      "title": "Escudo de Meteoros",
+      "seoTitle": "Escudo de Meteoros: juego de defensa retro gratis",
+      "index": true,
+      "tagline": "Toca el cielo, haz estallar cohetes delante de los meteoros y salva seis casas.",
+      "description": "De noche caen meteoros sobre un pueblito. Toca un punto y la base más cercana manda un cohete hasta ahí. La explosión crece, queda un momento en el aire y se lleva todo meteoro que la toque. Los cohetes son limitados: una explosión bien puesta vale más que cinco apuradas.",
+      "howTo": [
+        "Toca o haz clic donde quieras que estalle el cohete.",
+        "Con teclado, mueve la mira con las flechas y dispara con Espacio.",
+        "El juego sigue mientras quede en pie una de las seis casas."
+      ],
+      "facts": [
+        "Cada una de las tres bases tiene diez cohetes por oleada. Dispara la más cercana que aún tenga.",
+        "La explosión dura un segundo, y cada meteoro atrapado provoca otra explosión.",
+        "Un meteoro vale 25 puntos. Al final de la oleada, cada casa suma 100 y cada cohete sobrante, 5.",
+        "Desde la oleada 3 algunos meteoros se parten en tres. Cada tres oleadas se reconstruye una casa."
+      ],
+      "tips": [
+        "Apunta por delante del meteoro. El cohete tarda en llegar.",
+        "Espera a que dos meteoros se acerquen y llévatelos con una sola explosión.",
+        "Cuida las bases de los costados. Si cae una, se queda sin cohetes hasta la próxima oleada."
+      ],
+      "stuck": [
+        {
+          "q": "Mis cohetes siempre estallan detrás del meteoro. ¿Por qué?",
+          "a": "El cohete vuela al punto que tocaste y mientras tanto el meteoro avanza. Toca un dedo más adelante en su camino, y más todavía si está alto."
+        },
+        {
+          "q": "Me quedo sin cohetes en las oleadas avanzadas. ¿Qué ayuda?",
+          "a": "Treinta cohetes tienen que alcanzar para toda la oleada. Deja pasar los meteoros que caen sobre escombros y dispara donde se cruzan varios caminos."
+        }
+      ],
+      "shots": [
+        "Tres explosiones quedan en el cielo mientras otro cohete sube a su marca."
+      ],
+      "aliases": [
+        "misiles",
+        "meteoros"
+      ],
+      "seoDescription": "Toca el cielo, haz estallar cohetes delante de los meteoros y salva seis casas. La explosión dura un segundo, y cada meteoro atrapado provoca otra explosión."
+    },
+    "pt": {
+      "title": "Escudo de Meteoros",
+      "seoTitle": "Escudo de Meteoros: jogo de defesa retrô grátis",
+      "index": true,
+      "tagline": "Toque no céu, exploda foguetes na frente dos meteoros e salve seis casas.",
+      "description": "À noite, meteoros caem sobre uma cidadezinha. Toque num ponto e a base mais próxima manda um foguete até lá. A explosão cresce, fica um instante no ar e leva todo meteoro que encostar nela. Os foguetes são limitados: uma explosão bem colocada vale mais que cinco apressadas.",
+      "howTo": [
+        "Toque ou clique onde o foguete deve explodir.",
+        "No teclado, mova a mira com as setas e atire com Espaço.",
+        "O jogo continua enquanto uma das seis casas estiver de pé."
+      ],
+      "facts": [
+        "Cada uma das três bases tem dez foguetes por onda. Atira a mais próxima que ainda tiver algum.",
+        "A explosão dura um segundo, e cada meteoro atingido provoca outra explosão.",
+        "Um meteoro vale 25 pontos. No fim da onda, cada casa dá 100 e cada foguete que sobrou, 5.",
+        "A partir da onda 3 alguns meteoros se dividem em três. A cada três ondas uma casa é reconstruída."
+      ],
+      "tips": [
+        "Mire à frente do meteoro. O foguete leva um tempo para chegar.",
+        "Espere dois meteoros se aproximarem e acabe com os dois numa só explosão.",
+        "Proteja as bases das pontas. Se uma for atingida, fica sem foguetes até a próxima onda."
+      ],
+      "stuck": [
+        {
+          "q": "Meus foguetes sempre explodem atrás do meteoro. Por quê?",
+          "a": "O foguete voa até o ponto tocado e, enquanto isso, o meteoro continua andando. Toque um dedo mais adiante no caminho dele, e mais ainda se estiver alto."
+        },
+        {
+          "q": "Fico sem foguetes nas ondas avançadas. O que ajuda?",
+          "a": "Trinta foguetes precisam durar a onda inteira. Ignore os meteoros que caem em escombros e atire onde vários caminhos se cruzam."
+        }
+      ],
+      "shots": [
+        "Três explosões pairam no céu enquanto outro foguete sobe até o alvo."
+      ],
+      "aliases": [
+        "mísseis",
+        "meteoros"
+      ],
+      "seoDescription": "Toque no céu, exploda foguetes na frente dos meteoros e salve seis casas. A explosão dura um segundo, e cada meteoro atingido provoca outra explosão."
+    }
+  }
+}

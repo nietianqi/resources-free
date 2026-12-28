@@ -1,0 +1,228 @@
+{
+  "status": "published",
+  "category": "defense",
+  "tags": [
+    "strategy",
+    "waves",
+    "lanes"
+  ],
+  "added": "2026-12-28",
+  "rank": 29,
+  "color": "#5b3a5e",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Toy Fort",
+      "seoTitle": "Toy Fort: Free Lane Defense Game, 10 Waves",
+      "index": true,
+      "tagline": "Line up toys in five lanes and keep the dust bunnies away from the shelf.",
+      "description": "Dust bunnies roll in from the right, and your toys have to stop them. Music boxes earn stars, poppers shoot, block walls hold the line, snow poppers slow everything down and party crackers clear a corner. If a lane breaks, a marble saves it, but only once.",
+      "howTo": [
+        "Pick a toy below, or press 1 to 5, then tap a free square.",
+        "Music boxes and time bring stars, and stars buy toys.",
+        "Survive ten waves without letting a dust bunny past a lane whose marble is gone."
+      ],
+      "facts": [
+        "You start with 125 stars, and 25 more arrive every nine seconds.",
+        "A music box costs 50 and pays 25 every eight seconds.",
+        "A block wall takes more than ten times as much as a popper.",
+        "Giants come in waves 5 and 10. Each unused marble is worth 100 points at the end."
+      ],
+      "tips": [
+        "Put two music boxes in the back column first. They pay for themselves within 16 seconds.",
+        "Place poppers behind walls. A popper that is not being nibbled keeps shooting.",
+        "Save a party cracker for the giants. It hits its own lane and both next to it."
+      ],
+      "stuck": [
+        {
+          "q": "The first bunny comes and I have no popper yet. Is the game lost?",
+          "a": "No. Each lane has a marble that rolls once and clears everything in it. Use the time to build in the lanes that are still quiet."
+        },
+        {
+          "q": "Why can I not place a toy although I have enough stars?",
+          "a": "Each toy needs a pause after it was placed. The dark bar on its button shows how long. Poppers are ready after four seconds, walls after sixteen."
+        }
+      ],
+      "shots": [
+        "Wave 2: poppers guard two lanes, and a block wall stands ready in the middle."
+      ],
+      "aliases": [
+        "lane defense",
+        "toys"
+      ],
+      "seoDescription": "Line up toys in five lanes and keep the dust bunnies away from the shelf. You start with 125 stars, and 25 more arrive every nine seconds."
+    },
+    "zh": {
+      "title": "玩具堡垒",
+      "seoTitle": "玩具堡垒：免费分路塔防游戏，十波进攻",
+      "index": true,
+      "tagline": "在五条路上摆好玩具，别让灰尘团滚到架子边。",
+      "description": "灰尘团从右边滚过来，要靠玩具挡住它们。音乐盒产星星，弹珠炮射击，积木墙顶住前线，雪球炮让敌人变慢，彩炮能清空一角。某条路失守时会有一颗大弹珠救场，但每条路只有一次。",
+      "howTo": [
+        "在下方选一个玩具，或按 1 到 5，再点一个空格子。",
+        "音乐盒和时间会带来星星，星星用来买玩具。",
+        "守住十波进攻，别让灰尘团通过已经没有弹珠的路。"
+      ],
+      "facts": [
+        "开局有 125 颗星星，每九秒再得 25 颗。",
+        "音乐盒售价 50，每八秒产 25 颗星星。",
+        "积木墙的耐久是弹珠炮的十倍以上。",
+        "第 5 波和第 10 波有巨型灰尘团。结束时每颗没用掉的弹珠值 100 分。"
+      ],
+      "tips": [
+        "先在最后一列放两个音乐盒，16 秒内就能回本。",
+        "弹珠炮放在积木墙后面，没被啃到就能一直射击。",
+        "留一个彩炮对付巨型灰尘团，它能打到本路和相邻两路。"
+      ],
+      "stuck": [
+        {
+          "q": "第一个灰尘团来了，我还没有弹珠炮，输定了吗？",
+          "a": "没有。每条路都有一颗弹珠，会滚出去清空整条路一次。趁这段时间在还安静的路上布置。"
+        },
+        {
+          "q": "星星够了，为什么放不了玩具？",
+          "a": "每种玩具放下后都要等一会儿，按钮上的暗条显示剩余时间。弹珠炮要 4 秒，积木墙要 16 秒。"
+        }
+      ],
+      "shots": [
+        "第 2 波：弹珠炮守着两条路，中间立着积木墙。"
+      ],
+      "aliases": [
+        "分路塔防",
+        "玩具"
+      ],
+      "seoDescription": "在五条路上摆好玩具，别让灰尘团滚到架子边。开局有 125 颗星星，每九秒再得 25 颗。音乐盒售价 50，每八秒产 25 颗星星。积木墙的耐久是弹珠炮的十倍以上。"
+    },
+    "ja": {
+      "title": "おもちゃの砦",
+      "seoTitle": "おもちゃの砦：無料のレーン防衛ゲーム、全10ウェーブ",
+      "index": true,
+      "tagline": "5つのレーンにおもちゃを並べ、ほこり玉から棚を守ろう。",
+      "description": "右から転がってくるほこり玉を、おもちゃで食い止めます。オルゴールは星をかせぎ、ポッパーは撃ち、積み木の壁は前線を支え、雪玉ポッパーは敵を遅くし、クラッカーは一角を吹き飛ばします。突破されてもビー玉が助けてくれますが、レーンごとに一度きりです。",
+      "howTo": [
+        "下のおもちゃを選ぶか1から5のキーを押し、空いたマスをタップします。",
+        "オルゴールと時間の経過で星が増え、星でおもちゃを買えます。",
+        "ビー玉のなくなったレーンを抜かれずに、10ウェーブを守りきりましょう。"
+      ],
+      "facts": [
+        "最初の星は125個で、9秒ごとに25個増えます。",
+        "オルゴールは50個で買え、8秒ごとに25個の星を出します。",
+        "積み木の壁はポッパーの10倍以上長くもちます。",
+        "ウェーブ5と10には巨大ほこり玉が来ます。使わなかったビー玉は最後に1つ100点になります。"
+      ],
+      "tips": [
+        "まず一番後ろの列にオルゴールを2つ。16秒で元が取れます。",
+        "ポッパーは壁の後ろに置きましょう。かじられない限り撃ち続けます。",
+        "クラッカーは巨大ほこり玉のために取っておきましょう。両隣のレーンにも当たります。"
+      ],
+      "stuck": [
+        {
+          "q": "ポッパーがないのに最初の敵が来ました。もう負けですか？",
+          "a": "いいえ。各レーンのビー玉が一度だけ転がり、レーン全体を片づけます。その間に静かなレーンの守りを固めましょう。"
+        },
+        {
+          "q": "星が足りているのに置けないのはなぜ？",
+          "a": "おもちゃは置いた後に待ち時間があります。ボタンの暗い帯が残り時間です。ポッパーは4秒、壁は16秒です。"
+        }
+      ],
+      "shots": [
+        "ウェーブ2。ポッパーが2レーンを守り、中央に積み木の壁が立っています。"
+      ],
+      "aliases": [
+        "レーン防衛",
+        "おもちゃ"
+      ],
+      "seoDescription": "5つのレーンにおもちゃを並べ、ほこり玉から棚を守ろう。最初の星は125個で、9秒ごとに25個増えます。オルゴールは50個で買え、8秒ごとに25個の星を出します。積み木の壁はポッパーの10倍以上長くもちます。"
+    },
+    "es": {
+      "title": "Fuerte de Juguete",
+      "seoTitle": "Fuerte de Juguete: defensa por carriles gratis",
+      "index": true,
+      "tagline": "Coloca juguetes en cinco carriles y no dejes que las pelusas lleguen a la repisa.",
+      "description": "Las pelusas ruedan desde la derecha y tus juguetes tienen que frenarlas. Las cajas de música ganan estrellas, los lanzadores disparan, los muros de bloques resisten, los lanzanieves las vuelven lentas y los petardos limpian una esquina. Si un carril cae, una canica lo salva, pero solo una vez.",
+      "howTo": [
+        "Elige un juguete abajo, o pulsa del 1 al 5, y toca una casilla libre.",
+        "Las cajas de música y el paso del tiempo dan estrellas, y con ellas compras juguetes.",
+        "Aguanta diez oleadas sin que una pelusa pase por un carril que ya no tiene canica."
+      ],
+      "facts": [
+        "Empiezas con 125 estrellas y llegan 25 más cada nueve segundos.",
+        "Una caja de música cuesta 50 y da 25 cada ocho segundos.",
+        "Un muro de bloques aguanta más de diez veces lo que un lanzador.",
+        "En las oleadas 5 y 10 llegan gigantes. Cada canica sin usar vale 100 puntos al final."
+      ],
+      "tips": [
+        "Pon primero dos cajas de música en la última columna. Se pagan solas en 16 segundos.",
+        "Coloca los lanzadores detrás de los muros. Si nadie los muerde, siguen disparando.",
+        "Guarda un petardo para los gigantes. Alcanza su carril y los dos de al lado."
+      ],
+      "stuck": [
+        {
+          "q": "Llega la primera pelusa y no tengo lanzador. ¿Perdí?",
+          "a": "No. Cada carril tiene una canica que rueda una vez y lo limpia entero. Aprovecha para construir en los carriles tranquilos."
+        },
+        {
+          "q": "¿Por qué no puedo colocar un juguete si me alcanzan las estrellas?",
+          "a": "Cada juguete necesita una pausa después de usarlo. La franja oscura del botón muestra cuánto falta: 4 segundos para el lanzador y 16 para el muro."
+        }
+      ],
+      "shots": [
+        "Oleada 2: los lanzadores cuidan dos carriles y un muro de bloques espera en el medio."
+      ],
+      "aliases": [
+        "defensa",
+        "juguetes"
+      ],
+      "seoDescription": "Coloca juguetes en cinco carriles y no dejes que las pelusas lleguen a la repisa. Empiezas con 125 estrellas y llegan 25 más cada nueve segundos."
+    },
+    "pt": {
+      "title": "Forte de Brinquedo",
+      "seoTitle": "Forte de Brinquedo: defesa por trilhas grátis",
+      "index": true,
+      "tagline": "Coloque brinquedos em cinco trilhas e não deixe as bolas de poeira chegarem à prateleira.",
+      "description": "As bolas de poeira vêm rolando da direita e seus brinquedos precisam detê-las. Caixas de música rendem estrelas, lançadores atiram, muros de blocos seguram a linha, lança-neves deixam tudo mais lento e estalinhos limpam um canto. Se uma trilha cair, uma bola de gude a salva, mas só uma vez.",
+      "howTo": [
+        "Escolha um brinquedo embaixo, ou aperte de 1 a 5, e toque numa casa livre.",
+        "As caixas de música e o tempo trazem estrelas, e com elas você compra brinquedos.",
+        "Aguente dez ondas sem deixar a poeira passar por uma trilha que já ficou sem bola de gude."
+      ],
+      "facts": [
+        "Você começa com 125 estrelas e ganha mais 25 a cada nove segundos.",
+        "Uma caixa de música custa 50 e dá 25 a cada oito segundos.",
+        "Um muro de blocos aguenta mais de dez vezes o que aguenta um lançador.",
+        "Nas ondas 5 e 10 vêm gigantes. Cada bola de gude não usada vale 100 pontos no fim."
+      ],
+      "tips": [
+        "Comece com duas caixas de música na última coluna. Elas se pagam em 16 segundos.",
+        "Ponha os lançadores atrás dos muros. Sem ninguém mordendo, eles não param de atirar.",
+        "Guarde um estalinho para os gigantes. Ele atinge a própria trilha e as duas vizinhas."
+      ],
+      "stuck": [
+        {
+          "q": "A primeira bola de poeira chegou e ainda não tenho lançador. Perdi?",
+          "a": "Não. Cada trilha tem uma bola de gude que rola uma vez e limpa tudo. Aproveite para montar a defesa nas trilhas calmas."
+        },
+        {
+          "q": "Por que não consigo colocar um brinquedo se tenho estrelas?",
+          "a": "Cada brinquedo precisa de uma pausa depois de usado. A faixa escura no botão mostra quanto falta: 4 segundos para o lançador e 16 para o muro."
+        }
+      ],
+      "shots": [
+        "Onda 2: os lançadores guardam duas trilhas e um muro de blocos espera no meio."
+      ],
+      "aliases": [
+        "defesa",
+        "brinquedos"
+      ],
+      "seoDescription": "Coloque brinquedos em cinco trilhas e não deixe as bolas de poeira chegarem à prateleira. Você começa com 125 estrelas e ganha mais 25 a cada nove segundos."
+    }
+  }
+}
