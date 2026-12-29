@@ -6,6 +6,8 @@ async function open(page: Page, slug: string) {
   await page.locator('main button.btn-sun').click();
   const game = page.frameLocator('main iframe');
   await expect(game.locator('.gp-bar')).toBeVisible();
+  // Keys only reach the game once its frame has the focus.
+  await expect.poll(() => game.locator('body').evaluate(() => document.hasFocus())).toBe(true);
   return game;
 }
 type Game = Awaited<ReturnType<typeof open>>;
