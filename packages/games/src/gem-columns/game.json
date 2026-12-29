@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "reflex",
+    "quick",
+    "colors"
+  ],
+  "added": "2026-12-29",
+  "rank": 158,
+  "color": "#33264f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Gem Columns",
+      "seoTitle": "Gem Columns: Free Falling Gem Puzzle, Match Three",
+      "index": true,
+      "tagline": "Columns of three gems fall down. Line up three of a colour in any direction.",
+      "description": "You cannot turn the falling column on its side, you only change the order of its three gems. That small limit makes a surprisingly deep puzzle of colours and chains.",
+      "howTo": [
+        "Drag left or right to move the column. Tap to change the order of its gems.",
+        "Swipe down to drop it. With keys: arrows move, up changes the order, Space drops.",
+        "Three or more gems of a colour in a row, a column or a diagonal disappear."
+      ],
+      "facts": [
+        "The board is 6 gems wide and 13 high.",
+        "Each gem gives 10 points. If falling gems form a new line, that chain counts double, then triple and so on.",
+        "After every 25 gems the level goes up and the columns fall faster.",
+        "A sixth colour joins after 100 gems, and every colour has its own shape."
+      ],
+      "tips": [
+        "Build diagonals. They are easy to miss and set off the best chains.",
+        "Keep the middle low, because new columns arrive there.",
+        "The light field shows where the column will land."
+      ],
+      "stuck": [
+        {
+          "q": "When exactly is the game over?",
+          "a": "When a column lands so high that part of it is still above the board and no line forms. Keep the third and fourth lane free."
+        },
+        {
+          "q": "How do I start a chain?",
+          "a": "Put two gems of a colour under a line of another colour. When that line disappears, a third one falls onto them."
+        }
+      ],
+      "shots": [
+        "Coloured gems pile up at the bottom while a new column falls."
+      ],
+      "aliases": [
+        "falling gems",
+        "jewel columns",
+        "match three falling"
+      ],
+      "seoDescription": "Columns of three gems fall down. Line up three of a colour in any direction. The board is 6 gems wide and 13 high."
+    },
+    "zh": {
+      "title": "宝石竖列",
+      "seoTitle": "宝石竖列：免费在线玩下落宝石三消游戏",
+      "index": true,
+      "tagline": "三颗宝石一列往下落，横、竖、斜连成三颗同色就消除。",
+      "description": "下落的一列不能横过来，只能换三颗宝石的顺序。就是这一点点限制，让颜色和连锁变得很耐玩。",
+      "howTo": [
+        "左右拖动来移动这一列，点一下换宝石的顺序。",
+        "往下划直接落底。键盘：方向键移动，上键换顺序，空格键落底。",
+        "横、竖或斜着有三颗以上同色宝石，就会消失。"
+      ],
+      "facts": [
+        "棋盘宽 6 格，高 13 格。",
+        "每颗宝石 10 分。落下后又连成新的一组就是连锁，得分依次变成两倍、三倍。",
+        "每消除 25 颗宝石升一级，下落也会更快。",
+        "消除 100 颗后会出现第六种颜色，每种颜色的形状都不同。"
+      ],
+      "tips": [
+        "多用斜线，它最容易被忽略，却最能带出连锁。",
+        "中间要保持低一点，因为新的一列从那里出现。",
+        "浅色的位置表示这一列会落在哪里。"
+      ],
+      "stuck": [
+        {
+          "q": "什么情况下游戏结束？",
+          "a": "一列落定后还有一部分在棋盘上方，而且没有连成线，游戏就结束。所以要保持第三、第四列通畅。"
+        },
+        {
+          "q": "怎样做出连锁？",
+          "a": "在另一种颜色的连线下面先放两颗同色宝石。连线消失后，第三颗正好落在它们上面。"
+        }
+      ],
+      "shots": [
+        "彩色宝石堆在底部，新的一列正在落下。"
+      ],
+      "aliases": [
+        "下落宝石",
+        "宝石三消",
+        "竖列消除"
+      ],
+      "seoDescription": "三颗宝石一列往下落，横、竖、斜连成三颗同色就消除。棋盘宽 6 格，高 13 格。每颗宝石 10 分。落下后又连成新的一组就是连锁，得分依次变成两倍、三倍。每消除 25 颗宝石升一级，下落也会更快。"
+    },
+    "ja": {
+      "title": "宝石コラム",
+      "seoTitle": "宝石コラム：3色をそろえる無料の落ち物パズル",
+      "index": true,
+      "tagline": "3つ並んだ宝石が落ちてきます。縦、横、斜めに同じ色を3つそろえましょう。",
+      "description": "落ちてくる列は横に倒せません。変えられるのは3つの順番だけ。その小さな制限が、色と連鎖の深いパズルを生みます。",
+      "howTo": [
+        "左右にドラッグして列を動かし、タップで宝石の順番を変えます。",
+        "下にスワイプで一気に落とします。キーでは矢印で移動、上で順番、スペースで落下です。",
+        "縦、横、斜めに同じ色が3つ以上並ぶと消えます。"
+      ],
+      "facts": [
+        "盤は横6、縦13です。",
+        "宝石1つで10点。落ちた宝石がまたそろうと連鎖になり、2倍、3倍と増えます。",
+        "25個消すごとにレベルが上がり、落ちる速さも増します。",
+        "100個消すと6色目が加わります。色ごとに形も違います。"
+      ],
+      "tips": [
+        "斜めを使いましょう。見落としやすい分、連鎖につながります。",
+        "新しい列は中央に出るので、中央は低く保ちます。",
+        "うっすら明るい場所が着地点です。"
+      ],
+      "stuck": [
+        {
+          "q": "どうなるとゲームオーバーですか？",
+          "a": "着地した列の一部が盤の上にはみ出し、何もそろわなかったときです。左から3、4列目を空けておきましょう。"
+        },
+        {
+          "q": "連鎖はどう作りますか？",
+          "a": "別の色のラインの下に同じ色を2つ置いておきます。ラインが消えると、3つ目がその上に落ちてきます。"
+        }
+      ],
+      "shots": [
+        "下に積もる色とりどりの宝石と、落ちてくる新しい列。"
+      ],
+      "aliases": [
+        "落ち物パズル",
+        "宝石落とし",
+        "3つ消し"
+      ],
+      "seoDescription": "3つ並んだ宝石が落ちてきます。縦、横、斜めに同じ色を3つそろえましょう。盤は横6、縦13です。宝石1つで10点。落ちた宝石がまたそろうと連鎖になり、2倍、3倍と増えます。"
+    },
+    "es": {
+      "title": "Columnas de gemas",
+      "seoTitle": "Columnas de gemas: puzzle gratis de gemas que caen",
+      "index": true,
+      "tagline": "Caen columnas de tres gemas. Alinea tres del mismo color en cualquier dirección.",
+      "description": "No puedes acostar la columna que cae, solo cambiar el orden de sus tres gemas. Ese pequeño límite crea un juego profundo de colores y cadenas.",
+      "howTo": [
+        "Arrastra a los lados para mover la columna. Toca para cambiar el orden de las gemas.",
+        "Desliza hacia abajo para soltarla. Con teclas: flechas para mover, arriba para el orden, Espacio para soltar.",
+        "Tres o más gemas de un color en fila, columna o diagonal desaparecen."
+      ],
+      "facts": [
+        "El tablero mide 6 gemas de ancho y 13 de alto.",
+        "Cada gema da 10 puntos. Si al caer forman otra línea, la cadena vale el doble, luego el triple.",
+        "Cada 25 gemas sube el nivel y todo cae más rápido.",
+        "Tras 100 gemas aparece un sexto color. Cada color tiene su propia forma."
+      ],
+      "tips": [
+        "Arma diagonales: se ven poco y provocan las mejores cadenas.",
+        "Mantén bajo el centro, porque ahí llegan las columnas nuevas.",
+        "La zona clara muestra dónde caerá la columna."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuándo termina la partida?",
+          "a": "Cuando una columna queda en parte fuera del tablero y no forma ninguna línea. Deja libres los carriles tercero y cuarto."
+        },
+        {
+          "q": "¿Cómo empiezo una cadena?",
+          "a": "Pon dos gemas de un color debajo de una línea de otro color. Al desaparecer la línea, una tercera cae sobre ellas."
+        }
+      ],
+      "shots": [
+        "Gemas de colores abajo mientras cae una columna nueva."
+      ],
+      "aliases": [
+        "gemas que caen",
+        "columnas de joyas",
+        "combina tres"
+      ],
+      "seoDescription": "Caen columnas de tres gemas. Alinea tres del mismo color en cualquier dirección. El tablero mide 6 gemas de ancho y 13 de alto."
+    },
+    "pt": {
+      "title": "Colunas de gemas",
+      "seoTitle": "Colunas de gemas: puzzle grátis de gemas que caem",
+      "index": true,
+      "tagline": "Caem colunas de três gemas. Alinhe três da mesma cor em qualquer direção.",
+      "description": "Você não pode deitar a coluna que cai, só trocar a ordem das três gemas. Esse pequeno limite cria um jogo profundo de cores e reações em cadeia.",
+      "howTo": [
+        "Arraste para os lados para mover a coluna. Toque para trocar a ordem das gemas.",
+        "Deslize para baixo para soltar. No teclado: setas movem, seta para cima troca a ordem, Espaço solta.",
+        "Três ou mais gemas da mesma cor em linha, coluna ou diagonal somem."
+      ],
+      "facts": [
+        "O tabuleiro tem 6 gemas de largura e 13 de altura.",
+        "Cada gema vale 10 pontos. Se ao cair formarem outra linha, a cadeia vale o dobro, depois o triplo.",
+        "A cada 25 gemas o nível sobe e tudo cai mais rápido.",
+        "Depois de 100 gemas aparece uma sexta cor. Cada cor tem sua forma."
+      ],
+      "tips": [
+        "Monte diagonais: elas passam despercebidas e geram as melhores cadeias.",
+        "Mantenha o meio baixo, porque as colunas novas chegam ali.",
+        "A área clara mostra onde a coluna vai cair."
+      ],
+      "stuck": [
+        {
+          "q": "Quando a partida acaba?",
+          "a": "Quando uma coluna para com uma parte fora do tabuleiro e não forma linha. Deixe livres a terceira e a quarta faixa."
+        },
+        {
+          "q": "Como começo uma cadeia?",
+          "a": "Ponha duas gemas de uma cor embaixo de uma linha de outra cor. Quando a linha some, uma terceira cai sobre elas."
+        }
+      ],
+      "shots": [
+        "Gemas coloridas embaixo enquanto cai uma nova coluna."
+      ],
+      "aliases": [
+        "gemas caindo",
+        "colunas de joias",
+        "combinar três"
+      ],
+      "seoDescription": "Caem colunas de três gemas. Alinhe três da mesma cor em qualquer direção. O tabuleiro tem 6 gemas de largura e 13 de altura."
+    }
+  }
+}

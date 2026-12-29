@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "shooting",
+    "space",
+    "retro",
+    "waves"
+  ],
+  "added": "2026-12-29",
+  "rank": 180,
+  "color": "#1d2b3f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Alien Rows",
+      "seoTitle": "Alien Rows: Free Online Retro Space Shooter in Waves",
+      "index": true,
+      "tagline": "Forty visitors march down the sky, and you have one shot at a time.",
+      "description": "Row by row they step sideways and downwards, and the fewer are left the faster they get. Aim with care: the next shot only leaves when the last one is gone.",
+      "howTo": [
+        "Move with the left and right arrows and shoot with Space.",
+        "On a touch screen hold your finger down: the ship follows it and fires.",
+        "Clear all forty before they reach the ground."
+      ],
+      "facts": [
+        "The top row gives 40 points each, then 30, 20 and 20, the bottom row 10.",
+        "A red saucer crosses the top now and then and brings 50 to 300 points.",
+        "Four shields protect you, but every hit from above or below eats a piece away.",
+        "You have three lives. Each new wave starts lower, moves faster and shoots more."
+      ],
+      "tips": [
+        "Clear the outer columns first: then the rows need longer to reach the edge and come down.",
+        "Hide under a shield, step out, shoot and step back.",
+        "Aim a little ahead, in the direction the rows are moving."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not fire faster?",
+          "a": "There is only ever one of your shots in the air. If you hit something close, the next one is ready at once, a miss costs time."
+        },
+        {
+          "q": "Can I shoot down their bolts?",
+          "a": "Yes. If your shot meets one, both disappear."
+        }
+      ],
+      "shots": [
+        "Rows of coloured visitors above blue shields and a small ship."
+      ],
+      "aliases": [
+        "space shooter",
+        "alien invasion",
+        "retro shooting"
+      ],
+      "seoDescription": "Forty visitors march down the sky, and you have one shot at a time. The top row gives 40 points each, then 30, 20 and 20, the bottom row 10."
+    },
+    "zh": {
+      "title": "外星方阵",
+      "seoTitle": "外星方阵：免费在线玩复古太空射击，一波一波打",
+      "index": true,
+      "tagline": "四十个外星访客排队逼近，而你一次只能发一炮。",
+      "description": "它们一排排横着走，再往下压，剩得越少走得越快。瞄准了再打：上一发消失之后才能发下一发。",
+      "howTo": [
+        "左右方向键移动，空格键射击。",
+        "触屏上按住手指，飞船会跟着移动并开火。",
+        "在它们到达地面之前，把四十个全部打掉。"
+      ],
+      "facts": [
+        "最上排每个 40 分，往下是 30、20、20，最下排 10 分。",
+        "红色飞碟偶尔从上方飞过，打中得 50 到 300 分。",
+        "四块护盾能挡住攻击，但上下两边的射击都会把它削掉一块。",
+        "一共三条命。每一波开始得更低、更快，攻击也更密。"
+      ],
+      "tips": [
+        "先清两侧的列，它们就要走更久才到边上，下降也更慢。",
+        "躲在护盾下，出来打一发再躲回去。",
+        "朝队伍移动的方向稍微提前一点瞄准。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么不能打得更快？",
+          "a": "空中只能有你的一发炮弹。打中近处的目标马上就能再发，打空了就要等。"
+        },
+        {
+          "q": "能打掉对方的闪电吗？",
+          "a": "可以。你的炮弹碰到闪电时，两个会一起消失，不过这一发也就用掉了。"
+        }
+      ],
+      "shots": [
+        "一排排彩色访客在上方，下面是蓝色护盾和小飞船。"
+      ],
+      "aliases": [
+        "打外星人",
+        "太空射击",
+        "复古射击"
+      ],
+      "seoDescription": "四十个外星访客排队逼近，而你一次只能发一炮。最上排每个 40 分，往下是 30、20、20，最下排 10 分。红色飞碟偶尔从上方飞过，打中得 50 到 300 分。四块护盾能挡住攻击，但上下两边的射击都会把它削掉一块。"
+    },
+    "ja": {
+      "title": "宇宙人の行列",
+      "seoTitle": "宇宙人の行列：ウェーブ制の無料レトロシューティング",
+      "index": true,
+      "tagline": "40体の訪問者が空から行進してきます。撃てる弾は一度に1発だけ。",
+      "description": "1列ずつ横に動き、少しずつ下りてきます。減るほど動きは速くなります。次の弾は前の弾が消えてから。よくねらいましょう。",
+      "howTo": [
+        "左右キーで動き、スペースで撃ちます。",
+        "タッチでは押し続けると、船が指を追いながら撃ちます。",
+        "地面に着く前に、40体すべてを倒しましょう。"
+      ],
+      "facts": [
+        "一番上の列は40点、次から30、20、20、一番下は10点です。",
+        "ときどき上を赤い円盤が横切り、50〜300点になります。",
+        "4つの盾が守ってくれますが、上からも下からも弾が当たるたびに削れます。",
+        "ライフは3つ。ウェーブが進むと、低い位置から始まり、速く激しくなります。"
+      ],
+      "tips": [
+        "外側の列から倒すと、端まで時間がかかり、下りるのが遅くなります。",
+        "盾の下に隠れ、出て撃ち、また戻りましょう。",
+        "列が動く方向へ、少し先をねらいます。"
+      ],
+      "stuck": [
+        {
+          "q": "もっと速く撃てませんか？",
+          "a": "自分の弾は空に1発だけです。近くに当てればすぐ次が撃て、外すと待つことになります。"
+        },
+        {
+          "q": "相手の弾は撃ち落とせますか？",
+          "a": "できます。弾同士が当たると両方消えます。"
+        }
+      ],
+      "shots": [
+        "色とりどりの訪問者の列と、青い盾、小さな船。"
+      ],
+      "aliases": [
+        "宇宙人シューティング",
+        "レトロシューティング",
+        "侵略者"
+      ],
+      "seoDescription": "40体の訪問者が空から行進してきます。撃てる弾は一度に1発だけ。一番上の列は40点、次から30、20、20、一番下は10点です。ときどき上を赤い円盤が横切り、50〜300点になります。"
+    },
+    "es": {
+      "title": "Filas de alienígenas",
+      "seoTitle": "Filas de alienígenas: juego de naves retro gratis",
+      "index": true,
+      "tagline": "Cuarenta visitantes bajan marchando y solo tienes un disparo a la vez.",
+      "description": "Fila por fila van de lado y hacia abajo, y cuantos menos quedan, más rápido van. Apunta bien: el siguiente disparo sale solo cuando el anterior desaparece.",
+      "howTo": [
+        "Muévete con las flechas izquierda y derecha y dispara con Espacio.",
+        "En pantalla táctil mantén el dedo: la nave lo sigue y dispara.",
+        "Elimina a los cuarenta antes de que lleguen al suelo."
+      ],
+      "facts": [
+        "La fila de arriba da 40 puntos por cada uno; luego 30, 20 y 20; la de abajo, 10.",
+        "A veces cruza un platillo rojo que vale entre 50 y 300 puntos.",
+        "Cuatro escudos te protegen, pero cada disparo de arriba o de abajo les quita un pedazo.",
+        "Tienes tres vidas. Cada oleada empieza más abajo, va más rápido y dispara más."
+      ],
+      "tips": [
+        "Limpia primero las columnas de afuera: tardarán más en llegar al borde y bajar.",
+        "Escóndete bajo un escudo, sal, dispara y vuelve.",
+        "Apunta un poco adelante, hacia donde se mueven las filas."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo disparar más rápido?",
+          "a": "Solo puede haber un disparo tuyo en el aire. Si aciertas de cerca, el siguiente sale enseguida; fallar cuesta tiempo."
+        },
+        {
+          "q": "¿Puedo derribar sus rayos?",
+          "a": "Sí. Si tu disparo toca uno, desaparecen los dos."
+        }
+      ],
+      "shots": [
+        "Filas de visitantes de colores sobre escudos azules y una nave pequeña."
+      ],
+      "aliases": [
+        "juego de marcianos",
+        "naves retro",
+        "invasión alienígena"
+      ],
+      "seoDescription": "Cuarenta visitantes bajan marchando y solo tienes un disparo a la vez. La fila de arriba da 40 puntos por cada uno; luego 30, 20 y 20; la de abajo, 10."
+    },
+    "pt": {
+      "title": "Fileiras de aliens",
+      "seoTitle": "Fileiras de aliens: jogo de nave retrô grátis online",
+      "index": true,
+      "tagline": "Quarenta visitantes descem marchando e você só tem um tiro por vez.",
+      "description": "Fileira por fileira, eles andam de lado e para baixo, e quanto menos sobram, mais rápidos ficam. Mire bem: o próximo tiro só sai quando o anterior some.",
+      "howTo": [
+        "Mova com as setas esquerda e direita e atire com Espaço.",
+        "Na tela de toque, segure o dedo: a nave o segue e atira.",
+        "Elimine os quarenta antes que cheguem ao chão."
+      ],
+      "facts": [
+        "A fileira de cima vale 40 pontos cada; depois 30, 20 e 20; a de baixo, 10.",
+        "De vez em quando passa um disco vermelho que vale de 50 a 300 pontos.",
+        "Quatro escudos protegem você, mas cada tiro de cima ou de baixo arranca um pedaço.",
+        "Você tem três vidas. Cada onda começa mais baixa, vai mais rápido e atira mais."
+      ],
+      "tips": [
+        "Limpe primeiro as colunas de fora: elas demoram mais para chegar à borda e descer.",
+        "Esconda-se sob um escudo, saia, atire e volte.",
+        "Mire um pouco à frente, na direção em que as fileiras andam."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso atirar mais rápido?",
+          "a": "Só pode haver um tiro seu no ar. Acertando de perto, o próximo sai logo; errar custa tempo."
+        },
+        {
+          "q": "Dá para derrubar os raios deles?",
+          "a": "Sim. Se seu tiro encontra um, os dois somem."
+        }
+      ],
+      "shots": [
+        "Fileiras de visitantes coloridos sobre escudos azuis e uma nave pequena."
+      ],
+      "aliases": [
+        "jogo de alienígenas",
+        "nave retrô",
+        "invasão espacial"
+      ],
+      "seoDescription": "Quarenta visitantes descem marchando e você só tem um tiro por vez. A fileira de cima vale 40 pontos cada; depois 30, 20 e 20; a de baixo, 10."
+    }
+  }
+}

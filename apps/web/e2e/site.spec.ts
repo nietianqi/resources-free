@@ -274,7 +274,7 @@ test('browser fallback and manual switch retain filters and anchors', async ({ p
 
 test('collection hub and localized game aliases lead to playable games', async ({ page }) => {
   await page.goto('/ja/collections/');
-  await expect(page.locator('main a[href^="/ja/collections/"]')).toHaveCount(8);
+  await expect(page.locator('main a[href^="/ja/collections/"]')).toHaveCount(10);
   await page.locator('main a[href="/ja/collections/vs-computer/"]').click();
   await expect(page.locator('main ul').first().locator('li')).toHaveCount(8);
   await page.goto('/ja/games/');

@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "timing",
+    "one-button",
+    "levels",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 171,
+  "color": "#4d3a1f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Gold Hook",
+      "seoTitle": "Gold Hook: Free Online Gold Digging Game with a Claw",
+      "index": true,
+      "tagline": "Drop the swinging hook at the right moment and pull gold out of the ground.",
+      "description": "An old digger, a winch and sixty seconds per stage. Big nuggets pay well but come up slowly, rocks only waste time, and gems hide deep in the ground.",
+      "howTo": [
+        "The hook swings by itself. Tap, click or press Space to let it down.",
+        "It grabs the first thing it touches and pulls it up.",
+        "Reach the amount shown under Goal before the time is up."
+      ],
+      "facts": [
+        "Every stage lasts 60 seconds. Money you have earned stays with you.",
+        "Gold gives 50, 120 or 400 by size, a gem 500, a rock only 10 or 25.",
+        "Heavy things come up slowly. The biggest nugget takes three to four times as long as a small one.",
+        "A bag holds a surprise between 20 and 500."
+      ],
+      "tips": [
+        "Drop the hook slightly before it points at your goal.",
+        "Fetch the big nuggets first, while there is still time to pull them up.",
+        "In the last seconds only go for small things close to the surface."
+      ],
+      "stuck": [
+        {
+          "q": "I had something on the hook when time ran out. Does it count?",
+          "a": "No. Only what reaches the winch is paid, so check the clock before you go for something heavy."
+        },
+        {
+          "q": "A rock lies in front of the gold. What can I do?",
+          "a": "Wait for the other half of the swing. If the gold can only be reached that way, the rock has to come out first."
+        }
+      ],
+      "shots": [
+        "The hook reaches down into the ground between gold and rocks."
+      ],
+      "aliases": [
+        "gold miner",
+        "claw game",
+        "digging for gold"
+      ],
+      "seoDescription": "Drop the swinging hook at the right moment and pull gold out of the ground. Every stage lasts 60 seconds. Money you have earned stays with you."
+    },
+    "zh": {
+      "title": "黄金钩",
+      "seoTitle": "黄金钩：免费在线玩用钩子抓金子的挖矿游戏",
+      "index": true,
+      "tagline": "在恰当的时机放下摆动的钩子，把金子拉上来。",
+      "description": "一位老矿工、一台绞盘，每关六十秒。大金块值钱但拉得慢，石头只会浪费时间，宝石藏在地底深处。",
+      "howTo": [
+        "钩子会自己摆动，点击或按空格键放下。",
+        "它会抓住碰到的第一样东西并拉上来。",
+        "在时间结束前，达到“目标”里显示的金额。"
+      ],
+      "facts": [
+        "每关 60 秒，赚到的钱会带到下一关。",
+        "金块按大小是 50、120 或 400，宝石 500，石头只有 10 或 25。",
+        "重的东西拉得慢，最大的金块要花小金块的三四倍时间。",
+        "袋子里是惊喜，20 到 500 之间。"
+      ],
+      "tips": [
+        "在钩子快要指向目标时就放下，稍微早一点。",
+        "趁时间充足，先拉大金块。",
+        "最后几秒只抓靠近地面的小东西。"
+      ],
+      "stuck": [
+        {
+          "q": "时间到的时候钩子上还有东西，算吗？",
+          "a": "不算，只有拉到绞盘的才给钱。抓重东西之前先看看时间。"
+        },
+        {
+          "q": "金子前面有石头挡着怎么办？",
+          "a": "等钩子摆到另一边。如果只有那个角度能抓到，就只好先把石头拉上来。"
+        }
+      ],
+      "shots": [
+        "钩子伸进地下，周围是金块和石头。"
+      ],
+      "aliases": [
+        "挖金子",
+        "抓金块",
+        "挖矿游戏"
+      ],
+      "seoDescription": "在恰当的时机放下摆动的钩子，把金子拉上来。每关 60 秒，赚到的钱会带到下一关。金块按大小是 50、120 或 400，宝石 500，石头只有 10 或 25。重的东西拉得慢，最大的金块要花小金块的三四倍时间。"
+    },
+    "ja": {
+      "title": "金ほりフック",
+      "seoTitle": "金ほりフック：つかんで引き上げる無料の採掘ゲーム",
+      "index": true,
+      "tagline": "揺れるフックをいい瞬間に下ろし、地面から金を引き上げます。",
+      "description": "年季の入った採掘者とウインチ、1ステージ60秒。大きな金は高く売れますが重く、岩は時間の無駄。宝石は深い所に隠れています。",
+      "howTo": [
+        "フックは自動で揺れます。タップ、クリック、スペースキーで下ろします。",
+        "最初に触れたものをつかんで引き上げます。",
+        "時間内に「目標」の金額まで集めましょう。"
+      ],
+      "facts": [
+        "1ステージは60秒。かせいだお金は次へ持ち越します。",
+        "金は大きさで50、120、400、宝石は500、岩は10か25だけです。",
+        "重いものはゆっくり上がります。最大の金は、小さい金の3〜4倍ほど時間がかかります。",
+        "袋の中身は20から500までのお楽しみです。"
+      ],
+      "tips": [
+        "目当てのものを指す少し前に下ろしましょう。",
+        "時間があるうちに大きな金を取ります。",
+        "残り数秒なら、地面に近い小さなものだけにします。"
+      ],
+      "stuck": [
+        {
+          "q": "時間切れのとき、つかんでいたものは？",
+          "a": "数えません。ウインチまで届いた分だけです。重いものの前には時間を確かめましょう。"
+        },
+        {
+          "q": "岩が金の前にあります。",
+          "a": "反対側に揺れるのを待ちます。その角度でしか届かなければ、先に岩を引き上げましょう。"
+        }
+      ],
+      "shots": [
+        "金と岩の間へ伸びるフック。"
+      ],
+      "aliases": [
+        "金鉱ゲーム",
+        "採掘ゲーム",
+        "クレーンゲーム"
+      ],
+      "seoDescription": "揺れるフックをいい瞬間に下ろし、地面から金を引き上げます。1ステージは60秒。かせいだお金は次へ持ち越します。金は大きさで50、120、400、宝石は500、岩は10か25だけです。"
+    },
+    "es": {
+      "title": "Gancho de oro",
+      "seoTitle": "Gancho de oro: juego gratis de sacar oro de la tierra",
+      "index": true,
+      "tagline": "Suelta el gancho en el momento justo y saca oro de la tierra.",
+      "description": "Un viejo minero, un torno y sesenta segundos por etapa. Las pepitas grandes pagan bien pero suben despacio, las rocas hacen perder tiempo y las gemas están muy abajo.",
+      "howTo": [
+        "El gancho se balancea solo. Toca, haz clic o pulsa Espacio para bajarlo.",
+        "Agarra lo primero que toca y lo sube.",
+        "Llega a la cantidad que indica Meta antes de que acabe el tiempo."
+      ],
+      "facts": [
+        "Cada etapa dura 60 segundos. El dinero ganado se conserva.",
+        "El oro da 50, 120 o 400 según el tamaño; una gema, 500; una roca, solo 10 o 25.",
+        "Lo pesado sube despacio. La pepita más grande tarda tres o cuatro veces más que una pequeña.",
+        "Una bolsa trae una sorpresa de entre 20 y 500."
+      ],
+      "tips": [
+        "Suelta el gancho un poco antes de que apunte a tu objetivo.",
+        "Ve primero por las pepitas grandes, mientras haya tiempo.",
+        "En los últimos segundos busca solo cosas pequeñas cerca de la superficie."
+      ],
+      "stuck": [
+        {
+          "q": "Tenía algo en el gancho cuando acabó el tiempo. ¿Cuenta?",
+          "a": "No. Solo se paga lo que llega al torno, así que mira el reloj antes de ir por algo pesado."
+        },
+        {
+          "q": "Hay una roca delante del oro. ¿Qué hago?",
+          "a": "Espera a la otra mitad del balanceo. Si solo se llega por ahí, primero hay que sacar la roca."
+        }
+      ],
+      "shots": [
+        "El gancho baja entre el oro y las rocas."
+      ],
+      "aliases": [
+        "minero de oro",
+        "juego de gancho",
+        "buscar oro"
+      ],
+      "seoDescription": "Suelta el gancho en el momento justo y saca oro de la tierra. Cada etapa dura 60 segundos. El dinero ganado se conserva."
+    },
+    "pt": {
+      "title": "Gancho de ouro",
+      "seoTitle": "Gancho de ouro: jogo grátis de tirar ouro da terra",
+      "index": true,
+      "tagline": "Solte o gancho na hora certa e puxe ouro do fundo da terra.",
+      "description": "Um velho garimpeiro, um guincho e sessenta segundos por fase. Pepitas grandes pagam bem, mas sobem devagar; pedras só gastam tempo, e as gemas ficam lá no fundo.",
+      "howTo": [
+        "O gancho balança sozinho. Toque, clique ou aperte Espaço para descer.",
+        "Ele agarra a primeira coisa em que toca e puxa para cima.",
+        "Chegue ao valor mostrado em Meta antes que o tempo acabe."
+      ],
+      "facts": [
+        "Cada fase dura 60 segundos. O dinheiro ganho continua com você.",
+        "O ouro vale 50, 120 ou 400 conforme o tamanho; uma gema, 500; uma pedra, só 10 ou 25.",
+        "O que é pesado sobe devagar. A maior pepita leva três ou quatro vezes mais que uma pequena.",
+        "Um saco traz uma surpresa entre 20 e 500."
+      ],
+      "tips": [
+        "Solte o gancho um pouco antes de ele apontar para o alvo.",
+        "Pegue primeiro as pepitas grandes, enquanto há tempo.",
+        "Nos últimos segundos, busque só coisas pequenas perto da superfície."
+      ],
+      "stuck": [
+        {
+          "q": "Eu tinha algo no gancho quando o tempo acabou. Conta?",
+          "a": "Não. Só vale o que chega ao guincho, então olhe o relógio antes de ir atrás de algo pesado."
+        },
+        {
+          "q": "Há uma pedra na frente do ouro. E agora?",
+          "a": "Espere a outra metade do balanço. Se só der para chegar por ali, a pedra precisa sair primeiro."
+        }
+      ],
+      "shots": [
+        "O gancho desce entre o ouro e as pedras."
+      ],
+      "aliases": [
+        "garimpeiro",
+        "jogo de gancho",
+        "mina de ouro"
+      ],
+      "seoDescription": "Solte o gancho na hora certa e puxe ouro do fundo da terra. Cada fase dura 60 segundos. O dinheiro ganho continua com você."
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "sports",
+    "ball",
+    "classic",
+    "physics"
+  ],
+  "added": "2026-12-29",
+  "rank": 163,
+  "color": "#2c2f4a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Bowling",
+      "seoTitle": "Bowling: Free Online Ten-Pin Game with Real Scoring",
+      "index": true,
+      "tagline": "Ten frames, ten pins and a little spin. Can you break 200?",
+      "description": "Place the ball, choose the line and give it some spin while it rolls. The pins knock each other over, and the score card counts strikes and spares by the real rules.",
+      "howTo": [
+        "Drag the ball to its starting place and let go, or use the arrows and Space.",
+        "Tap or press Space when the dotted line points where you want to roll.",
+        "While the ball rolls, drag sideways or hold an arrow key to give it spin."
+      ],
+      "facts": [
+        "You have ten frames with up to two balls each. In the tenth a strike or spare earns extra balls.",
+        "A strike counts 10 plus your next two balls, a spare 10 plus the next one.",
+        "Twelve strikes in a row make 300 points, the highest score there is.",
+        "A ball in the gutter knocks down nothing."
+      ],
+      "tips": [
+        "Do not aim at the very middle of the first pin. A little to the side brings more down.",
+        "Spin builds up slowly, so start it as soon as the ball leaves.",
+        "For a single pin left over, roll straight and without spin."
+      ],
+      "stuck": [
+        {
+          "q": "Why is my score empty after a strike?",
+          "a": "The points of a strike depend on the next two balls. The number appears as soon as those are rolled."
+        },
+        {
+          "q": "Two pins far apart are left. What can I do?",
+          "a": "That is called a split. Hit one of them on the outer side so that it flies across, or take one pin for sure."
+        }
+      ],
+      "shots": [
+        "The ball waits at the line, the score card shows the first frames."
+      ],
+      "aliases": [
+        "ten pin bowling",
+        "bowling alley",
+        "skittles"
+      ],
+      "seoDescription": "Ten frames, ten pins and a little spin. Can you break 200? You have ten frames with up to two balls each. In the tenth a strike or spare earns extra balls."
+    },
+    "zh": {
+      "title": "保龄球",
+      "seoTitle": "保龄球：免费在线玩十瓶保龄球，正规计分",
+      "index": true,
+      "tagline": "十局、十个球瓶，再加一点旋转。你能打过 200 分吗？",
+      "description": "摆好球，选好路线，球滚动时还能加旋转。球瓶会互相撞倒，记分表按正式规则计算全中和补中。",
+      "howTo": [
+        "把球拖到起点后松手，也可以用方向键和空格键。",
+        "虚线指向想要的方向时，点一下或按空格键。",
+        "球滚动时，向旁边拖动或按住方向键，可以加旋转。"
+      ],
+      "facts": [
+        "一共十局，每局最多两球。第十局打出全中或补中，会多得球数。",
+        "全中算 10 分再加后面两球，补中算 10 分再加后面一球。",
+        "连续十二个全中是 300 分，也就是最高分。",
+        "球掉进边沟，一个瓶也打不到。"
+      ],
+      "tips": [
+        "不要正对第一个瓶的中心，稍微偏一点能撞倒更多。",
+        "旋转是慢慢加上去的，球一出手就要开始。",
+        "只剩一个瓶时，直直地打，不要加旋转。"
+      ],
+      "stuck": [
+        {
+          "q": "打出全中后为什么分数是空的？",
+          "a": "全中的得分要看后面两球，等那两球打完就会显示。"
+        },
+        {
+          "q": "剩下两个离得很远的瓶怎么办？",
+          "a": "这叫分瓶。可以打其中一个的外侧，让它横飞过去，也可以稳稳拿下一个。"
+        }
+      ],
+      "shots": [
+        "球停在线前，记分表上已有前几局。"
+      ],
+      "aliases": [
+        "保龄",
+        "十瓶制",
+        "打保龄球"
+      ],
+      "seoDescription": "十局、十个球瓶，再加一点旋转。你能打过 200 分吗？一共十局，每局最多两球。第十局打出全中或补中，会多得球数。全中算 10 分再加后面两球，补中算 10 分再加后面一球。连续十二个全中是 300 分，也就是最高分。"
+    },
+    "ja": {
+      "title": "ボウリング",
+      "seoTitle": "ボウリング：本格スコアで遊べる無料10ピンゲーム",
+      "index": true,
+      "tagline": "10フレーム、10本のピン、そして少しの回転。200点を超えられますか。",
+      "description": "ボールを置き、コースを決め、転がる間に回転をかけます。ピンは互いに倒し合い、ストライクとスペアは正式なルールで計算されます。",
+      "howTo": [
+        "ボールを始める位置までドラッグして離します。矢印とスペースでもできます。",
+        "点線がねらう方を向いたら、タップかスペースキーで投げます。",
+        "転がっている間に横へドラッグするか矢印を押すと、回転がかかります。"
+      ],
+      "facts": [
+        "10フレームで、1フレームに2球まで。10フレーム目はストライクやスペアで投球が増えます。",
+        "ストライクは10点と次の2球、スペアは10点と次の1球を足します。",
+        "12回続けてストライクなら最高の300点です。",
+        "ガターに落ちると1本も倒れません。"
+      ],
+      "tips": [
+        "先頭のピンの真ん中より、少し横をねらうとよく倒れます。",
+        "回転はゆっくりかかるので、投げたらすぐに始めましょう。",
+        "残り1本なら、回転をかけずまっすぐ投げます。"
+      ],
+      "stuck": [
+        {
+          "q": "ストライクの後、点数が空欄です。",
+          "a": "ストライクの点は次の2球で決まります。その2球を投げると表示されます。"
+        },
+        {
+          "q": "離れた2本が残ったら？",
+          "a": "スプリットと呼ばれる形です。片方の外側に当てて横へ飛ばすか、1本を確実に取りましょう。"
+        }
+      ],
+      "shots": [
+        "ラインで待つボールと、最初の数フレームのスコア。"
+      ],
+      "aliases": [
+        "ボーリング",
+        "テンピン",
+        "ピン倒し"
+      ],
+      "seoDescription": "10フレーム、10本のピン、そして少しの回転。200点を超えられますか。10フレームで、1フレームに2球まで。10フレーム目はストライクやスペアで投球が増えます。12回続けてストライクなら最高の300点です。"
+    },
+    "es": {
+      "title": "Boliche",
+      "seoTitle": "Boliche: juego de bolos gratis con puntuación real",
+      "index": true,
+      "tagline": "Diez turnos, diez pinos y un poco de efecto. ¿Pasas de 200?",
+      "description": "Coloca la bola, elige la línea y dale efecto mientras rueda. Los pinos se tiran entre sí y la tarjeta cuenta plenos y semiplenos con las reglas reales.",
+      "howTo": [
+        "Arrastra la bola a su punto de salida y suelta, o usa las flechas y Espacio.",
+        "Toca o pulsa Espacio cuando la línea de puntos apunte a donde quieres.",
+        "Mientras rueda, arrastra a un lado o mantén una flecha para darle efecto."
+      ],
+      "facts": [
+        "Son diez turnos de hasta dos bolas. En el décimo, un pleno o semipleno da bolas extra.",
+        "Un pleno vale 10 más las dos bolas siguientes; un semipleno, 10 más la siguiente.",
+        "Doce plenos seguidos dan 300 puntos, el máximo posible.",
+        "Una bola en la canaleta no tira nada."
+      ],
+      "tips": [
+        "No apuntes al centro exacto del primer pino. Un poco al lado caen más.",
+        "El efecto crece despacio, así que empieza en cuanto salga la bola.",
+        "Si queda un solo pino, tira recto y sin efecto."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no aparecen puntos tras un pleno?",
+          "a": "Dependen de las dos bolas siguientes. El número aparece cuando las hayas lanzado."
+        },
+        {
+          "q": "Quedan dos pinos muy separados. ¿Qué hago?",
+          "a": "Golpea uno por el lado de afuera para que cruce la pista, o asegura uno solo."
+        }
+      ],
+      "shots": [
+        "La bola espera en la línea y la tarjeta muestra los primeros turnos."
+      ],
+      "aliases": [
+        "bolos",
+        "bowling",
+        "juego de bolos"
+      ],
+      "seoDescription": "Diez turnos, diez pinos y un poco de efecto. ¿Pasas de 200? Son diez turnos de hasta dos bolas. En el décimo, un pleno o semipleno da bolas extra."
+    },
+    "pt": {
+      "title": "Boliche",
+      "seoTitle": "Boliche: jogo grátis de dez pinos com pontuação real",
+      "index": true,
+      "tagline": "Dez rodadas, dez pinos e um pouco de efeito. Você passa de 200?",
+      "description": "Posicione a bola, escolha a linha e dê efeito enquanto ela rola. Os pinos derrubam uns aos outros, e o placar conta strikes e spares pelas regras reais.",
+      "howTo": [
+        "Arraste a bola até o ponto de saída e solte, ou use as setas e Espaço.",
+        "Toque ou aperte Espaço quando a linha pontilhada apontar para onde você quer.",
+        "Enquanto ela rola, arraste para o lado ou segure uma seta para dar efeito."
+      ],
+      "facts": [
+        "São dez rodadas de até duas bolas. Na décima, strike ou spare dá bolas extras.",
+        "Um strike vale 10 mais as duas bolas seguintes; um spare, 10 mais a seguinte.",
+        "Doze strikes seguidos dão 300 pontos, o máximo possível.",
+        "Bola na canaleta não derruba nada."
+      ],
+      "tips": [
+        "Não mire bem no meio do primeiro pino. Um pouco ao lado derruba mais.",
+        "O efeito cresce devagar, então comece assim que a bola sair.",
+        "Se sobrar um pino só, jogue reto e sem efeito."
+      ],
+      "stuck": [
+        {
+          "q": "Por que os pontos não aparecem depois de um strike?",
+          "a": "Eles dependem das duas bolas seguintes. O número aparece quando elas forem jogadas."
+        },
+        {
+          "q": "Sobraram dois pinos bem separados. E agora?",
+          "a": "Acerte um deles pelo lado de fora para que cruze a pista, ou garanta só um."
+        }
+      ],
+      "shots": [
+        "A bola espera na linha e o placar mostra as primeiras rodadas."
+      ],
+      "aliases": [
+        "bowling",
+        "jogo de boliche",
+        "pinos"
+      ],
+      "seoDescription": "Dez rodadas, dez pinos e um pouco de efeito. Você passa de 200? São dez rodadas de até duas bolas. Na décima, strike ou spare dá bolas extras."
+    }
+  }
+}

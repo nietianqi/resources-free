@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "levels",
+    "strategy",
+    "ball",
+    "reflex"
+  ],
+  "added": "2026-12-29",
+  "rank": 178,
+  "color": "#1f4d4a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Area Cut",
+      "seoTitle": "Area Cut: Free Online Game, Wall In the Bouncing Balls",
+      "index": true,
+      "tagline": "Build walls between bouncing balls until three quarters of the field are yours.",
+      "description": "Balls bounce around a white field. You draw a wall, it grows in two directions, and every part without a ball becomes land. But as long as a wall is growing, a single touch breaks it.",
+      "howTo": [
+        "Swipe across the field. The wall starts where you put your finger down and runs in the direction of your swipe.",
+        "With keys, move the marker with the arrows, turn it with Enter and build with Space.",
+        "Cover at least 75 percent of the field to finish the stage."
+      ],
+      "facts": [
+        "The first stage has two balls, each new stage has one more, up to nine.",
+        "If a ball touches a growing wall, that half breaks and you lose a life.",
+        "The two halves are independent: one can stand while the other one breaks.",
+        "A new stage gives you one more life, up to five. Each percent of land is worth 10 points."
+      ],
+      "tips": [
+        "Build when the balls are moving away from your line.",
+        "Start close to an existing wall, so one half is finished quickly.",
+        "Try to shut balls into small rooms one after another."
+      ],
+      "stuck": [
+        {
+          "q": "Why did my wall not turn the area into land?",
+          "a": "There is still a ball on both sides. Only areas without any ball are filled."
+        },
+        {
+          "q": "Can I build two walls at the same time?",
+          "a": "No, the next one can start when both halves of the current wall have finished or broken."
+        }
+      ],
+      "shots": [
+        "Two balls in separate white rooms, the rest is already land."
+      ],
+      "aliases": [
+        "wall builder",
+        "capture the area",
+        "bouncing balls"
+      ],
+      "seoDescription": "Build walls between bouncing balls until three quarters of the field are yours. The first stage has two balls, each new stage has one more, up to nine."
+    },
+    "zh": {
+      "title": "切割领地",
+      "seoTitle": "切割领地：免费在线玩筑墙围球，占领四分之三",
+      "index": true,
+      "tagline": "在弹跳的小球之间筑墙，占下场地的四分之三。",
+      "description": "小球在白色场地里弹来弹去。你划一道墙，它向两边生长，没有球的部分就变成你的土地。但墙还在生长时，被球碰一下就断。",
+      "howTo": [
+        "在场地上滑动，墙从手指按下的位置开始，方向与滑动方向相同。",
+        "键盘：方向键移动标记，回车键换方向，空格键筑墙。",
+        "占领至少 75% 的场地就能过关。"
+      ],
+      "facts": [
+        "第一关两个球，每关多一个，最多九个。",
+        "球碰到正在生长的墙，那一半就会断掉，并少一条命。",
+        "墙的两半互不影响，一半断了，另一半仍可能建成。",
+        "过一关加一条命，最多五条。每占 1% 得 10 分。"
+      ],
+      "tips": [
+        "等球远离那条线时再筑墙。",
+        "从靠近已有墙的位置开始，其中一半很快就能完成。",
+        "把球一个个关进小房间。"
+      ],
+      "stuck": [
+        {
+          "q": "墙建好了，为什么没有变成土地？",
+          "a": "墙的两边都还有球。只有完全没有球的区域才会被填上。"
+        },
+        {
+          "q": "可以同时筑两道墙吗？",
+          "a": "不行，要等当前这道墙的两半都完成或断掉才能再筑。"
+        }
+      ],
+      "shots": [
+        "两个球分别关在白色房间里，其余已是土地。"
+      ],
+      "aliases": [
+        "围地盘",
+        "筑墙",
+        "小球弹跳"
+      ],
+      "seoDescription": "在弹跳的小球之间筑墙，占下场地的四分之三。第一关两个球，每关多一个，最多九个。球碰到正在生长的墙，那一半就会断掉，并少一条命。墙的两半互不影响，一半断了，另一半仍可能建成。"
+    },
+    "ja": {
+      "title": "エリアカット",
+      "seoTitle": "エリアカット：跳ねる球を壁で囲む無料ゲーム",
+      "index": true,
+      "tagline": "跳ねる球の間に壁を作り、フィールドの4分の3を手に入れましょう。",
+      "description": "白いフィールドを球が跳ね回ります。線を引くと壁が両側へ伸び、球のない部分は陸地になります。ただし、伸びている途中の壁は球が触れると壊れます。",
+      "howTo": [
+        "フィールドをスワイプします。押した所から、スワイプの向きに壁が伸びます。",
+        "キーでは矢印で印を動かし、Enterで向きを変え、スペースで作ります。",
+        "75％以上を陸地にするとステージクリアです。"
+      ],
+      "facts": [
+        "最初は球が2つ。ステージごとに1つ増え、最大9つです。",
+        "伸びている壁に球が触れると、その半分が壊れてライフが1つ減ります。",
+        "壁の半分ずつは別々なので、片方が壊れてももう片方は残ることがあります。",
+        "次のステージでライフが1つ増え、最大5つ。陸地は1％で10点です。"
+      ],
+      "tips": [
+        "球が線から離れていくときに作りましょう。",
+        "すでにある壁の近くから始めると、片方がすぐ完成します。",
+        "球を1つずつ小さな部屋に閉じ込めましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "壁ができたのに陸地になりません。",
+          "a": "両側にまだ球があります。陸地になるのは球が1つもない部分だけです。"
+        },
+        {
+          "q": "壁を2つ同時に作れますか？",
+          "a": "できません。今の壁の両側が完成するか壊れると、次を作れます。"
+        }
+      ],
+      "shots": [
+        "2つの球が別々の白い部屋に入り、残りは陸地。"
+      ],
+      "aliases": [
+        "陣取りゲーム",
+        "壁作り",
+        "ボール囲み"
+      ],
+      "seoDescription": "跳ねる球の間に壁を作り、フィールドの4分の3を手に入れましょう。最初は球が2つ。ステージごとに1つ増え、最大9つです。伸びている壁に球が触れると、その半分が壊れてライフが1つ減ります。"
+    },
+    "es": {
+      "title": "Corta el área",
+      "seoTitle": "Corta el área: juego gratis de encerrar bolas con muros",
+      "index": true,
+      "tagline": "Levanta muros entre bolas que rebotan hasta tener tres cuartos del campo.",
+      "description": "Las bolas rebotan en un campo blanco. Trazas un muro, crece hacia los dos lados y toda zona sin bolas pasa a ser tierra. Pero mientras crece, un solo toque lo rompe.",
+      "howTo": [
+        "Desliza sobre el campo. El muro empieza donde pones el dedo y sigue la dirección del trazo.",
+        "Con teclas, mueve la marca con las flechas, gírala con Enter y construye con Espacio.",
+        "Cubre al menos el 75 por ciento del campo para pasar de etapa."
+      ],
+      "facts": [
+        "La primera etapa tiene dos bolas y cada nueva suma una, hasta nueve.",
+        "Si una bola toca un muro que crece, esa mitad se rompe y pierdes una vida.",
+        "Las dos mitades son independientes: una puede quedar en pie aunque la otra se rompa.",
+        "Cada etapa nueva te da una vida más, hasta cinco. Cada uno por ciento vale 10 puntos."
+      ],
+      "tips": [
+        "Construye cuando las bolas se alejan de tu línea.",
+        "Empieza cerca de un muro ya hecho: una mitad termina enseguida.",
+        "Encierra las bolas en cuartos pequeños, una tras otra."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué mi muro no convirtió la zona en tierra?",
+          "a": "Todavía hay una bola a cada lado. Solo se llenan las zonas sin bolas."
+        },
+        {
+          "q": "¿Puedo levantar dos muros a la vez?",
+          "a": "No. El siguiente empieza cuando las dos mitades del actual terminaron o se rompieron."
+        }
+      ],
+      "shots": [
+        "Dos bolas en cuartos blancos separados; el resto ya es tierra."
+      ],
+      "aliases": [
+        "construir muros",
+        "capturar área",
+        "bolas que rebotan"
+      ],
+      "seoDescription": "Levanta muros entre bolas que rebotan hasta tener tres cuartos del campo. La primera etapa tiene dos bolas y cada nueva suma una, hasta nueve."
+    },
+    "pt": {
+      "title": "Corte a área",
+      "seoTitle": "Corte a área: jogo grátis de cercar bolas com muros",
+      "index": true,
+      "tagline": "Erga muros entre bolas que quicam até ter três quartos do campo.",
+      "description": "As bolas quicam em um campo branco. Você traça um muro, ele cresce para os dois lados e toda parte sem bolas vira terra. Mas, enquanto cresce, um único toque quebra o muro.",
+      "howTo": [
+        "Deslize pelo campo. O muro começa onde você põe o dedo e segue a direção do traço.",
+        "No teclado, mova a marca com as setas, gire com Enter e construa com Espaço.",
+        "Cubra pelo menos 75 por cento do campo para passar de fase."
+      ],
+      "facts": [
+        "A primeira fase tem duas bolas e cada nova traz mais uma, até nove.",
+        "Se uma bola toca um muro crescendo, aquela metade quebra e você perde uma vida.",
+        "As duas metades são independentes: uma pode ficar de pé mesmo que a outra quebre.",
+        "Cada fase nova dá mais uma vida, até cinco. Cada um por cento vale 10 pontos."
+      ],
+      "tips": [
+        "Construa quando as bolas estiverem se afastando da sua linha.",
+        "Comece perto de um muro pronto: uma das metades termina logo.",
+        "Feche as bolas em quartos pequenos, uma depois da outra."
+      ],
+      "stuck": [
+        {
+          "q": "Por que meu muro não virou terra?",
+          "a": "Ainda há uma bola de cada lado. Só são preenchidas as áreas sem nenhuma bola."
+        },
+        {
+          "q": "Posso erguer dois muros ao mesmo tempo?",
+          "a": "Não. O próximo só começa quando as duas metades do atual terminarem ou quebrarem."
+        }
+      ],
+      "shots": [
+        "Duas bolas em quartos brancos separados; o resto já é terra."
+      ],
+      "aliases": [
+        "construir muros",
+        "capturar área",
+        "bolas quicando"
+      ],
+      "seoDescription": "Erga muros entre bolas que quicam até ter três quartos do campo. A primeira fase tem duas bolas e cada nova traz mais uma, até nove."
+    }
+  }
+}

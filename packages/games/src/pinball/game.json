@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "ball",
+    "retro",
+    "physics",
+    "reflex"
+  ],
+  "added": "2026-12-29",
+  "rank": 165,
+  "color": "#3a1f52",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Pinball",
+      "seoTitle": "Pinball: Free Online Pinball Table with Bumpers",
+      "index": true,
+      "tagline": "Three balls, two flippers and a table full of things to hit.",
+      "description": "A compact pinball table with round bumpers, six side targets and three lanes at the top. Light all lanes to raise the multiplier, then go for the targets.",
+      "howTo": [
+        "Press the left or right arrow, or touch the left or right half of the screen, to lift a flipper.",
+        "Keep the ball from falling between the flippers. You have three balls.",
+        "Hit bumpers and targets, and roll through the lanes at the top."
+      ],
+      "facts": [
+        "A bumper gives 100 points, a side target 250.",
+        "Hit all six side targets for a bonus of 5000. Then they light up again.",
+        "Rolling through all three top lanes raises the multiplier by one, up to five.",
+        "The multiplier applies to all points and goes back to one when you lose the ball."
+      ],
+      "tips": [
+        "Wait before you hit. A ball near the tip of the flipper flies across, one near its base goes straight up.",
+        "Hold a flipper up to catch the ball, then let it roll down and aim.",
+        "Do not lift both flippers at once: that opens the middle."
+      ],
+      "stuck": [
+        {
+          "q": "How do I hit the targets on the left?",
+          "a": "Shoot with the right flipper when the ball is close to its tip. For the right side use the left flipper."
+        },
+        {
+          "q": "The ball fell straight through the middle. Could I have saved it?",
+          "a": "Not always. Try to touch it with the tip of one flipper early, and send later shots to the sides instead of straight up."
+        }
+      ],
+      "shots": [
+        "The ball rolls towards the flippers, two targets are already hit."
+      ],
+      "aliases": [
+        "flipper game",
+        "pinball machine",
+        "arcade pinball"
+      ],
+      "seoDescription": "Three balls, two flippers and a table full of things to hit. A bumper gives 100 points, a side target 250."
+    },
+    "zh": {
+      "title": "弹珠台",
+      "seoTitle": "弹珠台：免费在线玩弹球机，撞击得分",
+      "index": true,
+      "tagline": "三颗球、两块挡片，还有满台可以撞的东西。",
+      "description": "一张小巧的弹珠台，有圆形弹柱、六个侧面目标和顶部三条通道。先点亮通道提高倍数，再去打目标。",
+      "howTo": [
+        "按左右方向键，或触摸屏幕左半边、右半边，抬起对应的挡片。",
+        "别让球从两块挡片中间掉下去，一共三颗球。",
+        "撞弹柱、打目标，再让球滚过顶部的通道。"
+      ],
+      "facts": [
+        "撞一次弹柱 100 分，打中侧面目标 250 分。",
+        "六个目标全部打中，奖励 5000 分，然后重新亮起。",
+        "三条通道都滚过，倍数加一，最高五倍。",
+        "倍数对所有得分有效，丢球后回到一倍。"
+      ],
+      "tips": [
+        "先等一等再打。球在挡片尖端会斜着飞，靠近根部会直直往上。",
+        "抬住挡片可以接住球，再放它滚下来瞄准。",
+        "不要两块挡片一起抬，中间会空出来。"
+      ],
+      "stuck": [
+        {
+          "q": "怎么打到左边的目标？",
+          "a": "球滚到右挡片尖端附近时击打。打右边的目标就用左挡片。"
+        },
+        {
+          "q": "球从正中间掉下去了，能救吗？",
+          "a": "不一定能。早点用一块挡片的尖端碰它，平时也多往两侧打，少往正上方打。"
+        }
+      ],
+      "shots": [
+        "球正滚向挡片，已经打中两个目标。"
+      ],
+      "aliases": [
+        "弹球机",
+        "弹珠游戏",
+        "弹球"
+      ],
+      "seoDescription": "三颗球、两块挡片，还有满台可以撞的东西。撞一次弹柱 100 分，打中侧面目标 250 分。六个目标全部打中，奖励 5000 分，然后重新亮起。三条通道都滚过，倍数加一，最高五倍。倍数对所有得分有效，丢球后回到一倍。"
+    },
+    "ja": {
+      "title": "ピンボール",
+      "seoTitle": "ピンボール：バンパー付きの無料ピンボール台",
+      "index": true,
+      "tagline": "ボールは3つ、フリッパーは2つ。台の上のものにどんどん当てましょう。",
+      "description": "丸いバンパー、横の的が6つ、上に3本のレーンがある小さな台です。レーンを全部光らせて倍率を上げ、それから的をねらいます。",
+      "howTo": [
+        "左右キーか、画面の左半分・右半分に触れてフリッパーを上げます。",
+        "フリッパーの間にボールを落とさないように。ボールは3つです。",
+        "バンパーと的に当て、上のレーンを通しましょう。"
+      ],
+      "facts": [
+        "バンパーは100点、横の的は250点です。",
+        "6つの的に全部当てると5000点のボーナス。その後また光ります。",
+        "上のレーンを3本とも通ると倍率が1上がり、最大5倍です。",
+        "倍率はすべての点にかかり、ボールを落とすと1倍に戻ります。"
+      ],
+      "tips": [
+        "あわてず待ちましょう。先端で打つと斜めに、根元で打つと真上に飛びます。",
+        "フリッパーを上げたままにすると、ボールを受け止められます。",
+        "両方を同時に上げると中央が空きます。"
+      ],
+      "stuck": [
+        {
+          "q": "左の的に当てるには？",
+          "a": "右のフリッパーの先端近くで打ちます。右の的には左のフリッパーを使います。"
+        },
+        {
+          "q": "真ん中に落ちたボールは救えましたか？",
+          "a": "救えないこともあります。早めに片方の先端で触れ、ふだんは真上でなく横へ打つようにしましょう。"
+        }
+      ],
+      "shots": [
+        "フリッパーへ転がるボール。的は2つ当たっています。"
+      ],
+      "aliases": [
+        "フリッパー",
+        "ボールゲーム",
+        "アーケード台"
+      ],
+      "seoDescription": "ボールは3つ、フリッパーは2つ。台の上のものにどんどん当てましょう。バンパーは100点、横の的は250点です。6つの的に全部当てると5000点のボーナス。その後また光ります。"
+    },
+    "es": {
+      "title": "Pinball",
+      "seoTitle": "Pinball: mesa de flíper gratis con rebotes y dianas",
+      "index": true,
+      "tagline": "Tres bolas, dos paletas y una mesa llena de cosas que golpear.",
+      "description": "Una mesa compacta con rebotadores redondos, seis dianas laterales y tres carriles arriba. Enciende los carriles para subir el multiplicador y luego ve por las dianas.",
+      "howTo": [
+        "Pulsa la flecha izquierda o derecha, o toca esa mitad de la pantalla, para levantar una paleta.",
+        "No dejes caer la bola entre las paletas. Tienes tres bolas.",
+        "Golpea rebotadores y dianas y pasa por los carriles de arriba."
+      ],
+      "facts": [
+        "Un rebotador da 100 puntos; una diana lateral, 250.",
+        "Las seis dianas juntas dan un premio de 5000. Luego se encienden otra vez.",
+        "Pasar por los tres carriles sube el multiplicador en uno, hasta cinco.",
+        "El multiplicador vale para todos los puntos y vuelve a uno si pierdes la bola."
+      ],
+      "tips": [
+        "Espera antes de golpear. Cerca de la punta la bola sale cruzada; cerca de la base, recta hacia arriba.",
+        "Deja una paleta levantada para atrapar la bola y luego apunta.",
+        "No levantes las dos a la vez: se abre el centro."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo doy en las dianas de la izquierda?",
+          "a": "Golpea con la paleta derecha cuando la bola esté cerca de la punta. Para el lado derecho usa la izquierda."
+        },
+        {
+          "q": "La bola cayó justo por el medio. ¿Se podía salvar?",
+          "a": "No siempre. Tócala pronto con la punta de una paleta y procura tirar hacia los lados, no recto hacia arriba."
+        }
+      ],
+      "shots": [
+        "La bola rueda hacia las paletas, con dos dianas ya golpeadas."
+      ],
+      "aliases": [
+        "flíper",
+        "máquina de pinball",
+        "juego de flipper"
+      ],
+      "seoDescription": "Tres bolas, dos paletas y una mesa llena de cosas que golpear. Un rebotador da 100 puntos; una diana lateral, 250."
+    },
+    "pt": {
+      "title": "Pinball",
+      "seoTitle": "Pinball: mesa de fliperama grátis com rebatedores",
+      "index": true,
+      "tagline": "Três bolas, duas palhetas e uma mesa cheia de coisas para acertar.",
+      "description": "Uma mesa compacta com rebatedores redondos, seis alvos laterais e três pistas no alto. Acenda as pistas para subir o multiplicador e depois vá atrás dos alvos.",
+      "howTo": [
+        "Aperte a seta esquerda ou direita, ou toque nessa metade da tela, para levantar uma palheta.",
+        "Não deixe a bola cair entre as palhetas. São três bolas.",
+        "Acerte rebatedores e alvos e passe pelas pistas do alto."
+      ],
+      "facts": [
+        "Um rebatedor vale 100 pontos; um alvo lateral, 250.",
+        "Os seis alvos juntos dão um bônus de 5000. Depois eles acendem de novo.",
+        "Passar pelas três pistas sobe o multiplicador em um, até cinco.",
+        "O multiplicador vale para todos os pontos e volta a um quando você perde a bola."
+      ],
+      "tips": [
+        "Espere antes de bater. Perto da ponta a bola sai cruzada; perto da base, reta para cima.",
+        "Deixe uma palheta levantada para segurar a bola e depois mire.",
+        "Não levante as duas juntas: o meio fica aberto."
+      ],
+      "stuck": [
+        {
+          "q": "Como acerto os alvos da esquerda?",
+          "a": "Bata com a palheta direita quando a bola estiver perto da ponta. Para o lado direito, use a esquerda."
+        },
+        {
+          "q": "A bola caiu bem no meio. Dava para salvar?",
+          "a": "Nem sempre. Toque nela cedo com a ponta de uma palheta e tente mandar as bolas para os lados, não reto para cima."
+        }
+      ],
+      "shots": [
+        "A bola rola para as palhetas, com dois alvos já atingidos."
+      ],
+      "aliases": [
+        "fliperama",
+        "máquina de pinball",
+        "jogo de flipper"
+      ],
+      "seoDescription": "Três bolas, duas palhetas e uma mesa cheia de coisas para acertar. Um rebatedor vale 100 pontos; um alvo lateral, 250."
+    }
+  }
+}

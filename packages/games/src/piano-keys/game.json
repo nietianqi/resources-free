@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "music",
+    "reflex",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 174,
+  "color": "#2b3350",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Piano Keys",
+      "seoTitle": "Piano Keys: Free Online Tap the Dark Keys Music Game",
+      "index": true,
+      "tagline": "Tap the dark keys in order and play a melody that gets faster and faster.",
+      "description": "Four lanes, one rule: only touch the dark keys, from the bottom up. Every tap plays the next note, and one wrong touch ends the song.",
+      "howTo": [
+        "Tap the lowest dark key to start, then always the next one above it.",
+        "On a keyboard use D, F, J and K, or the numbers 1 to 4.",
+        "Do not touch the light area and do not let a dark key slip out at the bottom."
+      ],
+      "facts": [
+        "Every key gives 1 point.",
+        "Each 25th key is golden and gives 5 points.",
+        "The keys start slowly and speed up all the time, up to about three times the first speed.",
+        "Four short melodies written for this game take turns."
+      ],
+      "tips": [
+        "Use two fingers or two hands, one for each half.",
+        "Look at the next two or three keys, not at the one you are tapping.",
+        "Tap the keys while they are still in the middle, so you have time to spare."
+      ],
+      "stuck": [
+        {
+          "q": "I tapped a dark key and still lost. Why?",
+          "a": "There was probably a lower one that you had not played yet. The order from the bottom to the top counts."
+        },
+        {
+          "q": "Is it bad to tap the same key twice?",
+          "a": "No. A second tap on a key that is already played does nothing."
+        }
+      ],
+      "shots": [
+        "Dark keys run down four lanes, one of them is golden."
+      ],
+      "aliases": [
+        "piano game",
+        "tap the black keys",
+        "music tiles"
+      ],
+      "seoDescription": "Tap the dark keys in order and play a melody that gets faster and faster. Every key gives 1 point. Each 25th key is golden and gives 5 points."
+    },
+    "zh": {
+      "title": "钢琴按键",
+      "seoTitle": "钢琴按键：免费在线玩点黑键的音乐节奏游戏",
+      "index": true,
+      "tagline": "按顺序点深色琴键，弹出越来越快的旋律。",
+      "description": "四条轨道，一条规则：从下往上，只点深色琴键。每点一下弹出一个音，点错一次曲子就结束。",
+      "howTo": [
+        "点最下面的深色琴键开始，然后依次点上面的一个。",
+        "键盘用 D、F、J、K，或数字 1 到 4。",
+        "不要点浅色的地方，也别让深色琴键从底部溜走。"
+      ],
+      "facts": [
+        "每个琴键得 1 分。",
+        "每第 25 个琴键是金色的，得 5 分。",
+        "开始时很慢，之后不断加快，最快约为最初的三倍。",
+        "四段为这款游戏写的短旋律会轮流出现。"
+      ],
+      "tips": [
+        "用两根手指或两只手，各管一半。",
+        "眼睛看后面两三个琴键，不要只盯着正在点的。",
+        "琴键还在中间时就点，留出余地。"
+      ],
+      "stuck": [
+        {
+          "q": "明明点了深色琴键，为什么输了？",
+          "a": "下面可能还有一个没有点的琴键。必须从下往上按顺序点。"
+        },
+        {
+          "q": "同一个琴键点两下有问题吗？",
+          "a": "没有，已经弹过的琴键再点不会有任何影响。"
+        }
+      ],
+      "shots": [
+        "深色琴键沿着四条轨道往下走，其中一个是金色的。"
+      ],
+      "aliases": [
+        "点黑键",
+        "弹钢琴",
+        "音乐节奏"
+      ],
+      "seoDescription": "按顺序点深色琴键，弹出越来越快的旋律。每个琴键得 1 分。每第 25 个琴键是金色的，得 5 分。开始时很慢，之后不断加快，最快约为最初的三倍。四段为这款游戏写的短旋律会轮流出现。"
+    },
+    "ja": {
+      "title": "ピアノキー",
+      "seoTitle": "ピアノキー：黒い鍵盤をタップする無料の音楽ゲーム",
+      "index": true,
+      "tagline": "濃い色の鍵盤を順番にタップして、だんだん速くなる曲をひきます。",
+      "description": "4本のレーンに、ルールは1つ。下から順に、濃い色の鍵盤だけに触れます。1回ごとに次の音が鳴り、間違えると曲は終わりです。",
+      "howTo": [
+        "一番下の濃い鍵盤で始め、その上の鍵盤を順にタップします。",
+        "キーボードではD、F、J、K、または数字の1〜4です。",
+        "薄い所に触れたり、濃い鍵盤を下へ逃したりしないように。"
+      ],
+      "facts": [
+        "鍵盤1つで1点です。",
+        "25個ごとに金色の鍵盤が来て、5点になります。",
+        "最初はゆっくりで、ずっと速くなり、最後は最初の約3倍です。",
+        "このゲームのために作った4つの短い曲が順に流れます。"
+      ],
+      "tips": [
+        "2本の指か両手で、左右半分ずつ受け持ちましょう。",
+        "今の鍵盤ではなく、次の2つ、3つ先を見ます。",
+        "鍵盤がまだ真ん中にあるうちにタップすると余裕ができます。"
+      ],
+      "stuck": [
+        {
+          "q": "濃い鍵盤に触れたのに終わりました。",
+          "a": "その下に、まだひいていない鍵盤があったはずです。必ず下から順番です。"
+        },
+        {
+          "q": "同じ鍵盤を2回触れてもいいですか？",
+          "a": "大丈夫です。ひいた鍵盤にもう一度触れても何も起きません。"
+        }
+      ],
+      "shots": [
+        "4本のレーンを下りる濃い鍵盤と、金色の1つ。"
+      ],
+      "aliases": [
+        "ピアノゲーム",
+        "黒い鍵盤タップ",
+        "リズムゲーム"
+      ],
+      "seoDescription": "濃い色の鍵盤を順番にタップして、だんだん速くなる曲をひきます。鍵盤1つで1点です。25個ごとに金色の鍵盤が来て、5点になります。最初はゆっくりで、ずっと速くなり、最後は最初の約3倍です。"
+    },
+    "es": {
+      "title": "Teclas de piano",
+      "seoTitle": "Teclas de piano: juego musical gratis de tocar a ritmo",
+      "index": true,
+      "tagline": "Toca las teclas oscuras en orden y sigue una melodía cada vez más rápida.",
+      "description": "Cuatro carriles y una regla: solo las teclas oscuras, de abajo hacia arriba. Cada toque da la nota siguiente y un error termina la canción.",
+      "howTo": [
+        "Toca la tecla oscura más baja para empezar y luego siempre la que sigue arriba.",
+        "En el teclado usa D, F, J y K, o los números del 1 al 4.",
+        "No toques la zona clara ni dejes que una tecla oscura se vaya por abajo."
+      ],
+      "facts": [
+        "Cada tecla da 1 punto.",
+        "Cada tecla número 25 es dorada y da 5 puntos.",
+        "Empieza despacio y acelera sin parar, hasta unas tres veces la velocidad inicial.",
+        "Se turnan cuatro melodías cortas escritas para este juego."
+      ],
+      "tips": [
+        "Usa dos dedos o las dos manos, una para cada mitad.",
+        "Mira las dos o tres teclas siguientes, no la que estás tocando.",
+        "Toca las teclas cuando aún están en el medio, así te sobra tiempo."
+      ],
+      "stuck": [
+        {
+          "q": "Toqué una tecla oscura y perdí. ¿Por qué?",
+          "a": "Seguramente había otra más abajo sin tocar. Cuenta el orden de abajo hacia arriba."
+        },
+        {
+          "q": "¿Es malo tocar dos veces la misma tecla?",
+          "a": "No. Tocar otra vez una tecla ya usada no hace nada."
+        }
+      ],
+      "shots": [
+        "Teclas oscuras bajan por cuatro carriles y una es dorada."
+      ],
+      "aliases": [
+        "juego de piano",
+        "tocar teclas negras",
+        "juego de ritmo"
+      ],
+      "seoDescription": "Toca las teclas oscuras en orden y sigue una melodía cada vez más rápida. Cada tecla da 1 punto. Cada tecla número 25 es dorada y da 5 puntos."
+    },
+    "pt": {
+      "title": "Teclas de piano",
+      "seoTitle": "Teclas de piano: jogo musical grátis de tocar no ritmo",
+      "index": true,
+      "tagline": "Toque as teclas escuras em ordem e siga uma melodia cada vez mais rápida.",
+      "description": "Quatro pistas e uma regra: só as teclas escuras, de baixo para cima. Cada toque dá a próxima nota, e um erro encerra a música.",
+      "howTo": [
+        "Toque a tecla escura mais baixa para começar e depois sempre a seguinte, acima.",
+        "No teclado, use D, F, J e K, ou os números de 1 a 4.",
+        "Não toque na área clara nem deixe uma tecla escura escapar por baixo."
+      ],
+      "facts": [
+        "Cada tecla vale 1 ponto.",
+        "A cada 25 teclas vem uma dourada, que vale 5 pontos.",
+        "Começa devagar e acelera sem parar, até cerca de três vezes a velocidade inicial.",
+        "Quatro melodias curtas escritas para este jogo se revezam."
+      ],
+      "tips": [
+        "Use dois dedos ou as duas mãos, uma para cada metade.",
+        "Olhe para as duas ou três teclas seguintes, não para a que está tocando.",
+        "Toque as teclas enquanto ainda estão no meio, assim sobra tempo."
+      ],
+      "stuck": [
+        {
+          "q": "Toquei em uma tecla escura e perdi. Por quê?",
+          "a": "Provavelmente havia outra mais abaixo sem tocar. Vale a ordem de baixo para cima."
+        },
+        {
+          "q": "Faz mal tocar duas vezes na mesma tecla?",
+          "a": "Não. Tocar de novo em uma tecla já usada não faz nada."
+        }
+      ],
+      "shots": [
+        "Teclas escuras descem por quatro pistas e uma é dourada."
+      ],
+      "aliases": [
+        "jogo de piano",
+        "tocar teclas pretas",
+        "jogo de ritmo"
+      ],
+      "seoDescription": "Toque as teclas escuras em ordem e siga uma melodia cada vez mais rápida. Cada tecla vale 1 ponto. A cada 25 teclas vem uma dourada, que vale 5 pontos."
+    }
+  }
+}

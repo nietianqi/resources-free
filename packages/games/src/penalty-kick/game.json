@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "sports",
+    "one-button",
+    "timing",
+    "ball"
+  ],
+  "added": "2026-12-29",
+  "rank": 159,
+  "color": "#24512f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Penalty Kick",
+      "seoTitle": "Penalty Kick: Free Online Soccer Penalty Shootout Game",
+      "index": true,
+      "tagline": "Two taps, one shot: pick the side, pick the height and beat the keeper.",
+      "description": "You against the goalkeeper from the spot. The first tap stops the arrow for the side, the second one the mark for the height. The better you get, the faster both of them move.",
+      "howTo": [
+        "Tap once to stop the arrow that runs from left to right.",
+        "Tap again to stop the mark that goes up and down. Then the ball flies.",
+        "You can miss three times. Saved shots and shots past the goal both count."
+      ],
+      "facts": [
+        "A goal gives 1 point, one into an upper corner 2 points.",
+        "At the start the keeper reads about three shots in ten. Later it is up to seven in ten.",
+        "With every goal the arrow and the mark move a little faster.",
+        "Space and Enter work just like a tap."
+      ],
+      "tips": [
+        "Upper corners are worth double, and the keeper hardly reaches them.",
+        "Tap when the arrow slows down near its turning point.",
+        "If you are unsure, shoot low and close to the post."
+      ],
+      "stuck": [
+        {
+          "q": "Why does my shot go over the bar?",
+          "a": "The mark also rises above the goal. Stop it while it is still clearly below the white bar."
+        },
+        {
+          "q": "Can I trick the keeper?",
+          "a": "Not by waiting. The keeper either reads the shot or picks a side by chance, so the safest answer is a ball that is out of reach."
+        }
+      ],
+      "shots": [
+        "The keeper dives across the goal in front of a full stand."
+      ],
+      "aliases": [
+        "soccer penalty",
+        "football penalty",
+        "shootout game"
+      ],
+      "seoDescription": "Two taps, one shot: pick the side, pick the height and beat the keeper. A goal gives 1 point, one into an upper corner 2 points."
+    },
+    "zh": {
+      "title": "点球大战",
+      "seoTitle": "点球大战：免费在线玩足球罚点球游戏",
+      "index": true,
+      "tagline": "点两下踢一球：先定方向，再定高度，骗过守门员。",
+      "description": "你站在点球点，面对守门员。第一下停住左右方向的箭头，第二下停住高低的标记。踢得越好，它们移动得越快。",
+      "howTo": [
+        "第一下，停住左右移动的箭头。",
+        "第二下，停住上下移动的标记，球就会飞出去。",
+        "一共可以失误三次，被扑出和踢偏都算。"
+      ],
+      "facts": [
+        "进球得 1 分，踢进上方死角得 2 分。",
+        "开始时守门员大约十个球能判断对三个，后面最多十个里判断对七个。",
+        "每进一球，箭头和标记都会快一点。",
+        "空格键和回车键的作用和点击一样。"
+      ],
+      "tips": [
+        "上方死角分数翻倍，守门员也很难碰到。",
+        "箭头快到尽头时会变慢，这时最好停。",
+        "没把握时，就踢贴近门柱的低球。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么球飞过了横梁？",
+          "a": "高度标记会升到球门上面。要在它明显低于白色横梁时停住。"
+        },
+        {
+          "q": "能骗过守门员吗？",
+          "a": "多等没有用。守门员要么判断对方向，要么随便猜一边，所以踢到他够不着的地方最稳。"
+        }
+      ],
+      "shots": [
+        "座无虚席的看台前，守门员正飞身扑球。"
+      ],
+      "aliases": [
+        "罚点球",
+        "足球射门",
+        "点球游戏"
+      ],
+      "seoDescription": "点两下踢一球：先定方向，再定高度，骗过守门员。进球得 1 分，踢进上方死角得 2 分。开始时守门员大约十个球能判断对三个，后面最多十个里判断对七个。每进一球，箭头和标记都会快一点。空格键和回车键的作用和点击一样。"
+    },
+    "ja": {
+      "title": "PKシュート",
+      "seoTitle": "PKシュート：無料で遊べるサッカーのPK戦ゲーム",
+      "index": true,
+      "tagline": "2回のタップで1本。左右と高さを決めて、キーパーを破りましょう。",
+      "description": "ペナルティスポットからキーパーと1対1。1回目のタップで左右の矢印、2回目で高さの印を止めます。決めるほど、どちらも速く動きます。",
+      "howTo": [
+        "1回目のタップで、左右に動く矢印を止めます。",
+        "2回目のタップで、上下に動く印を止めるとボールが飛びます。",
+        "失敗は3回まで。止められても枠を外しても1回です。"
+      ],
+      "facts": [
+        "ゴールは1点、上の隅に決めると2点です。",
+        "最初、キーパーに読まれるのは10本に約3本、後には最大で約7本です。",
+        "1点決めるごとに、矢印と印が少し速くなります。",
+        "スペースキーとEnterキーもタップと同じです。"
+      ],
+      "tips": [
+        "上の隅は2倍の点で、キーパーもほとんど届きません。",
+        "矢印は端の近くで遅くなるので、そこで止めましょう。",
+        "迷ったら、ポストぎわの低い球が安全です。"
+      ],
+      "stuck": [
+        {
+          "q": "シュートがバーを越えてしまいます。",
+          "a": "高さの印はゴールより上まで動きます。白いバーよりはっきり下で止めましょう。"
+        },
+        {
+          "q": "キーパーをだませますか？",
+          "a": "待っても変わりません。読まれるか、当てずっぽうで跳ぶかなので、届かない所に蹴るのが一番です。"
+        }
+      ],
+      "shots": [
+        "満員のスタンドの前で横へ跳ぶキーパー。"
+      ],
+      "aliases": [
+        "ペナルティキック",
+        "サッカーゲーム",
+        "シュートゲーム"
+      ],
+      "seoDescription": "2回のタップで1本。左右と高さを決めて、キーパーを破りましょう。ゴールは1点、上の隅に決めると2点です。最初、キーパーに読まれるのは10本に約3本、後には最大で約7本です。1点決めるごとに、矢印と印が少し速くなります。"
+    },
+    "es": {
+      "title": "Tiro de penal",
+      "seoTitle": "Tiro de penal: juego de fútbol gratis, tanda de penales",
+      "index": true,
+      "tagline": "Dos toques, un tiro: elige el lado, la altura y vence al arquero.",
+      "description": "Tú contra el arquero desde el punto de penal. El primer toque detiene la flecha del lado; el segundo, la marca de la altura. Cuanto mejor juegas, más rápido se mueven.",
+      "howTo": [
+        "Toca una vez para detener la flecha que va de lado a lado.",
+        "Toca otra vez para detener la marca que sube y baja. Entonces sale el tiro.",
+        "Puedes fallar tres veces. Cuentan los tiros atajados y los que van fuera."
+      ],
+      "facts": [
+        "Un gol da 1 punto; en un ángulo superior, 2 puntos.",
+        "Al principio el arquero adivina unos tres tiros de cada diez. Después, hasta siete.",
+        "Con cada gol, la flecha y la marca se mueven un poco más rápido.",
+        "Espacio y Enter funcionan igual que un toque."
+      ],
+      "tips": [
+        "Los ángulos de arriba valen doble y el arquero casi no llega.",
+        "Toca cuando la flecha frena cerca del extremo.",
+        "Si dudas, tira bajo y pegado al poste."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué mi tiro pasa por encima del travesaño?",
+          "a": "La marca también sube más allá del arco. Detenla cuando aún esté claramente debajo de la barra blanca."
+        },
+        {
+          "q": "¿Puedo engañar al arquero?",
+          "a": "Esperando, no. O adivina el tiro o elige un lado al azar, así que lo más seguro es un balón fuera de su alcance."
+        }
+      ],
+      "shots": [
+        "El portero se lanza por la portería frente a la tribuna llena."
+      ],
+      "aliases": [
+        "penales",
+        "tanda de penales",
+        "juego de fútbol"
+      ],
+      "seoDescription": "Dos toques, un tiro: elige el lado, la altura y vence al arquero. Un gol da 1 punto; en un ángulo superior, 2 puntos."
+    },
+    "pt": {
+      "title": "Cobrança de pênalti",
+      "seoTitle": "Cobrança de pênalti: jogo de futebol grátis online",
+      "index": true,
+      "tagline": "Dois toques, um chute: escolha o lado, a altura e vença o goleiro.",
+      "description": "Você contra o goleiro na marca do pênalti. O primeiro toque para a seta do lado; o segundo, a marca da altura. Quanto melhor você joga, mais rápido elas se movem.",
+      "howTo": [
+        "Toque uma vez para parar a seta que vai de um lado para o outro.",
+        "Toque de novo para parar a marca que sobe e desce. Aí a bola sai.",
+        "Você pode errar três vezes. Contam os chutes defendidos e os que vão para fora."
+      ],
+      "facts": [
+        "Um gol vale 1 ponto; no ângulo, vale 2.",
+        "No começo o goleiro acerta o lado em uns três chutes de dez. Depois, em até sete.",
+        "A cada gol, a seta e a marca ficam um pouco mais rápidas.",
+        "Espaço e Enter funcionam como um toque."
+      ],
+      "tips": [
+        "Os ângulos valem o dobro, e o goleiro quase não chega lá.",
+        "Toque quando a seta desacelera perto da ponta.",
+        "Na dúvida, chute baixo e rente à trave."
+      ],
+      "stuck": [
+        {
+          "q": "Por que meu chute vai por cima do travessão?",
+          "a": "A marca também sobe além do gol. Pare enquanto ela ainda está bem abaixo da barra branca."
+        },
+        {
+          "q": "Dá para enganar o goleiro?",
+          "a": "Esperando, não. Ou ele lê o chute ou escolhe um lado ao acaso, então o mais seguro é uma bola fora do alcance."
+        }
+      ],
+      "shots": [
+        "O goleiro salta pelo gol diante da arquibancada cheia."
+      ],
+      "aliases": [
+        "pênalti",
+        "disputa de pênaltis",
+        "jogo de futebol"
+      ],
+      "seoDescription": "Dois toques, um chute: escolha o lado, a altura e vença o goleiro. Um gol vale 1 ponto; no ângulo, vale 2. Espaço e Enter funcionam como um toque."
+    }
+  }
+}

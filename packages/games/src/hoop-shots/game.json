@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "sports",
+    "aiming",
+    "ball",
+    "physics"
+  ],
+  "added": "2026-12-29",
+  "rank": 160,
+  "color": "#5a2f22",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Hoop Shots",
+      "seoTitle": "Hoop Shots: Free Online Basketball Throwing Game",
+      "index": true,
+      "tagline": "Pull back, aim along the dots and drop the ball through the hoop.",
+      "description": "Basketball reduced to the best part, the throw. The ball lies somewhere else each time, bounces off walls and rim, and a clean shot without touching the rim is worth more.",
+      "howTo": [
+        "Put your finger or the mouse down, pull back like a slingshot and let go.",
+        "The white dots show the first part of the flight. A longer pull throws harder.",
+        "With keys, aim with the arrows and throw with Space. Three misses end the game."
+      ],
+      "facts": [
+        "A basket gives 1 point. One that never touches the rim gives 2.",
+        "Clean baskets in a row give 3, 4 and finally 5 points each.",
+        "After ten baskets the hoop starts to move from side to side.",
+        "The ball bounces off both side walls, so bank shots are possible."
+      ],
+      "tips": [
+        "Throw high. A ball that falls steeply has more room in the ring.",
+        "Compare the dots with your last throw and change only a little.",
+        "With a moving hoop, throw to where it will be when the ball comes down."
+      ],
+      "stuck": [
+        {
+          "q": "My ball always hits the front of the rim. What helps?",
+          "a": "Pull a little further down than before. A higher arc brings the ball in from above."
+        },
+        {
+          "q": "Does the ball hit the hoop on its way up?",
+          "a": "No, on the way up it flies in front of the ring. Only on the way down can it bounce off."
+        }
+      ],
+      "shots": [
+        "The ball flies towards the backboard in a warm sports hall."
+      ],
+      "aliases": [
+        "basketball shots",
+        "throwing game",
+        "basket game"
+      ],
+      "seoDescription": "Pull back, aim along the dots and drop the ball through the hoop. A basket gives 1 point. One that never touches the rim gives 2."
+    },
+    "zh": {
+      "title": "投篮高手",
+      "seoTitle": "投篮高手：免费在线玩篮球投篮游戏，看准抛物线",
+      "index": true,
+      "tagline": "往后拉，看着点线瞄准，把球送进篮筐。",
+      "description": "只留下篮球里最好玩的部分：投篮。球每次都在不同的位置，会碰墙、会弹框，不碰篮筐的空心球分数更高。",
+      "howTo": [
+        "按下手指或鼠标，像拉弹弓一样往后拉，然后松开。",
+        "白点显示飞行的前半段，拉得越长力量越大。",
+        "键盘用方向键瞄准，空格键投球。投失三次游戏结束。"
+      ],
+      "facts": [
+        "进球得 1 分，完全不碰篮筐的空心球得 2 分。",
+        "连续投进空心球，每球依次得 3 分、4 分，最多 5 分。",
+        "投进十球以后，篮筐开始左右移动。",
+        "球碰到两边的墙会弹回来，可以打板墙进球。"
+      ],
+      "tips": [
+        "投高一点。球落得越陡，进筐的空间越大。",
+        "对照上一次的点线，每次只改一点点。",
+        "篮筐移动时，要投向球落下时它所在的位置。"
+      ],
+      "stuck": [
+        {
+          "q": "球总是砸到篮筐前沿，怎么办？",
+          "a": "比刚才再往下拉一点，弧线更高，球就从上面落进去。"
+        },
+        {
+          "q": "球往上飞时会碰到篮筐吗？",
+          "a": "不会，上升时球从篮筐前面经过，只有下落时才会弹到。"
+        }
+      ],
+      "shots": [
+        "暖色的球馆里，球正飞向篮板。"
+      ],
+      "aliases": [
+        "投篮游戏",
+        "篮球游戏",
+        "空心球"
+      ],
+      "seoDescription": "往后拉，看着点线瞄准，把球送进篮筐。进球得 1 分，完全不碰篮筐的空心球得 2 分。连续投进空心球，每球依次得 3 分、4 分，最多 5 分。投进十球以后，篮筐开始左右移动。球碰到两边的墙会弹回来，可以打板墙进球。"
+    },
+    "ja": {
+      "title": "フープシュート",
+      "seoTitle": "フープシュート：無料のバスケットボール投げゲーム",
+      "index": true,
+      "tagline": "引いて、点線でねらって、ボールをリングに落とします。",
+      "description": "バスケットボールの一番楽しい所、シュートだけのゲームです。ボールの位置は毎回変わり、壁やリングで跳ねます。リングに触れずに入れると高得点です。",
+      "howTo": [
+        "指かマウスで押さえ、パチンコのように後ろへ引いて離します。",
+        "白い点は飛び始めの軌道です。長く引くほど強く飛びます。",
+        "キーでは矢印でねらい、スペースで投げます。3回外すと終わりです。"
+      ],
+      "facts": [
+        "1本入れると1点、リングに触れずに入れると2点です。",
+        "きれいなシュートが続くと、1本3点、4点、最大5点になります。",
+        "10本決めると、リングが左右に動き始めます。",
+        "左右の壁でボールが跳ねるので、壁を使うこともできます。"
+      ],
+      "tips": [
+        "高く投げましょう。真上から落ちるほど入りやすくなります。",
+        "前の点線と比べて、少しずつ直します。",
+        "動くリングには、ボールが落ちる時の位置へ投げます。"
+      ],
+      "stuck": [
+        {
+          "q": "いつもリングの手前に当たります。",
+          "a": "さっきより少し下へ引きましょう。弧が高くなり、上から入ります。"
+        },
+        {
+          "q": "上がる途中でリングに当たりますか？",
+          "a": "当たりません。上がる間はリングの前を通り、落ちる時だけ跳ね返ります。"
+        }
+      ],
+      "shots": [
+        "体育館でボードへ向かって飛ぶボール。"
+      ],
+      "aliases": [
+        "バスケゲーム",
+        "シュートゲーム",
+        "フリースロー"
+      ],
+      "seoDescription": "引いて、点線でねらって、ボールをリングに落とします。1本入れると1点、リングに触れずに入れると2点です。きれいなシュートが続くと、1本3点、4点、最大5点になります。10本決めると、リングが左右に動き始めます。"
+    },
+    "es": {
+      "title": "Tiros al aro",
+      "seoTitle": "Tiros al aro: juego de básquet gratis para encestar",
+      "index": true,
+      "tagline": "Tira hacia atrás, apunta con los puntos y mete la pelota en el aro.",
+      "description": "El básquet reducido a lo mejor: el tiro. La pelota empieza cada vez en otro lugar, rebota en paredes y aro, y un tiro limpio vale más.",
+      "howTo": [
+        "Pon el dedo o el mouse, tira hacia atrás como una resortera y suelta.",
+        "Los puntos blancos muestran el inicio del vuelo. Cuanto más tiras, más fuerte sale.",
+        "Con teclas, apunta con las flechas y lanza con Espacio. Tres fallos terminan la partida."
+      ],
+      "facts": [
+        "Un enceste da 1 punto. Si no toca el aro, da 2.",
+        "Los tiros limpios seguidos dan 3, 4 y hasta 5 puntos cada uno.",
+        "Después de diez encestes el aro empieza a moverse de lado a lado.",
+        "La pelota rebota en las paredes laterales, así que puedes usarlas."
+      ],
+      "tips": [
+        "Lanza alto. Una pelota que cae casi vertical entra más fácil.",
+        "Compara los puntos con tu último tiro y cambia solo un poco.",
+        "Con el aro en movimiento, lanza a donde estará cuando caiga la pelota."
+      ],
+      "stuck": [
+        {
+          "q": "Siempre pego en el borde delantero. ¿Qué hago?",
+          "a": "Tira un poco más hacia abajo que antes. Un arco más alto hace entrar la pelota desde arriba."
+        },
+        {
+          "q": "¿La pelota choca con el aro al subir?",
+          "a": "No, al subir pasa por delante. Solo puede rebotar cuando baja."
+        }
+      ],
+      "shots": [
+        "La pelota vuela hacia el tablero en un gimnasio."
+      ],
+      "aliases": [
+        "básquetbol",
+        "encestar",
+        "juego de baloncesto"
+      ],
+      "seoDescription": "Tira hacia atrás, apunta con los puntos y mete la pelota en el aro. Un enceste da 1 punto. Si no toca el aro, da 2."
+    },
+    "pt": {
+      "title": "Arremesso na cesta",
+      "seoTitle": "Arremesso na cesta: jogo de basquete grátis online",
+      "index": true,
+      "tagline": "Puxe para trás, mire pelos pontos e ponha a bola na cesta.",
+      "description": "O basquete reduzido ao melhor momento: o arremesso. A bola começa cada vez em um lugar, quica nas paredes e no aro, e a cesta limpa vale mais.",
+      "howTo": [
+        "Encoste o dedo ou o mouse, puxe para trás como um estilingue e solte.",
+        "Os pontos brancos mostram o começo do voo. Quanto mais você puxa, mais forte vai.",
+        "No teclado, mire com as setas e arremesse com Espaço. Três erros encerram a partida."
+      ],
+      "facts": [
+        "Uma cesta vale 1 ponto. Se não tocar no aro, vale 2.",
+        "Cestas limpas seguidas valem 3, 4 e até 5 pontos cada.",
+        "Depois de dez cestas, o aro começa a ir de um lado para o outro.",
+        "A bola quica nas paredes laterais, então dá para usá-las."
+      ],
+      "tips": [
+        "Arremesse alto. A bola que cai quase reta entra com mais facilidade.",
+        "Compare os pontos com o último arremesso e mude só um pouco.",
+        "Com o aro em movimento, mire onde ele vai estar quando a bola cair."
+      ],
+      "stuck": [
+        {
+          "q": "Sempre acerto a frente do aro. O que faço?",
+          "a": "Puxe um pouco mais para baixo que antes. Um arco mais alto faz a bola entrar por cima."
+        },
+        {
+          "q": "A bola bate no aro quando sobe?",
+          "a": "Não, na subida ela passa na frente. Só pode bater quando desce."
+        }
+      ],
+      "shots": [
+        "A bola voa em direção à tabela em um ginásio."
+      ],
+      "aliases": [
+        "basquete",
+        "jogo de cesta",
+        "arremesso livre"
+      ],
+      "seoDescription": "Puxe para trás, mire pelos pontos e ponha a bola na cesta. Uma cesta vale 1 ponto. Se não tocar no aro, vale 2."
+    }
+  }
+}

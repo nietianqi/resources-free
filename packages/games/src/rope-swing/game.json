@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "one-button",
+    "timing",
+    "endless",
+    "physics"
+  ],
+  "added": "2026-12-29",
+  "rank": 155,
+  "color": "#2f3a63",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Rope Swing",
+      "seoTitle": "Rope Swing: Free Swinging Game with One Button",
+      "index": true,
+      "tagline": "Swing from hook to hook above the city and let go at the right moment.",
+      "description": "Hold to throw a rope around the nearest hook, let go to fly. Good timing carries the little monkey far over the roofs, bad timing drops it into the trees.",
+      "howTo": [
+        "Press and hold the screen, the mouse or Space to catch the glowing hook.",
+        "Let go while you swing forward and up, and you fly on.",
+        "Catch the next hook before you fall into the dark trees at the bottom."
+      ],
+      "facts": [
+        "Distance gives points. Each star adds 5 more.",
+        "The hook that your rope would catch glows yellow.",
+        "The rope gets a little shorter while you hold it, so a long swing also lifts you.",
+        "The first swing starts by itself and waits until you press for the first time."
+      ],
+      "tips": [
+        "Let go shortly after the lowest point, when you already move upwards.",
+        "Do not hold on until you swing back: that costs all your speed.",
+        "Fast and low is better than slow and high."
+      ],
+      "stuck": [
+        {
+          "q": "I press, but no rope appears. Why?",
+          "a": "The next hook is too far away or behind you. Only hooks that glow can be caught, and they have to be above you."
+        },
+        {
+          "q": "I hang almost still. How do I get going again?",
+          "a": "Keep holding. Every forward swing gets a small push, so after two or three swings you have enough speed to let go."
+        }
+      ],
+      "shots": [
+        "The monkey hangs on a rope above the evening city."
+      ],
+      "aliases": [
+        "swinging game",
+        "rope game",
+        "swing and fly"
+      ],
+      "seoDescription": "Swing from hook to hook above the city and let go at the right moment. Distance gives points. Each star adds 5 more."
+    },
+    "zh": {
+      "title": "荡绳小猴",
+      "seoTitle": "荡绳小猴：免费在线玩荡秋千飞跃游戏，一键操作",
+      "index": true,
+      "tagline": "在城市上空从一个挂钩荡到下一个，抓准时机松手。",
+      "description": "按住就会把绳子甩到最近的挂钩上，松开就飞出去。时机好，小猴能飞过一片屋顶；时机不好，就会掉进树丛。",
+      "howTo": [
+        "按住屏幕、鼠标或空格键，抓住发亮的挂钩。",
+        "往前上方荡的时候松手，就会继续飞出去。",
+        "在掉进底部的黑色树丛之前，抓住下一个挂钩。"
+      ],
+      "facts": [
+        "飞得越远分数越高，每颗星星再加 5 分。",
+        "绳子能抓到的挂钩会发出黄光。",
+        "按住时绳子会慢慢变短，所以荡得久也会升高一点。",
+        "第一次摆荡会自动开始，一直等到你第一次按下。"
+      ],
+      "tips": [
+        "过了最低点、开始往上走时松手，效果最好。",
+        "不要抓着不放直到往回荡，那样速度就没有了。",
+        "又低又快，比又高又慢要好。"
+      ],
+      "stuck": [
+        {
+          "q": "按下了却没有绳子，为什么？",
+          "a": "挂钩太远，或者已经在身后。只有发亮而且在你上方的挂钩才能抓到。"
+        },
+        {
+          "q": "几乎停在半空，怎么重新荡起来？",
+          "a": "继续按住。每次往前荡都会得到一点推力，两三次之后速度就够了。"
+        }
+      ],
+      "shots": [
+        "小猴抓着绳子，荡在傍晚的城市上空。"
+      ],
+      "aliases": [
+        "荡秋千游戏",
+        "绳索游戏",
+        "荡绳飞跃"
+      ],
+      "seoDescription": "在城市上空从一个挂钩荡到下一个，抓准时机松手。飞得越远分数越高，每颗星星再加 5 分。绳子能抓到的挂钩会发出黄光。按住时绳子会慢慢变短，所以荡得久也会升高一点。第一次摆荡会自动开始，一直等到你第一次按下。"
+    },
+    "ja": {
+      "title": "ロープスイング",
+      "seoTitle": "ロープスイング：ワンボタンの無料スイングゲーム",
+      "index": true,
+      "tagline": "街の上でフックからフックへ。いいタイミングで手を離しましょう。",
+      "description": "押している間は一番近いフックにロープがかかり、離すと飛びます。タイミングが合えば小さなサルは屋根をいくつも越え、外すと木の中へ落ちます。",
+      "howTo": [
+        "画面、マウス、スペースキーを押し続けると、光るフックにつかまります。",
+        "前の上へ振れているときに離すと、そのまま飛んでいきます。",
+        "下の暗い木に落ちる前に、次のフックをつかみましょう。"
+      ],
+      "facts": [
+        "進んだ距離が得点になり、星は1つ5点です。",
+        "ロープが届くフックは黄色く光ります。",
+        "つかまっている間はロープが少しずつ短くなり、体も上がります。",
+        "最初の1回は自動で揺れ、初めて押すまで待っていてくれます。"
+      ],
+      "tips": [
+        "一番低い所を過ぎて、上がり始めたら離しましょう。",
+        "戻るまで持ち続けると、勢いがなくなります。",
+        "高くて遅いより、低くて速いほうが有利です。"
+      ],
+      "stuck": [
+        {
+          "q": "押してもロープが出ません。",
+          "a": "フックが遠すぎるか、もう後ろにあります。自分より上で光っているフックだけがつかめます。"
+        },
+        {
+          "q": "ほとんど止まってしまいました。",
+          "a": "そのまま押し続けましょう。前に振れるたびに少し勢いがつくので、2、3回で十分な速さになります。"
+        }
+      ],
+      "shots": [
+        "夕暮れの街の上でロープにぶら下がるサル。"
+      ],
+      "aliases": [
+        "スイングゲーム",
+        "ロープアクション",
+        "ターザン"
+      ],
+      "seoDescription": "街の上でフックからフックへ。いいタイミングで手を離しましょう。進んだ距離が得点になり、星は1つ5点です。ロープが届くフックは黄色く光ります。つかまっている間はロープが少しずつ短くなり、体も上がります。"
+    },
+    "es": {
+      "title": "Salto con cuerda",
+      "seoTitle": "Salto con cuerda: juego gratis de balancearse, un botón",
+      "index": true,
+      "tagline": "Balancéate de gancho en gancho sobre la ciudad y suéltate a tiempo.",
+      "description": "Mantén pulsado para lanzar la cuerda al gancho más cercano y suelta para volar. Con buen ritmo el monito cruza los tejados; con malo, cae en los árboles.",
+      "howTo": [
+        "Mantén pulsada la pantalla, el mouse o Espacio para agarrar el gancho que brilla.",
+        "Suelta cuando vayas hacia adelante y hacia arriba, y seguirás volando.",
+        "Agarra el gancho siguiente antes de caer en los árboles oscuros de abajo."
+      ],
+      "facts": [
+        "La distancia da puntos. Cada estrella suma 5 más.",
+        "El gancho que puede alcanzar tu cuerda brilla en amarillo.",
+        "La cuerda se acorta un poco mientras la sujetas, así que un balanceo largo también te sube.",
+        "El primer balanceo empieza solo y espera hasta que pulses por primera vez."
+      ],
+      "tips": [
+        "Suelta poco después del punto más bajo, cuando ya vas hacia arriba.",
+        "No sigas agarrado hasta volver atrás: pierdes toda la velocidad.",
+        "Rápido y bajo es mejor que lento y alto."
+      ],
+      "stuck": [
+        {
+          "q": "Pulso y no sale la cuerda. ¿Por qué?",
+          "a": "El gancho está demasiado lejos o ya quedó atrás. Solo se agarran los que brillan, y deben estar por encima de ti."
+        },
+        {
+          "q": "Estoy casi quieto. ¿Cómo tomo impulso?",
+          "a": "Sigue pulsando. Cada balanceo hacia adelante recibe un pequeño empujón, y en dos o tres ya tienes velocidad."
+        }
+      ],
+      "shots": [
+        "El mono cuelga de una cuerda sobre la ciudad al atardecer."
+      ],
+      "aliases": [
+        "juego de balanceo",
+        "juego de cuerda",
+        "columpiarse"
+      ],
+      "seoDescription": "Balancéate de gancho en gancho sobre la ciudad y suéltate a tiempo. La distancia da puntos. Cada estrella suma 5 más."
+    },
+    "pt": {
+      "title": "Balanço na corda",
+      "seoTitle": "Balanço na corda: jogo grátis de balançar com um botão",
+      "index": true,
+      "tagline": "Balance de gancho em gancho sobre a cidade e solte na hora certa.",
+      "description": "Segure para jogar a corda no gancho mais próximo e solte para voar. Com bom ritmo o macaquinho passa por cima dos telhados; sem ele, cai nas árvores.",
+      "howTo": [
+        "Segure a tela, o mouse ou Espaço para pegar o gancho que brilha.",
+        "Solte quando estiver indo para a frente e para cima, e você continua voando.",
+        "Pegue o próximo gancho antes de cair nas árvores escuras lá embaixo."
+      ],
+      "facts": [
+        "A distância dá pontos. Cada estrela soma mais 5.",
+        "O gancho que a sua corda alcança brilha em amarelo.",
+        "A corda encurta um pouco enquanto você segura, então um balanço longo também sobe.",
+        "O primeiro balanço começa sozinho e espera até você apertar pela primeira vez."
+      ],
+      "tips": [
+        "Solte logo depois do ponto mais baixo, quando já estiver subindo.",
+        "Não segure até voltar para trás: você perde toda a velocidade.",
+        "Rápido e baixo é melhor que lento e alto."
+      ],
+      "stuck": [
+        {
+          "q": "Aperto e a corda não aparece. Por quê?",
+          "a": "O gancho está longe demais ou já ficou para trás. Só dá para pegar os que brilham, e eles precisam estar acima de você."
+        },
+        {
+          "q": "Estou quase parado. Como ganho impulso?",
+          "a": "Continue segurando. Cada balanço para a frente recebe um empurrãozinho, e em dois ou três você já tem velocidade."
+        }
+      ],
+      "shots": [
+        "O macaco pendurado na corda sobre a cidade ao anoitecer."
+      ],
+      "aliases": [
+        "jogo de balanço",
+        "jogo de corda",
+        "balançar e voar"
+      ],
+      "seoDescription": "Balance de gancho em gancho sobre a cidade e solte na hora certa. A distância dá pontos. Cada estrela soma mais 5."
+    }
+  }
+}

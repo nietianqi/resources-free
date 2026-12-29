@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "versus-computer",
+    "ball",
+    "retro",
+    "reflex"
+  ],
+  "added": "2026-12-29",
+  "rank": 157,
+  "color": "#1f3f4a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Paddle Duel",
+      "seoTitle": "Paddle Duel: Free Online Paddle and Ball Game vs Computer",
+      "index": true,
+      "tagline": "Send the ball past the other paddle. First to seven points wins.",
+      "description": "The oldest idea of all video games: two paddles, one ball. The place where the ball meets your paddle decides its angle, and it gets faster with every hit.",
+      "howTo": [
+        "Move your paddle with a finger, the mouse or the left and right arrows.",
+        "Let the ball bounce off your paddle at the bottom and past the one at the top.",
+        "Whoever has seven points first wins the match."
+      ],
+      "facts": [
+        "There are three levels. The computer gets faster and aims better.",
+        "A ball hit with the edge of the paddle leaves at a steep angle, one hit in the middle goes straight.",
+        "Each hit in a rally makes the ball faster, up to a limit.",
+        "The number that counts is how many matches you win in a row, kept for each level."
+      ],
+      "tips": [
+        "Hit the ball with the edge of your paddle to send it into the corners.",
+        "Go back to the middle after every hit.",
+        "Play to one side twice, then to the other: the computer needs time to cross the table."
+      ],
+      "stuck": [
+        {
+          "q": "How do I beat the computer when it returns everything?",
+          "a": "Keep the rally going. The ball gets faster and the computer less exact, so steep shots off the side walls start to get through."
+        },
+        {
+          "q": "Does the ball change direction when my paddle moves?",
+          "a": "No. Only the spot where it touches the paddle counts: further to the right means more to the right."
+        }
+      ],
+      "shots": [
+        "A rally on the blue table, the score stands in the middle."
+      ],
+      "aliases": [
+        "table tennis arcade",
+        "ball and paddle",
+        "two paddles"
+      ],
+      "seoDescription": "Send the ball past the other paddle. First to seven points wins. There are three levels. The computer gets faster and aims better."
+    },
+    "zh": {
+      "title": "挡板对决",
+      "seoTitle": "挡板对决：免费在线玩双挡板打球，对战电脑",
+      "index": true,
+      "tagline": "把球打过对方的挡板，先得七分的一方获胜。",
+      "description": "电子游戏里最古老的点子：两块挡板，一个球。球碰到挡板的位置决定反弹角度，每打一下球就更快。",
+      "howTo": [
+        "用手指、鼠标或左右方向键移动挡板。",
+        "用下方的挡板接住球，再把它打过上方的挡板。",
+        "先得七分的一方赢得整场比赛。"
+      ],
+      "facts": [
+        "有三个难度，难度越高，电脑移动越快，瞄得也越准。",
+        "用挡板边缘打球，角度会很斜；用中间打，球走直线。",
+        "每个回合里，球每被打一次就加快一点，但有上限。",
+        "记录的是连胜场数，每个难度分开计算。"
+      ],
+      "tips": [
+        "想打角落，就用挡板的边缘接球。",
+        "每打完一球都回到中间。",
+        "先往同一边打两次，再打另一边，电脑来不及横穿。"
+      ],
+      "stuck": [
+        {
+          "q": "电脑什么球都接得住，怎么赢？",
+          "a": "把回合拖长。球会越来越快，电脑也越来越不准，这时打墙反弹的斜线球就能得分。"
+        },
+        {
+          "q": "移动挡板会影响球的方向吗？",
+          "a": "不会，只看球碰到挡板的位置：越靠右，球就越往右飞。"
+        }
+      ],
+      "shots": [
+        "蓝色球台上的对打，比分显示在中间。"
+      ],
+      "aliases": [
+        "打乒乓",
+        "双挡板",
+        "弹球对战"
+      ],
+      "seoDescription": "把球打过对方的挡板，先得七分的一方获胜。有三个难度，难度越高，电脑移动越快，瞄得也越准。用挡板边缘打球，角度会很斜；用中间打，球走直线。每个回合里，球每被打一次就加快一点，但有上限。记录的是连胜场数，每个难度分开计算。"
+    },
+    "ja": {
+      "title": "パドル対決",
+      "seoTitle": "パドル対決：無料でコンピューターと打ち合う球技ゲーム",
+      "index": true,
+      "tagline": "相手のパドルの向こうへボールを打ち込みます。先に7点で勝ちです。",
+      "description": "ビデオゲームで一番古いアイデア、2枚のパドルと1つのボール。当たる場所で角度が決まり、打ち合うほどボールは速くなります。",
+      "howTo": [
+        "指、マウス、または左右キーでパドルを動かします。",
+        "下のパドルでボールを返し、上のパドルの向こうへ通しましょう。",
+        "先に7点取ったほうが試合に勝ちます。"
+      ],
+      "facts": [
+        "レベルは3つ。上がるほどコンピューターは速く正確になります。",
+        "パドルの端で打つと急な角度に、中央で打つとまっすぐ飛びます。",
+        "打ち合いが続くほどボールは速くなりますが、上限があります。",
+        "記録は連勝数で、レベルごとに残ります。"
+      ],
+      "tips": [
+        "角をねらうときは、パドルの端で打ちましょう。",
+        "打った後は必ず中央に戻ります。",
+        "同じ側に2回打ってから反対側へ。相手は移動が間に合いません。"
+      ],
+      "stuck": [
+        {
+          "q": "何でも返されて勝てません。",
+          "a": "打ち合いを長く続けましょう。ボールが速くなると相手のねらいも乱れ、壁に当てた角度のある球が決まります。"
+        },
+        {
+          "q": "パドルを動かしながら打つと曲がりますか？",
+          "a": "曲がりません。当たった場所だけで決まり、右側ほど右へ飛びます。"
+        }
+      ],
+      "shots": [
+        "青い台でのラリー。得点は中央に出ます。"
+      ],
+      "aliases": [
+        "卓球ゲーム",
+        "パドルゲーム",
+        "打ち返しゲーム"
+      ],
+      "seoDescription": "相手のパドルの向こうへボールを打ち込みます。先に7点で勝ちです。レベルは3つ。上がるほどコンピューターは速く正確になります。パドルの端で打つと急な角度に、中央で打つとまっすぐ飛びます。"
+    },
+    "es": {
+      "title": "Duelo de paletas",
+      "seoTitle": "Duelo de paletas: juego clásico gratis contra la computadora",
+      "index": true,
+      "tagline": "Haz pasar la pelota al otro lado. Gana quien llega primero a siete.",
+      "description": "La idea más antigua de los videojuegos: dos paletas y una pelota. El lugar donde golpea tu paleta decide el ángulo, y cada golpe la acelera.",
+      "howTo": [
+        "Mueve tu paleta con el dedo, el mouse o las flechas izquierda y derecha.",
+        "Devuelve la pelota con tu paleta de abajo y pásala por la de arriba.",
+        "Quien llega primero a siete puntos gana el partido."
+      ],
+      "facts": [
+        "Hay tres niveles. La computadora se vuelve más rápida y precisa.",
+        "Si golpeas con el borde, la pelota sale muy inclinada; con el centro, sale recta.",
+        "Cada golpe acelera la pelota, hasta un límite.",
+        "Cuenta la racha de partidos ganados, guardada por nivel."
+      ],
+      "tips": [
+        "Golpea con el borde de la paleta para mandar la pelota a las esquinas.",
+        "Vuelve al centro después de cada golpe.",
+        "Juega dos veces a un lado y luego al otro: la computadora necesita tiempo para cruzar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo gano si la computadora lo devuelve todo?",
+          "a": "Alarga el peloteo. La pelota se acelera y la computadora pierde precisión, así que los tiros inclinados contra la pared empiezan a entrar."
+        },
+        {
+          "q": "¿Cambia la dirección si muevo la paleta al golpear?",
+          "a": "No. Solo cuenta el punto de contacto: más a la derecha significa más hacia la derecha."
+        }
+      ],
+      "shots": [
+        "Un peloteo en la mesa azul, con el marcador en el centro."
+      ],
+      "aliases": [
+        "tenis de paletas",
+        "pelota y paleta",
+        "juego retro de pelota"
+      ],
+      "seoDescription": "Haz pasar la pelota al otro lado. Gana quien llega primero a siete. Hay tres niveles. La computadora se vuelve más rápida y precisa."
+    },
+    "pt": {
+      "title": "Duelo de raquetes",
+      "seoTitle": "Duelo de raquetes: jogo clássico grátis contra o computador",
+      "index": true,
+      "tagline": "Mande a bola para além da outra raquete. Vence quem fizer sete pontos.",
+      "description": "A ideia mais antiga dos videogames: duas raquetes e uma bola. O ponto em que ela toca sua raquete decide o ângulo, e cada rebatida acelera a bola.",
+      "howTo": [
+        "Mova sua raquete com o dedo, o mouse ou as setas esquerda e direita.",
+        "Rebata com a raquete de baixo e faça a bola passar pela de cima.",
+        "Quem chegar primeiro a sete pontos vence a partida."
+      ],
+      "facts": [
+        "Há três níveis. O computador fica mais rápido e preciso.",
+        "Rebatida com a ponta sai bem inclinada; com o meio, sai reta.",
+        "Cada rebatida acelera a bola, até um limite.",
+        "O que conta é a sequência de partidas vencidas, guardada por nível."
+      ],
+      "tips": [
+        "Rebata com a ponta da raquete para mandar a bola aos cantos.",
+        "Volte ao centro depois de cada rebatida.",
+        "Jogue duas vezes para um lado e depois para o outro: o computador precisa de tempo para atravessar."
+      ],
+      "stuck": [
+        {
+          "q": "Como venço se o computador devolve tudo?",
+          "a": "Prolongue a troca de bolas. A bola acelera e o computador perde precisão, então os chutes inclinados na parede começam a passar."
+        },
+        {
+          "q": "Mover a raquete muda a direção da bola?",
+          "a": "Não. Só conta o ponto de contato: mais à direita quer dizer mais para a direita."
+        }
+      ],
+      "shots": [
+        "Uma troca de bolas na mesa azul, com o placar no centro."
+      ],
+      "aliases": [
+        "tênis de raquetes",
+        "bola e raquete",
+        "jogo retrô de bola"
+      ],
+      "seoDescription": "Mande a bola para além da outra raquete. Vence quem fizer sete pontos. Há três níveis. O computador fica mais rápido e preciso."
+    }
+  }
+}

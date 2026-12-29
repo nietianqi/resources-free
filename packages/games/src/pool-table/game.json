@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "sports",
+    "aiming",
+    "ball",
+    "physics"
+  ],
+  "added": "2026-12-29",
+  "rank": 164,
+  "color": "#1d3b33",
+  "scoreUnit": "moves",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Pool Table",
+      "seoTitle": "Pool Table: Free Online Billiards, Clear the Table Solo",
+      "index": true,
+      "tagline": "Pot every ball with as few shots as possible, alone and without a clock.",
+      "description": "A calm billiards table for one. Pull back the cue, see where the white ball will go and plan your next position. There is no order to follow, only the number of shots counts.",
+      "howTo": [
+        "Pull back anywhere on the table like a cue. The white ball goes the opposite way.",
+        "A longer pull hits harder. With keys: left and right aim, up and down set the power, Space shoots.",
+        "Pot all coloured balls in as few shots as you can."
+      ],
+      "facts": [
+        "Choose 6, 10 or 15 balls. The best result is kept for each size.",
+        "The dashed line shows the way to the first ball it touches, and the yellow line where that ball will roll.",
+        "If the white ball falls into a pocket, one extra shot is added and it returns to the table.",
+        "You may pot the balls in any order."
+      ],
+      "tips": [
+        "Hit softly when the ball is close to a pocket. It keeps the white ball under control.",
+        "Think one shot ahead: where should the white ball stop?",
+        "Break the pack early with a strong shot, or you will have to do it later without room."
+      ],
+      "stuck": [
+        {
+          "q": "How do I cancel a shot?",
+          "a": "Move your finger back to where you first touched the table and let go there. Without power nothing happens."
+        },
+        {
+          "q": "The ball hit the pocket but did not go in. Why?",
+          "a": "It touched the cushion next to the pocket at too flat an angle. Middle pockets need a straight shot."
+        }
+      ],
+      "shots": [
+        "The dashed line shows the way of the white ball over the green table."
+      ],
+      "aliases": [
+        "billiards",
+        "8 ball",
+        "snooker"
+      ],
+      "seoDescription": "Pot every ball with as few shots as possible, alone and without a clock. Choose 6, 10 or 15 balls. The best result is kept for each size."
+    },
+    "zh": {
+      "title": "台球清台",
+      "seoTitle": "台球清台：免费在线玩单人桌球，用最少杆数",
+      "index": true,
+      "tagline": "不限时间，一个人用尽量少的杆数把球全部打进。",
+      "description": "一张安静的单人台球桌。往后拉球杆，看清白球的去向，再想好下一杆的位置。没有顺序要求，只比杆数。",
+      "howTo": [
+        "在桌上任意位置往后拉，就像拉球杆，白球朝相反方向走。",
+        "拉得越长力量越大。键盘：左右瞄准，上下调力量，空格键出杆。",
+        "用尽量少的杆数，把所有彩球打进袋。"
+      ],
+      "facts": [
+        "可以选 6、10 或 15 颗球，每种分别记录最好成绩。",
+        "虚线显示白球碰到第一颗球之前的路线，黄线显示那颗球会往哪滚。",
+        "白球进袋会多算一杆，然后放回桌面。",
+        "打进的顺序不限。"
+      ],
+      "tips": [
+        "球离袋口近时轻轻打，白球更容易控制。",
+        "多想一步：这一杆打完，白球该停在哪里？",
+        "趁早用力把球堆打散，否则后面会没有空间。"
+      ],
+      "stuck": [
+        {
+          "q": "已经拉开了，怎么取消？",
+          "a": "把手指移回最初按下的位置再松开，没有力量就不会出杆。"
+        },
+        {
+          "q": "球到了袋口却没进，为什么？",
+          "a": "它以太平的角度碰到了袋口旁的库边。中袋尤其需要正一点的角度。"
+        }
+      ],
+      "shots": [
+        "绿色台面上，虚线显示白球将要走的路线。"
+      ],
+      "aliases": [
+        "桌球",
+        "打台球",
+        "斯诺克"
+      ],
+      "seoDescription": "不限时间，一个人用尽量少的杆数把球全部打进。可以选 6、10 或 15 颗球，每种分别记录最好成绩。虚线显示白球碰到第一颗球之前的路线，黄线显示那颗球会往哪滚。白球进袋会多算一杆，然后放回桌面。打进的顺序不限。"
+    },
+    "ja": {
+      "title": "ひとりビリヤード",
+      "seoTitle": "ひとりビリヤード：少ない手数で全部落とす無料ゲーム",
+      "index": true,
+      "tagline": "時間制限なし。できるだけ少ないショットで全部の球を落とします。",
+      "description": "1人でゆっくり楽しむビリヤード台です。キューを引き、白い球の行き先を見て、次の位置まで考えます。順番は自由で、数えるのはショット数だけです。",
+      "howTo": [
+        "台のどこでも、キューのように後ろへ引きます。白い球は反対へ進みます。",
+        "長く引くほど強く打てます。キーは左右でねらい、上下で強さ、スペースで打ちます。",
+        "色のついた球を、少ないショットですべて落としましょう。"
+      ],
+      "facts": [
+        "球は6、10、15個から選べ、記録は別々に残ります。",
+        "点線は最初に当たる球までの道、黄色い線はその球が転がる方向です。",
+        "白い球が落ちるとショット数が1つ増え、台に戻ります。",
+        "落とす順番は自由です。"
+      ],
+      "tips": [
+        "ポケットに近い球はやさしく打つと、白い球を操りやすくなります。",
+        "白い球がどこで止まるか、1手先を考えましょう。",
+        "固まった球は早めに強く打って散らします。"
+      ],
+      "stuck": [
+        {
+          "q": "ショットを取り消せますか？",
+          "a": "最初に触れた位置まで指を戻して離します。強さがなければ打ちません。"
+        },
+        {
+          "q": "ポケットに当たったのに入りません。",
+          "a": "浅い角度で横のクッションに当たっています。中央のポケットは正面からねらいましょう。"
+        }
+      ],
+      "shots": [
+        "緑の台で、点線が白い球の進む道を示しています。"
+      ],
+      "aliases": [
+        "ビリヤード",
+        "ナインボール",
+        "玉突き"
+      ],
+      "seoDescription": "時間制限なし。できるだけ少ないショットで全部の球を落とします。球は6、10、15個から選べ、記録は別々に残ります。点線は最初に当たる球までの道、黄色い線はその球が転がる方向です。落とす順番は自由です。"
+    },
+    "es": {
+      "title": "Mesa de billar",
+      "seoTitle": "Mesa de billar: juego gratis para uno, limpia la mesa",
+      "index": true,
+      "tagline": "Mete todas las bolas con la menor cantidad de tiros, sin reloj.",
+      "description": "Una mesa de billar tranquila para una persona. Tira del taco, mira a dónde irá la blanca y planea la siguiente posición. No hay orden, solo cuentan los tiros.",
+      "howTo": [
+        "Arrastra hacia atrás en cualquier punto, como con un taco. La blanca sale hacia el lado contrario.",
+        "Cuanto más tiras, más fuerte sale. Con teclas: lados para apuntar, arriba y abajo para la fuerza, Espacio para tirar.",
+        "Mete todas las bolas de color en la menor cantidad de tiros."
+      ],
+      "facts": [
+        "Elige 6, 10 o 15 bolas. Cada cantidad guarda su mejor resultado.",
+        "La línea punteada muestra el camino hasta la primera bola, y la amarilla, hacia dónde rodará esa bola.",
+        "Si la blanca cae en un hoyo se suma un tiro y vuelve a la mesa.",
+        "Puedes meter las bolas en cualquier orden."
+      ],
+      "tips": [
+        "Tira suave si la bola está cerca del hoyo: controlas mejor la blanca.",
+        "Piensa un tiro por delante: ¿dónde debe quedar la blanca?",
+        "Rompe pronto el grupo con un tiro fuerte, o luego no tendrás espacio."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo cancelo un tiro?",
+          "a": "Vuelve con el dedo al punto donde empezaste y suelta ahí. Sin fuerza no pasa nada."
+        },
+        {
+          "q": "La bola llegó al hoyo y no entró. ¿Por qué?",
+          "a": "Tocó la banda de al lado con un ángulo muy cerrado. Los hoyos del centro piden un tiro más recto."
+        }
+      ],
+      "shots": [
+        "La línea punteada muestra el camino de la blanca en la mesa verde."
+      ],
+      "aliases": [
+        "billar",
+        "pool",
+        "bola 8"
+      ],
+      "seoDescription": "Mete todas las bolas con la menor cantidad de tiros, sin reloj. Elige 6, 10 o 15 bolas. Cada cantidad guarda su mejor resultado."
+    },
+    "pt": {
+      "title": "Mesa de sinuca",
+      "seoTitle": "Mesa de sinuca: jogo grátis para um, limpe a mesa",
+      "index": true,
+      "tagline": "Encaçape todas as bolas com o mínimo de tacadas, sem relógio.",
+      "description": "Uma mesa de sinuca tranquila para uma pessoa. Puxe o taco, veja para onde a branca vai e planeje a próxima posição. Não há ordem, só contam as tacadas.",
+      "howTo": [
+        "Arraste para trás em qualquer ponto, como um taco. A branca sai para o lado oposto.",
+        "Quanto mais você puxa, mais forte vai. No teclado: lados miram, cima e baixo ajustam a força, Espaço bate.",
+        "Encaçape todas as bolas coloridas com o mínimo de tacadas."
+      ],
+      "facts": [
+        "Escolha 6, 10 ou 15 bolas. Cada quantidade guarda seu melhor resultado.",
+        "A linha tracejada mostra o caminho até a primeira bola, e a amarela, para onde essa bola vai rolar.",
+        "Se a branca cair, soma-se uma tacada e ela volta para a mesa.",
+        "As bolas podem ser encaçapadas em qualquer ordem."
+      ],
+      "tips": [
+        "Bata de leve quando a bola está perto da caçapa: fica mais fácil controlar a branca.",
+        "Pense uma tacada à frente: onde a branca deve parar?",
+        "Abra o grupo cedo com uma tacada forte, ou depois vai faltar espaço."
+      ],
+      "stuck": [
+        {
+          "q": "Como cancelo uma tacada?",
+          "a": "Volte com o dedo ao ponto em que começou e solte ali. Sem força, nada acontece."
+        },
+        {
+          "q": "A bola chegou à caçapa e não entrou. Por quê?",
+          "a": "Ela tocou a tabela ao lado em um ângulo muito fechado. As caçapas do meio pedem uma tacada mais reta."
+        }
+      ],
+      "shots": [
+        "A linha tracejada mostra o caminho da branca na mesa verde."
+      ],
+      "aliases": [
+        "sinuca",
+        "bilhar",
+        "bola 8"
+      ],
+      "seoDescription": "Encaçape todas as bolas com o mínimo de tacadas, sem relógio. Escolha 6, 10 ou 15 bolas. Cada quantidade guarda seu melhor resultado."
+    }
+  }
+}

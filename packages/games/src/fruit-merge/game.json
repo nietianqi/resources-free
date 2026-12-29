@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "match",
+  "tags": [
+    "fruit",
+    "merging",
+    "physics",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 175,
+  "color": "#5a3a5c",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Fruit Merge",
+      "seoTitle": "Fruit Merge: Free Online Game, Drop and Combine Fruit",
+      "index": true,
+      "tagline": "Drop fruit into the box. Two of a kind melt into the next bigger one.",
+      "description": "Cherries turn into strawberries, strawberries into grapes, and at the very end waits a watermelon. The fruit rolls and pushes, so every drop changes the whole pile.",
+      "howTo": [
+        "Move left and right and let go to drop the fruit. Keys: arrows and Space.",
+        "When two equal fruits touch, they become one fruit of the next size.",
+        "Do not let the pile stay above the dashed line."
+      ],
+      "facts": [
+        "There are eleven sizes, from the cherry to the watermelon.",
+        "Only the five smallest ever come from above. The next one is shown at the top right.",
+        "The bigger the merged fruit, the more points: from 1 for cherries up to 66 for watermelons.",
+        "Two watermelons that touch disappear together."
+      ],
+      "tips": [
+        "Keep the biggest fruit in one corner and line up the others by size next to it.",
+        "Look at the next fruit before you drop the current one.",
+        "Small fruit under big fruit is hard to reach. Merge it before you cover it."
+      ],
+      "stuck": [
+        {
+          "q": "When exactly is the game over?",
+          "a": "When a fruit lies above the dashed line for more than about a second. Falling past the line is fine."
+        },
+        {
+          "q": "How do I get my first watermelon?",
+          "a": "Build a chain. Two melons are needed, and each needs two pineapples. Sorting by size lets one drop trigger several merges."
+        }
+      ],
+      "shots": [
+        "A box full of smiling fruit, an orange is about to drop."
+      ],
+      "aliases": [
+        "fruit combining",
+        "make a watermelon",
+        "merge fruit drop"
+      ],
+      "seoDescription": "Drop fruit into the box. Two of a kind melt into the next bigger one. There are eleven sizes, from the cherry to the watermelon."
+    },
+    "zh": {
+      "title": "水果合成",
+      "seoTitle": "水果合成：免费在线玩水果掉落合并游戏，合出西瓜",
+      "index": true,
+      "tagline": "把水果丢进箱子，两个相同的会合成更大的一个。",
+      "description": "樱桃变草莓，草莓变葡萄，最后等着你的是西瓜。水果会滚动、会挤压，每丢一个都会改变整堆的样子。",
+      "howTo": [
+        "左右移动，松手就丢下水果。键盘用方向键和空格键。",
+        "两个相同的水果碰到一起，就变成大一号的水果。",
+        "不要让水果堆停在虚线上方。"
+      ],
+      "facts": [
+        "一共十一种大小，从樱桃到西瓜。",
+        "只会掉下最小的五种，右上角显示下一个。",
+        "合成的水果越大分越高，樱桃 1 分，西瓜 66 分。",
+        "两个西瓜碰到一起会同时消失。"
+      ],
+      "tips": [
+        "把最大的水果放在一个角落，旁边按大小排开。",
+        "丢之前先看下一个是什么。",
+        "被压在大水果下面的小水果很难够到，盖住前先合掉。"
+      ],
+      "stuck": [
+        {
+          "q": "什么情况下游戏结束？",
+          "a": "水果在虚线上方停留超过一秒多就结束。下落经过虚线没有关系。"
+        },
+        {
+          "q": "怎样合出第一个西瓜？",
+          "a": "要靠连锁。西瓜需要两个甜瓜，每个甜瓜需要两个菠萝。按大小排好，一次掉落就能连续合成好几个。"
+        }
+      ],
+      "shots": [
+        "箱子里装满笑脸水果，一个橙子正要落下。"
+      ],
+      "aliases": [
+        "水果合并",
+        "掉落合成",
+        "合成西瓜"
+      ],
+      "seoDescription": "把水果丢进箱子，两个相同的会合成更大的一个。一共十一种大小，从樱桃到西瓜。只会掉下最小的五种，右上角显示下一个。合成的水果越大分越高，樱桃 1 分，西瓜 66 分。两个西瓜碰到一起会同时消失。"
+    },
+    "ja": {
+      "title": "フルーツ合体",
+      "seoTitle": "フルーツ合体：落として育てる無料の果物パズル",
+      "index": true,
+      "tagline": "箱に果物を落とし、同じもの2つを合わせて大きくします。",
+      "description": "サクランボがイチゴに、イチゴがブドウになり、最後に待つのはスイカです。果物は転がり、押し合うので、1つ落とすたびに山全体が変わります。",
+      "howTo": [
+        "左右に動かし、離すと落ちます。キーでは矢印とスペースです。",
+        "同じ果物が触れると、1つ大きい果物になります。",
+        "点線より上に積み残さないようにしましょう。"
+      ],
+      "facts": [
+        "サクランボからスイカまで、大きさは11段階です。",
+        "上から来るのは小さい5種類だけ。次の果物は右上に出ます。",
+        "大きいほど高得点で、サクランボは1点、スイカは66点です。",
+        "スイカ同士が触れると、2つとも消えます。"
+      ],
+      "tips": [
+        "一番大きい果物を隅に置き、横に大きさ順で並べます。",
+        "落とす前に、次の果物を見ておきましょう。",
+        "大きな果物の下の小さな果物は取り出しにくいので、先に合わせます。"
+      ],
+      "stuck": [
+        {
+          "q": "どうなると終わりですか？",
+          "a": "点線より上に1秒あまり果物が残ると終わりです。落ちる途中で通るのは問題ありません。"
+        },
+        {
+          "q": "最初のスイカはどう作りますか？",
+          "a": "連鎖がかぎです。メロンが2つ、そのメロンにはパイナップルが2つずつ必要です。大きさ順に並べると、1回で何段も合わさります。"
+        }
+      ],
+      "shots": [
+        "笑顔の果物がつまった箱に、オレンジが落ちるところ。"
+      ],
+      "aliases": [
+        "果物マージ",
+        "落ち物合体",
+        "スイカ作り"
+      ],
+      "seoDescription": "箱に果物を落とし、同じもの2つを合わせて大きくします。サクランボからスイカまで、大きさは11段階です。上から来るのは小さい5種類だけ。次の果物は右上に出ます。大きいほど高得点で、サクランボは1点、スイカは66点です。"
+    },
+    "es": {
+      "title": "Fusión de frutas",
+      "seoTitle": "Fusión de frutas: juego gratis de soltar y combinar",
+      "index": true,
+      "tagline": "Suelta frutas en la caja. Dos iguales se vuelven una más grande.",
+      "description": "Las cerezas se vuelven fresas, las fresas uvas, y al final espera una sandía. La fruta rueda y empuja, así que cada caída cambia todo el montón.",
+      "howTo": [
+        "Muévete a los lados y suelta para dejar caer la fruta. Teclas: flechas y Espacio.",
+        "Cuando se tocan dos frutas iguales, se vuelven una del tamaño siguiente.",
+        "No dejes que el montón quede por encima de la línea punteada."
+      ],
+      "facts": [
+        "Hay once tamaños, de la cereza a la sandía.",
+        "De arriba solo caen las cinco más pequeñas. La siguiente se ve arriba a la derecha.",
+        "Cuanto más grande la fusión, más puntos: de 1 por cerezas a 66 por sandías.",
+        "Dos sandías que se tocan desaparecen juntas."
+      ],
+      "tips": [
+        "Guarda la fruta más grande en una esquina y ordena las demás por tamaño al lado.",
+        "Mira la fruta siguiente antes de soltar la actual.",
+        "La fruta chica debajo de la grande es difícil de alcanzar. Combínala antes de taparla."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuándo termina la partida?",
+          "a": "Cuando una fruta queda por encima de la línea más de un segundo. Pasar al caer no importa."
+        },
+        {
+          "q": "¿Cómo consigo mi primera sandía?",
+          "a": "Con una cadena. Hacen falta dos melones, y cada melón, dos piñas. Si ordenas por tamaño, una caída provoca varias fusiones."
+        }
+      ],
+      "shots": [
+        "Una caja llena de frutas sonrientes y una naranja a punto de caer."
+      ],
+      "aliases": [
+        "hacer una sandía",
+        "combinar frutas",
+        "unir frutas"
+      ],
+      "seoDescription": "Suelta frutas en la caja. Dos iguales se vuelven una más grande. Hay once tamaños, de la cereza a la sandía. Dos sandías que se tocan desaparecen juntas."
+    },
+    "pt": {
+      "title": "Fusão de frutas",
+      "seoTitle": "Fusão de frutas: jogo grátis de soltar e juntar frutas",
+      "index": true,
+      "tagline": "Solte frutas na caixa. Duas iguais viram uma maior.",
+      "description": "Cerejas viram morangos, morangos viram uvas, e no final espera uma melancia. As frutas rolam e se empurram, então cada queda muda a pilha inteira.",
+      "howTo": [
+        "Mova para os lados e solte para derrubar a fruta. Teclas: setas e Espaço.",
+        "Quando duas frutas iguais se tocam, viram uma do tamanho seguinte.",
+        "Não deixe a pilha ficar acima da linha tracejada."
+      ],
+      "facts": [
+        "São onze tamanhos, da cereja à melancia.",
+        "De cima só caem as cinco menores. A próxima aparece no alto à direita.",
+        "Quanto maior a fusão, mais pontos: de 1 por cerejas até 66 por melancias.",
+        "Duas melancias que se tocam somem juntas."
+      ],
+      "tips": [
+        "Deixe a maior fruta em um canto e arrume as outras por tamanho ao lado.",
+        "Veja a próxima fruta antes de soltar a atual.",
+        "Fruta pequena embaixo de grande é difícil de alcançar. Junte antes de cobrir."
+      ],
+      "stuck": [
+        {
+          "q": "Quando a partida acaba?",
+          "a": "Quando uma fruta fica acima da linha por mais de um segundo. Passar por ela ao cair não tem problema."
+        },
+        {
+          "q": "Como consigo minha primeira melancia?",
+          "a": "Com uma cadeia. São precisos dois melões, e cada melão pede dois abacaxis. Arrumando por tamanho, uma queda causa várias fusões."
+        }
+      ],
+      "shots": [
+        "Uma caixa cheia de frutas sorridentes e uma laranja prestes a cair."
+      ],
+      "aliases": [
+        "fazer melancia",
+        "juntar frutas",
+        "combinar frutas"
+      ],
+      "seoDescription": "Solte frutas na caixa. Duas iguais viram uma maior. São onze tamanhos, da cereja à melancia. Duas melancias que se tocam somem juntas."
+    }
+  }
+}

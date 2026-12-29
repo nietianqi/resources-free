@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "sports",
+    "aiming",
+    "timing"
+  ],
+  "added": "2026-12-29",
+  "rank": 161,
+  "color": "#2f5233",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Archery",
+      "seoTitle": "Archery: Free Online Bow and Arrow Target Game",
+      "index": true,
+      "tagline": "Ten arrows, three distances and a bit of wind. How close to 100 can you get?",
+      "description": "Draw the bow, wait until the sight is calm and let go. The target moves further away during the round, and from 50 metres on the wind pushes your arrow aside.",
+      "howTo": [
+        "Drag to move the sight. The bow is drawn as long as you hold.",
+        "Let go to shoot. With keys, aim with the arrows and hold Space to draw.",
+        "Watch the flag: it shows where the wind blows and how strong it is."
+      ],
+      "facts": [
+        "You shoot three arrows at 30 metres, four at 50 and three at 70.",
+        "The target has ten rings. The centre gives 10 points, so 100 is the highest score.",
+        "The sight is calmest one to two seconds after you start to draw. Then it turns green.",
+        "At 30 metres the wind has no effect. At 70 metres it matters most."
+      ],
+      "tips": [
+        "Aim against the wind: if it blows to the right, aim to the left.",
+        "Do not hold too long. After two seconds your arm starts to shake.",
+        "Use the first arrow at each distance to learn how far the wind pushes."
+      ],
+      "stuck": [
+        {
+          "q": "My arrow lands next to the place I aimed at. Why?",
+          "a": "The sight never stands completely still, and the wind adds to that. Shoot when the ring is green and small."
+        },
+        {
+          "q": "Can I take back a shot?",
+          "a": "If you let go within the first moment, the bow is just lowered and no arrow is used. After that every release counts."
+        }
+      ],
+      "shots": [
+        "The sight rests on the centre of the target."
+      ],
+      "aliases": [
+        "bow and arrow",
+        "target shooting",
+        "arrow game"
+      ],
+      "seoDescription": "Ten arrows, three distances and a bit of wind. How close to 100 can you get? You shoot three arrows at 30 metres, four at 50 and three at 70."
+    },
+    "zh": {
+      "title": "射箭",
+      "seoTitle": "射箭：免费在线玩弓箭打靶游戏，三种距离",
+      "index": true,
+      "tagline": "十支箭、三种距离，再加一点风。你能离 100 分多近？",
+      "description": "拉开弓，等准星稳下来再松手。比赛中靶子会越来越远，从 50 米开始，风会把箭吹偏。",
+      "howTo": [
+        "拖动来移动准星，按住期间弓会一直拉开。",
+        "松开就射出。键盘用方向键瞄准，按住空格键拉弓。",
+        "看旗子，它显示风的方向和强弱。"
+      ],
+      "facts": [
+        "30 米射三支箭，50 米四支，70 米三支。",
+        "靶子有十环，正中 10 分，所以满分是 100 分。",
+        "拉弓后一到两秒之间准星最稳，这时会变成绿色。",
+        "30 米时风没有影响，70 米时影响最大。"
+      ],
+      "tips": [
+        "迎着风瞄准：风往右吹，就往左瞄。",
+        "不要拉太久，超过两秒手就开始抖。",
+        "每换一个距离，用第一支箭试试风会吹偏多少。"
+      ],
+      "stuck": [
+        {
+          "q": "箭没有射中瞄准的位置，为什么？",
+          "a": "准星从来不会完全静止，风也会有影响。等圆圈变绿变小时再射。"
+        },
+        {
+          "q": "射出去之前能取消吗？",
+          "a": "刚拉弓就松手，弓只会放下，不会用掉箭。再往后松手就算射出。"
+        }
+      ],
+      "shots": [
+        "准星正对着靶心。"
+      ],
+      "aliases": [
+        "弓箭游戏",
+        "打靶",
+        "射靶"
+      ],
+      "seoDescription": "十支箭、三种距离，再加一点风。你能离 100 分多近？30 米射三支箭，50 米四支，70 米三支。靶子有十环，正中 10 分，所以满分是 100 分。拉弓后一到两秒之间准星最稳，这时会变成绿色。"
+    },
+    "ja": {
+      "title": "アーチェリー",
+      "seoTitle": "アーチェリー：無料で遊べる弓矢の的当てゲーム",
+      "index": true,
+      "tagline": "矢は10本、距離は3つ、そして少しの風。100点にどこまで近づけますか。",
+      "description": "弓を引き、照準が落ち着いたら離します。的は途中で遠くなり、50メートルからは風で矢が流されます。",
+      "howTo": [
+        "ドラッグで照準を動かします。押している間、弓を引いています。",
+        "離すと矢が飛びます。キーでは矢印でねらい、スペースを押し続けて引きます。",
+        "旗を見ましょう。風の向きと強さがわかります。"
+      ],
+      "facts": [
+        "30メートルで3本、50メートルで4本、70メートルで3本射ます。",
+        "的は10重の輪で、中心が10点。最高は100点です。",
+        "引き始めて1〜2秒の間が一番安定し、照準が緑になります。",
+        "30メートルでは風の影響がなく、70メートルで最も大きくなります。"
+      ],
+      "tips": [
+        "風上をねらいましょう。右に吹くなら左をねらいます。",
+        "引きすぎに注意。2秒を過ぎると腕が震え始めます。",
+        "距離が変わったら、最初の1本で風の流れをつかみます。"
+      ],
+      "stuck": [
+        {
+          "q": "ねらった所に当たりません。",
+          "a": "照準は完全には止まらず、風の影響もあります。輪が緑で小さい時に射ましょう。"
+        },
+        {
+          "q": "射るのをやめられますか？",
+          "a": "引いてすぐに離せば弓を下ろすだけで、矢は減りません。それより後は1本に数えます。"
+        }
+      ],
+      "shots": [
+        "的の中心に合わせた照準。"
+      ],
+      "aliases": [
+        "弓矢ゲーム",
+        "的当て",
+        "弓道"
+      ],
+      "seoDescription": "矢は10本、距離は3つ、そして少しの風。100点にどこまで近づけますか。30メートルで3本、50メートルで4本、70メートルで3本射ます。的は10重の輪で、中心が10点。最高は100点です。"
+    },
+    "es": {
+      "title": "Tiro con arco",
+      "seoTitle": "Tiro con arco: juego gratis de arco y flecha al blanco",
+      "index": true,
+      "tagline": "Diez flechas, tres distancias y algo de viento. ¿Qué tan cerca llegas de 100?",
+      "description": "Tensa el arco, espera a que la mira se calme y suelta. El blanco se aleja durante la ronda, y desde los 50 metros el viento desvía la flecha.",
+      "howTo": [
+        "Arrastra para mover la mira. El arco se tensa mientras mantienes pulsado.",
+        "Suelta para disparar. Con teclas, apunta con las flechas y mantén Espacio para tensar.",
+        "Mira la bandera: muestra hacia dónde y con qué fuerza sopla el viento."
+      ],
+      "facts": [
+        "Tiras tres flechas a 30 metros, cuatro a 50 y tres a 70.",
+        "El blanco tiene diez anillos. El centro da 10 puntos, así que el máximo es 100.",
+        "La mira está más quieta entre uno y dos segundos después de tensar. Entonces se pone verde.",
+        "A 30 metros el viento no afecta. A 70 metros es cuando más cuenta."
+      ],
+      "tips": [
+        "Apunta contra el viento: si sopla a la derecha, apunta a la izquierda.",
+        "No esperes demasiado. Después de dos segundos el brazo tiembla.",
+        "Usa la primera flecha de cada distancia para medir el viento."
+      ],
+      "stuck": [
+        {
+          "q": "La flecha cae al lado de donde apunté. ¿Por qué?",
+          "a": "La mira nunca está del todo quieta y el viento suma. Dispara cuando el anillo esté verde y pequeño."
+        },
+        {
+          "q": "¿Puedo cancelar un tiro?",
+          "a": "Si sueltas en el primer instante, el arco solo baja y no gastas flecha. Después, cada vez que sueltas cuenta."
+        }
+      ],
+      "shots": [
+        "La mira apunta al centro del blanco."
+      ],
+      "aliases": [
+        "arco y flecha",
+        "tiro al blanco",
+        "juego de flechas"
+      ],
+      "seoDescription": "Diez flechas, tres distancias y algo de viento. ¿Qué tan cerca llegas de 100? Tiras tres flechas a 30 metros, cuatro a 50 y tres a 70."
+    },
+    "pt": {
+      "title": "Tiro com arco",
+      "seoTitle": "Tiro com arco: jogo grátis de arco e flecha no alvo",
+      "index": true,
+      "tagline": "Dez flechas, três distâncias e um pouco de vento. Quão perto de 100 você chega?",
+      "description": "Puxe o arco, espere a mira se acalmar e solte. O alvo se afasta durante a rodada, e a partir de 50 metros o vento desvia a flecha.",
+      "howTo": [
+        "Arraste para mover a mira. O arco fica puxado enquanto você segura.",
+        "Solte para atirar. No teclado, mire com as setas e segure Espaço para puxar.",
+        "Olhe a bandeira: ela mostra para onde e com que força o vento sopra."
+      ],
+      "facts": [
+        "São três flechas a 30 metros, quatro a 50 e três a 70.",
+        "O alvo tem dez anéis. O centro vale 10 pontos, então o máximo é 100.",
+        "A mira fica mais firme entre um e dois segundos depois de puxar. Aí ela fica verde.",
+        "A 30 metros o vento não atrapalha. A 70 metros é quando ele mais conta."
+      ],
+      "tips": [
+        "Mire contra o vento: se sopra para a direita, mire à esquerda.",
+        "Não segure demais. Depois de dois segundos o braço começa a tremer.",
+        "Use a primeira flecha de cada distância para sentir o vento."
+      ],
+      "stuck": [
+        {
+          "q": "A flecha cai ao lado de onde mirei. Por quê?",
+          "a": "A mira nunca fica totalmente parada, e o vento soma. Atire quando o anel estiver verde e pequeno."
+        },
+        {
+          "q": "Posso desistir de um tiro?",
+          "a": "Se soltar no primeiro instante, o arco só abaixa e nenhuma flecha é gasta. Depois disso, soltar sempre conta."
+        }
+      ],
+      "shots": [
+        "A mira parada no centro do alvo."
+      ],
+      "aliases": [
+        "arco e flecha",
+        "tiro ao alvo",
+        "jogo de flechas"
+      ],
+      "seoDescription": "Dez flechas, três distâncias e um pouco de vento. Quão perto de 100 você chega? São três flechas a 30 metros, quatro a 50 e três a 70."
+    }
+  }
+}

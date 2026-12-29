@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "versus-computer",
+    "aiming",
+    "physics",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 173,
+  "color": "#4a4027",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Tank Duel",
+      "seoTitle": "Tank Duel: Free Turn-Based Artillery Game vs Computer",
+      "index": true,
+      "tagline": "Angle, power, wind: hit the other tank across the hill before it hits you.",
+      "description": "Two tanks take turns shooting over a landscape that changes with every crater. Your last shot stays visible, so each new one can be a little better.",
+      "howTo": [
+        "Pull back from any point like a slingshot and let go to shoot.",
+        "With keys, left and right set the angle, up and down the power, Space shoots.",
+        "Take all three bars from the other tank before yours are gone."
+      ],
+      "facts": [
+        "A direct hit takes two bars, a close one takes one.",
+        "The number at the top shows the wind. It changes a little from round to round.",
+        "Every hit digs a crater, and tanks sink into holes next to them.",
+        "Three levels: the higher the level, the faster the computer corrects its aim. Your wins in a row count."
+      ],
+      "tips": [
+        "Change only one thing at a time, angle or power.",
+        "Use the dotted path of your last shot as a guide.",
+        "Around 45 degrees a shot flies furthest. Go steeper if a hill is in the way."
+      ],
+      "stuck": [
+        {
+          "q": "My shot falls short although the power is at 100%.",
+          "a": "Look at the wind and your angle. Against the wind choose a flatter path, but one that still clears the hill."
+        },
+        {
+          "q": "Can I hit myself?",
+          "a": "Yes. A shell that lands very close to your own tank costs you a bar as well."
+        }
+      ],
+      "shots": [
+        "A shell flies across the hills towards the red tank."
+      ],
+      "aliases": [
+        "artillery game",
+        "tank shooting",
+        "cannon duel"
+      ],
+      "seoDescription": "Angle, power, wind: hit the other tank across the hill before it hits you. A direct hit takes two bars, a close one takes one."
+    },
+    "zh": {
+      "title": "坦克对射",
+      "seoTitle": "坦克对射：免费在线玩回合制炮战，对战电脑",
+      "index": true,
+      "tagline": "角度、力量、风向，隔着山丘抢先击中对方坦克。",
+      "description": "两辆坦克轮流开炮，每一发都会改变地形。上一炮的轨迹会留在画面上，所以每一炮都能更准一点。",
+      "howTo": [
+        "从任意位置像弹弓一样往后拉，松手开炮。",
+        "键盘：左右调角度，上下调力量，空格键开炮。",
+        "在自己的三格血用完之前，打掉对方的三格。"
+      ],
+      "facts": [
+        "直接命中扣两格，打在旁边扣一格。",
+        "上方的数字是风力，每个回合会有小变化。",
+        "每次爆炸都会留下弹坑，旁边的坦克会陷下去。",
+        "有三个难度，越高的难度电脑修正得越快。记录连胜场数。"
+      ],
+      "tips": [
+        "每次只改一样，角度或者力量。",
+        "参考上一炮留下的虚线轨迹。",
+        "45 度左右飞得最远，前面有山时角度要更高。"
+      ],
+      "stuck": [
+        {
+          "q": "力量已经 100% 了还是打不到？",
+          "a": "看看风向和角度。逆风时弹道要低一些，但仍要越过山头。"
+        },
+        {
+          "q": "会打到自己吗？",
+          "a": "会。炮弹落在自己坦克旁边，同样会扣一格。"
+        }
+      ],
+      "shots": [
+        "炮弹越过山丘，飞向红色坦克。"
+      ],
+      "aliases": [
+        "炮战",
+        "坦克射击",
+        "抛物线射击"
+      ],
+      "seoDescription": "角度、力量、风向，隔着山丘抢先击中对方坦克。直接命中扣两格，打在旁边扣一格。上方的数字是风力，每个回合会有小变化。每次爆炸都会留下弹坑，旁边的坦克会陷下去。有三个难度，越高的难度电脑修正得越快。记录连胜场数。"
+    },
+    "ja": {
+      "title": "戦車対決",
+      "seoTitle": "戦車対決：無料で遊べるターン制の砲撃ゲーム",
+      "index": true,
+      "tagline": "角度、強さ、風。丘の向こうの戦車を先に当てましょう。",
+      "description": "2台の戦車が交代で撃ち合い、当たるたびに地形が変わります。前の弾の跡が残るので、1発ごとに正確になっていきます。",
+      "howTo": [
+        "どこからでもパチンコのように引いて、離すと撃ちます。",
+        "キーでは左右で角度、上下で強さ、スペースで発射です。",
+        "自分の3つの体力がなくなる前に、相手の3つをなくしましょう。"
+      ],
+      "facts": [
+        "直撃は体力2つ、近くに落ちると1つ減ります。",
+        "上の数字は風の強さで、ラウンドごとに少し変わります。",
+        "着弾した所には穴があき、近くの戦車は沈みます。",
+        "3つのレベルがあり、上がるほど相手の修正が速くなります。記録は連勝数です。"
+      ],
+      "tips": [
+        "一度に変えるのは、角度か強さのどちらかにしましょう。",
+        "前の弾の点線を手がかりにします。",
+        "45度前後が一番遠くへ飛びます。丘があるときは角度を上げます。"
+      ],
+      "stuck": [
+        {
+          "q": "強さ100%でも届きません。",
+          "a": "風と角度を見ましょう。向かい風では、丘を越えられる範囲で低めに撃ちます。"
+        },
+        {
+          "q": "自分に当たることはありますか？",
+          "a": "あります。自分の戦車のすぐ近くに落ちても、体力が1つ減ります。"
+        }
+      ],
+      "shots": [
+        "丘を越えて赤い戦車へ飛ぶ砲弾。"
+      ],
+      "aliases": [
+        "砲撃ゲーム",
+        "戦車ゲーム",
+        "大砲ゲーム"
+      ],
+      "seoDescription": "角度、強さ、風。丘の向こうの戦車を先に当てましょう。直撃は体力2つ、近くに落ちると1つ減ります。上の数字は風の強さで、ラウンドごとに少し変わります。着弾した所には穴があき、近くの戦車は沈みます。"
+    },
+    "es": {
+      "title": "Duelo de tanques",
+      "seoTitle": "Duelo de tanques: artillería por turnos gratis, vs la PC",
+      "index": true,
+      "tagline": "Ángulo, fuerza y viento: dale al otro tanque antes de que te dé a ti.",
+      "description": "Dos tanques se disparan por turnos sobre un terreno que cambia con cada cráter. Tu último tiro queda visible, así que el siguiente puede ser mejor.",
+      "howTo": [
+        "Arrastra hacia atrás desde cualquier punto, como una resortera, y suelta para disparar.",
+        "Con teclas, izquierda y derecha cambian el ángulo, arriba y abajo la fuerza, Espacio dispara.",
+        "Quita las tres barras del otro tanque antes de perder las tuyas."
+      ],
+      "facts": [
+        "Un impacto directo quita dos barras; uno cercano, una.",
+        "El número de arriba es el viento. Cambia un poco en cada ronda.",
+        "Cada impacto abre un cráter, y los tanques cercanos se hunden.",
+        "Hay tres niveles: cuanto más alto, más rápido corrige la computadora. Cuenta tu racha de victorias."
+      ],
+      "tips": [
+        "Cambia una sola cosa a la vez: el ángulo o la fuerza.",
+        "Usa como guía los puntos de tu último tiro.",
+        "Cerca de 45 grados llega más lejos. Sube el ángulo si hay una colina delante."
+      ],
+      "stuck": [
+        {
+          "q": "Mi tiro se queda corto con la fuerza al 100%.",
+          "a": "Revisa el viento y el ángulo. Contra el viento conviene un tiro más bajo que aún pase la colina."
+        },
+        {
+          "q": "¿Puedo darme a mí mismo?",
+          "a": "Sí. Un proyectil que cae muy cerca de tu tanque también te quita una barra."
+        }
+      ],
+      "shots": [
+        "Un proyectil vuela sobre las colinas hacia el tanque rojo."
+      ],
+      "aliases": [
+        "juego de artillería",
+        "tanques por turnos",
+        "cañones"
+      ],
+      "seoDescription": "Ángulo, fuerza y viento: dale al otro tanque antes de que te dé a ti. Un impacto directo quita dos barras; uno cercano, una."
+    },
+    "pt": {
+      "title": "Duelo de tanques",
+      "seoTitle": "Duelo de tanques: artilharia por turnos grátis, vs PC",
+      "index": true,
+      "tagline": "Ângulo, força e vento: acerte o outro tanque antes que ele acerte você.",
+      "description": "Dois tanques atiram em turnos sobre um terreno que muda a cada cratera. Seu último tiro continua visível, então o próximo pode ser melhor.",
+      "howTo": [
+        "Puxe para trás de qualquer ponto, como um estilingue, e solte para atirar.",
+        "No teclado, esquerda e direita mudam o ângulo, cima e baixo a força, Espaço atira.",
+        "Tire as três barras do outro tanque antes de perder as suas."
+      ],
+      "facts": [
+        "Um acerto direto tira duas barras; um próximo, uma.",
+        "O número no alto é o vento. Ele muda um pouco a cada rodada.",
+        "Cada impacto abre uma cratera, e tanques próximos afundam.",
+        "Há três níveis: quanto mais alto, mais rápido o computador corrige a mira. Vale sua sequência de vitórias."
+      ],
+      "tips": [
+        "Mude só uma coisa por vez: o ângulo ou a força.",
+        "Use os pontos do último tiro como guia.",
+        "Perto de 45 graus o tiro vai mais longe. Aumente o ângulo se houver um morro na frente."
+      ],
+      "stuck": [
+        {
+          "q": "Meu tiro cai antes mesmo com 100% de força.",
+          "a": "Veja o vento e o ângulo. Contra o vento, prefira um tiro mais baixo que ainda passe do morro."
+        },
+        {
+          "q": "Posso acertar a mim mesmo?",
+          "a": "Sim. Um projétil que cai bem perto do seu tanque também tira uma barra sua."
+        }
+      ],
+      "shots": [
+        "Um projétil voa sobre os morros até o tanque vermelho."
+      ],
+      "aliases": [
+        "jogo de artilharia",
+        "tanques por turnos",
+        "canhões"
+      ],
+      "seoDescription": "Ângulo, força e vento: acerte o outro tanque antes que ele acerte você. Um acerto direto tira duas barras; um próximo, uma."
+    }
+  }
+}

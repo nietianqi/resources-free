@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "fruit",
+    "reflex",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 169,
+  "color": "#4f2f1c",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Fruit Slice",
+      "seoTitle": "Fruit Slice: Free Online Fruit Cutting Game",
+      "index": true,
+      "tagline": "Swipe through flying fruit and never touch a bomb.",
+      "description": "Fruit jumps up in front of a wooden wall, and your finger is the blade. One long stroke through several pieces gives extra points, one bomb ends everything.",
+      "howTo": [
+        "Hold and drag across the fruit to cut it. A finger or the mouse works.",
+        "Cut every fruit before it falls out of the picture.",
+        "Do not touch the dark bombs with the red cross."
+      ],
+      "facts": [
+        "Each cut fruit gives 1 point.",
+        "Three or more fruits cut shortly after one another give as many extra points as there were fruits.",
+        "You may miss three fruits. A single bomb ends the game at once.",
+        "Bombs appear after a few seconds, and with time more fruit flies at once."
+      ],
+      "tips": [
+        "Wait until several fruits are close together, then cut them in one stroke.",
+        "Cut near the top of the flight, where the fruit is slow.",
+        "Lift your finger near a bomb instead of steering around it."
+      ],
+      "stuck": [
+        {
+          "q": "Why does the fruit not split when I tap it?",
+          "a": "A tap has no movement. The blade only cuts while your finger moves across the fruit."
+        },
+        {
+          "q": "How do I get the combo bonus?",
+          "a": "The next fruit has to be cut within about a third of a second. A quick curved stroke through a group works best."
+        }
+      ],
+      "shots": [
+        "A cut apple falls apart, a plum flies beside it."
+      ],
+      "aliases": [
+        "fruit cutting",
+        "slicing game",
+        "cut the fruit"
+      ],
+      "seoDescription": "Swipe through flying fruit and never touch a bomb. Each cut fruit gives 1 point. You may miss three fruits. A single bomb ends the game at once."
+    },
+    "zh": {
+      "title": "切水果",
+      "seoTitle": "切水果：免费在线玩滑动切水果，小心炸弹",
+      "index": true,
+      "tagline": "划过飞起来的水果，千万别碰炸弹。",
+      "description": "水果在木墙前往上飞，你的手指就是刀。一刀切中好几个有额外加分，碰到一个炸弹就全部结束。",
+      "howTo": [
+        "按住并划过水果就能切开，手指和鼠标都可以。",
+        "在水果掉出画面之前把它们切开。",
+        "不要碰到带红叉的黑色炸弹。"
+      ],
+      "facts": [
+        "每切开一个水果得 1 分。",
+        "短时间内连续切开三个以上，会额外加上同样数量的分数。",
+        "可以漏掉三个水果，碰到一个炸弹则立即结束。",
+        "几秒之后会出现炸弹，时间越久同时飞出的水果越多。"
+      ],
+      "tips": [
+        "等几个水果靠近时，一刀切过去。",
+        "在最高点附近切，那时水果最慢。",
+        "炸弹靠近时抬起手指，不要绕着走。"
+      ],
+      "stuck": [
+        {
+          "q": "点一下水果为什么没切开？",
+          "a": "点击没有移动，只有手指划过水果时才会切开。"
+        },
+        {
+          "q": "怎样拿到连切加分？",
+          "a": "下一个水果要在大约三分之一秒内切到。对着一群水果快速划一道弧线最有效。"
+        }
+      ],
+      "shots": [
+        "切开的苹果分成两半，旁边飞着一颗李子。"
+      ],
+      "aliases": [
+        "削水果",
+        "水果刀",
+        "划水果"
+      ],
+      "seoDescription": "划过飞起来的水果，千万别碰炸弹。每切开一个水果得 1 分。短时间内连续切开三个以上，会额外加上同样数量的分数。可以漏掉三个水果，碰到一个炸弹则立即结束。几秒之后会出现炸弹，时间越久同时飞出的水果越多。"
+    },
+    "ja": {
+      "title": "フルーツカット",
+      "seoTitle": "フルーツカット：無料で遊べる果物スライスゲーム",
+      "index": true,
+      "tagline": "飛んでくる果物をスワイプで切り、爆弾には触れないように。",
+      "description": "木の壁の前に果物が飛び上がります。刃はあなたの指です。1回の動きで何個も切ると追加点、爆弾に触れるとそこで終わりです。",
+      "howTo": [
+        "押したまま果物の上を動かすと切れます。指でもマウスでも遊べます。",
+        "画面の下に落ちる前に果物を切りましょう。",
+        "赤い×印の黒い爆弾には触れないこと。"
+      ],
+      "facts": [
+        "果物を1つ切ると1点です。",
+        "続けて3個以上切ると、切った数だけ追加点が入ります。",
+        "果物は3つまで落とせますが、爆弾は1つで終わりです。",
+        "数秒後から爆弾が混ざり、時間とともに同時に飛ぶ果物が増えます。"
+      ],
+      "tips": [
+        "果物が近づくのを待って、まとめて切りましょう。",
+        "一番高い所の近くが、果物が遅くてねらい目です。",
+        "爆弾が近いときは、よけるより指を離しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "タップしても切れません。",
+          "a": "タップでは動きがありません。指が果物の上を動いている間だけ切れます。"
+        },
+        {
+          "q": "コンボの追加点はどう取りますか？",
+          "a": "次の果物を約3分の1秒以内に切ります。集まった所を素早く弧を描いて切るのがこつです。"
+        }
+      ],
+      "shots": [
+        "切れたリンゴと、横を飛ぶプラム。"
+      ],
+      "aliases": [
+        "果物切り",
+        "スライスゲーム",
+        "フルーツ斬り"
+      ],
+      "seoDescription": "飛んでくる果物をスワイプで切り、爆弾には触れないように。果物を1つ切ると1点です。続けて3個以上切ると、切った数だけ追加点が入ります。果物は3つまで落とせますが、爆弾は1つで終わりです。"
+    },
+    "es": {
+      "title": "Corta frutas",
+      "seoTitle": "Corta frutas: juego gratis de cortar fruta en el aire",
+      "index": true,
+      "tagline": "Desliza el dedo por la fruta que vuela y nunca toques una bomba.",
+      "description": "La fruta salta delante de una pared de madera y tu dedo es el filo. Un trazo largo por varias piezas da puntos extra; una bomba lo termina todo.",
+      "howTo": [
+        "Mantén pulsado y arrastra sobre la fruta para cortarla. Sirve el dedo o el mouse.",
+        "Corta cada fruta antes de que caiga fuera de la imagen.",
+        "No toques las bombas oscuras con la cruz roja."
+      ],
+      "facts": [
+        "Cada fruta cortada da 1 punto.",
+        "Tres o más frutas cortadas casi seguidas dan tantos puntos extra como frutas.",
+        "Puedes perder tres frutas. Una sola bomba termina la partida.",
+        "Las bombas aparecen a los pocos segundos, y con el tiempo vuela más fruta a la vez."
+      ],
+      "tips": [
+        "Espera a que varias frutas estén juntas y córtalas de un trazo.",
+        "Corta cerca del punto más alto, donde la fruta va lenta.",
+        "Levanta el dedo cerca de una bomba en vez de rodearla."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no se corta si toco la fruta?",
+          "a": "Un toque no tiene movimiento. El filo solo corta mientras el dedo pasa por encima."
+        },
+        {
+          "q": "¿Cómo consigo el premio por combo?",
+          "a": "Corta la fruta siguiente en un tercio de segundo. Lo mejor es un trazo curvo y rápido por un grupo."
+        }
+      ],
+      "shots": [
+        "Una manzana cortada se separa y una ciruela vuela al lado."
+      ],
+      "aliases": [
+        "cortar fruta",
+        "juego de rebanar",
+        "frutas y bombas"
+      ],
+      "seoDescription": "Desliza el dedo por la fruta que vuela y nunca toques una bomba. Cada fruta cortada da 1 punto. Puedes perder tres frutas. Una sola bomba termina la partida."
+    },
+    "pt": {
+      "title": "Corta frutas",
+      "seoTitle": "Corta frutas: jogo grátis de cortar frutas no ar",
+      "index": true,
+      "tagline": "Deslize pelas frutas que voam e nunca encoste em uma bomba.",
+      "description": "As frutas saltam diante de uma parede de madeira e seu dedo é a lâmina. Um traço longo por várias frutas dá pontos extras; uma bomba acaba com tudo.",
+      "howTo": [
+        "Segure e arraste sobre a fruta para cortar. Vale o dedo ou o mouse.",
+        "Corte cada fruta antes que ela caia para fora da imagem.",
+        "Não toque nas bombas escuras com a cruz vermelha."
+      ],
+      "facts": [
+        "Cada fruta cortada vale 1 ponto.",
+        "Três ou mais frutas cortadas quase juntas dão tantos pontos extras quantas foram as frutas.",
+        "Você pode perder três frutas. Uma única bomba encerra o jogo.",
+        "As bombas aparecem depois de alguns segundos, e com o tempo voam mais frutas de uma vez."
+      ],
+      "tips": [
+        "Espere várias frutas ficarem próximas e corte todas em um traço.",
+        "Corte perto do ponto mais alto, onde a fruta está lenta.",
+        "Levante o dedo perto de uma bomba em vez de contorná-la."
+      ],
+      "stuck": [
+        {
+          "q": "Por que a fruta não corta quando toco nela?",
+          "a": "Um toque não tem movimento. A lâmina só corta enquanto o dedo passa pela fruta."
+        },
+        {
+          "q": "Como ganho o bônus de combo?",
+          "a": "Corte a próxima fruta em cerca de um terço de segundo. Um traço curvo e rápido por um grupo funciona melhor."
+        }
+      ],
+      "shots": [
+        "Uma maçã cortada se abre e uma ameixa voa ao lado."
+      ],
+      "aliases": [
+        "cortar fruta",
+        "jogo de fatiar",
+        "frutas e bombas"
+      ],
+      "seoDescription": "Deslize pelas frutas que voam e nunca encoste em uma bomba. Cada fruta cortada vale 1 ponto. Você pode perder três frutas. Uma única bomba encerra o jogo."
+    }
+  }
+}

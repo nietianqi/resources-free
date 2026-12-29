@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "one-button",
+    "timing",
+    "aiming",
+    "levels"
+  ],
+  "added": "2026-12-29",
+  "rank": 170,
+  "color": "#4b3420",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Arrow Wheel",
+      "seoTitle": "Arrow Wheel: Free Online One-Button Timing Game",
+      "index": true,
+      "tagline": "Shoot all your arrows into the turning wood without hitting one that is already there.",
+      "description": "A slice of wood turns, you have a handful of arrows and a single button. The more arrows stick in the wheel, the fewer gaps are left. Apples on the edge bring extra points.",
+      "howTo": [
+        "Tap, click or press Space to shoot the next arrow straight up.",
+        "Every arrow has to land in free wood. Hitting another arrow ends the game.",
+        "Use up all arrows to reach the next wheel."
+      ],
+      "facts": [
+        "An arrow in the wood gives 1 point, an apple 3 more, a finished wheel 5 more.",
+        "The first wheel takes 6 arrows, later ones up to 12.",
+        "From the third wheel on some arrows are already stuck in the wood.",
+        "Later wheels change their speed or even turn back."
+      ],
+      "tips": [
+        "Leave gaps of the same size instead of putting all arrows in one place.",
+        "Watch the bottom of the wheel: that is where the arrow lands.",
+        "Take your time. There is no clock, so wait for a second turn if you are unsure."
+      ],
+      "stuck": [
+        {
+          "q": "The arrow lands a little later than I expect. Is that normal?",
+          "a": "Yes, it needs about an eighth of a second to fly. On fast wheels, shoot slightly before the gap reaches the bottom."
+        },
+        {
+          "q": "Do I have to hit the apples?",
+          "a": "No, they are only extra points. An apple next to an arrow is often not worth the risk."
+        }
+      ],
+      "shots": [
+        "Five arrows stick in the wheel, the next one is ready."
+      ],
+      "aliases": [
+        "arrow shooting wheel",
+        "throw at the wheel",
+        "timing game"
+      ],
+      "seoDescription": "Shoot all your arrows into the turning wood without hitting one that is already there. The first wheel takes 6 arrows, later ones up to 12."
+    },
+    "zh": {
+      "title": "箭射转盘",
+      "seoTitle": "箭射转盘：免费在线玩一键射箭，考验时机",
+      "index": true,
+      "tagline": "把箭全部射进转动的木桩，不能碰到已经插上的箭。",
+      "description": "一块木头在转，手里有几支箭，只有一个按键。插上的箭越多，空隙越少。边上的苹果能带来额外分数。",
+      "howTo": [
+        "点击或按空格键，把下一支箭笔直向上射出。",
+        "每支箭都要射在空的地方，碰到别的箭游戏就结束。",
+        "把箭全部射完，进入下一个转盘。"
+      ],
+      "facts": [
+        "射中木头 1 分，射中苹果再加 3 分，完成一个转盘再加 5 分。",
+        "第一个转盘有 6 支箭，后面最多 12 支。",
+        "从第三个转盘开始，木头上会先插着几支箭。",
+        "后面的转盘会忽快忽慢，甚至反转。"
+      ],
+      "tips": [
+        "让空隙保持差不多大，不要把箭都插在一处。",
+        "看转盘的最下方，箭就射在那里。",
+        "不用急，没有时间限制，拿不准就等它再转一圈。"
+      ],
+      "stuck": [
+        {
+          "q": "箭总是比想的晚一点到，正常吗？",
+          "a": "正常，箭要飞大约八分之一秒。转盘快的时候，要在空隙到达底部之前稍早射出。"
+        },
+        {
+          "q": "一定要射中苹果吗？",
+          "a": "不用，苹果只是加分。紧挨着箭的苹果往往不值得冒险。"
+        }
+      ],
+      "shots": [
+        "转盘上插着五支箭，下一支已经准备好。"
+      ],
+      "aliases": [
+        "转盘射箭",
+        "插针",
+        "插箭"
+      ],
+      "seoDescription": "把箭全部射进转动的木桩，不能碰到已经插上的箭。射中木头 1 分，射中苹果再加 3 分，完成一个转盘再加 5 分。第一个转盘有 6 支箭，后面最多 12 支。从第三个转盘开始，木头上会先插着几支箭。"
+    },
+    "ja": {
+      "title": "まわる的と矢",
+      "seoTitle": "まわる的と矢：ワンボタンのタイミングゲーム、無料",
+      "index": true,
+      "tagline": "回る丸太に矢を全部射ます。すでに刺さった矢に当ててはいけません。",
+      "description": "丸太が回り、手元には数本の矢、ボタンは1つ。刺さるほどすきまは減ります。ふちのリンゴに当てると追加点です。",
+      "howTo": [
+        "タップ、クリック、スペースキーで次の矢をまっすぐ上に射ます。",
+        "あいている所に刺しましょう。ほかの矢に当たると終わりです。",
+        "矢を全部使うと、次の丸太に進みます。"
+      ],
+      "facts": [
+        "矢が刺さると1点、リンゴで3点追加、丸太を終えると5点追加です。",
+        "最初の丸太は6本、後では最大12本です。",
+        "3つ目の丸太からは、最初から矢が刺さっています。",
+        "先へ進むと速さが変わり、逆に回ることもあります。"
+      ],
+      "tips": [
+        "1か所に集めず、すきまを同じくらいに保ちましょう。",
+        "丸太の一番下を見ます。矢はそこに刺さります。",
+        "時間制限はありません。迷ったらもう1周待ちましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "思ったより少し遅れて刺さります。",
+          "a": "矢が届くまで約8分の1秒かかります。速い丸太では、すきまが下に来る少し前に射ましょう。"
+        },
+        {
+          "q": "リンゴは必ず当てるのですか？",
+          "a": "いいえ、追加点だけです。矢のすぐ横のリンゴは無理をしないほうが安全です。"
+        }
+      ],
+      "shots": [
+        "5本の矢が刺さった丸太と、次の1本。"
+      ],
+      "aliases": [
+        "矢を刺すゲーム",
+        "タイミングゲーム",
+        "回転する的"
+      ],
+      "seoDescription": "回る丸太に矢を全部射ます。すでに刺さった矢に当ててはいけません。矢が刺さると1点、リンゴで3点追加、丸太を終えると5点追加です。最初の丸太は6本、後では最大12本です。3つ目の丸太からは、最初から矢が刺さっています。"
+    },
+    "es": {
+      "title": "Rueda de flechas",
+      "seoTitle": "Rueda de flechas: juego gratis de un botón y precisión",
+      "index": true,
+      "tagline": "Clava todas tus flechas en la madera que gira sin tocar las que ya están.",
+      "description": "Un tronco gira, tienes unas cuantas flechas y un solo botón. Cuantas más clavas, menos huecos quedan. Las manzanas del borde dan puntos extra.",
+      "howTo": [
+        "Toca, haz clic o pulsa Espacio para lanzar la siguiente flecha hacia arriba.",
+        "Cada flecha debe caer en madera libre. Tocar otra flecha termina la partida.",
+        "Usa todas las flechas para pasar a la rueda siguiente."
+      ],
+      "facts": [
+        "Una flecha clavada da 1 punto, una manzana 3 más y una rueda completa 5 más.",
+        "La primera rueda lleva 6 flechas; las últimas, hasta 12.",
+        "Desde la tercera rueda ya hay flechas clavadas al empezar.",
+        "Más adelante las ruedas cambian de velocidad e incluso de sentido."
+      ],
+      "tips": [
+        "Deja huecos parecidos en vez de juntar todas las flechas.",
+        "Mira la parte de abajo de la rueda: ahí se clava la flecha.",
+        "Sin prisa. No hay reloj, así que espera otra vuelta si dudas."
+      ],
+      "stuck": [
+        {
+          "q": "La flecha llega un poco más tarde de lo que espero. ¿Es normal?",
+          "a": "Sí, tarda cerca de un octavo de segundo. En ruedas rápidas, lanza un poco antes de que el hueco llegue abajo."
+        },
+        {
+          "q": "¿Tengo que dar en las manzanas?",
+          "a": "No, solo son puntos extra. Una manzana pegada a una flecha no suele valer el riesgo."
+        }
+      ],
+      "shots": [
+        "Cinco flechas clavadas en la rueda y la siguiente lista."
+      ],
+      "aliases": [
+        "flechas en la rueda",
+        "tiro a la rueda",
+        "juego de precisión"
+      ],
+      "seoDescription": "Clava todas tus flechas en la madera que gira sin tocar las que ya están. Una flecha clavada da 1 punto, una manzana 3 más y una rueda completa 5 más."
+    },
+    "pt": {
+      "title": "Roda de flechas",
+      "seoTitle": "Roda de flechas: jogo grátis de um botão e precisão",
+      "index": true,
+      "tagline": "Crave todas as flechas na madeira que gira sem tocar nas que já estão lá.",
+      "description": "Um tronco gira, você tem algumas flechas e um só botão. Quanto mais flechas cravadas, menos espaço sobra. As maçãs da borda dão pontos extras.",
+      "howTo": [
+        "Toque, clique ou aperte Espaço para lançar a próxima flecha para cima.",
+        "Cada flecha precisa cair em madeira livre. Tocar em outra flecha encerra o jogo.",
+        "Use todas as flechas para passar à próxima roda."
+      ],
+      "facts": [
+        "Uma flecha cravada vale 1 ponto, uma maçã mais 3 e uma roda completa mais 5.",
+        "A primeira roda tem 6 flechas; as últimas, até 12.",
+        "A partir da terceira roda já há flechas cravadas no início.",
+        "Mais adiante as rodas mudam de velocidade e até de sentido."
+      ],
+      "tips": [
+        "Deixe espaços parecidos em vez de juntar todas as flechas.",
+        "Olhe para a parte de baixo da roda: é ali que a flecha crava.",
+        "Sem pressa. Não há relógio, então espere outra volta se tiver dúvida."
+      ],
+      "stuck": [
+        {
+          "q": "A flecha chega um pouco depois do que espero. É normal?",
+          "a": "Sim, ela leva cerca de um oitavo de segundo. Em rodas rápidas, lance um pouco antes de o espaço chegar embaixo."
+        },
+        {
+          "q": "Preciso acertar as maçãs?",
+          "a": "Não, são só pontos extras. Uma maçã colada em uma flecha raramente vale o risco."
+        }
+      ],
+      "shots": [
+        "Cinco flechas cravadas na roda e a próxima pronta."
+      ],
+      "aliases": [
+        "flechas na roda",
+        "jogo de mira",
+        "jogo de precisão"
+      ],
+      "seoDescription": "Crave todas as flechas na madeira que gira sem tocar nas que já estão lá. Uma flecha cravada vale 1 ponto, uma maçã mais 3 e uma roda completa mais 5."
+    }
+  }
+}

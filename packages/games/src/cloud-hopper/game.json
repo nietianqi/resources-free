@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "jumping",
+    "endless",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 167,
+  "color": "#2f5d86",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Cloud Hopper",
+      "seoTitle": "Cloud Hopper: Free Endless Jumping Game, How High Up?",
+      "index": true,
+      "tagline": "A rabbit bounces from cloud to cloud, higher and higher into the evening sky.",
+      "description": "The rabbit jumps by itself, you only steer. White clouds hold, yellow ones drift and grey ones break, and somewhere above the sky turns from blue to night.",
+      "howTo": [
+        "Hold a finger or the mouse where the rabbit should go, or use the left and right arrows.",
+        "Land on clouds from above to bounce again. Falling out at the bottom ends the climb.",
+        "Leave the picture on one side and you come back on the other."
+      ],
+      "facts": [
+        "Height gives points, and each star adds 25.",
+        "Grey clouds break under you. There is always a firm cloud at about the same height.",
+        "A spring throws you almost three times as high as a normal jump.",
+        "Higher up there are crows. Landing on one gives 50 points, touching it from below ends the game."
+      ],
+      "tips": [
+        "Look at the clouds above you, not at the rabbit.",
+        "Use the edges: the other side is often the shortest way.",
+        "Do not hurry. A jump on the same cloud costs nothing."
+      ],
+      "stuck": [
+        {
+          "q": "I keep missing the yellow clouds. Any advice?",
+          "a": "They swing from edge to edge. Jump to where the cloud is going, not to where it is now."
+        },
+        {
+          "q": "How do I get past a crow?",
+          "a": "Wait one or two jumps until it has flown aside, or come down on it from above."
+        }
+      ],
+      "shots": [
+        "The rabbit jumps between white and yellow clouds, a crow above."
+      ],
+      "aliases": [
+        "jumping rabbit",
+        "jump up game",
+        "bounce game"
+      ],
+      "seoDescription": "A rabbit bounces from cloud to cloud, higher and higher into the evening sky. Height gives points, and each star adds 25."
+    },
+    "zh": {
+      "title": "云朵跳跳",
+      "seoTitle": "云朵跳跳：免费在线玩无尽向上跳跃游戏",
+      "index": true,
+      "tagline": "小兔子从一朵云蹦到另一朵云，一路跳进夜空。",
+      "description": "兔子会自己跳，你只管左右方向。白云结实，黄云会飘，灰云会碎，越往上天空越从蓝变黑。",
+      "howTo": [
+        "把手指或鼠标按在想去的位置，或者用左右方向键。",
+        "从上面落到云上就会再次弹起，从底部掉出去就结束。",
+        "从画面一侧出去，会从另一侧回来。"
+      ],
+      "facts": [
+        "跳得越高分越多，每颗星星加 25 分。",
+        "灰云一踩就碎，但差不多的高度总有一朵结实的云。",
+        "弹簧能让你跳到普通高度的将近三倍。",
+        "高处有乌鸦。踩在它背上得 50 分，从下面碰到就结束。"
+      ],
+      "tips": [
+        "眼睛看上方的云，不要盯着兔子。",
+        "多用左右边缘，绕到另一边往往更近。",
+        "别着急，在同一朵云上多跳几下没有损失。"
+      ],
+      "stuck": [
+        {
+          "q": "总是踩不到黄云怎么办？",
+          "a": "它在左右两边之间来回飘。要跳向它将要到的位置，而不是现在的位置。"
+        },
+        {
+          "q": "怎么躲开乌鸦？",
+          "a": "原地多跳一两下，等它飞到旁边；或者从上面踩下去。"
+        }
+      ],
+      "shots": [
+        "兔子在白云和黄云之间跳，上方有一只乌鸦。"
+      ],
+      "aliases": [
+        "兔子跳跳",
+        "向上跳",
+        "无尽跳跃"
+      ],
+      "seoDescription": "小兔子从一朵云蹦到另一朵云，一路跳进夜空。跳得越高分越多，每颗星星加 25 分。灰云一踩就碎，但差不多的高度总有一朵结实的云。弹簧能让你跳到普通高度的将近三倍。高处有乌鸦。踩在它背上得 50 分，从下面碰到就结束。"
+    },
+    "ja": {
+      "title": "雲ジャンプ",
+      "seoTitle": "雲ジャンプ：どこまで登れる？無料の無限ジャンプゲーム",
+      "index": true,
+      "tagline": "うさぎが雲から雲へ。夕方の空をどんどん上へ跳んでいきます。",
+      "description": "うさぎは自動で跳ね、あなたは左右を決めるだけ。白い雲は丈夫、黄色い雲は動き、灰色の雲は壊れます。上へ行くほど空は夜に変わります。",
+      "howTo": [
+        "指かマウスで行きたい所を押さえるか、左右キーで動かします。",
+        "雲に上から乗ると、また跳ねます。下に落ちると終わりです。",
+        "画面の端から出ると、反対側から戻ります。"
+      ],
+      "facts": [
+        "高く登るほど点が増え、星は1つ25点です。",
+        "灰色の雲は乗ると壊れますが、同じくらいの高さに必ず丈夫な雲があります。",
+        "ばねに乗ると、ふつうの3倍近い高さまで跳べます。",
+        "上にはカラスがいます。上から踏むと50点、下からぶつかると終わりです。"
+      ],
+      "tips": [
+        "うさぎではなく、上の雲を見ましょう。",
+        "端を使いましょう。反対側へ回るほうが近いこともあります。",
+        "急がないこと。同じ雲で何度跳ねてもかまいません。"
+      ],
+      "stuck": [
+        {
+          "q": "黄色い雲にうまく乗れません。",
+          "a": "端から端へ動いています。今の場所ではなく、これから来る場所へ跳びましょう。"
+        },
+        {
+          "q": "カラスはどうよけますか？",
+          "a": "1、2回その場で跳ねて通り過ぎるのを待つか、上から踏みましょう。"
+        }
+      ],
+      "shots": [
+        "白と黄色の雲の間を跳ぶうさぎと、上のカラス。"
+      ],
+      "aliases": [
+        "うさぎジャンプ",
+        "上に登るゲーム",
+        "無限ジャンプ"
+      ],
+      "seoDescription": "うさぎが雲から雲へ。夕方の空をどんどん上へ跳んでいきます。高く登るほど点が増え、星は1つ25点です。灰色の雲は乗ると壊れますが、同じくらいの高さに必ず丈夫な雲があります。ばねに乗ると、ふつうの3倍近い高さまで跳べます。"
+    },
+    "es": {
+      "title": "Salto entre nubes",
+      "seoTitle": "Salto entre nubes: juego gratis de saltar sin fin",
+      "index": true,
+      "tagline": "Un conejo rebota de nube en nube, cada vez más alto hacia la noche.",
+      "description": "El conejo salta solo, tú solo lo guías. Las nubes blancas aguantan, las amarillas se mueven y las grises se rompen, mientras el cielo pasa del azul a la noche.",
+      "howTo": [
+        "Mantén el dedo o el mouse donde quieras ir, o usa las flechas izquierda y derecha.",
+        "Cae sobre las nubes desde arriba para rebotar. Si caes por abajo, se acaba.",
+        "Si sales por un lado, vuelves por el otro."
+      ],
+      "facts": [
+        "La altura da puntos y cada estrella suma 25.",
+        "Las nubes grises se rompen al pisarlas. Siempre hay una firme a una altura parecida.",
+        "Un resorte te lanza casi tres veces más alto que un salto normal.",
+        "Más arriba hay cuervos. Caer sobre uno da 50 puntos; tocarlo desde abajo termina la partida."
+      ],
+      "tips": [
+        "Mira las nubes de arriba, no al conejo.",
+        "Usa los bordes: a veces el otro lado queda más cerca.",
+        "Sin prisa. Saltar varias veces en la misma nube no cuesta nada."
+      ],
+      "stuck": [
+        {
+          "q": "No acierto a las nubes amarillas. ¿Algún consejo?",
+          "a": "Van de borde a borde. Salta hacia donde va la nube, no hacia donde está."
+        },
+        {
+          "q": "¿Cómo paso un cuervo?",
+          "a": "Espera uno o dos saltos a que se aparte, o cae sobre él desde arriba."
+        }
+      ],
+      "shots": [
+        "El conejo salta entre nubes blancas y amarillas, con un cuervo arriba."
+      ],
+      "aliases": [
+        "conejo saltarín",
+        "juego de saltar",
+        "subir saltando"
+      ],
+      "seoDescription": "Un conejo rebota de nube en nube, cada vez más alto hacia la noche. La altura da puntos y cada estrella suma 25."
+    },
+    "pt": {
+      "title": "Pulo nas nuvens",
+      "seoTitle": "Pulo nas nuvens: jogo grátis de pular sem fim",
+      "index": true,
+      "tagline": "Um coelho quica de nuvem em nuvem, cada vez mais alto rumo à noite.",
+      "description": "O coelho pula sozinho, você só guia. Nuvens brancas aguentam, amarelas se movem e cinzas quebram, enquanto o céu passa do azul à noite.",
+      "howTo": [
+        "Segure o dedo ou o mouse onde quer ir, ou use as setas esquerda e direita.",
+        "Caia em cima das nuvens para quicar de novo. Se cair por baixo, acabou.",
+        "Saindo por um lado, você volta pelo outro."
+      ],
+      "facts": [
+        "A altura dá pontos e cada estrela soma 25.",
+        "Nuvens cinzas quebram ao pisar. Há sempre uma firme em altura parecida.",
+        "Uma mola joga você quase três vezes mais alto que um pulo comum.",
+        "Lá em cima há corvos. Cair em cima de um dá 50 pontos; tocar nele por baixo encerra o jogo."
+      ],
+      "tips": [
+        "Olhe para as nuvens de cima, não para o coelho.",
+        "Use as bordas: às vezes o outro lado fica mais perto.",
+        "Sem pressa. Pular várias vezes na mesma nuvem não custa nada."
+      ],
+      "stuck": [
+        {
+          "q": "Sempre erro as nuvens amarelas. Alguma dica?",
+          "a": "Elas vão de borda a borda. Pule para onde a nuvem está indo, não para onde está."
+        },
+        {
+          "q": "Como passo por um corvo?",
+          "a": "Espere um ou dois pulos até ele sair do caminho, ou caia em cima dele."
+        }
+      ],
+      "shots": [
+        "O coelho pula entre nuvens brancas e amarelas, com um corvo acima."
+      ],
+      "aliases": [
+        "coelho pulador",
+        "jogo de pular",
+        "subir pulando"
+      ],
+      "seoDescription": "Um coelho quica de nuvem em nuvem, cada vez mais alto rumo à noite. A altura dá pontos e cada estrela soma 25."
+    }
+  }
+}

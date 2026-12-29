@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "fruit",
+    "reflex",
+    "casual",
+    "kids"
+  ],
+  "added": "2026-12-29",
+  "rank": 168,
+  "color": "#3c5a2a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Fruit Basket",
+      "seoTitle": "Fruit Basket: Free Online Fruit Catching Game",
+      "index": true,
+      "tagline": "Catch everything that falls from the tree, except the wasp nests.",
+      "description": "Apples, pears and cherries rain from the leaves and your basket has to be there in time. Keep a run going to multiply your points, and dodge what buzzes.",
+      "howTo": [
+        "Move the basket with your finger, the mouse or the left and right arrows.",
+        "Catch the fruit before it reaches the grass. Every missed fruit costs a life.",
+        "Stay away from wasp nests. Catching one costs a life as well."
+      ],
+      "facts": [
+        "You have three lives.",
+        "Every ten fruits in a row raise the value of each fruit, up to five times.",
+        "A golden fruit is worth ten times as much. Missing it costs nothing.",
+        "The fruit falls faster and closer together the longer you play."
+      ],
+      "tips": [
+        "Watch the lowest fruit first, then plan the way to the next one.",
+        "Go back towards the middle when nothing is falling.",
+        "Let a golden fruit go if it would cost you a normal one."
+      ],
+      "stuck": [
+        {
+          "q": "Two pieces of fruit fall at the same time. What now?",
+          "a": "Take the lower one first and run. They are timed so that the basket can usually reach both."
+        },
+        {
+          "q": "Why did my points per fruit drop?",
+          "a": "Your run was broken by a missed fruit or a wasp nest. Catch ten in a row to raise it again."
+        }
+      ],
+      "shots": [
+        "The full basket catches fruit on a meadow, a wasp nest falls beside it."
+      ],
+      "aliases": [
+        "catch fruit",
+        "catching game",
+        "falling fruit"
+      ],
+      "seoDescription": "Catch everything that falls from the tree, except the wasp nests. You have three lives. A golden fruit is worth ten times as much. Missing it costs nothing."
+    },
+    "zh": {
+      "title": "接水果",
+      "seoTitle": "接水果：免费在线玩用篮子接水果的游戏",
+      "index": true,
+      "tagline": "树上掉下来的都接住，只有马蜂窝除外。",
+      "description": "苹果、梨和樱桃从树叶间落下，篮子要及时赶到。连续接住能让分数翻倍，嗡嗡叫的东西要躲开。",
+      "howTo": [
+        "用手指、鼠标或左右方向键移动篮子。",
+        "在水果落到草地之前接住。漏掉一个就少一条命。",
+        "避开马蜂窝，接到它也会少一条命。"
+      ],
+      "facts": [
+        "一开始就有三条命，中途不会增加。",
+        "每连续接住十个水果，每个水果的分值就提高一倍，最高五倍。",
+        "金色水果的分值是十倍，漏掉也没有损失。",
+        "玩得越久，水果落得越快、越密。"
+      ],
+      "tips": [
+        "先看最低的那个，再想好去下一个的路线。",
+        "没有东西落下时，回到中间附近。",
+        "如果会因此漏掉普通水果，就放弃金色水果。"
+      ],
+      "stuck": [
+        {
+          "q": "两个水果同时落下怎么办？",
+          "a": "先接低的那个，再赶过去。掉落的间隔一般都来得及接住两个。"
+        },
+        {
+          "q": "每个水果的分数怎么变少了？",
+          "a": "漏掉水果或接到马蜂窝会中断连续记录。再连续接十个就能重新提高。"
+        }
+      ],
+      "shots": [
+        "草地上的篮子装满水果，旁边落下一个马蜂窝。"
+      ],
+      "aliases": [
+        "接水果游戏",
+        "水果篮",
+        "接东西"
+      ],
+      "seoDescription": "树上掉下来的都接住，只有马蜂窝除外。一开始就有三条命，中途不会增加。每连续接住十个水果，每个水果的分值就提高一倍，最高五倍。金色水果的分值是十倍，漏掉也没有损失。玩得越久，水果落得越快、越密。"
+    },
+    "ja": {
+      "title": "フルーツキャッチ",
+      "seoTitle": "フルーツキャッチ：かごで受ける無料の果物ゲーム",
+      "index": true,
+      "tagline": "木から落ちてくる果物を全部受け止めましょう。ハチの巣だけは別です。",
+      "description": "リンゴ、ナシ、サクランボが葉の間から落ちてきます。かごを間に合わせましょう。続けて受けると点数が増え、ブンブンいうものはよけます。",
+      "howTo": [
+        "指、マウス、左右キーでかごを動かします。",
+        "草に落ちる前に果物を受けます。1つ落とすとライフが1つ減ります。",
+        "ハチの巣はよけましょう。受けてもライフが減ります。"
+      ],
+      "facts": [
+        "ライフは3つです。",
+        "続けて10個受けるごとに、果物1つの点が上がり、最大5倍になります。",
+        "金色の果物は10倍の点です。落としても損はありません。",
+        "長く遊ぶほど、果物は速く、間隔も短くなります。"
+      ],
+      "tips": [
+        "まず一番低い果物を見て、次への道を考えます。",
+        "何も落ちてこない間は、中央へ戻りましょう。",
+        "ふつうの果物を落としそうなら、金色はあきらめます。"
+      ],
+      "stuck": [
+        {
+          "q": "2つ同時に落ちてきたら？",
+          "a": "低いほうを先に取り、すぐ移動します。たいてい両方に間に合う間隔です。"
+        },
+        {
+          "q": "果物の点が下がりました。",
+          "a": "果物を落とすかハチの巣を受けると、連続が途切れます。また10個続けると上がります。"
+        }
+      ],
+      "shots": [
+        "草原で果物を受けるかごと、横に落ちるハチの巣。"
+      ],
+      "aliases": [
+        "果物キャッチ",
+        "かごゲーム",
+        "落ちものキャッチ"
+      ],
+      "seoDescription": "木から落ちてくる果物を全部受け止めましょう。ハチの巣だけは別です。ライフは3つです。続けて10個受けるごとに、果物1つの点が上がり、最大5倍になります。金色の果物は10倍の点です。落としても損はありません。"
+    },
+    "es": {
+      "title": "Canasta de frutas",
+      "seoTitle": "Canasta de frutas: juego gratis de atrapar frutas",
+      "index": true,
+      "tagline": "Atrapa todo lo que cae del árbol, menos los avisperos.",
+      "description": "Manzanas, peras y cerezas caen entre las hojas y tu canasta debe llegar a tiempo. Mantén la racha para multiplicar los puntos y esquiva lo que zumba.",
+      "howTo": [
+        "Mueve la canasta con el dedo, el mouse o las flechas izquierda y derecha.",
+        "Atrapa la fruta antes de que toque el pasto. Cada fruta perdida cuesta una vida.",
+        "Aléjate de los avisperos. Atrapar uno también cuesta una vida."
+      ],
+      "facts": [
+        "Tienes tres vidas.",
+        "Cada diez frutas seguidas sube el valor de cada fruta, hasta cinco veces.",
+        "Una fruta dorada vale diez veces más. Perderla no cuesta nada.",
+        "Con el tiempo la fruta cae más rápido y más seguida."
+      ],
+      "tips": [
+        "Mira primero la fruta más baja y luego planea el camino a la siguiente.",
+        "Vuelve hacia el centro cuando no cae nada.",
+        "Deja ir una fruta dorada si te haría perder una normal."
+      ],
+      "stuck": [
+        {
+          "q": "Caen dos frutas a la vez. ¿Qué hago?",
+          "a": "Toma primero la más baja y corre. Casi siempre hay tiempo para las dos."
+        },
+        {
+          "q": "¿Por qué bajaron mis puntos por fruta?",
+          "a": "Se cortó la racha por una fruta perdida o un avispero. Atrapa diez seguidas para subirla de nuevo."
+        }
+      ],
+      "shots": [
+        "La canasta llena atrapa fruta en el prado, con un avispero al lado."
+      ],
+      "aliases": [
+        "atrapar frutas",
+        "juego de canasta",
+        "frutas que caen"
+      ],
+      "seoDescription": "Atrapa todo lo que cae del árbol, menos los avisperos. Tienes tres vidas. Cada diez frutas seguidas sube el valor de cada fruta, hasta cinco veces."
+    },
+    "pt": {
+      "title": "Cesta de frutas",
+      "seoTitle": "Cesta de frutas: jogo grátis de pegar frutas que caem",
+      "index": true,
+      "tagline": "Pegue tudo o que cai da árvore, menos os ninhos de vespa.",
+      "description": "Maçãs, peras e cerejas caem entre as folhas e sua cesta precisa chegar a tempo. Mantenha a sequência para multiplicar os pontos e desvie do que zumbe.",
+      "howTo": [
+        "Mova a cesta com o dedo, o mouse ou as setas esquerda e direita.",
+        "Pegue a fruta antes que toque a grama. Cada fruta perdida custa uma vida.",
+        "Fique longe dos ninhos de vespa. Pegar um também custa uma vida."
+      ],
+      "facts": [
+        "Você tem três vidas.",
+        "A cada dez frutas seguidas, cada fruta passa a valer mais, até cinco vezes.",
+        "Uma fruta dourada vale dez vezes mais. Perdê-la não custa nada.",
+        "Com o tempo, as frutas caem mais rápido e mais juntas."
+      ],
+      "tips": [
+        "Olhe primeiro para a fruta mais baixa e planeje o caminho até a próxima.",
+        "Volte para o meio quando nada estiver caindo.",
+        "Deixe a fruta dourada passar se ela fizer você perder uma comum."
+      ],
+      "stuck": [
+        {
+          "q": "Caem duas frutas ao mesmo tempo. E agora?",
+          "a": "Pegue primeiro a mais baixa e corra. Quase sempre dá tempo de pegar as duas."
+        },
+        {
+          "q": "Por que cada fruta está valendo menos?",
+          "a": "A sequência foi quebrada por uma fruta perdida ou um ninho. Pegue dez seguidas para subir de novo."
+        }
+      ],
+      "shots": [
+        "A cesta cheia pega frutas no campo, com um ninho caindo ao lado."
+      ],
+      "aliases": [
+        "pegar frutas",
+        "jogo da cesta",
+        "frutas caindo"
+      ],
+      "seoDescription": "Pegue tudo o que cai da árvore, menos os ninhos de vespa. Você tem três vidas. A cada dez frutas seguidas, cada fruta passa a valer mais, até cinco vezes."
+    }
+  }
+}

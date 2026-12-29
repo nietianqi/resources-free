@@ -199,6 +199,57 @@ const collections = {
       'memory-match': ['Turn over two cards at a time, a good one with children.', '每次翻两张，很适合和孩子一起玩。', '2枚ずつめくる定番。子どもと一緒にも遊べます。', 'Voltea dos cartas por turno. Ideal también con niños.', 'Vire duas cartas por vez. Boa também com crianças.'],
     },
   },
+  sports: {
+    name: ['Sports games', '体育小游戏', 'スポーツゲーム', 'Juegos de deportes', 'Jogos de esportes'],
+    title: ['Free sports games: bowling, pool, darts and more', '体育小游戏：保龄球、台球、飞镖等免费在线玩', '無料スポーツゲーム：ボウリング、ビリヤード、ダーツほか', 'Juegos de deportes gratis: boliche, billar, dardos', 'Jogos de esportes grátis: boliche, sinuca, dardos'],
+    description: [
+      'Seven sports for a few minutes at the screen: bowling, pool, darts, archery, basketball, penalties and curling. All free, with nothing to install.',
+      '七种坐在屏幕前就能玩几分钟的运动：保龄球、台球、飞镖、射箭、投篮、点球和冰壶。全部免费，无需安装。',
+      '画面の前で数分楽しめる7つのスポーツ。ボウリング、ビリヤード、ダーツ、アーチェリー、バスケ、PK、カーリング。すべて無料でインストール不要です。',
+      'Siete deportes para unos minutos frente a la pantalla: boliche, billar, dardos, tiro con arco, básquet, penales y curling. Gratis y sin instalar nada.',
+      'Sete esportes para alguns minutos na tela: boliche, sinuca, dardos, arco e flecha, basquete, pênaltis e curling. Grátis e sem instalar nada.'],
+    lead: [
+      'Most of these ask for one good throw at a time. The scores follow the real sport, so what you know from the lane or the pub works here too.',
+      '这些游戏大多只要求你把下一投做好。计分方式参照真实运动，在球馆里学到的经验在这里同样有用。',
+      'どれも「次の1投」に集中するゲームです。得点の数え方は本物の競技に合わせているので、知っているコツがそのまま役立ちます。',
+      'Casi todos piden un buen tiro a la vez. Los puntos siguen al deporte real, así que lo que ya sabes también sirve aquí.',
+      'Quase todos pedem um bom lance por vez. Os pontos seguem o esporte real, então o que você já sabe também vale aqui.'],
+    games: {
+      bowling: ['Ten frames with real strikes and spares, and spin while the ball rolls.', '正规十局计分，球滚动时还能加旋转。', '本格的なスコア計算の10フレーム。転がる間に回転もかけられます。', 'Diez turnos con puntuación real y efecto mientras rueda la bola.', 'Dez rodadas com pontuação real e efeito enquanto a bola rola.'],
+      'pool-table': ['No opponent and no clock: clear the table in as few shots as you can.', '没有对手也不计时，用最少的杆数清台。', '相手も時間制限もなし。少ないショットで全部落とします。', 'Sin rival ni reloj: limpia la mesa con pocos tiros.', 'Sem rival nem relógio: limpe a mesa com poucas tacadas.'],
+      darts: ['Your hand trembles a little, just like at a real board.', '手会微微晃动，和站在真靶前一样。', '本物の的の前と同じように、手が少し揺れます。', 'La mano tiembla un poco, como frente a un tablero real.', 'A mão treme um pouco, como diante de um alvo de verdade.'],
+      archery: ['Read the wind, hold your breath and let go.', '看清风向，屏住呼吸，松手放箭。', '風を読み、息を止めて、放ちます。', 'Lee el viento, aguanta la respiración y suelta.', 'Leia o vento, prenda a respiração e solte.'],
+      'hoop-shots': ['Easy at first. Then the basket starts to move.', '开始很容易，之后篮筐会动起来。', '最初は簡単。やがてリングが動き始めます。', 'Fácil al principio, hasta que el aro empieza a moverse.', 'Fácil no começo, até a cesta começar a se mexer.'],
+      'penalty-kick': ['You against the keeper, who learns where you like to shoot.', '和守门员一对一，他会记住你爱踢的方向。', 'キーパーとの一騎打ち。あなたの好きなコースを覚えます。', 'Tú contra el portero, que aprende hacia dónde tiras.', 'Você contra o goleiro, que aprende para onde você chuta.'],
+      curling: ['The thoughtful one: guards, take-outs and sweeping against the computer.', '最讲策略的一款：防守、撞击、擦冰，对战电脑。', 'いちばん頭を使う1本。守り、はじき出し、スイープでコンピューターと対戦します。', 'El más táctico: guardias, golpes y barrido contra la computadora.', 'O mais tático: guardas, batidas e varrida contra o computador.'],
+    },
+  },
+  'retro-arcade': {
+    name: ['Retro arcade games', '复古街机小游戏', 'レトロアーケードゲーム', 'Juegos arcade retro', 'Jogos de fliperama retrô'],
+    title: ['Retro arcade games in the browser, free and rebuilt', '复古街机小游戏：经典玩法，免费在线玩', 'レトロアーケードゲーム：懐かしい遊びを無料で', 'Juegos arcade retro gratis en el navegador', 'Jogos de fliperama retrô grátis no navegador'],
+    description: [
+      'Eight games with ideas from the arcades of the seventies and eighties, newly drawn and written. One coin less, one more try.',
+      '八款源自七八十年代街机厅的玩法，画面和程序全部重新制作。不用投币，随时再来一局。',
+      '70〜80年代のゲームセンター生まれの遊びを8本、絵もプログラムも新しく作りました。コインなしで何度でも。',
+      'Ocho juegos con ideas de las salas de los setenta y ochenta, dibujados y programados de nuevo. Sin monedas, una partida más.',
+      'Oito jogos com ideias dos fliperamas dos anos setenta e oitenta, redesenhados e reprogramados. Sem fichas, mais uma partida.'],
+    lead: [
+      'Three lives, a high score and rules you understand in ten seconds. That was all these games needed then, and it still is.',
+      '三条命、一个最高分，规则十秒就懂。当年的街机只靠这些就让人停不下来，现在也一样。',
+      'ライフ3つとハイスコア、10秒でわかるルール。当時も今も、それだけで十分です。',
+      'Tres vidas, un récord y reglas que se entienden en diez segundos. Entonces bastaba con eso, y ahora también.',
+      'Três vidas, um recorde e regras que se entendem em dez segundos. Naquela época bastava, e ainda basta.'],
+    games: {
+      'alien-rows': ['One shot in the air at a time makes every miss count.', '空中只能有一发炮弹，打空一次都心疼。', '撃てるのは一度に1発。外すと響きます。', 'Solo un disparo a la vez: cada fallo se nota.', 'Só um tiro por vez: cada erro pesa.'],
+      'space-rocks': ['Drift, turn, fire. Big rocks break into smaller, faster ones.', '漂移、转向、开火，大石头会碎成更快的小石头。', '漂い、向きを変え、撃つ。大きな岩は速い小岩に割れます。', 'Flota, gira y dispara. Las rocas grandes se parten en otras más rápidas.', 'Flutue, gire e atire. Pedras grandes viram outras menores e mais rápidas.'],
+      'paddle-duel': ['Two paddles, one ball and a computer that can be beaten.', '两块球拍、一个球，电脑并非不可战胜。', '2本のラケットと1つの球。コンピューターにも勝てます。', 'Dos paletas, una bola y una computadora a la que se puede ganar.', 'Duas raquetes, uma bola e um computador que dá para vencer.'],
+      pinball: ['Light the lanes first, then the targets are worth five times as much.', '先点亮通道，再打目标，得分能翻五倍。', 'まずレーンを光らせると、的の点が最大5倍になります。', 'Enciende primero los carriles y las dianas valdrán hasta cinco veces más.', 'Acenda primeiro as pistas e os alvos valem até cinco vezes mais.'],
+      'moon-landing': ['Gravity, fuel and nerves. Narrow pads pay four times.', '考验引力、燃料和耐心，最窄的平台得四倍分。', '引力と燃料と度胸の勝負。狭い台は4倍です。', 'Gravedad, combustible y nervios. Las plataformas angostas pagan cuádruple.', 'Gravidade, combustível e nervos. As plataformas estreitas pagam o quádruplo.'],
+      'bomb-maze': ['Plan your way out before you light the fuse.', '点燃引线之前，先想好退路。', '火をつける前に逃げ道を考えましょう。', 'Piensa la salida antes de encender la mecha.', 'Pense na saída antes de acender o pavio.'],
+      'light-trails': ['Shut your rival in before you run out of room yourself.', '在自己没路之前，先把对手围住。', '自分の場所がなくなる前に、相手を閉じ込めます。', 'Encierra a tu rival antes de quedarte sin espacio.', 'Cerque o rival antes de ficar sem espaço.'],
+      'area-cut': ['Every wall is a bet that no ball comes by for a second.', '每筑一道墙，都是在赌球这一秒不会过来。', '壁を作るたび、球が来ないことに賭けます。', 'Cada muro es una apuesta a que ninguna bola pase por ahí.', 'Cada muro é uma aposta de que nenhuma bola vai passar.'],
+    },
+  },
 } satisfies Record<string, Entry>;
 
 export type CollectionId = keyof typeof collections;

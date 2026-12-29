@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "sports",
+    "aiming",
+    "numbers",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 162,
+  "color": "#4a2424",
+  "scoreUnit": "moves",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Darts 301",
+      "seoTitle": "Darts 301: Free Online Darts Game, Fewest Darts Win",
+      "index": true,
+      "tagline": "Bring 301 down to exactly zero with as few darts as you can.",
+      "description": "The classic pub game for one player. Every dart takes its points off your score, and the last one has to land exactly on zero. Aim well, count along and choose the right field.",
+      "howTo": [
+        "Hold the screen or mouse button and move the ring to where you want to throw.",
+        "The ring opens and closes. Let go while it is small and green. With keys: arrows and Space.",
+        "Bring your score from 301 to exactly 0. The fewer darts, the better."
+      ],
+      "facts": [
+        "The narrow outer ring counts double, the narrow inner ring triple. The bull gives 50, the ring around it 25.",
+        "You throw three darts per turn. If you go below zero, the whole turn does not count.",
+        "Darts of such a turn still count towards your total number of darts.",
+        "Any field may finish the game, not only a double. Six darts are the best possible result."
+      ],
+      "tips": [
+        "The triple 20 at the top is worth 60, more than the bull.",
+        "Below 60, plan ahead: leave a number that one single field can finish.",
+        "Missing the 20 costs a lot, because 1 and 5 are next to it. The area around 19 and 16 is more forgiving."
+      ],
+      "stuck": [
+        {
+          "q": "My score jumped back up. Why?",
+          "a": "You scored more than you had left. The turn is cancelled and you start again with the score from before those darts."
+        },
+        {
+          "q": "Why does the dart not land where I aimed?",
+          "a": "It lands anywhere inside the ring. The smaller the ring when you let go, the more exact the throw."
+        }
+      ],
+      "shots": [
+        "Two darts in the triple 20."
+      ],
+      "aliases": [
+        "darts online",
+        "301",
+        "dartboard"
+      ],
+      "seoDescription": "Bring 301 down to exactly zero with as few darts as you can. You throw three darts per turn. If you go below zero, the whole turn does not count."
+    },
+    "zh": {
+      "title": "飞镖 301",
+      "seoTitle": "飞镖 301：免费在线玩飞镖游戏，用最少的镖归零",
+      "index": true,
+      "tagline": "用尽量少的飞镖，把 301 分正好减到零。",
+      "description": "酒吧里的经典游戏，一个人也能玩。每一镖都会减去相应的分数，最后一镖必须正好归零。瞄准、心算、选对区域，缺一不可。",
+      "howTo": [
+        "按住屏幕或鼠标，把圆圈移到想投的位置。",
+        "圆圈会放大缩小，趁它又小又绿时松开。键盘用方向键和空格键。",
+        "把分数从 301 正好减到 0，用的镖越少越好。"
+      ],
+      "facts": [
+        "外圈的窄环是双倍，内侧的窄环是三倍。靶心 50 分，它外面一圈 25 分。",
+        "每轮三镖。如果减到零以下，这一轮全部作废。",
+        "作废的镖仍然计入总镖数。",
+        "最后一镖可以落在任何区域，不要求双倍。理论上最少六镖完成。"
+      ],
+      "tips": [
+        "最上面的三倍 20 值 60 分，比靶心还高。",
+        "剩下不到 60 分时要提前算好，留一个单个区域就能结束的数。",
+        "20 旁边是 1 和 5，投偏损失很大；19 和 16 附近更稳妥。"
+      ],
+      "stuck": [
+        {
+          "q": "分数怎么又变回去了？",
+          "a": "这一轮投的分超过了剩余分数，整轮作废，回到这一轮开始前的分数。"
+        },
+        {
+          "q": "飞镖为什么没落在瞄准的位置？",
+          "a": "它会落在圆圈内的任意一点。松手时圆圈越小，就越准。"
+        }
+      ],
+      "shots": [
+        "两支飞镖插在三倍 20 上。"
+      ],
+      "aliases": [
+        "飞镖游戏",
+        "投飞镖",
+        "镖靶"
+      ],
+      "seoDescription": "用尽量少的飞镖，把 301 分正好减到零。外圈的窄环是双倍，内侧的窄环是三倍。靶心 50 分，它外面一圈 25 分。每轮三镖。如果减到零以下，这一轮全部作废。作废的镖仍然计入总镖数。"
+    },
+    "ja": {
+      "title": "ダーツ301",
+      "seoTitle": "ダーツ301：少ない本数で0にする無料ダーツゲーム",
+      "index": true,
+      "tagline": "301点を、できるだけ少ない本数でちょうど0にします。",
+      "description": "1人で遊べる定番のダーツです。当たった点数を引いていき、最後はぴったり0にします。ねらいと計算、どこに投げるかの判断が大切です。",
+      "howTo": [
+        "画面かマウスボタンを押したまま、輪を投げたい所へ動かします。",
+        "輪は大きくなったり小さくなったりします。小さく緑の時に離しましょう。キーでは矢印とスペースです。",
+        "301からちょうど0にします。本数が少ないほど良い記録です。"
+      ],
+      "facts": [
+        "外側の細い輪は2倍、内側の細い輪は3倍。中心は50点、その周りは25点です。",
+        "1回に3本投げます。0を下回ると、その回は全部無効です。",
+        "無効になったダーツも本数には数えます。",
+        "最後はどこに当てても上がれます。2倍でなくてもかまいません。最少は6本です。"
+      ],
+      "tips": [
+        "上にある20の3倍は60点で、中心より高得点です。",
+        "残り60点以下では、1本で上がれる数を残すように考えます。",
+        "20の隣は1と5なので外すと痛手です。19と16の周りのほうが安全です。"
+      ],
+      "stuck": [
+        {
+          "q": "点数が元に戻りました。",
+          "a": "残りより多く取ったためです。その回は無効になり、投げる前の点数からやり直します。"
+        },
+        {
+          "q": "ねらった所に当たりません。",
+          "a": "輪の中のどこかに刺さります。離す時に輪が小さいほど正確です。"
+        }
+      ],
+      "shots": [
+        "20の3倍に刺さった2本のダーツ。"
+      ],
+      "aliases": [
+        "ダーツゲーム",
+        "ゼロワン",
+        "的当て"
+      ],
+      "seoDescription": "301点を、できるだけ少ない本数でちょうど0にします。外側の細い輪は2倍、内側の細い輪は3倍。中心は50点、その周りは25点です。1回に3本投げます。0を下回ると、その回は全部無効です。"
+    },
+    "es": {
+      "title": "Dardos 301",
+      "seoTitle": "Dardos 301: juego de dardos gratis, gana con menos tiros",
+      "index": true,
+      "tagline": "Baja de 301 a cero exacto con la menor cantidad de dardos.",
+      "description": "El clásico de bar para un jugador. Cada dardo resta sus puntos y el último debe caer justo en cero. Apunta bien, haz cuentas y elige la zona correcta.",
+      "howTo": [
+        "Mantén pulsada la pantalla o el mouse y lleva el anillo a donde quieras lanzar.",
+        "El anillo se abre y se cierra. Suelta cuando esté pequeño y verde. Con teclas: flechas y Espacio.",
+        "Lleva tu marcador de 301 a 0 exacto. Cuantos menos dardos, mejor."
+      ],
+      "facts": [
+        "El anillo fino de afuera vale doble y el de adentro, triple. El centro da 50 y su borde 25.",
+        "Lanzas tres dardos por turno. Si bajas de cero, todo el turno se anula.",
+        "Los dardos de un turno anulado también cuentan en el total.",
+        "Puedes terminar en cualquier zona, no solo en un doble. Seis dardos es el mejor resultado posible."
+      ],
+      "tips": [
+        "El triple 20 de arriba vale 60, más que el centro.",
+        "Por debajo de 60, planea: deja un número que se cierre con una sola zona.",
+        "Fallar el 20 cuesta caro porque al lado están el 1 y el 5. La zona del 19 y el 16 perdona más."
+      ],
+      "stuck": [
+        {
+          "q": "Mi marcador volvió a subir. ¿Por qué?",
+          "a": "Sumaste más de lo que te quedaba. El turno se anula y vuelves al marcador que tenías antes."
+        },
+        {
+          "q": "¿Por qué el dardo no cae donde apunto?",
+          "a": "Cae en cualquier punto dentro del anillo. Cuanto más pequeño sea al soltar, más exacto será."
+        }
+      ],
+      "shots": [
+        "Dos dardos en el triple 20."
+      ],
+      "aliases": [
+        "dardos",
+        "tiro de dardos",
+        "diana"
+      ],
+      "seoDescription": "Baja de 301 a cero exacto con la menor cantidad de dardos. El anillo fino de afuera vale doble y el de adentro, triple. El centro da 50 y su borde 25."
+    },
+    "pt": {
+      "title": "Dardos 301",
+      "seoTitle": "Dardos 301: jogo de dardos grátis, use poucos arremessos",
+      "index": true,
+      "tagline": "Leve 301 até exatamente zero com o menor número de dardos.",
+      "description": "O clássico de bar para um jogador. Cada dardo desconta seus pontos e o último precisa cair exatamente em zero. Mire bem, faça as contas e escolha a área certa.",
+      "howTo": [
+        "Segure a tela ou o mouse e leve o anel até onde quer lançar.",
+        "O anel abre e fecha. Solte quando estiver pequeno e verde. No teclado: setas e Espaço.",
+        "Leve seu placar de 301 a exatamente 0. Quanto menos dardos, melhor."
+      ],
+      "facts": [
+        "O anel fino de fora vale o dobro e o de dentro, o triplo. O centro dá 50 e a borda dele, 25.",
+        "São três dardos por vez. Se passar de zero, a rodada inteira é anulada.",
+        "Os dardos de uma rodada anulada também entram na conta.",
+        "Qualquer área pode encerrar o jogo, não só um duplo. Seis dardos é o melhor resultado possível."
+      ],
+      "tips": [
+        "O triplo 20, no alto, vale 60, mais que o centro.",
+        "Abaixo de 60, planeje: deixe um número que uma única área resolva.",
+        "Errar o 20 custa caro, porque 1 e 5 ficam ao lado. A região do 19 e do 16 perdoa mais."
+      ],
+      "stuck": [
+        {
+          "q": "Meu placar voltou a subir. Por quê?",
+          "a": "Você fez mais pontos do que restava. A rodada é anulada e vale o placar de antes dela."
+        },
+        {
+          "q": "Por que o dardo não cai onde mirei?",
+          "a": "Ele cai em qualquer ponto dentro do anel. Quanto menor o anel ao soltar, mais preciso."
+        }
+      ],
+      "shots": [
+        "Dois dardos no triplo 20."
+      ],
+      "aliases": [
+        "jogo de dardos",
+        "alvo de dardos",
+        "dardo"
+      ],
+      "seoDescription": "Leve 301 até exatamente zero com o menor número de dardos. O anel fino de fora vale o dobro e o de dentro, o triplo. O centro dá 50 e a borda dele, 25."
+    }
+  }
+}

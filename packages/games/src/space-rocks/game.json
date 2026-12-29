@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "space",
+    "shooting",
+    "retro",
+    "reflex"
+  ],
+  "added": "2026-12-29",
+  "rank": 156,
+  "color": "#1a1f3d",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Space Rocks",
+      "seoTitle": "Space Rocks: Free Online Space Shooter with Drifting Rocks",
+      "index": true,
+      "tagline": "Turn, drift and shoot your way through a sky full of tumbling rocks.",
+      "description": "Your ship glides through open space and fires by itself. Every rock you hit breaks into smaller and faster ones, and whatever leaves the screen on one side comes back on the other.",
+      "howTo": [
+        "Turn with the left and right arrows and push forward with the up arrow. The ship fires all the time.",
+        "On a touch screen the ship turns towards your finger and flies there when the finger is far away.",
+        "Clear all rocks to reach the next wave. A collision costs one of three lives."
+      ],
+      "facts": [
+        "Big rocks give 20 points, medium ones 50 and small ones 100.",
+        "Big and medium rocks split into two smaller ones.",
+        "The first wave has three big rocks, later waves have up to nine.",
+        "After a hit you start again in the middle and are safe for two and a half seconds."
+      ],
+      "tips": [
+        "Stay near the middle and turn, instead of flying around all the time.",
+        "Finish one big rock with all its pieces before you break the next.",
+        "Short pushes are enough. The ship keeps gliding for a while."
+      ],
+      "stuck": [
+        {
+          "q": "How do I stop the ship?",
+          "a": "It slows down by itself. If you need to stop faster, turn around and push briefly in the other direction."
+        },
+        {
+          "q": "Where do the rocks come from that hit me from behind?",
+          "a": "From the other side of the screen. Rocks, shots and your ship all wrap around the edges, so watch the opposite edge too."
+        }
+      ],
+      "shots": [
+        "A small ship fires at big rocks among the stars."
+      ],
+      "aliases": [
+        "rock shooter",
+        "space ship game",
+        "arcade space game"
+      ],
+      "seoDescription": "Turn, drift and shoot your way through a sky full of tumbling rocks. Big rocks give 20 points, medium ones 50 and small ones 100."
+    },
+    "zh": {
+      "title": "太空碎石",
+      "seoTitle": "太空碎石：免费在线玩复古太空射击游戏",
+      "index": true,
+      "tagline": "在满是碎石的太空里转向、滑行、射击，杀出一条路。",
+      "description": "飞船在太空中滑行，会自动开火。大石头被打中会裂成更小更快的碎块。从屏幕一边飞出去的东西，会从另一边回来。",
+      "howTo": [
+        "用左右方向键转向，上方向键推进，飞船会一直自动开火。",
+        "在触屏上，飞船会转向手指；手指离得远时，还会朝那边飞。",
+        "清空所有石头就进入下一波。撞上石头会失去一条命，一共三条。"
+      ],
+      "facts": [
+        "大石头 20 分，中等的 50 分，小的 100 分。",
+        "大石头和中等石头被击中后会裂成两块。",
+        "第一波有三块大石头，后面最多九块。",
+        "被撞后回到中央，两秒半之内不会再受伤。"
+      ],
+      "tips": [
+        "尽量待在中间转向射击，不要一直到处飞。",
+        "先把一块大石头和它的碎块清完，再打下一块。",
+        "轻推一下就够了，飞船会自己滑行一段。"
+      ],
+      "stuck": [
+        {
+          "q": "怎么让飞船停下来？",
+          "a": "它会自己慢慢减速。想快点停，就掉头往反方向短推一下。"
+        },
+        {
+          "q": "为什么会被身后的石头撞到？",
+          "a": "它是从屏幕另一边绕过来的。石头、子弹和飞船都能穿过边缘，所以也要留意对面。"
+        }
+      ],
+      "shots": [
+        "小飞船在星空中向大石头开火。"
+      ],
+      "aliases": [
+        "打陨石",
+        "太空射击",
+        "飞船游戏"
+      ],
+      "seoDescription": "在满是碎石的太空里转向、滑行、射击，杀出一条路。大石头 20 分，中等的 50 分，小的 100 分。大石头和中等石头被击中后会裂成两块。第一波有三块大石头，后面最多九块。被撞后回到中央，两秒半之内不会再受伤。"
+    },
+    "ja": {
+      "title": "宇宙の岩くだき",
+      "seoTitle": "宇宙の岩くだき：無料で遊べるレトロな宇宙シューティング",
+      "index": true,
+      "tagline": "岩だらけの宇宙で、向きを変え、すべるように飛び、撃ち抜きます。",
+      "description": "船は宇宙をすべるように進み、弾は自動で出ます。岩に当てると小さく速い岩に割れ、画面の端から出たものは反対側から戻ってきます。",
+      "howTo": [
+        "左右キーで向きを変え、上キーで前に進みます。弾はずっと自動で出ます。",
+        "タッチでは指の方を向き、指が遠いとその方へ飛びます。",
+        "岩を全部こわすと次のウェーブです。ぶつかると3つあるライフが1つ減ります。"
+      ],
+      "facts": [
+        "大きい岩は20点、中くらいは50点、小さい岩は100点です。",
+        "大と中の岩は、当たると2つに割れます。",
+        "最初のウェーブは大きな岩が3つ、後では最大9つです。",
+        "ぶつかると中央から再開し、2秒半は無敵です。"
+      ],
+      "tips": [
+        "飛び回るより、中央で向きを変えながら撃ちましょう。",
+        "大きな岩は、破片まで片付けてから次をねらいます。",
+        "少し進むだけで十分です。船はしばらくすべり続けます。"
+      ],
+      "stuck": [
+        {
+          "q": "船はどうやって止めますか？",
+          "a": "自然に遅くなります。早く止めたいときは、反対を向いて短く進みましょう。"
+        },
+        {
+          "q": "後ろから岩が当たるのはなぜ？",
+          "a": "画面の反対側から回り込んでいます。岩も弾も船も端でつながっているので、反対の端も見ておきましょう。"
+        }
+      ],
+      "shots": [
+        "星空の中、小さな船が大きな岩を撃つ場面。"
+      ],
+      "aliases": [
+        "隕石シューティング",
+        "宇宙船ゲーム",
+        "岩を撃つゲーム"
+      ],
+      "seoDescription": "岩だらけの宇宙で、向きを変え、すべるように飛び、撃ち抜きます。大きい岩は20点、中くらいは50点、小さい岩は100点です。大と中の岩は、当たると2つに割れます。最初のウェーブは大きな岩が3つ、後では最大9つです。"
+    },
+    "es": {
+      "title": "Rocas espaciales",
+      "seoTitle": "Rocas espaciales: juego de naves gratis, clásico y retro",
+      "index": true,
+      "tagline": "Gira, flota y dispara entre rocas que dan vueltas por el espacio.",
+      "description": "Tu nave se desliza por el espacio y dispara sola. Cada roca que golpeas se parte en otras más pequeñas y rápidas, y lo que sale por un lado vuelve por el otro.",
+      "howTo": [
+        "Gira con las flechas izquierda y derecha y avanza con la flecha arriba. La nave dispara siempre.",
+        "En pantalla táctil la nave gira hacia tu dedo y vuela hacia él cuando está lejos.",
+        "Destruye todas las rocas para pasar de oleada. Un choque cuesta una de tus tres vidas."
+      ],
+      "facts": [
+        "Las rocas grandes dan 20 puntos, las medianas 50 y las pequeñas 100.",
+        "Las grandes y las medianas se parten en dos.",
+        "La primera oleada tiene tres rocas grandes; las últimas, hasta nueve.",
+        "Tras un choque vuelves al centro y estás a salvo dos segundos y medio."
+      ],
+      "tips": [
+        "Quédate cerca del centro y gira, en vez de volar todo el tiempo.",
+        "Termina una roca grande con todos sus trozos antes de romper otra.",
+        "Bastan empujones cortos. La nave sigue deslizándose."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo freno la nave?",
+          "a": "Se frena sola. Si necesitas parar antes, da la vuelta y avanza un instante en sentido contrario."
+        },
+        {
+          "q": "¿De dónde salen las rocas que me golpean por detrás?",
+          "a": "Del otro lado de la pantalla. Rocas, disparos y nave cruzan los bordes, así que vigila también el lado opuesto."
+        }
+      ],
+      "shots": [
+        "Una nave pequeña dispara a rocas grandes entre las estrellas."
+      ],
+      "aliases": [
+        "juego de naves",
+        "disparar rocas",
+        "naves espaciales"
+      ],
+      "seoDescription": "Gira, flota y dispara entre rocas que dan vueltas por el espacio. Las rocas grandes dan 20 puntos, las medianas 50 y las pequeñas 100."
+    },
+    "pt": {
+      "title": "Rochas espaciais",
+      "seoTitle": "Rochas espaciais: jogo de nave grátis, clássico e retrô",
+      "index": true,
+      "tagline": "Gire, deslize e atire em um céu cheio de rochas rodopiando.",
+      "description": "Sua nave desliza pelo espaço e atira sozinha. Cada rocha atingida se parte em outras menores e mais rápidas, e o que sai por um lado volta pelo outro.",
+      "howTo": [
+        "Gire com as setas esquerda e direita e avance com a seta para cima. A nave atira o tempo todo.",
+        "Na tela de toque, a nave vira para o seu dedo e voa até ele quando está longe.",
+        "Destrua todas as rochas para passar de onda. Uma batida custa uma das três vidas."
+      ],
+      "facts": [
+        "Rochas grandes dão 20 pontos, médias 50 e pequenas 100.",
+        "As grandes e as médias se partem em duas.",
+        "A primeira onda tem três rochas grandes; as últimas, até nove.",
+        "Depois de bater, você volta ao centro e fica protegido por dois segundos e meio."
+      ],
+      "tips": [
+        "Fique perto do centro e gire, em vez de voar o tempo todo.",
+        "Acabe com uma rocha grande e seus pedaços antes de quebrar outra.",
+        "Empurrões curtos bastam. A nave continua deslizando."
+      ],
+      "stuck": [
+        {
+          "q": "Como paro a nave?",
+          "a": "Ela freia sozinha. Para parar antes, vire e avance um instante no sentido contrário."
+        },
+        {
+          "q": "De onde vêm as rochas que me acertam por trás?",
+          "a": "Do outro lado da tela. Rochas, tiros e nave atravessam as bordas, então vigie também o lado oposto."
+        }
+      ],
+      "shots": [
+        "Uma nave pequena atira em rochas grandes entre as estrelas."
+      ],
+      "aliases": [
+        "jogo de nave",
+        "atirar em rochas",
+        "nave espacial"
+      ],
+      "seoDescription": "Gire, deslize e atire em um céu cheio de rochas rodopiando. Rochas grandes dão 20 pontos, médias 50 e pequenas 100. As grandes e as médias se partem em duas."
+    }
+  }
+}

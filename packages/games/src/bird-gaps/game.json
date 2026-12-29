@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "one-button",
+    "reflex",
+    "endless",
+    "jumping"
+  ],
+  "added": "2026-12-29",
+  "rank": 154,
+  "color": "#2c6275",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Bird Gaps",
+      "seoTitle": "Bird Gaps: Free One-Button Flying Game, Play Online",
+      "index": true,
+      "tagline": "Keep a small bird in the air and steer it through one gap after another.",
+      "description": "A flying game with a single control. Each tap is one beat of the wings, gravity does the rest. The gaps start wide and slow and get narrower and faster the further you fly.",
+      "howTo": [
+        "Tap, click or press Space to flap once and rise a little.",
+        "Without a tap the bird falls faster and faster.",
+        "Fly through the gaps between the wooden posts. Touching a post or the ground ends the flight."
+      ],
+      "facts": [
+        "Every gap you pass gives one point.",
+        "The gaps shrink with every gate until the 35th, then they stay the same size.",
+        "From the 16th gate on, some gaps move slowly up and down.",
+        "Two gaps in a row are never so far apart that the bird could not reach the next one."
+      ],
+      "tips": [
+        "Use many small taps instead of a few fast ones.",
+        "Aim for the lower half of a gap: a tap lifts you, so you need the room above.",
+        "Look at the next gap as soon as you have passed one."
+      ],
+      "stuck": [
+        {
+          "q": "Why does the bird hit the upper post so often?",
+          "a": "Two quick taps add up to a big jump. Let the bird fall a little inside the gap before you tap again."
+        },
+        {
+          "q": "How do I get through a gap that moves?",
+          "a": "Watch it for a moment and fly in while it moves away from its highest or lowest point. Do not tap in the middle without need."
+        }
+      ],
+      "shots": [
+        "The bird drops into a gap between two wooden posts."
+      ],
+      "aliases": [
+        "tap to fly",
+        "flying bird game",
+        "one button bird"
+      ],
+      "seoDescription": "Keep a small bird in the air and steer it through one gap after another. Every gap you pass gives one point."
+    },
+    "zh": {
+      "title": "小鸟穿缝",
+      "seoTitle": "小鸟穿缝：免费在线玩一键飞行游戏，考验手感",
+      "index": true,
+      "tagline": "让小鸟保持在空中，穿过一个又一个缺口。",
+      "description": "只用一个键的飞行游戏。点一下扇一次翅膀，其余交给重力。缺口开始时又宽又慢，飞得越远就越窄、越快。",
+      "howTo": [
+        "点击屏幕、鼠标或按空格键，小鸟扇一次翅膀，往上升一点。",
+        "不点的时候，小鸟会越落越快。",
+        "从木桩之间的缺口穿过去。碰到木桩或地面，飞行就结束。"
+      ],
+      "facts": [
+        "每穿过一个缺口得 1 分。",
+        "缺口每次缩小一点，到第 35 个以后大小不再变化。",
+        "从第 16 个开始，有些缺口会慢慢上下移动。",
+        "相邻两个缺口的高度差有限制，小鸟一定来得及飞到。"
+      ],
+      "tips": [
+        "多用轻而密的点击，不要连着猛点。",
+        "瞄准缺口的下半部分，因为点一下会往上升，上面要留空间。",
+        "一穿过缺口，就马上看下一个。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么总是撞到上面的木桩？",
+          "a": "连点两下会跳得很高。进入缺口后先让小鸟落一点，再点下一次。"
+        },
+        {
+          "q": "会移动的缺口怎么过？",
+          "a": "先看清它的方向，趁它从最高点或最低点离开时飞进去，中途不要多点。"
+        }
+      ],
+      "shots": [
+        "小鸟正落向两根木桩之间的缺口。"
+      ],
+      "aliases": [
+        "一键飞行",
+        "小鸟飞行",
+        "点击飞鸟"
+      ],
+      "seoDescription": "让小鸟保持在空中，穿过一个又一个缺口。每穿过一个缺口得 1 分。缺口每次缩小一点，到第 35 个以后大小不再变化。从第 16 个开始，有些缺口会慢慢上下移动。相邻两个缺口的高度差有限制，小鸟一定来得及飞到。"
+    },
+    "ja": {
+      "title": "小鳥のすきま飛び",
+      "seoTitle": "小鳥のすきま飛び：ワンボタンの無料飛行ゲーム",
+      "index": true,
+      "tagline": "小さな鳥を落とさないように、柱のすきまを次々に通り抜けます。",
+      "description": "操作は1つだけの飛行ゲームです。タップで1回羽ばたき、あとは重力まかせ。すきまは最初は広くてゆっくり、進むほど狭く速くなります。",
+      "howTo": [
+        "タップ、クリック、またはスペースキーで1回羽ばたき、少し上がります。",
+        "何もしないと、鳥はどんどん速く落ちます。",
+        "木の柱のすきまを通りましょう。柱か地面に当たると終わりです。"
+      ],
+      "facts": [
+        "すきまを1つ通るごとに1点です。",
+        "すきまは35個目まで少しずつ狭くなり、その後は同じ広さです。",
+        "16個目からは、ゆっくり上下に動くすきまも出てきます。",
+        "続く2つのすきまの高さの差には上限があり、必ず届きます。"
+      ],
+      "tips": [
+        "強く連打せず、小さくこまめにタップしましょう。",
+        "すきまの下半分をねらいます。タップで上がる分の余裕が必要です。",
+        "1つ通ったら、すぐに次のすきまを見ましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "上の柱によくぶつかります。",
+          "a": "続けて2回タップすると大きく上がります。すきまの中では少し落としてから次のタップをしましょう。"
+        },
+        {
+          "q": "動くすきまはどう通りますか？",
+          "a": "動きを少し見て、一番上か下から離れるときに入ります。途中で余分にタップしないことです。"
+        }
+      ],
+      "shots": [
+        "2本の柱のすきまへ降りていく小鳥。"
+      ],
+      "aliases": [
+        "ワンボタン飛行",
+        "鳥を飛ばすゲーム",
+        "タップで飛ぶ"
+      ],
+      "seoDescription": "小さな鳥を落とさないように、柱のすきまを次々に通り抜けます。すきまを1つ通るごとに1点です。すきまは35個目まで少しずつ狭くなり、その後は同じ広さです。16個目からは、ゆっくり上下に動くすきまも出てきます。"
+    },
+    "es": {
+      "title": "Pájaro entre postes",
+      "seoTitle": "Pájaro entre postes: juego gratis de volar con un botón",
+      "index": true,
+      "tagline": "Mantén a un pajarito en el aire y pásalo por un hueco tras otro.",
+      "description": "Un juego de vuelo con un solo control. Cada toque es un aleteo y la gravedad hace el resto. Los huecos empiezan anchos y lentos, y se vuelven más estrechos y rápidos.",
+      "howTo": [
+        "Toca, haz clic o pulsa Espacio para aletear una vez y subir un poco.",
+        "Si no tocas, el pájaro cae cada vez más rápido.",
+        "Pasa por los huecos entre los postes de madera. Tocar un poste o el suelo termina el vuelo."
+      ],
+      "facts": [
+        "Cada hueco que pasas vale un punto.",
+        "Los huecos se achican hasta el número 35 y después ya no cambian de tamaño.",
+        "Desde el hueco 16, algunos suben y bajan despacio.",
+        "Dos huecos seguidos nunca están tan lejos que el pájaro no pueda llegar."
+      ],
+      "tips": [
+        "Da muchos toques suaves en lugar de pocos y seguidos.",
+        "Apunta a la mitad de abajo del hueco: cada toque te sube y necesitas espacio arriba.",
+        "Mira el hueco siguiente en cuanto pases uno."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué choco tanto con el poste de arriba?",
+          "a": "Dos toques rápidos suman un salto grande. Deja caer un poco al pájaro dentro del hueco antes de volver a tocar."
+        },
+        {
+          "q": "¿Cómo paso un hueco que se mueve?",
+          "a": "Obsérvalo un momento y entra cuando se aleje de su punto más alto o más bajo. No des toques de más a la mitad."
+        }
+      ],
+      "shots": [
+        "El pájaro baja hacia un hueco entre dos postes."
+      ],
+      "aliases": [
+        "pájaro volador",
+        "juego de volar",
+        "juego de un botón"
+      ],
+      "seoDescription": "Mantén a un pajarito en el aire y pásalo por un hueco tras otro. Cada hueco que pasas vale un punto. Desde el hueco 16, algunos suben y bajan despacio."
+    },
+    "pt": {
+      "title": "Pássaro entre postes",
+      "seoTitle": "Pássaro entre postes: jogo grátis de voar com um botão",
+      "index": true,
+      "tagline": "Mantenha um passarinho no ar e passe por uma abertura depois da outra.",
+      "description": "Um jogo de voo com um só comando. Cada toque é uma batida de asas e a gravidade faz o resto. As aberturas começam largas e lentas e ficam mais estreitas e rápidas.",
+      "howTo": [
+        "Toque, clique ou aperte Espaço para bater as asas uma vez e subir um pouco.",
+        "Sem toques, o pássaro cai cada vez mais rápido.",
+        "Passe pelas aberturas entre os postes de madeira. Encostar em um poste ou no chão encerra o voo."
+      ],
+      "facts": [
+        "Cada abertura vale um ponto.",
+        "As aberturas diminuem até a de número 35 e depois mantêm o tamanho.",
+        "A partir da 16ª, algumas sobem e descem devagar.",
+        "Duas aberturas seguidas nunca ficam longe demais para o pássaro alcançar."
+      ],
+      "tips": [
+        "Dê muitos toques leves em vez de poucos toques seguidos.",
+        "Mire na metade de baixo da abertura: cada toque sobe, e você precisa de espaço acima.",
+        "Olhe para a próxima abertura assim que passar por uma."
+      ],
+      "stuck": [
+        {
+          "q": "Por que bato tanto no poste de cima?",
+          "a": "Dois toques rápidos viram um salto grande. Deixe o pássaro cair um pouco dentro da abertura antes de tocar de novo."
+        },
+        {
+          "q": "Como passo por uma abertura que se move?",
+          "a": "Observe por um instante e entre quando ela se afastar do ponto mais alto ou mais baixo. Não toque sem necessidade no meio."
+        }
+      ],
+      "shots": [
+        "O pássaro desce para a abertura entre dois postes."
+      ],
+      "aliases": [
+        "pássaro voador",
+        "jogo de voar",
+        "jogo de um botão"
+      ],
+      "seoDescription": "Mantenha um passarinho no ar e passe por uma abertura depois da outra. Cada abertura vale um ponto. A partir da 16ª, algumas sobem e descem devagar."
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "versus-computer",
+    "retro",
+    "reflex",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 179,
+  "color": "#16294a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Light Trails",
+      "seoTitle": "Light Trails: Free Online Light Rider Duel vs Computer",
+      "index": true,
+      "tagline": "Leave a wall of light behind you and make your rival run into it.",
+      "description": "Two riders race across a dark grid. Neither can stop, and both leave a glowing wall that never fades. Whoever hits a wall loses the round.",
+      "howTo": [
+        "Turn with the arrow keys or swipe in the direction you want to go.",
+        "Do not touch a wall, the edge or any trail, not even your own.",
+        "Win three rounds to win the match."
+      ],
+      "facts": [
+        "You are the blue rider at the bottom, the computer is the orange one at the top.",
+        "If both crash in the same moment, nobody scores.",
+        "There are three levels. The game gets faster and the computer plans further ahead.",
+        "The number that counts is how many matches you win in a row, kept for each level."
+      ],
+      "tips": [
+        "Cut across the middle early. Whoever has more space usually wins.",
+        "If you are locked in, fill your space line by line without leaving gaps.",
+        "Do not chase your rival. Turn so that the open side is yours."
+      ],
+      "stuck": [
+        {
+          "q": "Can I turn around?",
+          "a": "No, only left or right. Two quick turns in a row bring you back beside your own trail, if there is room."
+        },
+        {
+          "q": "I turn too late at high speed. What helps?",
+          "a": "You can enter two turns in advance, they are carried out one after the other. So press a little before the corner."
+        }
+      ],
+      "shots": [
+        "Blue and orange trails wind across the dark grid."
+      ],
+      "aliases": [
+        "light bikes",
+        "snake duel",
+        "trail game"
+      ],
+      "seoDescription": "Leave a wall of light behind you and make your rival run into it. You are the blue rider at the bottom, the computer is the orange one at the top."
+    },
+    "zh": {
+      "title": "光轨对决",
+      "seoTitle": "光轨对决：免费在线玩光墙骑士，对战电脑",
+      "index": true,
+      "tagline": "身后留下光墙，逼对手撞上去。",
+      "description": "两名骑士在黑色网格上飞驰，谁也停不下来，身后的光墙也永远不会消失。先撞墙的一方输掉这一局。",
+      "howTo": [
+        "用方向键转弯，或朝想去的方向滑动。",
+        "不要碰到边缘和任何光轨，包括自己的。",
+        "先赢三局的一方赢得整场比赛。"
+      ],
+      "facts": [
+        "你是下方的蓝色骑士，电脑是上方的橙色骑士。",
+        "如果双方同时撞上，都不得分。",
+        "有三个难度，越高越快，电脑也会想得更远。",
+        "记录的是连胜场数，每个难度分开计算。"
+      ],
+      "tips": [
+        "尽早切过中间，空间大的一方通常会赢。",
+        "被围住时，一行一行地填满空间，不留空隙。",
+        "不要追着对手跑，转弯时把空旷的一边留给自己。"
+      ],
+      "stuck": [
+        {
+          "q": "可以掉头吗？",
+          "a": "不行，只能左转或右转。有空间时，连转两次弯就能贴着自己的光轨往回走。"
+        },
+        {
+          "q": "速度快时总是转晚，怎么办？",
+          "a": "可以提前输入两次转弯，会依次执行，所以在拐角前早一点按。"
+        }
+      ],
+      "shots": [
+        "蓝色和橙色的光轨在黑色网格上蜿蜒。"
+      ],
+      "aliases": [
+        "光轮",
+        "贪吃蛇对战",
+        "光墙"
+      ],
+      "seoDescription": "身后留下光墙，逼对手撞上去。你是下方的蓝色骑士，电脑是上方的橙色骑士。如果双方同时撞上，都不得分。有三个难度，越高越快，电脑也会想得更远。记录的是连胜场数，每个难度分开计算。"
+    },
+    "ja": {
+      "title": "ライトトレイル",
+      "seoTitle": "ライトトレイル：光の壁で競う無料の対戦ゲーム",
+      "index": true,
+      "tagline": "光の壁を残して走り、相手をぶつからせましょう。",
+      "description": "暗いマス目を2人が走ります。止まることはできず、後ろに残る光の壁は消えません。壁に当たったほうがそのラウンドの負けです。",
+      "howTo": [
+        "矢印キーか、行きたい方向へのスワイプで曲がります。",
+        "端や光の跡に触れないこと。自分の跡でも負けです。",
+        "3ラウンド先に取ると試合に勝ちます。"
+      ],
+      "facts": [
+        "あなたは下の青、コンピューターは上のオレンジです。",
+        "同時にぶつかったときは、どちらにも点が入りません。",
+        "レベルは3つ。上がるほど速く、相手は先まで読みます。",
+        "記録は連勝数で、レベルごとに残ります。"
+      ],
+      "tips": [
+        "早めに中央を横切りましょう。広い場所を持つほうが有利です。",
+        "囲まれたら、すきまを残さず1列ずつ埋めます。",
+        "追いかけず、広い側が自分のものになるように曲がります。"
+      ],
+      "stuck": [
+        {
+          "q": "後ろ向きになれますか？",
+          "a": "なれません。左右だけです。場所があれば、続けて2回曲がると自分の跡の横を戻れます。"
+        },
+        {
+          "q": "速くて曲がるのが間に合いません。",
+          "a": "2回分まで先に入力でき、順に実行されます。角の少し手前で押しましょう。"
+        }
+      ],
+      "shots": [
+        "暗いマス目に伸びる青とオレンジの光の跡。"
+      ],
+      "aliases": [
+        "光の壁",
+        "ライトバイク",
+        "対戦スネーク"
+      ],
+      "seoDescription": "光の壁を残して走り、相手をぶつからせましょう。あなたは下の青、コンピューターは上のオレンジです。同時にぶつかったときは、どちらにも点が入りません。レベルは3つ。上がるほど速く、相手は先まで読みます。"
+    },
+    "es": {
+      "title": "Estelas de luz",
+      "seoTitle": "Estelas de luz: duelo gratis de motos de luz vs la PC",
+      "index": true,
+      "tagline": "Deja un muro de luz detrás de ti y haz que tu rival choque.",
+      "description": "Dos pilotos corren por una cuadrícula oscura. Ninguno puede parar y ambos dejan un muro brillante que no se borra. Quien choca pierde la ronda.",
+      "howTo": [
+        "Gira con las flechas o desliza hacia donde quieras ir.",
+        "No toques el borde ni ninguna estela, tampoco la tuya.",
+        "Gana tres rondas para ganar el partido."
+      ],
+      "facts": [
+        "Tú eres el piloto azul de abajo; la computadora, el naranja de arriba.",
+        "Si ambos chocan a la vez, nadie suma.",
+        "Hay tres niveles. El juego va más rápido y la computadora piensa más lejos.",
+        "Cuenta la racha de partidos ganados, guardada por nivel."
+      ],
+      "tips": [
+        "Cruza pronto por el centro. Quien tiene más espacio suele ganar.",
+        "Si quedas encerrado, llena tu espacio línea por línea sin dejar huecos.",
+        "No persigas al rival. Gira de modo que el lado abierto sea tuyo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo dar la vuelta?",
+          "a": "No, solo a izquierda o derecha. Con espacio, dos giros seguidos te devuelven al lado de tu propia estela."
+        },
+        {
+          "q": "Giro tarde cuando va rápido. ¿Qué ayuda?",
+          "a": "Puedes marcar dos giros por adelantado y se hacen uno tras otro. Pulsa un poco antes de la esquina."
+        }
+      ],
+      "shots": [
+        "Estelas azules y naranjas cruzan la cuadrícula oscura."
+      ],
+      "aliases": [
+        "motos de luz",
+        "duelo de serpientes",
+        "muro de luz"
+      ],
+      "seoDescription": "Deja un muro de luz detrás de ti y haz que tu rival choque. Tú eres el piloto azul de abajo; la computadora, el naranja de arriba."
+    },
+    "pt": {
+      "title": "Rastros de luz",
+      "seoTitle": "Rastros de luz: duelo grátis de motos de luz vs o PC",
+      "index": true,
+      "tagline": "Deixe um muro de luz atrás de você e faça o rival bater.",
+      "description": "Dois pilotos correm por uma grade escura. Nenhum pode parar, e os dois deixam um muro brilhante que não se apaga. Quem bate perde a rodada.",
+      "howTo": [
+        "Vire com as setas ou deslize para onde quer ir.",
+        "Não toque na borda nem em nenhum rastro, nem no seu.",
+        "Vença três rodadas para ganhar a partida."
+      ],
+      "facts": [
+        "Você é o piloto azul, embaixo; o computador é o laranja, em cima.",
+        "Se os dois baterem ao mesmo tempo, ninguém pontua.",
+        "Há três níveis. O jogo fica mais rápido e o computador planeja mais longe.",
+        "O que conta é a sequência de partidas vencidas, guardada por nível."
+      ],
+      "tips": [
+        "Cruze cedo pelo meio. Quem tem mais espaço costuma vencer.",
+        "Se ficar preso, preencha seu espaço linha por linha sem deixar buracos.",
+        "Não persiga o rival. Vire de modo que o lado aberto seja seu."
+      ],
+      "stuck": [
+        {
+          "q": "Dá para voltar?",
+          "a": "Não, só esquerda ou direita. Com espaço, duas viradas seguidas levam você de volta ao lado do próprio rastro."
+        },
+        {
+          "q": "Viro tarde quando está rápido. O que ajuda?",
+          "a": "Você pode marcar duas viradas adiantadas, e elas são feitas uma depois da outra. Aperte um pouco antes da esquina."
+        }
+      ],
+      "shots": [
+        "Rastros azuis e laranja cruzam a grade escura."
+      ],
+      "aliases": [
+        "motos de luz",
+        "duelo de cobras",
+        "muro de luz"
+      ],
+      "seoDescription": "Deixe um muro de luz atrás de você e faça o rival bater. Você é o piloto azul, embaixo; o computador é o laranja, em cima."
+    }
+  }
+}

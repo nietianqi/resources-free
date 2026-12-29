@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "sports",
+    "versus-computer",
+    "aiming",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 177,
+  "color": "#24506b",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Curling",
+      "seoTitle": "Curling: Free Online Curling Game against the Computer",
+      "index": true,
+      "tagline": "Slide your stones towards the rings, sweep the ice and lie closer than your rival.",
+      "description": "Curling is chess on ice, in a short version. Four stones per side, three ends, stones that curl on their way and a broom that keeps them going.",
+      "howTo": [
+        "Pull back from any point and let go to throw. The bar at the right shows the strength.",
+        "With keys, left and right aim, up and down set the strength, Space throws.",
+        "While your stone slides, hold the screen, Space or the up arrow to sweep."
+      ],
+      "facts": [
+        "A match has three ends with four stones each. If it is level, another end follows.",
+        "Only the side with the stone closest to the centre scores: one point for each stone that is closer than the best rival stone.",
+        "Sweeping makes a stone slide further and curl less. The green bar shows how much strength is left.",
+        "Stones that stop before the red line are taken off the ice."
+      ],
+      "tips": [
+        "The round arrow next to your stone shows which way it will curl, so aim a little to the other side.",
+        "Place a stone in front of the rings as a guard early on.",
+        "If your rival lies in the centre, throw hard and knock the stone out."
+      ],
+      "stuck": [
+        {
+          "q": "How strong do I have to throw?",
+          "a": "Start with about 70 percent. A little too short is better than too long, because sweeping can add some distance."
+        },
+        {
+          "q": "Who has the last stone?",
+          "a": "Whoever scored in the last end throws first in the next one, so the other side gets the useful last stone."
+        }
+      ],
+      "shots": [
+        "Red and yellow stones lie in the blue and red rings."
+      ],
+      "aliases": [
+        "curling game",
+        "ice stones",
+        "winter sports"
+      ],
+      "seoDescription": "Slide your stones towards the rings, sweep the ice and lie closer than your rival. Stones that stop before the red line are taken off the ice."
+    },
+    "zh": {
+      "title": "冰壶",
+      "seoTitle": "冰壶：免费在线玩冰上推石，对战电脑",
+      "index": true,
+      "tagline": "把冰壶滑向圆心，擦冰助力，比对手更靠近中心。",
+      "description": "冰壶被称为冰上的国际象棋，这里是短赛制：每方四只冰壶，共三局，冰壶会走弧线，刷子能让它滑得更远。",
+      "howTo": [
+        "从任意位置往后拉，松手投出，右侧的条显示力量。",
+        "键盘：左右瞄准，上下调力量，空格键投出。",
+        "自己的冰壶滑行时，按住屏幕、空格键或上方向键擦冰。"
+      ],
+      "facts": [
+        "一场三局，每局每方四只冰壶。打平就加赛一局。",
+        "只有离圆心最近的一方得分，比对方最好的冰壶更近的每只各得一分。",
+        "擦冰会让冰壶滑得更远、弧线更小，绿条显示剩下的体力。",
+        "没有越过红线的冰壶会被拿走。"
+      ],
+      "tips": [
+        "冰壶旁的弧形箭头表示它会往哪边弯，瞄准时要往反方向偏一点。",
+        "开局先在圆圈前放一只做防守。",
+        "对手占住圆心时，用力投，把它撞出去。"
+      ],
+      "stuck": [
+        {
+          "q": "该用多大力量？",
+          "a": "先从 70% 左右开始。稍短比太长好，因为擦冰还能再送一段。"
+        },
+        {
+          "q": "谁来投最后一只？",
+          "a": "上一局得分的一方下一局先投，所以另一方会得到有利的最后一投。"
+        }
+      ],
+      "shots": [
+        "红色和黄色冰壶停在蓝红相间的圆圈里。"
+      ],
+      "aliases": [
+        "冰壶游戏",
+        "冰上溜石",
+        "冬季运动"
+      ],
+      "seoDescription": "把冰壶滑向圆心，擦冰助力，比对手更靠近中心。一场三局，每局每方四只冰壶。打平就加赛一局。只有离圆心最近的一方得分，比对方最好的冰壶更近的每只各得一分。擦冰会让冰壶滑得更远、弧线更小，绿条显示剩下的体力。"
+    },
+    "ja": {
+      "title": "カーリング",
+      "seoTitle": "カーリング：無料でコンピューターと対戦する氷上ゲーム",
+      "index": true,
+      "tagline": "石を輪へすべらせ、氷をこすり、相手より中心に近づけます。",
+      "description": "氷上のチェスと呼ばれるカーリングの短い試合です。石は4つずつ、3エンド。石は曲がりながら進み、ブラシで距離を伸ばせます。",
+      "howTo": [
+        "どこからでも後ろへ引き、離して投げます。右のバーが強さです。",
+        "キーでは左右でねらい、上下で強さ、スペースで投げます。",
+        "自分の石がすべる間、画面、スペース、上キーを押し続けると氷をこすります。"
+      ],
+      "facts": [
+        "1試合は3エンド、石は4つずつです。同点なら延長になります。",
+        "中心に一番近い側だけが得点し、相手の最も近い石より内側の石が1つ1点です。",
+        "こすると石は遠くまで進み、曲がりが小さくなります。緑のバーは残りの体力です。",
+        "赤い線を越えずに止まった石は取り除かれます。"
+      ],
+      "tips": [
+        "石の横の丸い矢印が曲がる向きです。少し反対側をねらいましょう。",
+        "早いうちに輪の前へ守りの石を置きます。",
+        "相手が中心にいるときは、強く投げてはじき出しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "どのくらいの強さで投げますか？",
+          "a": "70％くらいから始めましょう。こすれば伸ばせるので、長すぎるより少し短いほうが有利です。"
+        },
+        {
+          "q": "最後の石は誰が投げますか？",
+          "a": "前のエンドで得点した側が次は先に投げるので、有利な最後の石は相手側になります。"
+        }
+      ],
+      "shots": [
+        "青と赤の輪に止まった赤と黄色の石。"
+      ],
+      "aliases": [
+        "カーリングゲーム",
+        "氷上スポーツ",
+        "ストーン"
+      ],
+      "seoDescription": "石を輪へすべらせ、氷をこすり、相手より中心に近づけます。1試合は3エンド、石は4つずつです。同点なら延長になります。中心に一番近い側だけが得点し、相手の最も近い石より内側の石が1つ1点です。"
+    },
+    "es": {
+      "title": "Curling",
+      "seoTitle": "Curling: juego gratis de piedras sobre hielo vs la PC",
+      "index": true,
+      "tagline": "Desliza tus piedras hacia los anillos, barre el hielo y queda más cerca.",
+      "description": "El curling es ajedrez sobre hielo, aquí en versión corta: cuatro piedras por lado, tres rondas, piedras que se curvan y una escoba que las ayuda a seguir.",
+      "howTo": [
+        "Arrastra hacia atrás desde cualquier punto y suelta para lanzar. La barra de la derecha es la fuerza.",
+        "Con teclas, izquierda y derecha apuntan, arriba y abajo cambian la fuerza, Espacio lanza.",
+        "Mientras se desliza tu piedra, mantén la pantalla, Espacio o la flecha arriba para barrer."
+      ],
+      "facts": [
+        "Un partido tiene tres rondas de cuatro piedras por lado. Si hay empate, se juega otra.",
+        "Solo suma quien tiene la piedra más cerca del centro: un punto por cada piedra mejor que la mejor del rival.",
+        "Barrer hace que la piedra llegue más lejos y se curve menos. La barra verde muestra tu energía.",
+        "Las piedras que no pasan la línea roja se retiran."
+      ],
+      "tips": [
+        "La flecha curva junto a tu piedra indica hacia dónde girará: apunta un poco al otro lado.",
+        "Pon pronto una piedra de guardia delante de los anillos.",
+        "Si el rival está en el centro, lanza fuerte y sácalo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Con cuánta fuerza lanzo?",
+          "a": "Empieza con un 70 por ciento. Mejor un poco corto que largo, porque barriendo ganas distancia."
+        },
+        {
+          "q": "¿Quién tiene la última piedra?",
+          "a": "Quien sumó en la ronda anterior lanza primero, así que el otro lado recibe la última, que es una ventaja."
+        }
+      ],
+      "shots": [
+        "Piedras rojas y amarillas en los anillos azul y rojo."
+      ],
+      "aliases": [
+        "juego de curling",
+        "piedras sobre hielo",
+        "deporte de invierno"
+      ],
+      "seoDescription": "Desliza tus piedras hacia los anillos, barre el hielo y queda más cerca. Un partido tiene tres rondas de cuatro piedras por lado. Si hay empate, se juega otra."
+    },
+    "pt": {
+      "title": "Curling",
+      "seoTitle": "Curling: jogo grátis de pedras no gelo contra o PC",
+      "index": true,
+      "tagline": "Deslize suas pedras até os anéis, varra o gelo e fique mais perto.",
+      "description": "O curling é xadrez no gelo, aqui em versão curta: quatro pedras por lado, três rodadas, pedras que fazem curva e uma vassoura que as ajuda a seguir.",
+      "howTo": [
+        "Puxe para trás de qualquer ponto e solte para lançar. A barra à direita mostra a força.",
+        "No teclado, esquerda e direita miram, cima e baixo mudam a força, Espaço lança.",
+        "Enquanto sua pedra desliza, segure a tela, Espaço ou a seta para cima para varrer."
+      ],
+      "facts": [
+        "Uma partida tem três rodadas de quatro pedras por lado. Se empatar, joga-se outra.",
+        "Só pontua quem tem a pedra mais perto do centro: um ponto por pedra melhor que a melhor do rival.",
+        "Varrer faz a pedra ir mais longe e curvar menos. A barra verde mostra sua energia.",
+        "As pedras que não passam da linha vermelha são retiradas."
+      ],
+      "tips": [
+        "A seta curva ao lado da pedra indica para onde ela vai virar: mire um pouco para o outro lado.",
+        "Coloque cedo uma pedra de guarda na frente dos anéis.",
+        "Se o rival estiver no centro, lance forte e tire a pedra dele."
+      ],
+      "stuck": [
+        {
+          "q": "Com quanta força devo lançar?",
+          "a": "Comece com uns 70 por cento. Melhor um pouco curto que longo, porque varrer dá mais distância."
+        },
+        {
+          "q": "Quem fica com a última pedra?",
+          "a": "Quem pontuou na rodada anterior lança primeiro, então o outro lado fica com a última, que é uma vantagem."
+        }
+      ],
+      "shots": [
+        "Pedras vermelhas e amarelas nos anéis azul e vermelho."
+      ],
+      "aliases": [
+        "jogo de curling",
+        "pedras no gelo",
+        "esporte de inverno"
+      ],
+      "seoDescription": "Deslize suas pedras até os anéis, varra o gelo e fique mais perto. Uma partida tem três rodadas de quatro pedras por lado. Se empatar, joga-se outra."
+    }
+  }
+}

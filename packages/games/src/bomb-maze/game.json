@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "retro",
+    "maze",
+    "levels",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 172,
+  "color": "#2f4a37",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Bomb Maze",
+      "seoTitle": "Bomb Maze: Free Online Maze Game with Bombs and Crates",
+      "index": true,
+      "tagline": "Blast the crates, chase off the purple cats and find the hidden door.",
+      "description": "You walk through a maze of stone and wood. Your only tool is a bomb with a two-second fuse, and it does not care who laid it. Think about your way out before you light it.",
+      "howTo": [
+        "Walk with the arrow keys and lay a bomb with Space.",
+        "On a touch screen drag to walk and tap briefly to lay a bomb.",
+        "Catch every purple cat in a blast, find the door under a crate and walk in."
+      ],
+      "facts": [
+        "A bomb goes off after two seconds and burns in a cross. Stone stops the fire.",
+        "Crates hide the door and two kinds of gifts: one more bomb at a time, or a longer flame.",
+        "A crate gives 10 points, a gift 50, a cat 100, and the door 200 and more.",
+        "You have three lives. Bombs and flames you found stay with you in the next maze."
+      ],
+      "tips": [
+        "Before you lay a bomb, look for a corner around which you can hide.",
+        "Lay a bomb where a cat has only one way to go.",
+        "Open the crates near the start first and collect the gifts."
+      ],
+      "stuck": [
+        {
+          "q": "I found the door but cannot go in. Why?",
+          "a": "It stays dark until the last cat is gone. After that it glows and you can walk in."
+        },
+        {
+          "q": "I trapped myself with my own bomb. How do I avoid that?",
+          "a": "You cannot walk over a bomb. Always lay it so that the open side with a corner lies behind you."
+        }
+      ],
+      "shots": [
+        "A bomb burns between crates while purple cats walk around."
+      ],
+      "aliases": [
+        "bomb game",
+        "maze with bombs",
+        "crate blasting"
+      ],
+      "seoDescription": "Blast the crates, chase off the purple cats and find the hidden door. A bomb goes off after two seconds and burns in a cross. Stone stops the fire."
+    },
+    "zh": {
+      "title": "炸弹迷宫",
+      "seoTitle": "炸弹迷宫：免费在线玩放炸弹炸箱子闯关游戏",
+      "index": true,
+      "tagline": "炸开木箱，赶走紫猫，找到藏起来的门。",
+      "description": "你走在石墙和木箱组成的迷宫里，唯一的工具是两秒后爆炸的炸弹，它可不管是谁放的。点燃之前，先想好退路。",
+      "howTo": [
+        "方向键走动，空格键放炸弹。",
+        "触屏上拖动来走，轻点一下放炸弹。",
+        "用火焰赶走所有紫猫，找到木箱下的门，走进去就过关。"
+      ],
+      "facts": [
+        "炸弹两秒后爆炸，火焰成十字形，石墙能挡住火。",
+        "箱子里藏着门和两种礼物：多放一颗炸弹，或者火焰更长。",
+        "木箱 10 分，礼物 50 分，猫 100 分，进门 200 分以上。",
+        "一共三条命，得到的炸弹和火焰会带到下一关。"
+      ],
+      "tips": [
+        "放炸弹之前，先找一个能躲进去的拐角。",
+        "在猫只剩一条路可走的地方放炸弹。",
+        "先炸开起点附近的箱子，拿到礼物。"
+      ],
+      "stuck": [
+        {
+          "q": "找到门了却进不去？",
+          "a": "最后一只猫离开之前，门是暗的。之后门会发光，就能进去了。"
+        },
+        {
+          "q": "怎样不把自己困住？",
+          "a": "炸弹走不过去。放的时候，要让有拐角的通道留在自己身后。"
+        }
+      ],
+      "shots": [
+        "炸弹在木箱之间燃烧，几只紫猫在走动。"
+      ],
+      "aliases": [
+        "放炸弹",
+        "炸箱子",
+        "迷宫炸弹"
+      ],
+      "seoDescription": "炸开木箱，赶走紫猫，找到藏起来的门。炸弹两秒后爆炸，火焰成十字形，石墙能挡住火。箱子里藏着门和两种礼物：多放一颗炸弹，或者火焰更长。木箱 10 分，礼物 50 分，猫 100 分，进门 200 分以上。"
+    },
+    "ja": {
+      "title": "爆弾迷路",
+      "seoTitle": "爆弾迷路：木箱をこわして進む無料アクションゲーム",
+      "index": true,
+      "tagline": "木箱を吹き飛ばし、紫のネコを追い払い、隠れた扉を探します。",
+      "description": "石と木の迷路を歩きます。道具は2秒後に爆発する爆弾だけ。置いた本人にも容赦しません。火をつける前に逃げ道を考えましょう。",
+      "howTo": [
+        "矢印キーで歩き、スペースで爆弾を置きます。",
+        "タッチではドラッグで歩き、短くタップすると爆弾を置きます。",
+        "紫のネコを全部追い払い、木箱の下の扉を見つけて入りましょう。"
+      ],
+      "facts": [
+        "爆弾は2秒後に十字に燃えます。石の壁は火を止めます。",
+        "木箱には扉と2種類の贈り物があります。置ける爆弾が増えるか、炎が長くなります。",
+        "木箱は10点、贈り物は50点、ネコは100点、扉は200点以上です。",
+        "ライフは3つ。増えた爆弾と炎は次の迷路でも使えます。"
+      ],
+      "tips": [
+        "置く前に、隠れられる曲がり角を探しましょう。",
+        "ネコの逃げ道が1つしかない所に置きます。",
+        "まず近くの木箱を開けて、贈り物を集めましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "扉を見つけたのに入れません。",
+          "a": "最後のネコがいなくなるまで扉は暗いままです。その後、光って入れるようになります。"
+        },
+        {
+          "q": "自分の爆弾で動けなくなります。",
+          "a": "爆弾の上は通れません。曲がり角のある道が後ろに残るように置きましょう。"
+        }
+      ],
+      "shots": [
+        "木箱の間で燃える爆弾と、歩き回る紫のネコたち。"
+      ],
+      "aliases": [
+        "爆弾ゲーム",
+        "迷路アクション",
+        "箱こわし"
+      ],
+      "seoDescription": "木箱を吹き飛ばし、紫のネコを追い払い、隠れた扉を探します。爆弾は2秒後に十字に燃えます。石の壁は火を止めます。木箱には扉と2種類の贈り物があります。置ける爆弾が増えるか、炎が長くなります。"
+    },
+    "es": {
+      "title": "Laberinto de bombas",
+      "seoTitle": "Laberinto de bombas: juego gratis de cajas y explosiones",
+      "index": true,
+      "tagline": "Rompe las cajas, espanta a los gatos morados y busca la puerta oculta.",
+      "description": "Caminas por un laberinto de piedra y madera. Tu única herramienta es una bomba con dos segundos de mecha, y no le importa quién la puso. Piensa en la salida antes de encenderla.",
+      "howTo": [
+        "Camina con las flechas y pon una bomba con Espacio.",
+        "En pantalla táctil arrastra para caminar y toca brevemente para poner una bomba.",
+        "Espanta a todos los gatos, encuentra la puerta bajo una caja y entra."
+      ],
+      "facts": [
+        "La bomba estalla a los dos segundos y arde en cruz. La piedra detiene el fuego.",
+        "Las cajas esconden la puerta y dos regalos: una bomba más a la vez o una llama más larga.",
+        "Una caja da 10 puntos, un regalo 50, un gato 100 y la puerta 200 o más.",
+        "Tienes tres vidas. Las bombas y llamas que ganes siguen contigo en el próximo laberinto."
+      ],
+      "tips": [
+        "Antes de poner una bomba busca una esquina donde esconderte.",
+        "Pon la bomba donde un gato solo tenga un camino.",
+        "Abre primero las cajas cercanas al inicio y junta los regalos."
+      ],
+      "stuck": [
+        {
+          "q": "Encontré la puerta y no puedo entrar. ¿Por qué?",
+          "a": "Sigue oscura hasta que se va el último gato. Después brilla y puedes entrar."
+        },
+        {
+          "q": "Me encerré con mi propia bomba. ¿Cómo lo evito?",
+          "a": "No puedes pasar sobre una bomba. Ponla de modo que el lado abierto con una esquina quede detrás de ti."
+        }
+      ],
+      "shots": [
+        "Una bomba arde entre las cajas mientras caminan los gatos morados."
+      ],
+      "aliases": [
+        "juego de bombas",
+        "laberinto con bombas",
+        "romper cajas"
+      ],
+      "seoDescription": "Rompe las cajas, espanta a los gatos morados y busca la puerta oculta. La bomba estalla a los dos segundos y arde en cruz. La piedra detiene el fuego."
+    },
+    "pt": {
+      "title": "Labirinto de bombas",
+      "seoTitle": "Labirinto de bombas: jogo grátis de caixas e explosões",
+      "index": true,
+      "tagline": "Exploda as caixas, espante os gatos roxos e ache a porta escondida.",
+      "description": "Você anda por um labirinto de pedra e madeira. Sua única ferramenta é uma bomba com pavio de dois segundos, e ela não liga para quem a colocou. Pense na saída antes de acender.",
+      "howTo": [
+        "Ande com as setas e coloque uma bomba com Espaço.",
+        "Na tela de toque, arraste para andar e toque rápido para colocar uma bomba.",
+        "Espante todos os gatos, ache a porta embaixo de uma caixa e entre."
+      ],
+      "facts": [
+        "A bomba explode em dois segundos e queima em cruz. A pedra segura o fogo.",
+        "As caixas escondem a porta e dois presentes: mais uma bomba por vez ou uma chama mais longa.",
+        "Uma caixa vale 10 pontos, um presente 50, um gato 100 e a porta 200 ou mais.",
+        "Você tem três vidas. As bombas e chamas que ganhar continuam no próximo labirinto."
+      ],
+      "tips": [
+        "Antes de colocar uma bomba, procure uma esquina para se esconder.",
+        "Coloque a bomba onde um gato só tenha um caminho.",
+        "Abra primeiro as caixas perto do início e junte os presentes."
+      ],
+      "stuck": [
+        {
+          "q": "Achei a porta e não consigo entrar. Por quê?",
+          "a": "Ela fica escura até o último gato ir embora. Depois brilha e você pode entrar."
+        },
+        {
+          "q": "Fiquei preso com minha própria bomba. Como evito isso?",
+          "a": "Não dá para passar por cima de uma bomba. Coloque-a de modo que o lado aberto com uma esquina fique atrás de você."
+        }
+      ],
+      "shots": [
+        "Uma bomba queima entre as caixas enquanto os gatos roxos andam."
+      ],
+      "aliases": [
+        "jogo de bomba",
+        "labirinto com bombas",
+        "explodir caixas"
+      ],
+      "seoDescription": "Exploda as caixas, espante os gatos roxos e ache a porta escondida. A bomba explode em dois segundos e queima em cruz. A pedra segura o fogo."
+    }
+  }
+}

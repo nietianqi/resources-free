@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "space",
+    "physics",
+    "retro"
+  ],
+  "added": "2026-12-29",
+  "rank": 166,
+  "color": "#20263a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Moon Landing",
+      "seoTitle": "Moon Landing: Free Online Lunar Lander Style Game",
+      "index": true,
+      "tagline": "Bring your ship down softly on a small landing pad before the fuel runs out.",
+      "description": "Gravity pulls, the engine pushes, and there is no brake. Lean a little, burn a little and touch down gently. Narrow pads are worth more, and every new moon pulls harder.",
+      "howTo": [
+        "Hold the up arrow or Space to burn. Left and right lean the ship.",
+        "With a finger: hold anywhere to burn. The ship leans towards your finger.",
+        "Land upright on a yellow pad while both speed numbers are green."
+      ],
+      "facts": [
+        "You have three ships. A landing gives 100 points plus the fuel you have left.",
+        "Pads multiply this by 1, 2 or 4. The narrower the pad, the more it is worth.",
+        "A landing refills 45 of 100 units of fuel.",
+        "From moon to moon gravity grows and the pads get narrower."
+      ],
+      "tips": [
+        "First stop your sideways drift, then worry about the height.",
+        "Many short burns save fuel compared with one long one.",
+        "Let the ship fall at the start. Fuel spent high up is mostly wasted."
+      ],
+      "stuck": [
+        {
+          "q": "I touched the pad and still crashed. Why?",
+          "a": "You were too fast, leaned too far, or one leg was off the pad. Both numbers must be green and the ship nearly upright."
+        },
+        {
+          "q": "What happens when the fuel is empty?",
+          "a": "The engine stops and you can only fall. If that costs a ship, the next one starts with at least 60 units."
+        }
+      ],
+      "shots": [
+        "The ship burns above a pad between two mountains."
+      ],
+      "aliases": [
+        "lunar lander",
+        "space landing",
+        "rocket landing"
+      ],
+      "seoDescription": "Bring your ship down softly on a small landing pad before the fuel runs out. You have three ships. A landing gives 100 points plus the fuel you have left."
+    },
+    "zh": {
+      "title": "月球着陆",
+      "seoTitle": "月球着陆：免费在线玩登月飞船降落游戏",
+      "index": true,
+      "tagline": "在燃料用完之前，把飞船轻轻降落在小小的平台上。",
+      "description": "引力往下拉，引擎往上推，没有刹车。稍微倾斜，短短点火，再轻轻落地。平台越窄分数越高，而每个新的星球引力都更强。",
+      "howTo": [
+        "按住上方向键或空格键点火，左右方向键让飞船倾斜。",
+        "触屏上按住任意位置点火，飞船会朝手指的方向倾斜。",
+        "在两个速度数字都是绿色时，端正地落在黄色平台上。"
+      ],
+      "facts": [
+        "一共三艘飞船。每次着陆得 100 分，再加剩余燃料。",
+        "平台会把得分乘以 1、2 或 4，越窄倍数越高。",
+        "着陆后补充 45 单位燃料，满箱是 100。",
+        "每前进一关，引力变大，平台变窄。"
+      ],
+      "tips": [
+        "先消掉横向的漂移，再处理高度。",
+        "多次短点火比一次长点火更省燃料。",
+        "一开始就让飞船往下落，在高处烧燃料大多是浪费。"
+      ],
+      "stuck": [
+        {
+          "q": "明明落在平台上，怎么还是坠毁了？",
+          "a": "可能太快、太斜，或者有一只脚在平台外。两个数字都要是绿色，船身也要基本竖直。"
+        },
+        {
+          "q": "燃料用完会怎样？",
+          "a": "引擎熄火，只能往下掉。如果因此损失一艘船，下一艘至少有 60 单位燃料。"
+        }
+      ],
+      "shots": [
+        "飞船在两座山之间的平台上方点火。"
+      ],
+      "aliases": [
+        "登月",
+        "飞船降落",
+        "火箭着陆"
+      ],
+      "seoDescription": "在燃料用完之前，把飞船轻轻降落在小小的平台上。一共三艘飞船。每次着陆得 100 分，再加剩余燃料。平台会把得分乘以 1、2 或 4，越窄倍数越高。着陆后补充 45 单位燃料，满箱是 100。"
+    },
+    "ja": {
+      "title": "月面着陸",
+      "seoTitle": "月面着陸：燃料を節約して降りる無料宇宙船ゲーム",
+      "index": true,
+      "tagline": "燃料がなくなる前に、小さな着陸台へそっと降ろしましょう。",
+      "description": "引力が下へ、エンジンが上へ。ブレーキはありません。少し傾け、短く噴射して、やさしく着地します。狭い台ほど高得点で、星が進むほど引力は強くなります。",
+      "howTo": [
+        "上キーかスペースを押している間、噴射します。左右キーで傾きます。",
+        "タッチでは、どこでも押すと噴射し、船は指の方へ傾きます。",
+        "2つの速度が緑のときに、黄色い台へまっすぐ降りましょう。"
+      ],
+      "facts": [
+        "船は3機。着陸すると100点に残りの燃料を足した点が入ります。",
+        "台によって1倍、2倍、4倍になり、狭いほど高い倍率です。",
+        "着陸すると燃料が45増えます。満タンは100です。",
+        "進むごとに引力は強く、台は狭くなります。"
+      ],
+      "tips": [
+        "まず横の流れを止め、それから高さを調整します。",
+        "長い噴射1回より、短い噴射を何回も使うほうが節約できます。",
+        "最初は落ちるにまかせましょう。高い所での噴射はほとんど無駄です。"
+      ],
+      "stuck": [
+        {
+          "q": "台に触れたのに壊れました。",
+          "a": "速すぎたか、傾きすぎたか、足が台から外れています。数字が両方とも緑で、船がほぼまっすぐである必要があります。"
+        },
+        {
+          "q": "燃料がなくなるとどうなりますか？",
+          "a": "エンジンが止まり、落ちるだけです。それで船を失っても、次の船は燃料が60以上で始まります。"
+        }
+      ],
+      "shots": [
+        "山の間の着陸台の上で噴射する船。"
+      ],
+      "aliases": [
+        "月着陸船",
+        "宇宙船ゲーム",
+        "ロケット着陸"
+      ],
+      "seoDescription": "燃料がなくなる前に、小さな着陸台へそっと降ろしましょう。船は3機。着陸すると100点に残りの燃料を足した点が入ります。台によって1倍、2倍、4倍になり、狭いほど高い倍率です。進むごとに引力は強く、台は狭くなります。"
+    },
+    "es": {
+      "title": "Alunizaje",
+      "seoTitle": "Alunizaje: juego gratis de aterrizar una nave en la luna",
+      "index": true,
+      "tagline": "Baja tu nave con suavidad en una plataforma antes de quedarte sin combustible.",
+      "description": "La gravedad tira, el motor empuja y no hay freno. Inclínate un poco, enciende un poco y toca el suelo despacio. Las plataformas angostas valen más y cada luna atrae con más fuerza.",
+      "howTo": [
+        "Mantén la flecha arriba o Espacio para encender el motor. Izquierda y derecha inclinan la nave.",
+        "Con el dedo: mantén pulsado en cualquier lugar para encender. La nave se inclina hacia tu dedo.",
+        "Aterriza derecho en una plataforma amarilla con los dos números de velocidad en verde."
+      ],
+      "facts": [
+        "Tienes tres naves. Un aterrizaje da 100 puntos más el combustible que te queda.",
+        "La plataforma lo multiplica por 1, 2 o 4. Cuanto más angosta, más vale.",
+        "Cada aterrizaje devuelve 45 de 100 unidades de combustible.",
+        "De luna en luna aumenta la gravedad y las plataformas se achican."
+      ],
+      "tips": [
+        "Primero frena el movimiento lateral y después ocúpate de la altura.",
+        "Muchos encendidos cortos gastan menos que uno largo.",
+        "Al principio deja caer la nave. El combustible usado en lo alto casi se desperdicia."
+      ],
+      "stuck": [
+        {
+          "q": "Toqué la plataforma y me estrellé. ¿Por qué?",
+          "a": "Ibas muy rápido, muy inclinado o con una pata afuera. Los dos números deben estar en verde y la nave casi derecha."
+        },
+        {
+          "q": "¿Qué pasa si se acaba el combustible?",
+          "a": "El motor se apaga y solo caes. Si pierdes la nave, la siguiente empieza con al menos 60 unidades."
+        }
+      ],
+      "shots": [
+        "La nave enciende el motor sobre una plataforma entre montañas."
+      ],
+      "aliases": [
+        "módulo lunar",
+        "aterrizaje espacial",
+        "nave en la luna"
+      ],
+      "seoDescription": "Baja tu nave con suavidad en una plataforma antes de quedarte sin combustible. Tienes tres naves. Un aterrizaje da 100 puntos más el combustible que te queda."
+    },
+    "pt": {
+      "title": "Pouso na lua",
+      "seoTitle": "Pouso na lua: jogo grátis de aterrissar uma nave",
+      "index": true,
+      "tagline": "Desça a nave com suavidade em uma plataforma antes que o combustível acabe.",
+      "description": "A gravidade puxa, o motor empurra e não há freio. Incline um pouco, acenda um pouco e toque o chão devagar. Plataformas estreitas valem mais, e cada lua puxa com mais força.",
+      "howTo": [
+        "Segure a seta para cima ou Espaço para acender o motor. Esquerda e direita inclinam a nave.",
+        "Com o dedo: segure em qualquer lugar para acender. A nave se inclina para o lado do dedo.",
+        "Pouse reto em uma plataforma amarela com os dois números de velocidade em verde."
+      ],
+      "facts": [
+        "Você tem três naves. Um pouso dá 100 pontos mais o combustível que sobrou.",
+        "A plataforma multiplica por 1, 2 ou 4. Quanto mais estreita, mais vale.",
+        "Cada pouso devolve 45 de 100 unidades de combustível.",
+        "De lua em lua a gravidade aumenta e as plataformas encolhem."
+      ],
+      "tips": [
+        "Primeiro pare o movimento lateral, depois cuide da altura.",
+        "Vários acendimentos curtos gastam menos que um longo.",
+        "No começo, deixe a nave cair. Combustível gasto lá no alto quase não rende."
+      ],
+      "stuck": [
+        {
+          "q": "Toquei na plataforma e caí mesmo assim. Por quê?",
+          "a": "Você estava rápido demais, inclinado demais ou com um pé para fora. Os dois números precisam estar verdes e a nave quase reta."
+        },
+        {
+          "q": "O que acontece quando o combustível acaba?",
+          "a": "O motor apaga e você só cai. Se perder a nave, a próxima começa com pelo menos 60 unidades."
+        }
+      ],
+      "shots": [
+        "A nave acende o motor sobre uma plataforma entre montanhas."
+      ],
+      "aliases": [
+        "módulo lunar",
+        "pouso espacial",
+        "nave na lua"
+      ],
+      "seoDescription": "Desça a nave com suavidade em uma plataforma antes que o combustível acabe. Você tem três naves. Um pouso dá 100 pontos mais o combustível que sobrou."
+    }
+  }
+}

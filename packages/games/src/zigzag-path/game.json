@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "one-button",
+    "endless",
+    "reflex",
+    "ball"
+  ],
+  "added": "2026-12-29",
+  "rank": 176,
+  "color": "#4a3b6b",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Zigzag Path",
+      "seoTitle": "Zigzag Path: Free One-Tap Ball Game on a Narrow Path",
+      "index": true,
+      "tagline": "Turn at every corner. One tap too late and the ball rolls into the void.",
+      "description": "A ball rolls along a path of floating blocks that knows only two directions. Each tap switches between them. It sounds easy until the speed picks up.",
+      "howTo": [
+        "Tap, click or press Space to start and to change direction.",
+        "Stay on the blocks. The ball rolls by itself and never stops.",
+        "Roll over the pink gems to collect them."
+      ],
+      "facts": [
+        "Each block you get further gives 1 point, each gem 5.",
+        "The ball gets faster all the time, up to a little more than twice the first speed.",
+        "The path is new in every game and can go on forever.",
+        "Blocks fall down behind you, but never in front of you."
+      ],
+      "tips": [
+        "Look two corners ahead, not at the ball.",
+        "Several short corners in a row have a rhythm. Tap it like a beat.",
+        "Turn in the middle of a block, that leaves room for small mistakes."
+      ],
+      "stuck": [
+        {
+          "q": "Do I turn too early or too late?",
+          "a": "Watch where the ball falls. If it drops off beyond the corner you were late, if it drops off before it you were early."
+        },
+        {
+          "q": "Should I go for every gem?",
+          "a": "They lie on the path, so you usually roll over them anyway. Do not change your rhythm for them."
+        }
+      ],
+      "shots": [
+        "The ball rolls along a violet zigzag path with pink gems."
+      ],
+      "aliases": [
+        "zig zag ball",
+        "rolling ball game",
+        "one tap game"
+      ],
+      "seoDescription": "Turn at every corner. One tap too late and the ball rolls into the void. Each block you get further gives 1 point, each gem 5."
+    },
+    "zh": {
+      "title": "之字小路",
+      "seoTitle": "之字小路：免费在线玩一键转弯滚球游戏",
+      "index": true,
+      "tagline": "每个拐角都要转弯，晚一步球就掉下去。",
+      "description": "小球沿着悬空方块铺成的小路滚动，只有两个方向，点一下就换。听起来简单，速度上来就不一样了。",
+      "howTo": [
+        "点击或按空格键开始，之后每点一下就转弯。",
+        "球会自己一直滚，不会停，别离开方块。",
+        "滚过粉色宝石就能收集。"
+      ],
+      "facts": [
+        "每往前一格得 1 分，每颗宝石 5 分。",
+        "球会一直加速，最快是开始时的两倍多一点。",
+        "每一局的路都是新的，可以一直延伸下去。",
+        "方块只会在你身后掉落，前面的不会。"
+      ],
+      "tips": [
+        "看前面第二个拐角，不要盯着球。",
+        "连续的短拐角有节奏，像打拍子那样点。",
+        "在方块中间转弯，小失误也不会掉下去。"
+      ],
+      "stuck": [
+        {
+          "q": "我是转得太早还是太晚？",
+          "a": "看球从哪里掉下去。冲过拐角才掉是太晚，还没到拐角就掉是太早。"
+        },
+        {
+          "q": "每颗宝石都要拿吗？",
+          "a": "宝石就在路上，通常自然会滚过，不必为它打乱节奏。"
+        }
+      ],
+      "shots": [
+        "小球滚在紫色的之字小路上，前方有粉色宝石。"
+      ],
+      "aliases": [
+        "之字形",
+        "滚球",
+        "一键转弯"
+      ],
+      "seoDescription": "每个拐角都要转弯，晚一步球就掉下去。每往前一格得 1 分，每颗宝石 5 分。球会一直加速，最快是开始时的两倍多一点。每一局的路都是新的，可以一直延伸下去。方块只会在你身后掉落，前面的不会。"
+    },
+    "ja": {
+      "title": "ジグザグの道",
+      "seoTitle": "ジグザグの道：ワンタップで曲がる無料ボールゲーム",
+      "index": true,
+      "tagline": "角ごとに曲がりましょう。1回遅れると、ボールは落ちてしまいます。",
+      "description": "宙に浮くブロックの道をボールが転がります。向きは2つだけで、タップすると切り替わります。簡単そうですが、速くなると別の話です。",
+      "howTo": [
+        "タップ、クリック、スペースキーで始め、その後は向きを変えます。",
+        "ボールは自動で転がり続けます。ブロックから外れないように。",
+        "ピンクの宝石は、上を転がると集められます。"
+      ],
+      "facts": [
+        "1ブロック進むごとに1点、宝石は5点です。",
+        "ボールはずっと速くなり、最後は最初の2倍あまりです。",
+        "道は毎回新しく、どこまでも続きます。",
+        "落ちるのは後ろのブロックだけで、前は落ちません。"
+      ],
+      "tips": [
+        "ボールではなく、2つ先の角を見ましょう。",
+        "短い角が続くときはリズムがあります。拍子のようにタップします。",
+        "ブロックの真ん中で曲がると、少しのずれは平気です。"
+      ],
+      "stuck": [
+        {
+          "q": "早すぎるのか遅すぎるのかわかりません。",
+          "a": "落ちた場所を見ましょう。角を過ぎて落ちたら遅く、角の手前で落ちたら早すぎます。"
+        },
+        {
+          "q": "宝石は全部取るべきですか？",
+          "a": "道の上にあるので、たいてい自然に取れます。そのためにリズムを変えないようにしましょう。"
+        }
+      ],
+      "shots": [
+        "ピンクの宝石がある紫のジグザグ道を転がるボール。"
+      ],
+      "aliases": [
+        "ジグザグゲーム",
+        "ボール転がし",
+        "ワンタップ"
+      ],
+      "seoDescription": "角ごとに曲がりましょう。1回遅れると、ボールは落ちてしまいます。1ブロック進むごとに1点、宝石は5点です。ボールはずっと速くなり、最後は最初の2倍あまりです。道は毎回新しく、どこまでも続きます。"
+    },
+    "es": {
+      "title": "Camino en zigzag",
+      "seoTitle": "Camino en zigzag: juego gratis de girar con un toque",
+      "index": true,
+      "tagline": "Gira en cada esquina. Un toque tarde y la bola cae al vacío.",
+      "description": "Una bola rueda por un camino de bloques flotantes con solo dos direcciones. Cada toque cambia de una a otra. Suena fácil hasta que sube la velocidad.",
+      "howTo": [
+        "Toca, haz clic o pulsa Espacio para empezar y para cambiar de dirección.",
+        "Quédate en los bloques. La bola rueda sola y nunca para.",
+        "Pasa sobre las gemas rosas para recogerlas."
+      ],
+      "facts": [
+        "Cada bloque que avanzas da 1 punto; cada gema, 5.",
+        "La bola acelera todo el tiempo, hasta algo más del doble de la velocidad inicial.",
+        "El camino es nuevo en cada partida y puede seguir sin fin.",
+        "Los bloques caen detrás de ti, nunca delante."
+      ],
+      "tips": [
+        "Mira dos esquinas más adelante, no la bola.",
+        "Varias esquinas cortas seguidas tienen un ritmo. Tócalo como un compás.",
+        "Gira en el centro del bloque: así hay margen para errores pequeños."
+      ],
+      "stuck": [
+        {
+          "q": "¿Giro muy pronto o muy tarde?",
+          "a": "Mira dónde cae la bola. Si cae más allá de la esquina, fue tarde; si cae antes, fue pronto."
+        },
+        {
+          "q": "¿Debo ir por todas las gemas?",
+          "a": "Están en el camino, así que casi siempre pasas por encima. No cambies tu ritmo por ellas."
+        }
+      ],
+      "shots": [
+        "La bola rueda por un camino violeta en zigzag con gemas rosas."
+      ],
+      "aliases": [
+        "zigzag",
+        "bola que rueda",
+        "juego de un toque"
+      ],
+      "seoDescription": "Gira en cada esquina. Un toque tarde y la bola cae al vacío. Cada bloque que avanzas da 1 punto; cada gema, 5. Los bloques caen detrás de ti, nunca delante."
+    },
+    "pt": {
+      "title": "Caminho em zigue-zague",
+      "seoTitle": "Caminho em zigue-zague: jogo grátis de um toque só",
+      "index": true,
+      "tagline": "Vire em cada esquina. Um toque atrasado e a bola cai no vazio.",
+      "description": "Uma bola rola por um caminho de blocos flutuantes com apenas duas direções. Cada toque troca de uma para a outra. Parece fácil até a velocidade subir.",
+      "howTo": [
+        "Toque, clique ou aperte Espaço para começar e para mudar de direção.",
+        "Fique nos blocos. A bola rola sozinha e nunca para.",
+        "Passe por cima das gemas rosas para pegá-las."
+      ],
+      "facts": [
+        "Cada bloco avançado vale 1 ponto; cada gema, 5.",
+        "A bola acelera o tempo todo, até pouco mais que o dobro da velocidade inicial.",
+        "O caminho é novo a cada partida e pode seguir para sempre.",
+        "Os blocos caem atrás de você, nunca na frente."
+      ],
+      "tips": [
+        "Olhe duas esquinas adiante, não para a bola.",
+        "Várias esquinas curtas seguidas têm um ritmo. Toque como uma batida.",
+        "Vire no meio do bloco: sobra margem para pequenos erros."
+      ],
+      "stuck": [
+        {
+          "q": "Estou virando cedo ou tarde demais?",
+          "a": "Veja onde a bola cai. Se cai depois da esquina, foi tarde; se cai antes, foi cedo."
+        },
+        {
+          "q": "Preciso pegar todas as gemas?",
+          "a": "Elas ficam no caminho, então você quase sempre passa por cima. Não mude o ritmo por causa delas."
+        }
+      ],
+      "shots": [
+        "A bola rola por um caminho violeta em zigue-zague com gemas rosas."
+      ],
+      "aliases": [
+        "ziguezague",
+        "bola rolando",
+        "jogo de um toque"
+      ],
+      "seoDescription": "Vire em cada esquina. Um toque atrasado e a bola cai no vazio. Cada bloco avançado vale 1 ponto; cada gema, 5. Os blocos caem atrás de você, nunca na frente."
+    }
+  }
+}
