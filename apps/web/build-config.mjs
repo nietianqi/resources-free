@@ -1,4 +1,4 @@
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { normalizePath } from 'vite';
 
@@ -47,6 +47,8 @@ export const publishedEntries = {
     for (const dir of readdirSync(source, { withFileTypes: true })) {
       if (!dir.isDirectory() || !/^[a-z0-9]+(-[a-z0-9]+)*$/.test(dir.name)) continue;
       const manifest = fileURLToPath(new URL(dir.name + '/game.json', source));
+      // Folders with shared code have no manifest.
+      if (!existsSync(manifest)) continue;
       this.addWatchFile(manifest);
       const game = JSON.parse(readFileSync(manifest, 'utf8'));
       if (game.status !== 'published' || game.source?.type !== 'internal') continue;
