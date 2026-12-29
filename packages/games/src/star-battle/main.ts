@@ -4,7 +4,7 @@ import { make } from './logic.ts';
 import style from './style.css?inline';
 
 const game = gridGame({
-  make, css: style, input: 'cycle', sizes: { easy: '6 × 6 ★', medium: '8 × 8 ★', hard: '9 × 9 ★★' },
+  make, css: style, input: 'cycle',
   wrong(p, values) {
     const out = new Set<number>();
     const stars = p.solution.filter((v) => v === 1).length / p.w;

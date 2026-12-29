@@ -4,7 +4,7 @@ import { make } from './logic.ts';
 import style from './style.css?inline';
 
 const game = gridGame({
-  make, css: style, input: 'cycle', sizes: { easy: '7 × 7', medium: '10 × 10', hard: '12 × 12' },
+  make, css: style, input: 'cycle',
   status(p, values, board) {
     board.querySelectorAll<HTMLElement>('[data-i]').forEach((cell, i) => {
       if (p.clue![i] === null) return;

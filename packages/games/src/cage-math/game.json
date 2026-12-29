@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 56,
+  "color": "#5a2a1e",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Cage Math",
+      "seoTitle": "Cage Math: Free Online Arithmetic Logic Puzzle",
+      "index": true,
+      "tagline": "Fill the square so every outlined cage gives the result written in its corner.",
+      "description": "Mental arithmetic with a purpose. The board is cut into cages, and each names a result and a sign, such as 12× or 2−. You find digits that give the result and at the same time never repeat in a row or a column.",
+      "howTo": [
+        "Use the digits from 1 up to the width of the board. None repeats in a row or a column.",
+        "Combine the digits of a cage with the sign in its corner to get the number beside it.",
+        "Tap a cell and choose a number. Notes lets you keep several options open."
+      ],
+      "facts": [
+        "Easy is 4 × 4 with plus and minus. Medium is 5 × 5 and hard is 6 × 6, both with all four signs.",
+        "For minus and division the order does not matter: 2− fits 5 and 3 as well as 3 and 5.",
+        "A digit may appear twice in one cage, as long as the two are not in the same row or column.",
+        "Some cells start with a digit so that every board has only one solution."
+      ],
+      "tips": [
+        "Begin with division and with large products. They leave the fewest pairs.",
+        "A product that ends in 5 or 0 has a 5 in it.",
+        "In a 4 × 4 board every row adds up to 10, which helps with plus cages."
+      ],
+      "stuck": [
+        {
+          "q": "Can the same number be used twice in a cage?",
+          "a": "Yes, if the cage bends around a corner and the two cells share neither a row nor a column."
+        },
+        {
+          "q": "What does a cage without a sign mean?",
+          "a": "It is a single cell. Its number is simply the digit in it."
+        }
+      ],
+      "shots": [
+        "A 5 × 5 board with cages for all four kinds of arithmetic."
+      ],
+      "aliases": [
+        "math cage puzzle",
+        "arithmetic square",
+        "number cages"
+      ],
+      "seoDescription": "Fill the square so every outlined cage gives the result written in its corner. Some cells start with a digit so that every board has only one solution."
+    },
+    "zh": {
+      "title": "算式方阵",
+      "seoTitle": "算式方阵：免费在线四则运算逻辑谜题",
+      "index": true,
+      "tagline": "填满方阵，让每个框里的数字算出角上写的结果。",
+      "description": "有目标的心算。棋盘分成一个个框，每个框写着结果和运算符号，比如 12× 或 2−。你要找出能算出结果的数字，同时保证每行每列都不重复。",
+      "howTo": [
+        "使用从 1 到棋盘边长的数字，同一行、同一列里不能重复。",
+        "把框里的数字按角上的符号计算，要得到旁边写的数。",
+        "点格子，再选数字。“笔记”可以先记下几种可能。"
+      ],
+      "facts": [
+        "简单是 4 × 4，只有加减；中等 5 × 5、困难 6 × 6，加减乘除都有。",
+        "减法和除法不看顺序：2− 可以是 5 和 3，也可以是 3 和 5。",
+        "同一个框里可以有相同的数字，只要它们不在同一行或同一列。",
+        "有些格子一开始就填好了，这样每盘都只有一个答案。"
+      ],
+      "tips": [
+        "先从除法和大的乘积入手，它们可选的组合最少。",
+        "乘积末尾是 5 或 0，里面一定有 5。",
+        "4 × 4 的棋盘每行总和是 10，做加法框时很有用。"
+      ],
+      "stuck": [
+        {
+          "q": "同一个框里能用两个相同的数字吗？",
+          "a": "可以，只要框是拐弯的，而且两格不在同一行也不在同一列。"
+        },
+        {
+          "q": "没有符号的框是什么意思？",
+          "a": "那是单独的一格，角上写着几，这一格就填几。"
+        }
+      ],
+      "shots": [
+        "5 × 5 的棋盘，四种运算都有。"
+      ],
+      "aliases": [
+        "数学方阵",
+        "四则运算数独",
+        "算术谜题"
+      ],
+      "seoDescription": "填满方阵，让每个框里的数字算出角上写的结果。简单是 4 × 4，只有加减；中等 5 × 5、困难 6 × 6，加减乘除都有。减法和除法不看顺序：2− 可以是 5 和 3，也可以是 3 和 5。"
+    },
+    "ja": {
+      "title": "計算ブロック",
+      "seoTitle": "計算ブロック：無料で遊べる四則計算の数字パズル",
+      "index": true,
+      "tagline": "枠の中の数字を計算して、隅に書かれた答えになるようにマスを埋めます。",
+      "description": "目的のある暗算パズル。盤は枠に分かれ、それぞれに「12×」や「2−」のような答えと記号が書かれています。答えが合い、しかも同じ行や列で数字が重ならない組み合わせを見つけましょう。",
+      "howTo": [
+        "1から盤の幅までの数字を使います。同じ行や列で数字は重なりません。",
+        "枠の中の数字を隅の記号で計算すると、横に書かれた数になります。",
+        "マスをタップして数字を選びます。「メモ」で候補をいくつか残せます。"
+      ],
+      "facts": [
+        "「かんたん」は4 × 4で足し算と引き算だけ。「ふつう」は5 × 5、「むずかしい」は6 × 6で四則すべてが出ます。",
+        "引き算と割り算は順番を問いません。「2−」は5と3でも3と5でも正解です。",
+        "同じ行や列でなければ、1つの枠に同じ数字が2回入ることもあります。",
+        "答えが1つに決まるように、最初から数字が入っているマスもあります。"
+      ],
+      "tips": [
+        "割り算と大きな掛け算から始めましょう。組み合わせがいちばん少ない枠です。",
+        "掛け算の答えの一の位が5か0なら、必ず5が入っています。",
+        "4 × 4の盤では、どの行も合計が10です。足し算の枠で役に立ちます。"
+      ],
+      "stuck": [
+        {
+          "q": "1つの枠に同じ数字を2回使えますか？",
+          "a": "使えます。枠が曲がっていて、2つのマスが同じ行にも列にもない場合だけです。"
+        },
+        {
+          "q": "記号のない枠は何ですか？",
+          "a": "1マスだけの枠です。書かれた数字がそのまま入ります。"
+        }
+      ],
+      "shots": [
+        "四則計算がすべて出てくる5 × 5の盤。"
+      ],
+      "aliases": [
+        "四則計算パズル",
+        "計算ナンプレ",
+        "算数パズル"
+      ],
+      "seoDescription": "枠の中の数字を計算して、隅に書かれた答えになるようにマスを埋めます。「かんたん」は4 × 4で足し算と引き算だけ。「ふつう」は5 × 5、「むずかしい」は6 × 6で四則すべてが出ます。"
+    },
+    "es": {
+      "title": "Jaulas de cálculo",
+      "seoTitle": "Jaulas de cálculo: puzle gratis de aritmética y lógica",
+      "index": true,
+      "tagline": "Completa el cuadrado para que cada jaula dé el resultado escrito en su esquina.",
+      "description": "Cálculo mental con un propósito. El tablero está dividido en jaulas y cada una indica un resultado y un signo, como 12× o 2−. Busca cifras que den ese resultado y que además no se repitan en ninguna fila ni columna.",
+      "howTo": [
+        "Usa las cifras del 1 hasta el ancho del tablero. Ninguna se repite en una fila o columna.",
+        "Combina las cifras de una jaula con el signo de su esquina para obtener el número indicado.",
+        "Toca una casilla y elige un número. Con Notas puedes dejar abiertas varias opciones."
+      ],
+      "facts": [
+        "Fácil es de 4 × 4 con sumas y restas. Medio es de 5 × 5 y difícil de 6 × 6, con los cuatro signos.",
+        "En restas y divisiones el orden no importa: 2− vale para 5 y 3 y también para 3 y 5.",
+        "Una cifra puede aparecer dos veces en una jaula si no comparten fila ni columna.",
+        "Algunas casillas ya traen su cifra para que cada tablero tenga una sola solución."
+      ],
+      "tips": [
+        "Empieza por las divisiones y los productos grandes: dejan menos parejas posibles.",
+        "Si un producto termina en 5 o en 0, contiene un 5.",
+        "En un tablero de 4 × 4 cada fila suma 10, y eso ayuda con las jaulas de suma."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo usar el mismo número dos veces en una jaula?",
+          "a": "Sí, si la jaula dobla una esquina y las dos casillas no comparten fila ni columna."
+        },
+        {
+          "q": "¿Qué significa una jaula sin signo?",
+          "a": "Es una sola casilla. El número escrito es la cifra que lleva."
+        }
+      ],
+      "shots": [
+        "Un tablero de 5 × 5 con jaulas de los cuatro tipos de operación."
+      ],
+      "aliases": [
+        "puzle aritmético",
+        "cuadrado de operaciones",
+        "sudoku matemático"
+      ],
+      "seoDescription": "Completa el cuadrado para que cada jaula dé el resultado escrito en su esquina."
+    },
+    "pt": {
+      "title": "Gaiolas de cálculo",
+      "seoTitle": "Gaiolas de cálculo: puzzle grátis de aritmética e lógica",
+      "index": true,
+      "tagline": "Preencha o quadrado para que cada gaiola dê o resultado escrito no canto.",
+      "description": "Cálculo mental com um objetivo. O tabuleiro é dividido em gaiolas, e cada uma mostra um resultado e um sinal, como 12× ou 2−. Encontre números que deem esse resultado e que não se repitam em nenhuma linha ou coluna.",
+      "howTo": [
+        "Use os números de 1 até a largura do tabuleiro. Nenhum se repete na mesma linha ou coluna.",
+        "Combine os números da gaiola com o sinal do canto para chegar ao valor indicado.",
+        "Toque em uma casa e escolha um número. Com Notas você deixa várias opções abertas."
+      ],
+      "facts": [
+        "O fácil é 4 × 4 com soma e subtração. O médio é 5 × 5 e o difícil 6 × 6, com os quatro sinais.",
+        "Na subtração e na divisão a ordem não importa: 2− vale para 5 e 3 e também para 3 e 5.",
+        "Um número pode aparecer duas vezes na gaiola se não estiver na mesma linha ou coluna.",
+        "Algumas casas já vêm preenchidas para que cada tabuleiro tenha uma só solução."
+      ],
+      "tips": [
+        "Comece pelas divisões e pelos produtos grandes: eles deixam menos pares possíveis.",
+        "Se um produto termina em 5 ou 0, há um 5 nele.",
+        "No tabuleiro 4 × 4 cada linha soma 10, o que ajuda nas gaiolas de soma."
+      ],
+      "stuck": [
+        {
+          "q": "Posso usar o mesmo número duas vezes em uma gaiola?",
+          "a": "Sim, se a gaiola fizer uma curva e as duas casas não dividirem linha nem coluna."
+        },
+        {
+          "q": "O que significa uma gaiola sem sinal?",
+          "a": "É uma casa só. O número escrito é o próprio valor dela."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 5 × 5 com gaiolas das quatro operações."
+      ],
+      "aliases": [
+        "puzzle de aritmética",
+        "quadrado de operações",
+        "sudoku matemático"
+      ],
+      "seoDescription": "Preencha o quadrado para que cada gaiola dê o resultado escrito no canto. Um número pode aparecer duas vezes na gaiola se não estiver na mesma linha ou coluna."
+    }
+  }
+}

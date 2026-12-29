@@ -4,7 +4,7 @@ import { make } from './logic.ts';
 import style from './style.css?inline';
 
 const game = gridGame({
-  make, css: style, input: 'cycle', sizes: { easy: '5 × 5', medium: '6 × 6', hard: '7 × 7' },
+  make, css: style, input: 'cycle',
   wrong(p, values) {
     const out = new Set<number>();
     for (let i = 0; i < p.w * (p.h - 1); i++) {

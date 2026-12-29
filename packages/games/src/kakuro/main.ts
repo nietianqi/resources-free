@@ -1,10 +1,10 @@
 import { h } from '@gp/game-sdk';
 import { gridGame, repeats } from '../puzzle/board.ts';
-import { LEVELS, make, runsOf } from './logic.ts';
+import { make, runsOf } from './logic.ts';
 import style from './style.css?inline';
 
 const game = gridGame({
-  make, css: style, input: 'digits', to: 9, sizes: { easy: `${LEVELS.easy.size} × ${LEVELS.easy.size}`, medium: `${LEVELS.medium.size} × ${LEVELS.medium.size}`, hard: `${LEVELS.hard.size} × ${LEVELS.hard.size}` },
+  make, css: style, input: 'digits', to: 9,
   wrong(p, values) {
     const runs = runsOf(p.w, p.wall!.map((w) => w !== null));
     const out = repeats(runs.map((run) => run.cells), values);

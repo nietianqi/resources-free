@@ -5,7 +5,7 @@ import { make } from './logic.ts';
 import style from './style.css?inline';
 
 const game = gridGame({
-  make, css: style, input: 'path', sizes: { easy: '5 × 5', medium: '6 × 6', hard: '7 × 7' },
+  make, css: style, input: 'path',
   wrong(p, values) {
     const out = new Set<number>();
     values.forEach((v, i) => {

@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 69,
+  "color": "#4a3512",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Number Blocks",
+      "seoTitle": "Number Blocks: Free Online Region Number Puzzle",
+      "index": true,
+      "tagline": "Fill each block with 1, 2, 3 and so on, and keep equal numbers from touching.",
+      "description": "The blocks come in all shapes, from one cell to five. A block of three holds 1, 2 and 3, a block of five holds 1 to 5. The catch is the neighborhood: equal numbers may not touch, not even across a corner, so every number you write pushes at the blocks around it.",
+      "howTo": [
+        "A block of two cells holds 1 and 2, a block of three holds 1 to 3, up to blocks of five with 1 to 5.",
+        "Equal numbers never touch, neither side by side nor at a corner.",
+        "Tap a cell and choose a number. Notes keeps your candidates in small print."
+      ],
+      "facts": [
+        "The boards are 5 × 5, 6 × 6 and 7 × 7 cells.",
+        "No block is larger than five cells, so 5 is the highest number on every level.",
+        "Easy starts with 7 numbers, medium and hard with at least 9.",
+        "There is no rule for rows and columns. The same number may appear many times in one line."
+      ],
+      "tips": [
+        "A block of one cell is always a 1, and no other 1 can stand around it.",
+        "Look for a cell that touches all open cells of a block. Whatever number that block still needs cannot stand there.",
+        "The 5 is rare. Find the large blocks and see where it still has room."
+      ],
+      "stuck": [
+        {
+          "q": "Can the same number be twice in a row?",
+          "a": "Yes, as long as the two do not touch. Unlike in sudoku, rows and columns do not matter here."
+        },
+        {
+          "q": "A number turned red although it is only once in its block. Why?",
+          "a": "It touches the same number in the block next door, or it is larger than its block has cells."
+        }
+      ],
+      "shots": [
+        "A 6 × 6 board with thick-lined blocks and the first numbers."
+      ],
+      "aliases": [
+        "suguru",
+        "tectonic puzzle",
+        "region number puzzle"
+      ],
+      "seoDescription": "Fill each block with 1, 2, 3 and so on, and keep equal numbers from touching. The boards are 5 × 5, 6 × 6 and 7 × 7 cells."
+    },
+    "zh": {
+      "title": "数字分块",
+      "seoTitle": "数字分块：免费在线玩分区填数谜题",
+      "index": true,
+      "tagline": "每一块里填 1、2、3……相同的数字不能相碰。",
+      "description": "每一块形状不同，从一格到五格都有。三格的填 1、2、3，五格的填 1 到 5。难点在邻居：相同的数字不能相碰，斜角也不行，所以每写一个数字，都会影响周围的块。",
+      "howTo": [
+        "两格的块填 1 和 2，三格的块填 1 到 3，最大的五格块填 1 到 5。",
+        "相同的数字不能相碰，上下左右和斜角都算。",
+        "点格子，再选数字。“笔记”可以用小字记下候选。"
+      ],
+      "facts": [
+        "棋盘有 5 × 5、6 × 6 和 7 × 7。",
+        "每块最多五格，所以各个难度最大的数字都是 5。",
+        "开局给出的数字：简单 7 个，中等和困难至少 9 个。",
+        "行和列没有限制，同一行里相同的数字可以出现好几次。"
+      ],
+      "tips": [
+        "只有一格的块一定是 1，它周围不能再有别的 1。",
+        "找一个同时碰到某块所有空格的格子，那一块还缺的数字都不能放在这里。",
+        "5 很少见。先找大块，看看 5 还能放在哪里。"
+      ],
+      "stuck": [
+        {
+          "q": "同一行里可以有两个相同的数字吗？",
+          "a": "可以，只要不相碰。这里和数独不同，不看行和列。"
+        },
+        {
+          "q": "一个数字在块里只出现一次，为什么变红了？",
+          "a": "它碰到了旁边块里相同的数字，或者它比这一块的格数还大。"
+        }
+      ],
+      "shots": [
+        "6 × 6 的棋盘，粗线分块，已填好最初的数字。"
+      ],
+      "aliases": [
+        "分区数独",
+        "数字块谜题",
+        "相邻不同"
+      ],
+      "seoDescription": "每一块里填 1、2、3……相同的数字不能相碰。棋盘有 5 × 5、6 × 6 和 7 × 7。每块最多五格，所以各个难度最大的数字都是 5。开局给出的数字：简单 7 个，中等和困难至少 9 个。"
+    },
+    "ja": {
+      "title": "ブロック数字",
+      "seoTitle": "ブロック数字：無料で遊べるエリア分けの数字パズル",
+      "index": true,
+      "tagline": "ブロックごとに1、2、3と数字を入れ、同じ数字は隣り合わないようにします。",
+      "description": "ブロックは1マスから5マスまで形もさまざま。3マスなら1、2、3、5マスなら1から5が入ります。難しいのは隣との関係です。同じ数字は斜めでも触れてはいけないので、1つ書くたびに周りのブロックにも影響します。",
+      "howTo": [
+        "2マスのブロックには1と2、3マスには1から3、最大の5マスには1から5が入ります。",
+        "同じ数字は縦、横、斜めのどこでも触れてはいけません。",
+        "マスをタップして数字を選びます。「メモ」で候補を小さく書けます。"
+      ],
+      "facts": [
+        "盤は5 × 5、6 × 6、7 × 7の3種類です。",
+        "ブロックは5マスまでなので、どの難易度でも最大の数字は5です。",
+        "最初の数字は「かんたん」が7個、「ふつう」と「むずかしい」が9個以上です。",
+        "行と列のルールはありません。同じ行に同じ数字が何度出てもかまいません。"
+      ],
+      "tips": [
+        "1マスのブロックは必ず1。その周りに別の1は入りません。",
+        "あるブロックの空きマスすべてに触れているマスを探しましょう。そのブロックに足りない数字は、そこには入りません。",
+        "5はあまり出てきません。大きいブロックを見つけて、入る場所を考えましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "同じ行に同じ数字が2つあってもいいですか？",
+          "a": "触れていなければかまいません。ナンプレと違い、行や列は関係ありません。"
+        },
+        {
+          "q": "ブロックに1つしかない数字が赤くなりました。",
+          "a": "隣のブロックの同じ数字に触れているか、ブロックのマス数より大きい数字です。"
+        }
+      ],
+      "shots": [
+        "太線のブロックに最初の数字が入った6 × 6の盤。"
+      ],
+      "aliases": [
+        "エリアナンプレ",
+        "ブロック分けパズル",
+        "となり違いパズル"
+      ],
+      "seoDescription": "ブロックごとに1、2、3と数字を入れ、同じ数字は隣り合わないようにします。盤は5 × 5、6 × 6、7 × 7の3種類です。ブロックは5マスまでなので、どの難易度でも最大の数字は5です。"
+    },
+    "es": {
+      "title": "Bloques de números",
+      "seoTitle": "Bloques de números: puzle de zonas gratis en línea",
+      "index": true,
+      "tagline": "Completa cada bloque con 1, 2, 3 y así, sin que dos números iguales se toquen.",
+      "description": "Los bloques tienen todo tipo de formas, de una a cinco casillas. Uno de tres lleva 1, 2 y 3; uno de cinco, del 1 al 5. La dificultad está en los vecinos: dos números iguales no pueden tocarse, ni siquiera en una esquina, así que cada número que escribes afecta a los bloques de alrededor.",
+      "howTo": [
+        "Un bloque de dos casillas lleva 1 y 2, uno de tres del 1 al 3, y así hasta los de cinco, con 1 a 5.",
+        "Los números iguales nunca se tocan, ni por un lado ni por una esquina.",
+        "Toca una casilla y elige un número. Notas guarda tus candidatos en pequeño."
+      ],
+      "facts": [
+        "Los tableros son de 5 × 5, 6 × 6 y 7 × 7 casillas.",
+        "Ningún bloque pasa de cinco casillas, así que el 5 es el número más alto en todos los niveles.",
+        "Fácil empieza con 7 números; medio y difícil, con al menos 9.",
+        "No hay regla para filas ni columnas. El mismo número puede salir varias veces en una línea."
+      ],
+      "tips": [
+        "Un bloque de una casilla siempre es un 1, y no puede haber otro 1 a su alrededor.",
+        "Busca una casilla que toque todas las casillas libres de un bloque. Los números que le faltan a ese bloque no pueden ir ahí.",
+        "El 5 es escaso. Busca los bloques grandes y mira dónde cabe todavía."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puede haber dos números iguales en una fila?",
+          "a": "Sí, mientras no se toquen. A diferencia del sudoku, aquí no importan las filas ni las columnas."
+        },
+        {
+          "q": "Un número se puso rojo aunque sale una sola vez en su bloque. ¿Por qué?",
+          "a": "Toca el mismo número en el bloque de al lado, o es mayor que la cantidad de casillas de su bloque."
+        }
+      ],
+      "shots": [
+        "Un tablero de 6 × 6 con bloques de línea gruesa y los primeros números."
+      ],
+      "aliases": [
+        "suguru",
+        "puzle de regiones",
+        "números que no se tocan"
+      ],
+      "seoDescription": "Completa cada bloque con 1, 2, 3 y así, sin que dos números iguales se toquen. Los tableros son de 5 × 5, 6 × 6 y 7 × 7 casillas."
+    },
+    "pt": {
+      "title": "Blocos de números",
+      "seoTitle": "Blocos de números: puzzle de regiões grátis online",
+      "index": true,
+      "tagline": "Preencha cada bloco com 1, 2, 3 e assim por diante, sem que números iguais se toquem.",
+      "description": "Os blocos têm todo tipo de forma, de uma a cinco casas. Um de três leva 1, 2 e 3; um de cinco, de 1 a 5. A dificuldade está nos vizinhos: números iguais não podem se tocar, nem na diagonal, então cada número que você escreve mexe com os blocos em volta.",
+      "howTo": [
+        "Um bloco de duas casas leva 1 e 2, um de três leva de 1 a 3, até os de cinco, com 1 a 5.",
+        "Números iguais nunca se tocam, nem de lado nem na diagonal.",
+        "Toque em uma casa e escolha um número. Notas guarda seus candidatos em tamanho pequeno."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 6 × 6 e 7 × 7 casas.",
+        "Nenhum bloco passa de cinco casas, então o 5 é o número mais alto em todos os níveis.",
+        "O fácil começa com 7 números; o médio e o difícil, com pelo menos 9.",
+        "Não há regra para linhas nem colunas. O mesmo número pode aparecer várias vezes em uma linha."
+      ],
+      "tips": [
+        "Um bloco de uma casa é sempre 1, e não pode haver outro 1 em volta.",
+        "Procure uma casa que toque todas as casas livres de um bloco. Os números que faltam a esse bloco não podem ficar ali.",
+        "O 5 é raro. Ache os blocos grandes e veja onde ele ainda cabe."
+      ],
+      "stuck": [
+        {
+          "q": "Pode haver dois números iguais em uma linha?",
+          "a": "Sim, desde que não se toquem. Ao contrário do sudoku, linhas e colunas não importam aqui."
+        },
+        {
+          "q": "Um número ficou vermelho mesmo aparecendo só uma vez no bloco. Por quê?",
+          "a": "Ele toca o mesmo número no bloco ao lado, ou é maior que a quantidade de casas do bloco."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 6 × 6 com blocos de borda grossa e os primeiros números."
+      ],
+      "aliases": [
+        "suguru",
+        "puzzle de regiões",
+        "números que não se tocam"
+      ],
+      "seoDescription": "Preencha cada bloco com 1, 2, 3 e assim por diante, sem que números iguais se toquem. Os tabuleiros têm 5 × 5, 6 × 6 e 7 × 7 casas."
+    }
+  }
+}

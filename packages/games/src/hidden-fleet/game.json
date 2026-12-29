@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "ships",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 66,
+  "color": "#12324a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Hidden Fleet",
+      "seoTitle": "Hidden Fleet: Free Online Solitaire Ship-Finding Puzzle",
+      "index": true,
+      "tagline": "Find every ship from the numbers at the edge. No guessing and no opponent.",
+      "description": "The sea battle you know from paper, turned into a puzzle for one. Nobody shoots here. The numbers tell you how many ship parts lie in each row and column, the list below shows which ships are out there, and reason does the rest.",
+      "howTo": [
+        "Mark the cells that hold a part of a ship. The numbers at the edge give the parts in each row and column.",
+        "Ships lie straight, across or down, and never touch each other, not even at a corner.",
+        "The list below the board shows the fleet. A ship fades there once it is complete on the board."
+      ],
+      "facts": [
+        "The seas are 6 × 6 with 6 ships, 8 × 8 with 8 and 10 × 10 with 10.",
+        "The longest ship covers three cells on easy and four on medium and hard.",
+        "At least three cells are given at the start, as ship parts or as water.",
+        "Tap once for a ship, twice for water and three times to clear the cell."
+      ],
+      "tips": [
+        "Fill every row and column with a 0 with water before anything else.",
+        "Look for the longest ship first. There are few lines with room for it.",
+        "Once a ship is complete, all cells around it are water, corners included."
+      ],
+      "stuck": [
+        {
+          "q": "How do I know which way a ship points?",
+          "a": "At first you do not. Count the parts still missing in the row and in the column of that cell. Often only one direction has enough room."
+        },
+        {
+          "q": "All numbers at the edge fit, but the puzzle is not solved. Why?",
+          "a": "Look at the list below. If a ship is still bright, your ships have the wrong lengths, for example two short ones in place of a long one."
+        }
+      ],
+      "shots": [
+        "An 8 × 8 sea with ships, water and the fleet below."
+      ],
+      "aliases": [
+        "solitaire ships",
+        "find the ships",
+        "ship logic puzzle"
+      ],
+      "seoDescription": "Find every ship from the numbers at the edge. No guessing and no opponent. The seas are 6 × 6 with 6 ships, 8 × 8 with 8 and 10 × 10 with 10."
+    },
+    "zh": {
+      "title": "隐藏舰队",
+      "seoTitle": "隐藏舰队：免费在线玩单人找船推理谜题",
+      "index": true,
+      "tagline": "根据边上的数字找出所有的船，不用猜，也没有对手。",
+      "description": "把纸上的海战变成一个人玩的推理题。这里没有人开炮：数字告诉你每行每列有几格船身，下方列出一共有哪些船，剩下的全靠推理。",
+      "howTo": [
+        "标出有船身的格子。边上的数字是该行或该列的船身格数。",
+        "船是横着或竖着的一条直线，互不相碰，斜角也不行。",
+        "棋盘下方列出整支舰队。某艘船在棋盘上完整后，列表里对应的就会变淡。"
+      ],
+      "facts": [
+        "海域有 6 × 6（6 艘船）、8 × 8（8 艘）和 10 × 10（10 艘）。",
+        "最长的船：简单占三格，中等和困难占四格。",
+        "开局至少给出三格，可能是船身，也可能是水。",
+        "点一下是船，两下是水，三下清空。"
+      ],
+      "tips": [
+        "先把数字是 0 的行和列全部标成水。",
+        "先找最长的船，能放下它的行列不多。",
+        "一艘船完整以后，四周都是水，斜角也算。"
+      ],
+      "stuck": [
+        {
+          "q": "怎么知道船是横的还是竖的？",
+          "a": "一开始不知道。数一数那一格所在的行和列还差几格船身，往往只有一个方向放得下。"
+        },
+        {
+          "q": "边上的数字都对了，为什么没有过关？",
+          "a": "看看下方的列表。如果还有船没变淡，说明长度不对，比如把一艘长船分成了两艘短船。"
+        }
+      ],
+      "shots": [
+        "8 × 8 的海域，有船、有水，下方是舰队列表。"
+      ],
+      "aliases": [
+        "单人海战",
+        "找船谜题",
+        "战舰推理"
+      ],
+      "seoDescription": "根据边上的数字找出所有的船，不用猜，也没有对手。海域有 6 × 6（6 艘船）、8 × 8（8 艘）和 10 × 10（10 艘）。最长的船：简单占三格，中等和困难占四格。开局至少给出三格，可能是船身，也可能是水。"
+    },
+    "ja": {
+      "title": "かくれた艦隊",
+      "seoTitle": "かくれた艦隊：1人で遊べる無料の船さがしパズル",
+      "index": true,
+      "tagline": "端の数字を手がかりに、すべての船を見つけます。勘も対戦相手もいりません。",
+      "description": "紙で遊ぶ海戦を、1人用の推理パズルにしました。撃ち合いはありません。数字が各行と列にある船のマス数を、盤の下の一覧が船の種類を教えてくれます。あとは考えるだけです。",
+      "howTo": [
+        "船のあるマスに印を付けます。端の数字は、その行や列にある船のマスの数です。",
+        "船は縦か横にまっすぐで、斜めでもほかの船に触れません。",
+        "盤の下に艦隊の一覧があります。盤の上で完成した船は薄くなります。"
+      ],
+      "facts": [
+        "海は6 × 6で6隻、8 × 8で8隻、10 × 10で10隻です。",
+        "いちばん長い船は「かんたん」で3マス、「ふつう」と「むずかしい」で4マスです。",
+        "最初から3マス以上がわかっています。船のことも、水のこともあります。",
+        "1回タップで船、2回で水、3回で空に戻ります。"
+      ],
+      "tips": [
+        "まず0の行と列をすべて水にしましょう。",
+        "いちばん長い船から探します。入る場所は多くありません。",
+        "船が完成したら、斜めも含めて周りはすべて水です。"
+      ],
+      "stuck": [
+        {
+          "q": "船の向きはどうすればわかりますか？",
+          "a": "最初はわかりません。そのマスの行と列で、あと何マス足りないかを数えましょう。片方にしか入らないことがよくあります。"
+        },
+        {
+          "q": "端の数字は合っているのに終わりません。",
+          "a": "下の一覧を見てください。薄くなっていない船があれば、長さが違います。長い船1隻のところに短い船を2隻置いているのかもしれません。"
+        }
+      ],
+      "shots": [
+        "船と水、下に艦隊の一覧が見える8 × 8の海。"
+      ],
+      "aliases": [
+        "船さがし",
+        "1人用海戦",
+        "艦隊パズル"
+      ],
+      "seoDescription": "端の数字を手がかりに、すべての船を見つけます。勘も対戦相手もいりません。海は6 × 6で6隻、8 × 8で8隻、10 × 10で10隻です。いちばん長い船は「かんたん」で3マス、「ふつう」と「むずかしい」で4マスです。"
+    },
+    "es": {
+      "title": "Flota oculta",
+      "seoTitle": "Flota oculta: puzle de barcos para uno, gratis en línea",
+      "index": true,
+      "tagline": "Encuentra todos los barcos con los números del borde, sin adivinar y sin rival.",
+      "description": "La batalla naval de papel convertida en un puzle para una persona. Aquí nadie dispara. Los números dicen cuántas partes de barco hay en cada fila y columna, la lista de abajo muestra qué barcos existen, y lo demás es razonar.",
+      "howTo": [
+        "Marca las casillas que tienen parte de un barco. Los números del borde dan las partes de cada fila y columna.",
+        "Los barcos están rectos, en horizontal o vertical, y nunca se tocan, ni siquiera en una esquina.",
+        "La lista de abajo muestra la flota. Un barco se atenúa ahí cuando está completo en el tablero."
+      ],
+      "facts": [
+        "Los mares son de 6 × 6 con 6 barcos, 8 × 8 con 8 y 10 × 10 con 10.",
+        "El barco más largo ocupa tres casillas en fácil y cuatro en medio y difícil.",
+        "Al principio se dan al menos tres casillas, como partes de barco o como agua.",
+        "Un toque pone barco, dos ponen agua y tres vacían la casilla."
+      ],
+      "tips": [
+        "Antes que nada, llena de agua las filas y columnas con un 0.",
+        "Busca primero el barco más largo: hay pocas líneas donde cabe.",
+        "Cuando un barco está completo, todo a su alrededor es agua, también las esquinas."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo sé hacia dónde apunta un barco?",
+          "a": "Al principio no se sabe. Cuenta las partes que faltan en la fila y en la columna de esa casilla. A menudo solo cabe en una dirección."
+        },
+        {
+          "q": "Todos los números del borde coinciden, pero no se resuelve. ¿Por qué?",
+          "a": "Mira la lista de abajo. Si un barco sigue brillante, las longitudes no son correctas; por ejemplo, dos cortos en lugar de uno largo."
+        }
+      ],
+      "shots": [
+        "Un mar de 8 × 8 con barcos, agua y la flota abajo."
+      ],
+      "aliases": [
+        "batalla naval solitario",
+        "buscar barcos",
+        "puzle de barcos"
+      ],
+      "seoDescription": "Encuentra todos los barcos con los números del borde, sin adivinar y sin rival. Los mares son de 6 × 6 con 6 barcos, 8 × 8 con 8 y 10 × 10 con 10."
+    },
+    "pt": {
+      "title": "Frota oculta",
+      "seoTitle": "Frota oculta: puzzle de navios para um, grátis online",
+      "index": true,
+      "tagline": "Encontre todos os navios pelos números da borda, sem adivinhar e sem adversário.",
+      "description": "A batalha naval de papel transformada em um puzzle para uma pessoa. Aqui ninguém atira. Os números dizem quantas partes de navio há em cada linha e coluna, a lista abaixo mostra quais navios existem, e o resto é raciocínio.",
+      "howTo": [
+        "Marque as casas que têm parte de um navio. Os números da borda dão as partes de cada linha e coluna.",
+        "Os navios ficam retos, na horizontal ou na vertical, e nunca se encostam, nem na diagonal.",
+        "A lista abaixo mostra a frota. Um navio fica apagado ali quando está completo no tabuleiro."
+      ],
+      "facts": [
+        "Os mares têm 6 × 6 com 6 navios, 8 × 8 com 8 e 10 × 10 com 10.",
+        "O navio mais longo ocupa três casas no fácil e quatro no médio e no difícil.",
+        "Pelo menos três casas são dadas no começo, como partes de navio ou como água.",
+        "Um toque põe navio, dois põem água e três limpam a casa."
+      ],
+      "tips": [
+        "Antes de tudo, encha de água as linhas e colunas com 0.",
+        "Procure primeiro o navio mais longo: há poucas linhas onde ele cabe.",
+        "Quando um navio está completo, tudo em volta é água, inclusive as diagonais."
+      ],
+      "stuck": [
+        {
+          "q": "Como sei para que lado um navio aponta?",
+          "a": "No começo não dá para saber. Conte as partes que faltam na linha e na coluna daquela casa. Muitas vezes só cabe em uma direção."
+        },
+        {
+          "q": "Todos os números da borda batem, mas não resolve. Por quê?",
+          "a": "Olhe a lista abaixo. Se um navio continua claro, os comprimentos estão errados; por exemplo, dois curtos no lugar de um longo."
+        }
+      ],
+      "shots": [
+        "Um mar 8 × 8 com navios, água e a frota abaixo."
+      ],
+      "aliases": [
+        "batalha naval solitária",
+        "achar navios",
+        "puzzle de navios"
+      ],
+      "seoDescription": "Encontre todos os navios pelos números da borda, sem adivinhar e sem adversário. Os mares têm 6 × 6 com 6 navios, 8 × 8 com 8 e 10 × 10 com 10."
+    }
+  }
+}

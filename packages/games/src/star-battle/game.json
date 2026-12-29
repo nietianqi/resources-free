@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "puzzle",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 63,
+  "color": "#1d1f45",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Star Battle",
+      "seoTitle": "Star Battle: Free Online Logic Puzzle with One or Two Stars",
+      "index": true,
+      "tagline": "Place the stars so every row, column and colored area has its share and none of them touch.",
+      "description": "The rule fits in one line, and the board is all shapes and no numbers. Small areas give you the first stars. After that it is about space: a star pushes all others away, so ask which area would be left with no room at all.",
+      "howTo": [
+        "Each row, each column and each colored area gets the same number of stars: one, or two on hard.",
+        "Two stars never touch, not even at a corner.",
+        "Tap once for a star, twice for a ×, three times to clear the cell."
+      ],
+      "facts": [
+        "Easy is 6 × 6 and medium 8 × 8, both with one star per line. Hard is 9 × 9 with two.",
+        "There are always as many areas as rows.",
+        "Stars turn red when they touch or when a line or an area has too many.",
+        "The hard boards were worked out in advance and are turned and mirrored at random. The others are new every time."
+      ],
+      "tips": [
+        "Start with the smallest area. The stars in it can only stand in a few places.",
+        "If an area lies in a single row, no other area can have its star in that row.",
+        "Try a star in your head. If it leaves some area without a free cell, mark that place with a ×."
+      ],
+      "stuck": [
+        {
+          "q": "How do I mark many cells quickly?",
+          "a": "Turn on the × button and drag across the board. The right mouse button works as well."
+        },
+        {
+          "q": "How many stars are there in the end?",
+          "a": "As many as there are rows, times the stars per row: 6, 8 or 18."
+        }
+      ],
+      "shots": [
+        "An 8 × 8 board with colored areas, a few stars and crosses."
+      ],
+      "aliases": [
+        "star puzzle",
+        "two not touch",
+        "stars logic puzzle"
+      ],
+      "seoDescription": "Place the stars so every row, column and colored area has its share and none of them touch. There are always as many areas as rows."
+    },
+    "zh": {
+      "title": "星星之战",
+      "seoTitle": "星星之战：免费在线玩一星和双星逻辑谜题",
+      "index": true,
+      "tagline": "摆放星星，让每行、每列、每个色块都有规定的数量，而且互不相碰。",
+      "description": "规则一句话就能说完，棋盘上只有形状，没有数字。小色块先给你最初的几颗星，接下来比的是空间：每颗星都会把别的星推开，要想想哪个色块会因此没有位置。",
+      "howTo": [
+        "每行、每列、每个色块里的星星数量相同：一颗，困难难度是两颗。",
+        "两颗星不能相邻，斜角也不行。",
+        "点一下放星星，两下打 ×，三下清空。"
+      ],
+      "facts": [
+        "简单 6 × 6、中等 8 × 8，每行一颗；困难 9 × 9，每行两颗。",
+        "色块的数量总是和行数一样多。",
+        "星星相碰，或者某行、某列、某个色块里太多时，会变红。",
+        "困难的棋盘是事先算好的，每次随机旋转和翻转；其他难度每次都是新的。"
+      ],
+      "tips": [
+        "先看最小的色块，里面的星星只有几个位置可放。",
+        "如果一个色块全在同一行里，别的色块就不能在这一行放星。",
+        "先在脑子里试放一颗，如果某个色块因此没有空格了，就在那里打 ×。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样快速标记很多格子？",
+          "a": "打开 × 按钮，在棋盘上拖过去就行。鼠标右键也可以。"
+        },
+        {
+          "q": "最后一共有几颗星？",
+          "a": "行数乘以每行的星数：6 颗、8 颗或 18 颗。"
+        }
+      ],
+      "shots": [
+        "8 × 8 的彩色棋盘，放了几颗星，打了一些 ×。"
+      ],
+      "aliases": [
+        "双星谜题",
+        "放星星",
+        "星星数独"
+      ],
+      "seoDescription": "摆放星星，让每行、每列、每个色块都有规定的数量，而且互不相碰。简单 6 × 6、中等 8 × 8，每行一颗；困难 9 × 9，每行两颗。色块的数量总是和行数一样多。星星相碰，或者某行、某列、某个色块里太多时，会变红。"
+    },
+    "ja": {
+      "title": "スターバトル",
+      "seoTitle": "スターバトル：星を1つか2つずつ置く無料ロジックパズル",
+      "index": true,
+      "tagline": "どの行、列、色のエリアにも決まった数の星を、互いに触れないように置きましょう。",
+      "description": "ルールは1行で言えて、盤にあるのは数字ではなく形だけ。小さなエリアが最初の星を教えてくれます。そこから先は場所の取り合い。星はほかの星を遠ざけるので、置く場所がなくなるエリアはないか考えましょう。",
+      "howTo": [
+        "どの行、列、色のエリアにも同じ数の星が入ります。1つずつ、「むずかしい」では2つずつです。",
+        "星どうしは斜めでも触れてはいけません。",
+        "1回タップで星、2回で×、3回で空に戻ります。"
+      ],
+      "facts": [
+        "「かんたん」は6 × 6、「ふつう」は8 × 8で星は1つずつ、「むずかしい」は9 × 9で2つずつです。",
+        "エリアの数はいつも行の数と同じです。",
+        "星が触れ合ったり、行、列、エリアで多すぎたりすると赤くなります。",
+        "「むずかしい」の盤は前もって用意したもので、毎回向きを変えて出題します。ほかの盤は毎回新しく作ります。"
+      ],
+      "tips": [
+        "いちばん小さいエリアから始めましょう。星を置ける場所は限られています。",
+        "1つの行に収まっているエリアがあれば、ほかのエリアはその行に星を置けません。",
+        "頭の中で星を置いてみて、空きのなくなるエリアが出るなら、そこは×です。"
+      ],
+      "stuck": [
+        {
+          "q": "たくさんのマスに素早く印を付けるには？",
+          "a": "×ボタンをオンにして盤の上をなぞります。右クリックでもできます。"
+        },
+        {
+          "q": "最後に星はいくつになりますか？",
+          "a": "行の数に1行の星の数を掛けた数です。6、8、または18になります。"
+        }
+      ],
+      "shots": [
+        "色分けされた8 × 8の盤に、星と×が並んだところ。"
+      ],
+      "aliases": [
+        "星のパズル",
+        "ツースター",
+        "星を置くパズル"
+      ],
+      "seoDescription": "どの行、列、色のエリアにも決まった数の星を、互いに触れないように置きましょう。「かんたん」は6 × 6、「ふつう」は8 × 8で星は1つずつ、「むずかしい」は9 × 9で2つずつです。エリアの数はいつも行の数と同じです。"
+    },
+    "es": {
+      "title": "Batalla de estrellas",
+      "seoTitle": "Batalla de estrellas: puzle de lógica gratis en línea",
+      "index": true,
+      "tagline": "Coloca las estrellas para que cada fila, columna y zona de color tenga las suyas sin que se toquen.",
+      "description": "La regla cabe en una línea, y en el tablero hay formas en lugar de números. Las zonas pequeñas te dan las primeras estrellas. Después todo es cuestión de espacio: cada estrella aleja a las demás, así que piensa qué zona se quedaría sin lugar.",
+      "howTo": [
+        "Cada fila, cada columna y cada zona de color lleva la misma cantidad de estrellas: una, o dos en difícil.",
+        "Dos estrellas nunca se tocan, ni siquiera en una esquina.",
+        "Un toque pone una estrella, dos ponen una × y tres vacían la casilla."
+      ],
+      "facts": [
+        "Fácil es de 6 × 6 y medio de 8 × 8, con una estrella por línea. Difícil es de 9 × 9 con dos.",
+        "Siempre hay tantas zonas como filas.",
+        "Las estrellas se ponen rojas si se tocan o si hay demasiadas en una línea o zona.",
+        "Los tableros difíciles se prepararon de antemano y se giran al azar. Los demás son nuevos cada vez."
+      ],
+      "tips": [
+        "Empieza por la zona más pequeña: sus estrellas tienen pocos lugares posibles.",
+        "Si una zona cabe en una sola fila, ninguna otra zona puede poner su estrella en esa fila.",
+        "Prueba una estrella mentalmente. Si deja alguna zona sin casillas libres, marca ese lugar con una ×."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo marco muchas casillas rápido?",
+          "a": "Activa el botón × y arrastra por el tablero. También sirve el botón derecho del mouse."
+        },
+        {
+          "q": "¿Cuántas estrellas hay al final?",
+          "a": "Tantas como filas, multiplicadas por las estrellas de cada fila: 6, 8 o 18."
+        }
+      ],
+      "shots": [
+        "Un tablero de 8 × 8 con zonas de color, algunas estrellas y cruces."
+      ],
+      "aliases": [
+        "puzle de estrellas",
+        "dos estrellas",
+        "sudoku de estrellas"
+      ],
+      "seoDescription": "Coloca las estrellas para que cada fila, columna y zona de color tenga las suyas sin que se toquen. Siempre hay tantas zonas como filas."
+    },
+    "pt": {
+      "title": "Batalha de estrelas",
+      "seoTitle": "Batalha de estrelas: puzzle de lógica grátis online",
+      "index": true,
+      "tagline": "Coloque as estrelas para que cada linha, coluna e área colorida tenha as suas, sem que se encostem.",
+      "description": "A regra cabe em uma linha, e no tabuleiro há formas em vez de números. As áreas pequenas dão as primeiras estrelas. Depois tudo é questão de espaço: cada estrela afasta as outras, então pense em qual área ficaria sem lugar.",
+      "howTo": [
+        "Cada linha, cada coluna e cada área colorida recebe a mesma quantidade de estrelas: uma, ou duas no difícil.",
+        "Duas estrelas nunca se encostam, nem mesmo na diagonal.",
+        "Um toque põe uma estrela, dois põem um × e três limpam a casa."
+      ],
+      "facts": [
+        "O fácil é 6 × 6 e o médio 8 × 8, com uma estrela por linha. O difícil é 9 × 9 com duas.",
+        "Há sempre tantas áreas quanto linhas.",
+        "As estrelas ficam vermelhas se encostam ou se há demais em uma linha ou área.",
+        "Os tabuleiros difíceis foram preparados antes e são girados ao acaso. Os outros são novos a cada vez."
+      ],
+      "tips": [
+        "Comece pela menor área: as estrelas dela têm poucos lugares possíveis.",
+        "Se uma área cabe em uma só linha, nenhuma outra pode pôr estrela nessa linha.",
+        "Experimente uma estrela de cabeça. Se alguma área ficar sem casa livre, marque aquele lugar com um ×."
+      ],
+      "stuck": [
+        {
+          "q": "Como marco muitas casas rápido?",
+          "a": "Ligue o botão × e arraste pelo tabuleiro. O botão direito do mouse também serve."
+        },
+        {
+          "q": "Quantas estrelas há no final?",
+          "a": "O número de linhas vezes as estrelas por linha: 6, 8 ou 18."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 8 × 8 com áreas coloridas, algumas estrelas e cruzes."
+      ],
+      "aliases": [
+        "puzzle de estrelas",
+        "duas estrelas",
+        "sudoku de estrelas"
+      ],
+      "seoDescription": "Coloque as estrelas para que cada linha, coluna e área colorida tenha as suas, sem que se encostem. Há sempre tantas áreas quanto linhas."
+    }
+  }
+}

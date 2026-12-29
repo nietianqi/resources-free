@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "puzzle",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 61,
+  "color": "#20233a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Lamp Room",
+      "seoTitle": "Lamp Room: Free Online Light-Placing Logic Puzzle",
+      "index": true,
+      "tagline": "Place lamps so every square is lit and no lamp shines on another.",
+      "description": "A dark room full of pillars. A lamp shines up, down, left and right until its light meets a wall. Your job is to light every corner without two lamps staring at each other. The numbers on some pillars tell you how many lamps stand right beside them.",
+      "howTo": [
+        "Tap a square to place a lamp. It lights its row and its column up to the next wall.",
+        "Light every square, but never put two lamps in each other's beam.",
+        "A number on a wall says how many lamps touch it, not counting corners."
+      ],
+      "facts": [
+        "The rooms are 6 × 6, 8 × 8 and 10 × 10 with 9, 17 and 27 walls.",
+        "Walls without a number may have any number of lamps beside them.",
+        "Two lamps that light each other turn red. A number turns green when it is satisfied.",
+        "Every room has exactly one solution."
+      ],
+      "tips": [
+        "A 4 has a lamp on all four sides. A 0 has none, so mark the squares around it with ×.",
+        "A 3 at the edge or a 2 in a corner is just as clear, because there are only that many free sides.",
+        "Look for a dark square that only one place can still light."
+      ],
+      "stuck": [
+        {
+          "q": "What is the × for?",
+          "a": "It marks a square that cannot hold a lamp. Tap twice, use the × button or press the right mouse button. It does not affect the result."
+        },
+        {
+          "q": "Everything is bright, but the game goes on. Why?",
+          "a": "Two lamps shine at each other, or a number has too few or too many lamps. Look for red lamps and for numbers that are not green."
+        }
+      ],
+      "shots": [
+        "A room with several lamps on and dark corners left."
+      ],
+      "aliases": [
+        "light puzzle",
+        "lamps puzzle",
+        "light up the room"
+      ],
+      "seoDescription": "Place lamps so every square is lit and no lamp shines on another. The rooms are 6 × 6, 8 × 8 and 10 × 10 with 9, 17 and 27 walls."
+    },
+    "zh": {
+      "title": "点灯房间",
+      "seoTitle": "点灯房间：免费在线玩照亮房间的逻辑谜题",
+      "index": true,
+      "tagline": "摆放灯泡，照亮每一格，又不让任何两盏灯互相照到。",
+      "description": "一间满是柱子的暗房。灯光会向上下左右四个方向照出去，直到碰到墙。你要照亮每个角落，又不能让两盏灯面对面。有些柱子上的数字告诉你，紧挨着它的灯有几盏。",
+      "howTo": [
+        "点一格放一盏灯，灯光照亮它所在的行和列，直到墙为止。",
+        "每一格都要照亮，但两盏灯不能互相照到。",
+        "墙上的数字表示上下左右紧挨着它的灯有几盏，斜角不算。"
+      ],
+      "facts": [
+        "房间有 6 × 6、8 × 8 和 10 × 10，分别有 9、17 和 27 面墙。",
+        "没有数字的墙，旁边可以有任意几盏灯。",
+        "互相照到的灯会变红，满足了的数字会变绿。",
+        "每个房间只有一个答案。"
+      ],
+      "tips": [
+        "4 的四面都有灯。0 的旁边没有灯，先把四周打上 ×。",
+        "靠边的 3、角落的 2 也一样明确，因为可放的位置正好只有这么多。",
+        "找一个只剩一处能照到它的暗格。"
+      ],
+      "stuck": [
+        {
+          "q": "× 有什么用？",
+          "a": "标记不能放灯的格子。点两下、打开 × 按钮或用鼠标右键都可以，不影响结果。"
+        },
+        {
+          "q": "房间全亮了，为什么还没结束？",
+          "a": "可能有两盏灯互相照到，或者某个数字旁边的灯多了或少了。找找红色的灯和还没变绿的数字。"
+        }
+      ],
+      "shots": [
+        "房间里已经亮起几盏灯，还有暗角没照到。"
+      ],
+      "aliases": [
+        "点灯谜题",
+        "照明游戏",
+        "灯泡数独"
+      ],
+      "seoDescription": "摆放灯泡，照亮每一格，又不让任何两盏灯互相照到。房间有 6 × 6、8 × 8 和 10 × 10，分别有 9、17 和 27 面墙。没有数字的墙，旁边可以有任意几盏灯。互相照到的灯会变红，满足了的数字会变绿。"
+    },
+    "ja": {
+      "title": "ランプの部屋",
+      "seoTitle": "ランプの部屋：無料で遊べる明かりの配置パズル",
+      "index": true,
+      "tagline": "ランプどうしが照らし合わないように、すべてのマスを明るくしましょう。",
+      "description": "柱だらけの暗い部屋。ランプの光は壁に当たるまで上下左右に伸びます。2つのランプが向き合わないようにしながら、すみずみまで照らすのがあなたの仕事。柱の数字は、すぐ隣に立つランプの数を教えてくれます。",
+      "howTo": [
+        "マスをタップしてランプを置きます。光は壁まで縦と横に届きます。",
+        "すべてのマスを照らします。ただしランプがほかのランプの光に入ってはいけません。",
+        "壁の数字は、上下左右に接するランプの数です。斜めは数えません。"
+      ],
+      "facts": [
+        "部屋は6 × 6、8 × 8、10 × 10で、壁はそれぞれ9、17、27個です。",
+        "数字のない壁の隣には、いくつランプがあってもかまいません。",
+        "照らし合っているランプは赤くなり、条件を満たした数字は緑になります。",
+        "どの部屋も答えは1つだけです。"
+      ],
+      "tips": [
+        "4の周りは四方すべてランプです。0の周りにはないので、×を付けておきましょう。",
+        "端の3や角の2も同じくはっきりしています。空いている面がちょうどその数だからです。",
+        "照らせる場所が1か所しか残っていない暗いマスを探しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "×は何に使いますか？",
+          "a": "ランプを置けないマスの目印です。2回タップするか、×ボタンか右クリックで付けます。結果には影響しません。"
+        },
+        {
+          "q": "全部明るいのに終わりません。",
+          "a": "ランプが照らし合っているか、数字の周りのランプの数が違います。赤いランプと、緑になっていない数字を探してください。"
+        }
+      ],
+      "shots": [
+        "いくつかランプがともり、まだ暗い隅が残る部屋。"
+      ],
+      "aliases": [
+        "明かりパズル",
+        "ランプパズル",
+        "照明パズル"
+      ],
+      "seoDescription": "ランプどうしが照らし合わないように、すべてのマスを明るくしましょう。部屋は6 × 6、8 × 8、10 × 10で、壁はそれぞれ9、17、27個です。数字のない壁の隣には、いくつランプがあってもかまいません。"
+    },
+    "es": {
+      "title": "La sala de las lámparas",
+      "seoTitle": "La sala de las lámparas: puzle de luz gratis en línea",
+      "index": true,
+      "tagline": "Coloca lámparas para iluminar cada casilla sin que ninguna alumbre a otra.",
+      "description": "Una sala oscura llena de columnas. Cada lámpara alumbra hacia arriba, abajo, izquierda y derecha hasta topar con una pared. Tienes que iluminar todos los rincones sin que dos lámparas queden frente a frente. Los números de algunas columnas dicen cuántas lámparas tienen justo al lado.",
+      "howTo": [
+        "Toca una casilla para poner una lámpara. Ilumina su fila y su columna hasta la siguiente pared.",
+        "Ilumina todas las casillas, pero nunca pongas dos lámparas en el mismo haz.",
+        "Un número en una pared dice cuántas lámparas la tocan, sin contar las esquinas."
+      ],
+      "facts": [
+        "Las salas son de 6 × 6, 8 × 8 y 10 × 10, con 9, 17 y 27 paredes.",
+        "Las paredes sin número pueden tener cualquier cantidad de lámparas al lado.",
+        "Dos lámparas que se alumbran se ponen rojas. Un número cumplido se pone verde.",
+        "Cada sala tiene exactamente una solución."
+      ],
+      "tips": [
+        "Un 4 tiene lámparas en sus cuatro lados. Un 0 no tiene ninguna: marca con × las casillas de alrededor.",
+        "Un 3 en el borde o un 2 en una esquina son igual de claros, porque solo hay esos lados libres.",
+        "Busca una casilla oscura que solo se pueda iluminar desde un lugar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Para qué sirve la ×?",
+          "a": "Marca una casilla donde no puede ir una lámpara. Toca dos veces, usa el botón × o el botón derecho del mouse. No afecta el resultado."
+        },
+        {
+          "q": "Todo está iluminado, pero la partida sigue. ¿Por qué?",
+          "a": "Hay dos lámparas que se alumbran, o un número con lámparas de más o de menos. Busca lámparas rojas y números que no estén verdes."
+        }
+      ],
+      "shots": [
+        "Una sala con varias lámparas encendidas y rincones aún oscuros."
+      ],
+      "aliases": [
+        "puzle de luces",
+        "iluminar la sala",
+        "juego de bombillas"
+      ],
+      "seoDescription": "Coloca lámparas para iluminar cada casilla sin que ninguna alumbre a otra. Las salas son de 6 × 6, 8 × 8 y 10 × 10, con 9, 17 y 27 paredes."
+    },
+    "pt": {
+      "title": "A sala das lâmpadas",
+      "seoTitle": "A sala das lâmpadas: puzzle de luz grátis online",
+      "index": true,
+      "tagline": "Coloque lâmpadas para iluminar cada casa sem que uma ilumine a outra.",
+      "description": "Uma sala escura cheia de colunas. Cada lâmpada ilumina para cima, para baixo e para os lados até encontrar uma parede. Você precisa iluminar todos os cantos sem deixar duas lâmpadas de frente uma para a outra. Os números em algumas colunas dizem quantas lâmpadas ficam bem ao lado.",
+      "howTo": [
+        "Toque em uma casa para colocar uma lâmpada. Ela ilumina a linha e a coluna até a próxima parede.",
+        "Ilumine todas as casas, mas nunca ponha duas lâmpadas no mesmo feixe.",
+        "Um número na parede diz quantas lâmpadas encostam nela, sem contar os cantos."
+      ],
+      "facts": [
+        "As salas têm 6 × 6, 8 × 8 e 10 × 10 casas, com 9, 17 e 27 paredes.",
+        "Paredes sem número podem ter qualquer quantidade de lâmpadas ao lado.",
+        "Duas lâmpadas que se iluminam ficam vermelhas. Um número cumprido fica verde.",
+        "Cada sala tem exatamente uma solução."
+      ],
+      "tips": [
+        "Um 4 tem lâmpadas nos quatro lados. Um 0 não tem nenhuma: marque com × as casas em volta.",
+        "Um 3 na borda ou um 2 no canto são igualmente claros, porque só existem esses lados livres.",
+        "Procure uma casa escura que só possa ser iluminada de um lugar."
+      ],
+      "stuck": [
+        {
+          "q": "Para que serve o ×?",
+          "a": "Marca uma casa que não pode ter lâmpada. Toque duas vezes, use o botão × ou o botão direito do mouse. Isso não muda o resultado."
+        },
+        {
+          "q": "Está tudo iluminado, mas o jogo continua. Por quê?",
+          "a": "Duas lâmpadas se iluminam ou um número tem lâmpadas de mais ou de menos. Procure lâmpadas vermelhas e números que não estão verdes."
+        }
+      ],
+      "shots": [
+        "Uma sala com várias lâmpadas acesas e cantos ainda escuros."
+      ],
+      "aliases": [
+        "puzzle de luz",
+        "iluminar a sala",
+        "jogo de lâmpadas"
+      ],
+      "seoDescription": "Coloque lâmpadas para iluminar cada casa sem que uma ilumine a outra. As salas têm 6 × 6, 8 × 8 e 10 × 10 casas, com 9, 17 e 27 paredes."
+    }
+  }
+}

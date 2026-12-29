@@ -4,7 +4,7 @@ import { make, type Thermometers } from './logic.ts';
 import style from './style.css?inline';
 
 const game = gridGame<Thermometers>({
-  make, css: style, input: 'cycle', counts: true, sizes: { easy: '5 × 5', medium: '7 × 7', hard: '9 × 9' },
+  make, css: style, input: 'cycle', counts: true,
   wrong(p, values) {
     const out = new Set<number>();
     for (const tube of p.tubes) tube.forEach((b, k) => values[b] === 1 && tube.slice(0, k).some((a) => values[a] === 0) && out.add(b));

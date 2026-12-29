@@ -1,6 +1,7 @@
 :root { --cell: #fbf8f1; --line: #c9c2b2; --thick: #4a4437; --given: #2b2721; --own: #1d6fb8; --bad: #d1343f; --pick: #ffe59a; --alike: #dceafa; }
 .grid-wrap { display: grid; justify-items: center; align-content: center; gap: 12px; width: 100%; }
-.grid-board { --c: min(calc(97cqw / (var(--w) + var(--a) * 0.8)), calc((97cqh - var(--pad, 0px)) / (var(--h) + var(--d) * 0.8)), 76px); display: grid; grid-template-columns: repeat(var(--l), calc(var(--c) * 0.8)) repeat(var(--w), var(--c)); grid-template-rows: repeat(var(--t), calc(var(--c) * 0.8)) repeat(var(--h), var(--c)); grid-auto-columns: calc(var(--c) * 0.8); grid-auto-rows: calc(var(--c) * 0.8); position: relative; touch-action: none; }
+.grid-board { --c: min(calc(97cqw / (var(--w) + var(--a) * 0.8)), calc((97cqh - var(--pad, 0px)) / (var(--h) + var(--d) * 0.8)), 76px); display: grid; grid-template-columns: repeat(var(--w), var(--c)); grid-template-rows: repeat(var(--h), var(--c)); grid-auto-columns: calc(var(--c) * 0.8); grid-auto-rows: calc(var(--c) * 0.8); position: relative; touch-action: none; }
+.grid-board.has-left { grid-template-columns: calc(var(--c) * 0.8) repeat(var(--w), var(--c)); } .grid-board.has-top { grid-template-rows: calc(var(--c) * 0.8) repeat(var(--h), var(--c)); }
 .grid-board.digits { --pad: 74px; }
 .grid-board button { position: relative; min-width: 0; margin: 0 -1px -1px 0; padding: 0; border: 1px solid var(--line); border-radius: 0; background: var(--cell); color: var(--own); font-size: calc(var(--c) * 0.56); line-height: 1; touch-action: none; transition: background-color 90ms; }
 .grid-board button:focus-visible { z-index: 3; outline-offset: -3px; }
@@ -13,7 +14,7 @@
 .grid-board .wall { background: var(--thick); opacity: 1; cursor: default; color: #fff; }
 .grid-board .hinted { animation: hinted 900ms; } @keyframes hinted { from { background: var(--accent); } }
 .grid-board em { position: absolute; left: 6%; top: 5%; font: 700 calc(var(--c) * 0.25)/1 system-ui, sans-serif; color: var(--given); pointer-events: none; }
-.grid-board .has-corner b, .grid-board .has-corner small { position: relative; top: 8%; }
+.grid-board .has-corner b { position: relative; left: 8%; top: calc(var(--c) * 0.1); font-size: 0.88em; }
 .grid-board small { position: absolute; inset: 6%; display: grid; grid-template-columns: repeat(3, 1fr); place-items: center; color: #6b6557; font-size: calc(var(--c) * 0.24); line-height: 1; pointer-events: none; } .grid-board small:empty { display: none; } .grid-board small i { font-style: normal; }
 .grid-board .has-corner small { position: absolute; inset: 24% 6% 4%; top: 24%; }
 .grid-board .end { display: grid; place-items: center; font-size: calc(var(--c) * 0.44); font-weight: 700; font-variant-numeric: tabular-nums; } .grid-board .met { opacity: 0.45; } .grid-board .over { color: #ff8d86; }
@@ -21,7 +22,7 @@
 .grid-board .beside { justify-self: end; align-self: center; margin-right: -0.5em; } .grid-board .below { justify-self: center; align-self: end; margin-bottom: -0.5em; rotate: 90deg; }
 .grid-pad { display: grid; grid-template-columns: repeat(var(--k), minmax(0, 1fr)); gap: 5px; width: min(97cqw, calc(var(--k) * 58px)); }
 .grid-pad button { height: 50px; padding: 0; border: 0; border-radius: 9px; background: var(--panel); font-size: 24px; font-weight: 700; } .grid-pad button:hover { background: color-mix(in srgb, var(--panel) 80%, #fff); } .grid-pad .used { opacity: 0.35; }
-.grid-board.marks button { color: var(--given); }
+.grid-board.marks button { color: var(--given); } .grid-board.marks .wall { color: #fff; }
 .grid-board.marks [data-v='0']::before { content: '×'; position: absolute; inset: 0; display: grid; place-items: center; color: #a49c8a; font-size: calc(var(--c) * 0.5); }
 .grid-board.done button { animation: solved 600ms; } @keyframes solved { 40% { filter: brightness(1.25); } }
 .grid-layer { position: absolute; left: calc(var(--l) * var(--c) * 0.8); top: calc(var(--t) * var(--c) * 0.8); width: calc(var(--w) * var(--c)); height: calc(var(--h) * var(--c)); pointer-events: none; z-index: 1; fill: none; stroke-linecap: round; stroke-linejoin: round; } .grid-layer.under { z-index: 0; }

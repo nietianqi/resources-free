@@ -5,7 +5,7 @@ import style from './style.css?inline';
 
 const wallsOf = (wall: (string | null)[]) => wall.map((w) => w !== null);
 const game = gridGame({
-  make, css: style, input: 'cycle', sizes: { easy: '6 × 6', medium: '8 × 8', hard: '10 × 10' },
+  make, css: style, input: 'cycle',
   wrong(p, values) {
     const out = new Set<number>();
     const walls = wallsOf(p.wall!);

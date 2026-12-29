@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "puzzle",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 68,
+  "color": "#15424f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Water Tanks",
+      "seoTitle": "Water Tanks: Free Online Aquarium Logic Puzzle",
+      "index": true,
+      "tagline": "Fill the tanks to the right height so every row and column holds the given amount of water.",
+      "description": "Water always lies level. If one cell of a tank is wet, so is everything beside it and below it in that tank. Add the numbers at the edge and crooked tanks lock into each other, so filling one decides how high its neighbors can be.",
+      "howTo": [
+        "The thick lines are the walls of the tanks. Fill each one from the bottom to any height, or leave it empty.",
+        "Water stands at the same height everywhere in a tank, even in parts that meet only further up or down.",
+        "The numbers at the edge give the wet cells in each row and column."
+      ],
+      "facts": [
+        "The boards are 6 × 6, 8 × 8 and 10 × 10, with new tanks every time.",
+        "Tap once for water, twice for a × and three times to clear. Drag to fill several cells.",
+        "A number at the edge fades when its line holds the right amount.",
+        "Now and then a board starts with a few cells marked. They keep the solution unique."
+      ],
+      "tips": [
+        "Begin with rows whose number is 0 or the full width.",
+        "Look at wide tanks. If a row needs less water than the tank is wide there, that part stays dry.",
+        "A cell that must be dry also dries everything above it in the same tank."
+      ],
+      "stuck": [
+        {
+          "q": "Can a tank stay empty?",
+          "a": "Yes. It can be empty, full or anything in between, but always filled from the bottom."
+        },
+        {
+          "q": "Why did two cells turn red?",
+          "a": "You marked one as water and another one beside it or below it in the same tank with a ×. Water cannot stand like that."
+        }
+      ],
+      "shots": [
+        "An 8 × 8 board with half-filled tanks."
+      ],
+      "aliases": [
+        "aquarium puzzle",
+        "fill the tanks",
+        "water level puzzle"
+      ],
+      "seoDescription": "Fill the tanks to the right height so every row and column holds the given amount of water. The boards are 6 × 6, 8 × 8 and 10 × 10, with new tanks every time."
+    },
+    "zh": {
+      "title": "水箱谜题",
+      "seoTitle": "水箱谜题：免费在线玩注水推理游戏",
+      "index": true,
+      "tagline": "把水箱注到合适的高度，让每行每列的水量都等于给出的数字。",
+      "description": "水面总是平的：水箱里有一格湿了，同一高度和更低的格子也都是湿的。再加上边上的数字，弯弯曲曲的水箱互相咬合，注满一个，就决定了旁边能有多高。",
+      "howTo": [
+        "粗线是水箱的壁。每个水箱从底部往上注水，高度随意，也可以空着。",
+        "同一个水箱里水面处处一样高，即使两部分只在更高或更低处相连。",
+        "边上的数字是该行或该列有水的格数。"
+      ],
+      "facts": [
+        "棋盘有 6 × 6、8 × 8 和 10 × 10，每次都是新的水箱。",
+        "点一下注水，两下打 ×，三下清空。拖动可以一次填好几格。",
+        "某行或某列水量正确时，边上的数字会变淡。",
+        "偶尔开局会先标好几格，用来保证只有一个答案。"
+      ],
+      "tips": [
+        "先看数字是 0 或者等于整行宽度的行。",
+        "看宽的水箱：如果某行需要的水比水箱在这一行的宽度还少，这部分就是干的。",
+        "一格确定是干的，同一水箱里它上面的也都是干的。"
+      ],
+      "stuck": [
+        {
+          "q": "水箱可以是空的吗？",
+          "a": "可以。空的、满的、半满的都行，但一定是从底部往上注。"
+        },
+        {
+          "q": "为什么有两格变红了？",
+          "a": "你把一格标成水，又在同一水箱里与它同高或更低的地方打了 ×，水不可能这样停住。"
+        }
+      ],
+      "shots": [
+        "8 × 8 的棋盘，水箱注了一半。"
+      ],
+      "aliases": [
+        "水族箱谜题",
+        "注水游戏",
+        "水位推理"
+      ],
+      "seoDescription": "把水箱注到合适的高度，让每行每列的水量都等于给出的数字。棋盘有 6 × 6、8 × 8 和 10 × 10，每次都是新的水箱。点一下注水，两下打 ×，三下清空。拖动可以一次填好几格。"
+    },
+    "ja": {
+      "title": "水そうパズル",
+      "seoTitle": "水そうパズル：無料で遊べる水位のロジックパズル",
+      "index": true,
+      "tagline": "どの行と列も数字どおりの水量になるように、水そうに水を入れましょう。",
+      "description": "水面はいつも平らです。水そうの1マスがぬれていれば、同じ高さと、それより下のマスもすべてぬれています。端の数字を合わせると、曲がった水そうどうしがかみ合い、1つ満たすと隣の高さも決まってきます。",
+      "howTo": [
+        "太線が水そうの壁です。水は底から好きな高さまで入れます。空のままでもかまいません。",
+        "1つの水そうの中では、離れて見える部分も水面の高さは同じです。",
+        "端の数字は、その行や列でぬれているマスの数です。"
+      ],
+      "facts": [
+        "盤は6 × 6、8 × 8、10 × 10で、水そうの形は毎回変わります。",
+        "1回タップで水、2回で×、3回で空に戻ります。なぞるとまとめて入ります。",
+        "行や列の水量が合うと、端の数字が薄くなります。",
+        "答えを1つに決めるため、最初からいくつか印が付いていることがあります。"
+      ],
+      "tips": [
+        "0の行と、幅いっぱいの数字の行から始めましょう。",
+        "幅の広い水そうに注目します。行の数字がその幅より小さければ、そこは乾いています。",
+        "乾いていると決まったマスの上も、同じ水そうの中ではすべて乾いています。"
+      ],
+      "stuck": [
+        {
+          "q": "空の水そうがあってもいいですか？",
+          "a": "はい。空でも満水でも途中まででもかまいませんが、必ず底からたまります。"
+        },
+        {
+          "q": "2つのマスが赤くなりました。",
+          "a": "水を入れたマスと同じ高さか下のマスに、同じ水そうの中で×を付けています。水はそのようには止まりません。"
+        }
+      ],
+      "shots": [
+        "水そうに半分ほど水が入った8 × 8の盤。"
+      ],
+      "aliases": [
+        "水槽パズル",
+        "水位パズル",
+        "アクアリウムパズル"
+      ],
+      "seoDescription": "どの行と列も数字どおりの水量になるように、水そうに水を入れましょう。盤は6 × 6、8 × 8、10 × 10で、水そうの形は毎回変わります。1回タップで水、2回で×、3回で空に戻ります。なぞるとまとめて入ります。"
+    },
+    "es": {
+      "title": "Tanques de agua",
+      "seoTitle": "Tanques de agua: puzle de lógica gratis en línea",
+      "index": true,
+      "tagline": "Llena los tanques hasta la altura justa para que cada fila y columna tenga el agua indicada.",
+      "description": "El agua siempre queda nivelada. Si una casilla de un tanque está mojada, también lo está todo lo que tiene al lado y debajo en ese tanque. Suma los números del borde y los tanques torcidos encajan entre sí: llenar uno decide la altura de sus vecinos.",
+      "howTo": [
+        "Las líneas gruesas son las paredes de los tanques. Llena cada uno desde el fondo hasta cualquier altura, o déjalo vacío.",
+        "El agua tiene la misma altura en todo el tanque, incluso en partes que solo se unen más arriba o más abajo.",
+        "Los números del borde dan las casillas mojadas de cada fila y columna."
+      ],
+      "facts": [
+        "Los tableros son de 6 × 6, 8 × 8 y 10 × 10, con tanques nuevos cada vez.",
+        "Un toque pone agua, dos una × y tres vacían la casilla. Arrastra para llenar varias.",
+        "Un número del borde se atenúa cuando su línea tiene la cantidad correcta.",
+        "A veces un tablero empieza con algunas casillas marcadas, para que haya una sola solución."
+      ],
+      "tips": [
+        "Empieza por las filas con 0 o con un número igual al ancho completo.",
+        "Mira los tanques anchos. Si una fila necesita menos agua que el ancho del tanque ahí, esa parte queda seca.",
+        "Una casilla que debe estar seca también deja seco todo lo que tiene encima en el mismo tanque."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puede quedar vacío un tanque?",
+          "a": "Sí. Puede estar vacío, lleno o a medias, pero siempre se llena desde el fondo."
+        },
+        {
+          "q": "¿Por qué se pusieron rojas dos casillas?",
+          "a": "Marcaste una con agua y otra a su lado o debajo, en el mismo tanque, con una ×. El agua no puede quedarse así."
+        }
+      ],
+      "shots": [
+        "Un tablero de 8 × 8 con tanques a medio llenar."
+      ],
+      "aliases": [
+        "puzle de acuario",
+        "llenar tanques",
+        "nivel del agua"
+      ],
+      "seoDescription": "Llena los tanques hasta la altura justa para que cada fila y columna tenga el agua indicada."
+    },
+    "pt": {
+      "title": "Tanques de água",
+      "seoTitle": "Tanques de água: puzzle de lógica grátis online",
+      "index": true,
+      "tagline": "Encha os tanques até a altura certa para que cada linha e coluna tenha a água indicada.",
+      "description": "A água fica sempre nivelada. Se uma casa do tanque está molhada, tudo ao lado e abaixo dela no mesmo tanque também está. Some os números da borda, e os tanques tortos se encaixam: encher um decide a altura dos vizinhos.",
+      "howTo": [
+        "As linhas grossas são as paredes dos tanques. Encha cada um a partir do fundo até qualquer altura, ou deixe vazio.",
+        "A água tem a mesma altura em todo o tanque, mesmo em partes que só se ligam mais acima ou mais abaixo.",
+        "Os números da borda dão as casas molhadas de cada linha e coluna."
+      ],
+      "facts": [
+        "Os tabuleiros têm 6 × 6, 8 × 8 e 10 × 10 casas, com tanques novos a cada vez.",
+        "Um toque põe água, dois põem um × e três limpam a casa. Arraste para encher várias.",
+        "Um número da borda fica apagado quando a linha tem a quantidade certa.",
+        "Às vezes um tabuleiro começa com algumas casas marcadas, para haver uma só solução."
+      ],
+      "tips": [
+        "Comece pelas linhas com 0 ou com um número igual à largura toda.",
+        "Observe os tanques largos. Se uma linha precisa de menos água que a largura do tanque ali, essa parte fica seca.",
+        "Uma casa que precisa ficar seca também seca tudo acima dela no mesmo tanque."
+      ],
+      "stuck": [
+        {
+          "q": "Um tanque pode ficar vazio?",
+          "a": "Sim. Pode estar vazio, cheio ou pela metade, mas sempre enche a partir do fundo."
+        },
+        {
+          "q": "Por que duas casas ficaram vermelhas?",
+          "a": "Você marcou uma com água e outra ao lado ou abaixo, no mesmo tanque, com um ×. A água não pode ficar assim."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 8 × 8 com tanques pela metade."
+      ],
+      "aliases": [
+        "puzzle de aquário",
+        "encher tanques",
+        "nível da água"
+      ],
+      "seoDescription": "Encha os tanques até a altura certa para que cada linha e coluna tenha a água indicada. Um número da borda fica apagado quando a linha tem a quantidade certa."
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 67,
+  "color": "#3d2340",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Mosaic Puzzle",
+      "seoTitle": "Mosaic Puzzle: Free Online Fill-by-Number Logic Game",
+      "index": true,
+      "tagline": "Each number counts the dark tiles in the 3 × 3 square around it. Color the right ones.",
+      "description": "It feels like minesweeper without the bang. A number tells you how many of the nine tiles around it, itself included, are dark. Nines and zeros open the board, and from their edges the pattern grows tile by tile.",
+      "howTo": [
+        "Color tiles dark until every number matches.",
+        "A number counts the dark tiles in the 3 × 3 square around it, and its own tile counts too.",
+        "Tap once for dark, twice for light, three times to clear. Drag to do several at once."
+      ],
+      "facts": [
+        "The boards are 7 × 7, 10 × 10 and 12 × 12 tiles.",
+        "Easy shows at least 30 numbers, medium at least 52 and hard at least 68.",
+        "A number fades when its count is right and turns red when it can no longer be reached.",
+        "The patterns are random patches, so each board is new and has one solution."
+      ],
+      "tips": [
+        "Start with 9 and 0 in the middle, 6 at the edge and 4 in a corner. They decide their whole square.",
+        "Compare two numbers side by side. Their squares share six tiles, so the difference sits in the outer columns.",
+        "Mark the light tiles as well. They are worth as much as the dark ones."
+      ],
+      "stuck": [
+        {
+          "q": "Does the tile under the number count?",
+          "a": "Yes. That is why a number can be as high as 9."
+        },
+        {
+          "q": "What does a red number mean?",
+          "a": "Too many dark tiles around it, or so many marked light that not enough are left. One of the tiles around it is wrong."
+        }
+      ],
+      "shots": [
+        "A 10 × 10 board halfway through, with dark and light tiles."
+      ],
+      "aliases": [
+        "fill a picture puzzle",
+        "tile logic puzzle",
+        "number mosaic"
+      ],
+      "seoDescription": "Each number counts the dark tiles in the 3 × 3 square around it. Color the right ones. The boards are 7 × 7, 10 × 10 and 12 × 12 tiles."
+    },
+    "zh": {
+      "title": "数字马赛克",
+      "seoTitle": "数字马赛克：免费在线玩按数字涂色的逻辑谜题",
+      "index": true,
+      "tagline": "每个数字表示周围 3 × 3 里有几块深色砖，把它们涂出来。",
+      "description": "有点像扫雷，但不会爆炸。数字告诉你包括自己在内的九块砖里有几块是深色。9 和 0 先打开局面，图案再从边缘一块块长出来。",
+      "howTo": [
+        "把砖涂成深色，直到每个数字都对得上。",
+        "数字统计以它为中心的 3 × 3 里有几块深色，它自己那块也算。",
+        "点一下深色，两下浅色，三下清空。拖动可以一次涂好几块。"
+      ],
+      "facts": [
+        "棋盘有 7 × 7、10 × 10 和 12 × 12。",
+        "给出的数字：简单至少 30 个，中等至少 52 个，困难至少 68 个。",
+        "数量对了，数字会变淡；已经不可能凑够或超出时会变红。",
+        "图案是随机生成的色块，每盘都是新的，而且只有一个答案。"
+      ],
+      "tips": [
+        "先找中间的 9 和 0、边上的 6、角落的 4，它们能一次确定整块区域。",
+        "比较相邻的两个数字。它们的方块有六格重叠，差别就在最外侧的两列。",
+        "浅色砖也要标记，它和深色一样有用。"
+      ],
+      "stuck": [
+        {
+          "q": "数字所在的那块砖算不算？",
+          "a": "算。九块砖里包括它自己这一块，所以数字最大可以是 9。"
+        },
+        {
+          "q": "数字变红是什么意思？",
+          "a": "周围的深色太多了，或者标成浅色的太多，剩下的已经不够。说明周围有一块标错了。"
+        }
+      ],
+      "shots": [
+        "做到一半的 10 × 10 棋盘，有深色和浅色的砖。"
+      ],
+      "aliases": [
+        "填色谜题",
+        "数字涂色",
+        "马赛克逻辑"
+      ],
+      "seoDescription": "每个数字表示周围 3 × 3 里有几块深色砖，把它们涂出来。棋盘有 7 × 7、10 × 10 和 12 × 12。给出的数字：简单至少 30 个，中等至少 52 个，困难至少 68 个。"
+    },
+    "ja": {
+      "title": "数字モザイク",
+      "seoTitle": "数字モザイク：無料で遊べる塗り絵ロジックパズル",
+      "index": true,
+      "tagline": "数字は周りの3 × 3にある濃いタイルの数。正しいタイルを塗りましょう。",
+      "description": "爆発しないマインスイーパーのようなパズルです。数字は、自分を含む9枚のタイルのうち何枚が濃い色かを表します。9と0が最初の突破口になり、そこから1枚ずつ模様が広がります。",
+      "howTo": [
+        "すべての数字に合うように、タイルを濃い色に塗ります。",
+        "数字は自分を中心にした3 × 3の中の濃いタイルの数です。自分のタイルも数えます。",
+        "1回タップで濃い色、2回で薄い色、3回で空に戻ります。なぞるとまとめて塗れます。"
+      ],
+      "facts": [
+        "盤は7 × 7、10 × 10、12 × 12の3種類です。",
+        "数字は「かんたん」で30個以上、「ふつう」で52個以上、「むずかしい」で68個以上出ます。",
+        "数が合った数字は薄くなり、もう合わせられなくなると赤くなります。",
+        "模様はランダムなかたまりなので毎回新しく、答えは1つだけです。"
+      ],
+      "tips": [
+        "中央の9と0、端の6、角の4から始めましょう。周り全部が一度に決まります。",
+        "隣り合う数字を比べましょう。6枚は共通なので、違いは外側の列にあります。",
+        "薄いタイルにも印を付けましょう。濃いタイルと同じくらい役に立ちます。"
+      ],
+      "stuck": [
+        {
+          "q": "数字のあるタイルも数えますか？",
+          "a": "はい。自分のタイルも9枚のうちの1枚なので、最大で9になります。"
+        },
+        {
+          "q": "赤い数字はどういう意味ですか？",
+          "a": "周りの濃いタイルが多すぎるか、薄い印が多くて足りなくなっています。周りのどれかが間違いです。"
+        }
+      ],
+      "shots": [
+        "濃いタイルと薄いタイルが半分ほど決まった10 × 10の盤。"
+      ],
+      "aliases": [
+        "塗り絵パズル",
+        "タイルロジック",
+        "数字で塗るパズル"
+      ],
+      "seoDescription": "数字は周りの3 × 3にある濃いタイルの数。正しいタイルを塗りましょう。盤は7 × 7、10 × 10、12 × 12の3種類です。数が合った数字は薄くなり、もう合わせられなくなると赤くなります。"
+    },
+    "es": {
+      "title": "Mosaico de números",
+      "seoTitle": "Mosaico de números: puzle de lógica gratis en línea",
+      "index": true,
+      "tagline": "Cada número cuenta las piezas oscuras del cuadrado de 3 × 3 que lo rodea. Colorea las correctas.",
+      "description": "Se parece al buscaminas, pero sin explosiones. Un número dice cuántas de las nueve piezas a su alrededor, contando la suya, son oscuras. Los nueves y los ceros abren el tablero, y desde sus bordes el dibujo crece pieza a pieza.",
+      "howTo": [
+        "Colorea piezas oscuras hasta que todos los números coincidan.",
+        "Un número cuenta las piezas oscuras del cuadrado de 3 × 3 a su alrededor, y la suya también cuenta.",
+        "Un toque la pone oscura, dos clara y tres la vacían. Arrastra para hacer varias a la vez."
+      ],
+      "facts": [
+        "Los tableros son de 7 × 7, 10 × 10 y 12 × 12 piezas.",
+        "Fácil muestra al menos 30 números, medio al menos 52 y difícil al menos 68.",
+        "Un número se atenúa cuando su cuenta es correcta y se pone rojo cuando ya no puede cumplirse.",
+        "Los dibujos son manchas al azar, así que cada tablero es nuevo y tiene una sola solución."
+      ],
+      "tips": [
+        "Empieza con los 9 y 0 del centro, los 6 del borde y los 4 de las esquinas: deciden todo su cuadrado.",
+        "Compara dos números vecinos. Sus cuadrados comparten seis piezas, así que la diferencia está en las columnas de fuera.",
+        "Marca también las piezas claras. Valen tanto como las oscuras."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuenta la pieza donde está el número?",
+          "a": "Sí. Por eso un número puede llegar a 9."
+        },
+        {
+          "q": "¿Qué significa un número rojo?",
+          "a": "Hay demasiadas piezas oscuras alrededor, o tantas claras que ya no alcanzan. Una de las piezas de alrededor está mal."
+        }
+      ],
+      "shots": [
+        "Un tablero de 10 × 10 a medio resolver, con piezas oscuras y claras."
+      ],
+      "aliases": [
+        "puzle de colorear",
+        "mosaico lógico",
+        "pintar por números lógico"
+      ],
+      "seoDescription": "Cada número cuenta las piezas oscuras del cuadrado de 3 × 3 que lo rodea. Colorea las correctas. Los tableros son de 7 × 7, 10 × 10 y 12 × 12 piezas."
+    },
+    "pt": {
+      "title": "Mosaico de números",
+      "seoTitle": "Mosaico de números: puzzle de lógica grátis online",
+      "index": true,
+      "tagline": "Cada número conta as peças escuras do quadrado 3 × 3 em volta dele. Pinte as certas.",
+      "description": "Lembra o campo minado, só que sem explosão. Um número diz quantas das nove peças em volta, contando a dele, são escuras. Os noves e os zeros abrem o tabuleiro, e a partir das bordas o desenho cresce peça por peça.",
+      "howTo": [
+        "Pinte peças escuras até que todos os números batam.",
+        "Um número conta as peças escuras do quadrado 3 × 3 em volta dele, e a peça dele também conta.",
+        "Um toque deixa escura, dois deixam clara e três limpam. Arraste para fazer várias de uma vez."
+      ],
+      "facts": [
+        "Os tabuleiros têm 7 × 7, 10 × 10 e 12 × 12 peças.",
+        "O fácil mostra pelo menos 30 números, o médio pelo menos 52 e o difícil pelo menos 68.",
+        "Um número fica apagado quando a conta está certa e vermelho quando já não pode ser cumprido.",
+        "Os desenhos são manchas ao acaso, então cada tabuleiro é novo e tem uma só solução."
+      ],
+      "tips": [
+        "Comece pelos 9 e 0 do meio, pelos 6 da borda e pelos 4 dos cantos: eles decidem o quadrado inteiro.",
+        "Compare dois números vizinhos. Os quadrados deles dividem seis peças, então a diferença está nas colunas de fora.",
+        "Marque também as peças claras. Elas valem tanto quanto as escuras."
+      ],
+      "stuck": [
+        {
+          "q": "A peça onde está o número conta?",
+          "a": "Sim. Por isso um número pode chegar a 9."
+        },
+        {
+          "q": "O que significa um número vermelho?",
+          "a": "Há peças escuras demais em volta, ou tantas claras que já não dá. Uma das peças em volta está errada."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 10 × 10 pela metade, com peças escuras e claras."
+      ],
+      "aliases": [
+        "puzzle de pintar",
+        "mosaico lógico",
+        "pintar por números lógico"
+      ],
+      "seoDescription": "Cada número conta as peças escuras do quadrado 3 × 3 em volta dele. Pinte as certas. Os tabuleiros têm 7 × 7, 10 × 10 e 12 × 12 peças."
+    }
+  }
+}

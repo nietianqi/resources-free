@@ -1,4 +1,4 @@
 :root { --bg: #20233a; --panel: #3b4066; --muted: #c9cdec; --cell: #d9d5cb; --thick: #2c2f47; --line: #aaa593; }
-.grid-board .lit { background: #fff0a3; } .grid-board .wall { font-size: calc(var(--c) * 0.5); } .grid-board .wall.met { opacity: 1; color: #7fe0a0; } .grid-board .wall.over { color: #ff8d86; }
+.grid-board .lit { background: #fff0a3; } .grid-board .wall { font-size: calc(var(--c) * 0.5); } .grid-board.marks .wall.met { opacity: 1; color: #7fe0a0; } .grid-board.marks .wall.over { color: #ff8d86; }
 .grid-board.marks [data-v='1']::before { content: ''; position: absolute; inset: 17%; border-radius: 50%; background: radial-gradient(circle at 38% 34%, #fff 12%, #ffc933 45%, #f09a12); box-shadow: 0 0 calc(var(--c) * 0.25) #ffb300; }
 .grid-board.marks .bad::before { background: #e0453f !important; }

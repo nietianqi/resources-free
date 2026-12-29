@@ -5,7 +5,7 @@ import style from './style.css?inline';
 
 const shipsOf = (size: number) => Object.values(LEVELS).find((level) => level.size === size)!.ships;
 const game = gridGame({
-  make, css: style, input: 'cycle', counts: true, sizes: { easy: '6 × 6', medium: '8 × 8', hard: '10 × 10' },
+  make, css: style, input: 'cycle', counts: true,
   wrong(p, values) {
     const out = new Set<number>();
     values.forEach((v, i) => {

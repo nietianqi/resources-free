@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 65,
+  "color": "#0f3d52",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Nurikabe",
+      "seoTitle": "Nurikabe: Free Online Islands and Water Puzzle",
+      "index": true,
+      "tagline": "Draw the sea between the numbers so every number becomes an island of its size.",
+      "description": "You are drawing a map. Every number belongs to an island with just that many cells, and all the rest is one single sea. The sea may not form a square lake, and islands may not touch. Small islands are quick to draw, and the water between them does the rest.",
+      "howTo": [
+        "Color the cells that are water. Each number stays on land and gives the size of its island.",
+        "Islands never touch side by side. They may meet at a corner.",
+        "All water is connected, and no 2 × 2 square is all water. Tap once for water, twice for a land dot, three times to clear."
+      ],
+      "facts": [
+        "The maps are 5 × 5, 6 × 6 and 7 × 7 cells.",
+        "Islands have at most 4 cells on easy, 5 on medium and 6 on hard.",
+        "A square lake or an island that is too large turns red.",
+        "Medium and hard maps come from a prepared collection and are turned and mirrored at random."
+      ],
+      "tips": [
+        "All four sides of a 1 are water. Draw them first.",
+        "A cell between two numbers in the same line is water, or else their islands would join.",
+        "Three water cells in a square? The fourth has to be land."
+      ],
+      "stuck": [
+        {
+          "q": "What are the land dots good for?",
+          "a": "They mark cells that you know to be land. They are only notes, but they turn a 2 × 2 square from a guess into a certainty."
+        },
+        {
+          "q": "Every island has the right size, but the map is not finished. Why?",
+          "a": "The sea is probably split. Follow the water from one side to the other and look for the island that cuts it off."
+        }
+      ],
+      "shots": [
+        "A 6 × 6 map with the first stretches of water between the islands."
+      ],
+      "aliases": [
+        "islands puzzle",
+        "sea and islands",
+        "island logic puzzle"
+      ],
+      "seoDescription": "Draw the sea between the numbers so every number becomes an island of its size. The maps are 5 × 5, 6 × 6 and 7 × 7 cells."
+    },
+    "zh": {
+      "title": "数字岛屿",
+      "seoTitle": "数字岛屿：免费在线玩画海水的逻辑谜题",
+      "index": true,
+      "tagline": "在数字之间画出海水，让每个数字都成为一座同样大小的岛。",
+      "description": "你在画一张地图。每个数字属于一座岛，岛有几格就写几；其余全是连成一片的海。海水不能出现方形的小湖，岛和岛不能相连。小岛很快就能画好，中间的海水会帮你推出剩下的。",
+      "howTo": [
+        "把海水的格子涂色。数字永远在陆地上，表示这座岛有几格。",
+        "岛与岛不能上下左右相邻，斜角可以碰到。",
+        "海水要连成一片，而且不能有 2 × 2 全是水。点一下是海水，两下是陆地点，三下清空。"
+      ],
+      "facts": [
+        "地图有 5 × 5、6 × 6 和 7 × 7。",
+        "岛最大几格：简单 4 格，中等 5 格，困难 6 格。",
+        "出现方形湖，或者岛太大时，会变红。",
+        "中等和困难的地图来自事先准备好的题库，每次随机旋转和翻转。"
+      ],
+      "tips": [
+        "1 的四周都是海水，先画上。",
+        "同一行里两个数字中间隔的那一格是海水，否则两座岛就连上了。",
+        "一个方块里已经有三格水？第四格一定是陆地。"
+      ],
+      "stuck": [
+        {
+          "q": "陆地点有什么用？",
+          "a": "标记你确定是陆地的格子。它只是笔记，但能把 2 × 2 的判断从猜测变成确定。"
+        },
+        {
+          "q": "每座岛的大小都对了，为什么还没完成？",
+          "a": "海水多半被隔断了。顺着水从一边走到另一边，找出把它切断的岛。"
+        }
+      ],
+      "shots": [
+        "6 × 6 的地图，岛屿之间已经画出几段海水。"
+      ],
+      "aliases": [
+        "岛屿谜题",
+        "海与岛",
+        "画海水"
+      ],
+      "seoDescription": "在数字之间画出海水，让每个数字都成为一座同样大小的岛。地图有 5 × 5、6 × 6 和 7 × 7。岛最大几格：简单 4 格，中等 5 格，困难 6 格。出现方形湖，或者岛太大时，会变红。"
+    },
+    "ja": {
+      "title": "島と海のパズル",
+      "seoTitle": "島と海のパズル：無料で遊べる塗り分けロジック",
+      "index": true,
+      "tagline": "数字と同じ大きさの島ができるように、間を海で塗り分けましょう。",
+      "description": "地図を描くパズルです。数字はその大きさの島に1つずつあり、残りはすべてひとつながりの海。海に四角い池ができてはいけず、島どうしが並んでもいけません。小さな島はすぐ描けて、間の海が続きを教えてくれます。",
+      "howTo": [
+        "海のマスを塗ります。数字のマスは必ず陸で、その島のマスの数を示します。",
+        "島どうしは縦横に隣り合いません。角で触れるのはかまいません。",
+        "海はすべてつながり、2 × 2が全部海になってはいけません。1回タップで海、2回で陸の点、3回で空に戻ります。"
+      ],
+      "facts": [
+        "地図は5 × 5、6 × 6、7 × 7の3種類です。",
+        "島の大きさは「かんたん」で4マス、「ふつう」で5マス、「むずかしい」で6マスまでです。",
+        "四角い池や大きすぎる島は赤くなります。",
+        "「ふつう」と「むずかしい」の地図は用意したものから選び、毎回向きを変えて出題します。"
+      ],
+      "tips": [
+        "1の四方はすべて海です。最初に塗りましょう。",
+        "同じ行で数字と数字に挟まれた1マスは海です。そうでないと島がつながってしまいます。",
+        "四角の中に海が3つあれば、残りの1つは陸です。"
+      ],
+      "stuck": [
+        {
+          "q": "陸の点は何の役に立ちますか？",
+          "a": "陸だとわかったマスの目印です。ただのメモですが、2 × 2の判断が勘ではなく確信に変わります。"
+        },
+        {
+          "q": "島の大きさは合っているのに終わりません。",
+          "a": "海が分かれているようです。海を端からたどって、切り離している島を探しましょう。"
+        }
+      ],
+      "shots": [
+        "島の間に海が少しずつ描かれた6 × 6の地図。"
+      ],
+      "aliases": [
+        "島パズル",
+        "海と島",
+        "塗り分けパズル"
+      ],
+      "seoDescription": "数字と同じ大きさの島ができるように、間を海で塗り分けましょう。地図は5 × 5、6 × 6、7 × 7の3種類です。島の大きさは「かんたん」で4マス、「ふつう」で5マス、「むずかしい」で6マスまでです。"
+    },
+    "es": {
+      "title": "Nurikabe",
+      "seoTitle": "Nurikabe: puzle de islas y mar gratis en línea",
+      "index": true,
+      "tagline": "Dibuja el mar entre los números para que cada uno sea una isla de ese tamaño.",
+      "description": "Estás dibujando un mapa. Cada número pertenece a una isla con esa cantidad exacta de casillas, y todo lo demás es un solo mar. El mar no puede formar un lago cuadrado y las islas no pueden tocarse. Las islas pequeñas se dibujan rápido, y el agua entre ellas hace el resto.",
+      "howTo": [
+        "Colorea las casillas de agua. Cada número queda en tierra y da el tamaño de su isla.",
+        "Las islas nunca se tocan por un lado. Pueden encontrarse en una esquina.",
+        "Toda el agua está conectada y ningún cuadrado de 2 × 2 es solo agua. Un toque pone agua, dos un punto de tierra y tres vacían."
+      ],
+      "facts": [
+        "Los mapas son de 5 × 5, 6 × 6 y 7 × 7 casillas.",
+        "Las islas tienen como máximo 4 casillas en fácil, 5 en medio y 6 en difícil.",
+        "Un lago cuadrado o una isla demasiado grande se ponen rojos.",
+        "Los mapas medios y difíciles vienen de una colección preparada y se giran al azar."
+      ],
+      "tips": [
+        "Los cuatro lados de un 1 son agua. Dibújalos primero.",
+        "Una casilla entre dos números de la misma línea es agua; si no, sus islas se unirían.",
+        "¿Tres casillas de agua en un cuadrado? La cuarta es tierra."
+      ],
+      "stuck": [
+        {
+          "q": "¿Para qué sirven los puntos de tierra?",
+          "a": "Marcan casillas que sabes que son tierra. Solo son notas, pero convierten un cuadrado de 2 × 2 de sospecha en certeza."
+        },
+        {
+          "q": "Todas las islas tienen el tamaño correcto, pero el mapa no termina. ¿Por qué?",
+          "a": "El mar seguramente está dividido. Sigue el agua de un lado al otro y busca la isla que la corta."
+        }
+      ],
+      "shots": [
+        "Un mapa de 6 × 6 con los primeros tramos de agua entre las islas."
+      ],
+      "aliases": [
+        "puzle de islas",
+        "mar e islas",
+        "islas numeradas"
+      ],
+      "seoDescription": "Dibuja el mar entre los números para que cada uno sea una isla de ese tamaño. Los mapas son de 5 × 5, 6 × 6 y 7 × 7 casillas."
+    },
+    "pt": {
+      "title": "Nurikabe",
+      "seoTitle": "Nurikabe: puzzle de ilhas e mar grátis online",
+      "index": true,
+      "tagline": "Desenhe o mar entre os números para que cada um vire uma ilha daquele tamanho.",
+      "description": "Você está desenhando um mapa. Cada número pertence a uma ilha com exatamente essa quantidade de casas, e todo o resto é um único mar. O mar não pode formar um lago quadrado e as ilhas não podem se encostar. As ilhas pequenas saem rápido, e a água entre elas faz o resto.",
+      "howTo": [
+        "Pinte as casas de água. Cada número fica em terra e dá o tamanho da sua ilha.",
+        "As ilhas nunca se encostam pelos lados. Podem se tocar na diagonal.",
+        "Toda a água é ligada, e nenhum quadrado 2 × 2 é só de água. Um toque põe água, dois um ponto de terra e três limpam."
+      ],
+      "facts": [
+        "Os mapas têm 5 × 5, 6 × 6 e 7 × 7 casas.",
+        "As ilhas têm no máximo 4 casas no fácil, 5 no médio e 6 no difícil.",
+        "Um lago quadrado ou uma ilha grande demais ficam vermelhos.",
+        "Os mapas médios e difíceis vêm de uma coleção preparada e são girados ao acaso."
+      ],
+      "tips": [
+        "Os quatro lados de um 1 são água. Desenhe-os primeiro.",
+        "Uma casa entre dois números da mesma linha é água; senão, as ilhas se juntariam.",
+        "Três casas de água em um quadrado? A quarta é terra."
+      ],
+      "stuck": [
+        {
+          "q": "Para que servem os pontos de terra?",
+          "a": "Marcam casas que você sabe que são terra. São só anotações, mas transformam um quadrado 2 × 2 de palpite em certeza."
+        },
+        {
+          "q": "Todas as ilhas têm o tamanho certo, mas o mapa não termina. Por quê?",
+          "a": "O mar provavelmente está dividido. Siga a água de um lado ao outro e procure a ilha que a corta."
+        }
+      ],
+      "shots": [
+        "Um mapa 6 × 6 com os primeiros trechos de água entre as ilhas."
+      ],
+      "aliases": [
+        "puzzle de ilhas",
+        "mar e ilhas",
+        "ilhas numeradas"
+      ],
+      "seoDescription": "Desenhe o mar entre os números para que cada um vire uma ilha daquele tamanho. Os mapas têm 5 × 5, 6 × 6 e 7 × 7 casas."
+    }
+  }
+}

@@ -5,7 +5,6 @@ import base from './board.css?inline';
 
 export interface GridGame<P extends Puzzle> {
   make(level: Level, random: Random): P;
-  sizes: Record<Level, string>;
   /**
    * digits: choose a cell, then a number. cycle: a tap marks, the next one rules out, the third clears.
    * path: a tap places the next number of a row.
@@ -185,8 +184,8 @@ export function gridGame<P extends Puzzle>(game: GridGame<P>): Required<GameModu
     const build = () => {
       const { puzzle: p } = state;
       const { w, h: rows } = p;
-      board.className = `grid-board ${marking ? 'marks' : 'digits'}`;
       const side = { top: p.top?.some((v) => v !== null), left: p.left?.some((v) => v !== null), right: p.right?.some((v) => v !== null), bottom: p.bottom?.some((v) => v !== null) };
+      board.className = `grid-board ${marking ? 'marks' : 'digits'}${side.left ? ' has-left' : ''}${side.top ? ' has-top' : ''}`;
       const [across, down] = [Number(!!side.left) + Number(!!side.right), Number(!!side.top) + Number(!!side.bottom)];
       board.style.cssText = `--w:${w};--h:${rows};--a:${across};--d:${down};--l:${Number(!!side.left)};--t:${Number(!!side.top)}`;
       const at = (row: number, column: number) => `grid-area:${row + 1 + Number(!!side.top)}/${column + 1 + Number(!!side.left)}`;
@@ -340,7 +339,7 @@ export function gridGame<P extends Puzzle>(game: GridGame<P>): Required<GameModu
       render();
     });
     shell.button('newGame', 'restart', () => start(state.level));
-    shell.select('difficulty', LEVELS.map((value) => ({ value, text: `${t(value)} · ${game.sizes[value]}` })), state.level, (value) => start(value as Level));
+    shell.select('difficulty', LEVELS.map((value) => ({ value, text: t(value) })), state.level, (value) => start(value as Level));
     setInterval(() => {
       if (done || shell.blocked || document.hidden) return;
       state.seconds++;

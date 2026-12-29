@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 60,
+  "color": "#14252e",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Binary Puzzle",
+      "seoTitle": "Binary Puzzle: Free Online Grid of Zeros and Ones",
+      "index": true,
+      "tagline": "Fill the grid with zeros and ones, never three alike in a row and as many of each.",
+      "description": "Only two symbols and two rules, yet a full board keeps you busy for a while. Two equal digits side by side force the next cell, and a line that has all its ones must be filled up with zeros. Every step follows from the one before.",
+      "howTo": [
+        "Fill every cell with 0 or 1.",
+        "Never put more than two equal digits next to each other, across or down.",
+        "Every row and every column has as many zeros as ones. Tap a cell once for 1, twice for 0, three times to clear it."
+      ],
+      "facts": [
+        "The boards are 6 × 6, 8 × 8 and 10 × 10 cells.",
+        "Easy gives 14 cells at the start, medium 20 and hard 28. They carry a small bar at the bottom.",
+        "Two rows may look the same here. Some versions of the puzzle forbid that, this one does not.",
+        "Three alike or too many of one kind turn red at once."
+      ],
+      "tips": [
+        "Two equal digits side by side: the cells before and after them get the other digit.",
+        "Two equal digits with a gap between them: the gap gets the other digit.",
+        "Count each line. Once half of it is ones, the rest must be zeros."
+      ],
+      "stuck": [
+        {
+          "q": "Can I fill several cells in one go?",
+          "a": "Yes. Press on an empty cell and drag. Every empty cell on the way gets the same digit."
+        },
+        {
+          "q": "The × button is on. What does it do?",
+          "a": "Every tap now sets a 0 directly. On a computer the right mouse button does the same."
+        }
+      ],
+      "shots": [
+        "An 8 × 8 board with blue ones and orange zeros."
+      ],
+      "aliases": [
+        "zeros and ones puzzle",
+        "0 and 1 puzzle",
+        "takuzu"
+      ],
+      "seoDescription": "Fill the grid with zeros and ones, never three alike in a row and as many of each. The boards are 6 × 6, 8 × 8 and 10 × 10 cells."
+    },
+    "zh": {
+      "title": "零一谜题",
+      "seoTitle": "零一谜题：免费在线玩 0 和 1 的填格游戏",
+      "index": true,
+      "tagline": "用 0 和 1 填满棋盘：不能三个连着一样，每行每列两种数字一样多。",
+      "description": "只有两个数字、两条规则，一整盘却够你想一阵子。两个相同的数字挨在一起，旁边那格就定了；一行里的 1 够数了，剩下的就全是 0。每一步都由前一步推出来。",
+      "howTo": [
+        "每个格子填 0 或 1。",
+        "横向、纵向都不能有三个相同的数字连在一起。",
+        "每行每列里，0 和 1 一样多。点一下是 1，再点是 0，第三下清空。"
+      ],
+      "facts": [
+        "棋盘有 6 × 6、8 × 8 和 10 × 10。",
+        "开局给出的格子：简单 14 个，中等 20 个，困难 28 个，格子底部有一道小横线。",
+        "这里允许两行完全相同。有些版本禁止，这个版本不限制。",
+        "三个连着相同，或者某种数字超出一半，会马上变红。"
+      ],
+      "tips": [
+        "两个相同的数字挨着：它们前后两格都是另一个数字。",
+        "两个相同的数字中间隔一格：中间那格是另一个数字。",
+        "数一数每一行，1 够一半了，剩下的都是 0。"
+      ],
+      "stuck": [
+        {
+          "q": "能一次填好几个格子吗？",
+          "a": "可以。按住空格拖过去，经过的空格都会填上同一个数字。"
+        },
+        {
+          "q": "打开 × 按钮有什么用？",
+          "a": "打开后每点一下直接填 0。电脑上用鼠标右键也一样。"
+        }
+      ],
+      "shots": [
+        "8 × 8 的棋盘，蓝色是 1，橙色是 0。"
+      ],
+      "aliases": [
+        "二进制数独",
+        "01数独",
+        "零一数独"
+      ],
+      "seoDescription": "用 0 和 1 填满棋盘：不能三个连着一样，每行每列两种数字一样多。棋盘有 6 × 6、8 × 8 和 10 × 10。开局给出的格子：简单 14 个，中等 20 个，困难 28 个，格子底部有一道小横线。"
+    },
+    "ja": {
+      "title": "0と1のパズル",
+      "seoTitle": "0と1のパズル：無料で遊べる2つの数字のロジック",
+      "index": true,
+      "tagline": "0と1でマスを埋めます。同じ数字は3つ続けず、行と列で同じ数だけ使いましょう。",
+      "description": "使うのは2つの数字と2つのルールだけ。それでも1つの盤をじっくり楽しめます。同じ数字が2つ並べば隣のマスが決まり、1が必要な数だけそろった行の残りはすべて0。どの一手も前の一手から導けます。",
+      "howTo": [
+        "すべてのマスに0か1を入れます。",
+        "縦にも横にも、同じ数字を3つ以上続けてはいけません。",
+        "どの行と列も0と1が同じ数になります。1回タップで1、2回で0、3回で空に戻ります。"
+      ],
+      "facts": [
+        "盤は6 × 6、8 × 8、10 × 10の3種類です。",
+        "最初に入っている数字は「かんたん」14個、「ふつう」20個、「むずかしい」28個。下に小さな線が付いています。",
+        "同じ並びの行が2つあってもかまいません。禁止する遊び方もありますが、ここでは問題ありません。",
+        "同じ数字が3つ続いたり、片方が多すぎたりするとすぐに赤くなります。"
+      ],
+      "tips": [
+        "同じ数字が2つ並んだら、その両隣は反対の数字です。",
+        "同じ数字の間が1マス空いていたら、そこは反対の数字です。",
+        "行ごとに数えましょう。半分が1になったら、残りはすべて0です。"
+      ],
+      "stuck": [
+        {
+          "q": "一度に何マスも入れられますか？",
+          "a": "はい。空いたマスを押したままなぞると、通った空きマスに同じ数字が入ります。"
+        },
+        {
+          "q": "×ボタンをオンにするとどうなりますか？",
+          "a": "タップするたびに直接0が入ります。パソコンでは右クリックでも同じです。"
+        }
+      ],
+      "shots": [
+        "青い1とオレンジの0が並ぶ8 × 8の盤。"
+      ],
+      "aliases": [
+        "バイナリパズル",
+        "01パズル",
+        "ゼロイチパズル"
+      ],
+      "seoDescription": "0と1でマスを埋めます。同じ数字は3つ続けず、行と列で同じ数だけ使いましょう。盤は6 × 6、8 × 8、10 × 10の3種類です。同じ数字が3つ続いたり、片方が多すぎたりするとすぐに赤くなります。"
+    },
+    "es": {
+      "title": "Puzle binario",
+      "seoTitle": "Puzle binario: gratis en línea, con ceros y unos",
+      "index": true,
+      "tagline": "Completa la cuadrícula con ceros y unos: nunca tres iguales seguidos y la misma cantidad de cada uno.",
+      "description": "Solo dos símbolos y dos reglas, pero un tablero completo te tiene ocupado un buen rato. Dos cifras iguales juntas deciden la casilla siguiente, y una línea que ya tiene todos sus unos se completa con ceros. Cada paso sale del anterior.",
+      "howTo": [
+        "Completa cada casilla con 0 o 1.",
+        "Nunca pongas más de dos cifras iguales seguidas, ni en horizontal ni en vertical.",
+        "Cada fila y cada columna tiene tantos ceros como unos. Un toque pone 1, dos ponen 0 y tres vacían la casilla."
+      ],
+      "facts": [
+        "Los tableros son de 6 × 6, 8 × 8 y 10 × 10 casillas.",
+        "Fácil da 14 casillas al inicio, medio 20 y difícil 28. Llevan una rayita abajo.",
+        "Aquí dos filas pueden ser iguales. Algunas versiones lo prohíben, esta no.",
+        "Tres iguales seguidas o demasiadas de un tipo se ponen rojas al instante."
+      ],
+      "tips": [
+        "Dos cifras iguales juntas: las casillas de antes y después llevan la otra.",
+        "Dos cifras iguales con un hueco en medio: el hueco lleva la otra.",
+        "Cuenta cada línea. Cuando la mitad ya son unos, el resto son ceros."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo completar varias casillas de una vez?",
+          "a": "Sí. Mantén presionada una casilla vacía y arrastra. Todas las vacías del camino reciben la misma cifra."
+        },
+        {
+          "q": "¿Qué hace el botón × cuando está activo?",
+          "a": "Cada toque pone un 0 directamente. En la computadora, el botón derecho hace lo mismo."
+        }
+      ],
+      "shots": [
+        "Un tablero de 8 × 8 con unos azules y ceros naranjas."
+      ],
+      "aliases": [
+        "sudoku binario",
+        "ceros y unos",
+        "takuzu"
+      ],
+      "seoDescription": "Completa la cuadrícula con ceros y unos: nunca tres iguales seguidos y la misma cantidad de cada uno. Los tableros son de 6 × 6, 8 × 8 y 10 × 10 casillas."
+    },
+    "pt": {
+      "title": "Puzzle binário",
+      "seoTitle": "Puzzle binário: grátis online, com zeros e uns",
+      "index": true,
+      "tagline": "Preencha a grade com zeros e uns: nunca três iguais seguidos e a mesma quantidade de cada um.",
+      "description": "Só dois símbolos e duas regras, mas um tabuleiro inteiro ocupa você por um bom tempo. Dois números iguais lado a lado decidem a casa seguinte, e uma linha que já tem todos os uns é completada com zeros. Cada passo vem do anterior.",
+      "howTo": [
+        "Preencha cada casa com 0 ou 1.",
+        "Nunca coloque mais de dois números iguais seguidos, nem na horizontal nem na vertical.",
+        "Cada linha e cada coluna tem tantos zeros quanto uns. Um toque coloca 1, dois colocam 0 e três limpam a casa."
+      ],
+      "facts": [
+        "Os tabuleiros têm 6 × 6, 8 × 8 e 10 × 10 casas.",
+        "O fácil dá 14 casas no começo, o médio 20 e o difícil 28. Elas têm um tracinho embaixo.",
+        "Aqui duas linhas podem ser iguais. Algumas versões proíbem isso, esta não.",
+        "Três iguais seguidos ou números demais de um tipo ficam vermelhos na hora."
+      ],
+      "tips": [
+        "Dois números iguais lado a lado: as casas antes e depois recebem o outro.",
+        "Dois números iguais com um espaço no meio: o espaço recebe o outro.",
+        "Conte cada linha. Quando metade já é de uns, o resto é de zeros."
+      ],
+      "stuck": [
+        {
+          "q": "Posso preencher várias casas de uma vez?",
+          "a": "Sim. Segure uma casa vazia e arraste. Todas as vazias do caminho recebem o mesmo número."
+        },
+        {
+          "q": "O que faz o botão × quando está ligado?",
+          "a": "Cada toque coloca um 0 direto. No computador, o botão direito faz o mesmo."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 8 × 8 com uns azuis e zeros laranja."
+      ],
+      "aliases": [
+        "sudoku binário",
+        "zeros e uns",
+        "takuzu"
+      ],
+      "seoDescription": "Preencha a grade com zeros e uns: nunca três iguais seguidos e a mesma quantidade de cada um. Os tabuleiros têm 6 × 6, 8 × 8 e 10 × 10 casas."
+    }
+  }
+}

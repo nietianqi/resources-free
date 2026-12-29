@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 58,
+  "color": "#22304d",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Skyline Puzzle",
+      "seoTitle": "Skyline Puzzle: Free Online Skyscraper Logic Game",
+      "index": true,
+      "tagline": "Build towers of different heights so the numbers around the city match what you would see.",
+      "description": "You are looking down at a small city block. The numbers at the edge say how many towers someone standing there can see, because tall ones hide the lower ones behind them. From that alone you work out how high every tower is.",
+      "howTo": [
+        "Every row and every column has one tower of each height.",
+        "A number at the edge counts the towers that are visible from there. A tower hides all lower ones behind it.",
+        "Tap a plot and choose the height. The tower grows in its cell."
+      ],
+      "facts": [
+        "The cities are 4 × 4, 5 × 5 and 6 × 6 plots, and the tallest tower is as high as the city is wide.",
+        "On easy all 16 views are given. Medium shows at least 14 of its 20 and hard at least 16 of its 24.",
+        "At least one tower is already built when you start.",
+        "A row turns red only when it is complete and the view does not fit."
+      ],
+      "tips": [
+        "A 1 at the edge means the tallest tower stands right there.",
+        "A number as large as the city means the towers rise step by step: 1, 2, 3 and so on.",
+        "A 2 puts the tallest tower far back or hides everything behind one high tower in front. Note both cases."
+      ],
+      "stuck": [
+        {
+          "q": "What exactly counts as visible?",
+          "a": "A tower that is higher than every tower in front of it. In a row 2, 1, 4, 3 you see two from the left: the 2 and the 4."
+        },
+        {
+          "q": "What does an edge without a number mean?",
+          "a": "That view is left out to make the puzzle harder. Any number of towers may be visible there."
+        }
+      ],
+      "shots": [
+        "A 5 × 5 city with a few towers in place and the views around it."
+      ],
+      "aliases": [
+        "skyscrapers puzzle",
+        "towers puzzle",
+        "buildings puzzle"
+      ],
+      "seoDescription": "Build towers of different heights so the numbers around the city match what you would see. At least one tower is already built when you start."
+    },
+    "zh": {
+      "title": "摩天楼数独",
+      "seoTitle": "摩天楼数独：免费在线玩看楼数的逻辑谜题",
+      "index": true,
+      "tagline": "盖起高低不同的楼，让城市四周的数字正好等于能看到的楼数。",
+      "description": "你从空中俯瞰一小片街区。边上的数字表示站在那里能看到几栋楼，因为高楼会挡住后面的矮楼。只凭这些，你就能推出每一栋楼有多高。",
+      "howTo": [
+        "每行每列里，每种高度的楼各有一栋。",
+        "边上的数字是从那里能看到的楼数，高楼会挡住后面所有比它矮的楼。",
+        "点一块地，再选高度，楼就会在格子里长出来。"
+      ],
+      "facts": [
+        "城市有 4 × 4、5 × 5 和 6 × 6 三种，最高的楼层数等于边长。",
+        "简单给出全部 16 个视角；中等 20 个里至少给 14 个；困难 24 个里至少给 16 个。",
+        "开局时至少有一栋楼已经盖好。",
+        "只有整行填满而且视角对不上时才会变红。"
+      ],
+      "tips": [
+        "边上写着 1，说明最高的楼就在那里。",
+        "边上的数字等于边长，说明楼是一级一级升高的：1、2、3……",
+        "边上写着 2，要么最高的楼在很后面，要么前面有一栋高楼挡住了中间。两种情况都记下来。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样才算“看得到”？",
+          "a": "比前面所有楼都高的才看得到。比如一行是 2、1、4、3，从左边能看到两栋：2 和 4。"
+        },
+        {
+          "q": "边上没有数字是什么意思？",
+          "a": "那是为了增加难度省略的视角，那里能看到几栋都有可能。"
+        }
+      ],
+      "shots": [
+        "5 × 5 的城市，已经盖了几栋楼，四周是视角数字。"
+      ],
+      "aliases": [
+        "摩天大楼谜题",
+        "高楼数独",
+        "看楼游戏"
+      ],
+      "seoDescription": "盖起高低不同的楼，让城市四周的数字正好等于能看到的楼数。城市有 4 × 4、5 × 5 和 6 × 6 三种，最高的楼层数等于边长。开局时至少有一栋楼已经盖好。只有整行填满而且视角对不上时才会变红。"
+    },
+    "ja": {
+      "title": "ビルディングパズル",
+      "seoTitle": "ビルディングパズル：無料で遊べる摩天楼の数字パズル",
+      "index": true,
+      "tagline": "高さの違うビルを建てて、街の外から見える数を周りの数字に合わせましょう。",
+      "description": "小さな街を真上から見下ろすパズルです。端の数字は、そこに立つと何棟のビルが見えるかを示します。高いビルの後ろにある低いビルは隠れて見えません。それだけを手がかりに、すべてのビルの高さを割り出します。",
+      "howTo": [
+        "どの行と列にも、同じ高さのビルは1棟だけです。",
+        "端の数字は、そこから見えるビルの数です。高いビルは後ろの低いビルを隠します。",
+        "マスをタップして高さを選ぶと、ビルが伸びます。"
+      ],
+      "facts": [
+        "街は4 × 4、5 × 5、6 × 6の3種類。いちばん高いビルの高さは街の幅と同じです。",
+        "「かんたん」は16か所すべての数字が出ます。「ふつう」は20か所中14以上、「むずかしい」は24か所中16以上です。",
+        "最初から1棟以上のビルが建っています。",
+        "赤くなるのは、行がすべて埋まって見える数が合わないときだけです。"
+      ],
+      "tips": [
+        "端の数字が1なら、いちばん高いビルがすぐそこにあります。",
+        "端の数字が街の幅と同じなら、1、2、3と順に高くなっています。",
+        "端が2なら、最高のビルが奥にあるか、手前の高いビルが間を隠しています。両方をメモしておきましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "「見える」とはどういうことですか？",
+          "a": "手前のどのビルよりも高いことです。2、1、4、3と並んでいれば、左から見えるのは2と4の2棟です。"
+        },
+        {
+          "q": "端に数字がないところは？",
+          "a": "難しくするために省いた場所です。何棟見えてもかまいません。"
+        }
+      ],
+      "shots": [
+        "数棟が建った5 × 5の街と、周りの数字。"
+      ],
+      "aliases": [
+        "ビルナンプレ",
+        "摩天楼パズル",
+        "高層ビルパズル"
+      ],
+      "seoDescription": "高さの違うビルを建てて、街の外から見える数を周りの数字に合わせましょう。街は4 × 4、5 × 5、6 × 6の3種類。いちばん高いビルの高さは街の幅と同じです。最初から1棟以上のビルが建っています。"
+    },
+    "es": {
+      "title": "Rascacielos",
+      "seoTitle": "Rascacielos: puzle de lógica gratis en línea",
+      "index": true,
+      "tagline": "Levanta torres de distinta altura para que los números del borde coincidan con lo que se ve.",
+      "description": "Miras desde arriba una pequeña manzana de la ciudad. Los números del borde dicen cuántas torres ve quien está parado ahí, porque las altas tapan a las bajas que tienen detrás. Solo con eso deduces la altura de cada torre.",
+      "howTo": [
+        "Cada fila y cada columna tiene una torre de cada altura.",
+        "Un número en el borde cuenta las torres visibles desde ahí. Una torre tapa todas las más bajas que tiene detrás.",
+        "Toca un terreno y elige la altura. La torre crece en su casilla."
+      ],
+      "facts": [
+        "Las ciudades son de 4 × 4, 5 × 5 y 6 × 6, y la torre más alta mide lo mismo que el ancho de la ciudad.",
+        "En fácil se dan las 16 vistas. Medio muestra al menos 14 de 20 y difícil al menos 16 de 24.",
+        "Al empezar ya hay al menos una torre construida.",
+        "Una fila solo se pone roja cuando está completa y la vista no coincide."
+      ],
+      "tips": [
+        "Un 1 en el borde significa que la torre más alta está justo ahí.",
+        "Un número igual al ancho significa que las torres suben paso a paso: 1, 2, 3 y así.",
+        "Un 2 deja la torre más alta al fondo o tapa todo con una torre alta delante. Anota los dos casos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué cuenta exactamente como visible?",
+          "a": "Una torre más alta que todas las que tiene delante. En una fila 2, 1, 4, 3 se ven dos desde la izquierda: la 2 y la 4."
+        },
+        {
+          "q": "¿Qué significa un borde sin número?",
+          "a": "Esa vista se omite para hacer el puzle más difícil. Ahí puede verse cualquier cantidad de torres."
+        }
+      ],
+      "shots": [
+        "Una ciudad de 5 × 5 con algunas torres y las vistas alrededor."
+      ],
+      "aliases": [
+        "puzle de edificios",
+        "torres",
+        "sudoku de rascacielos"
+      ],
+      "seoDescription": "Levanta torres de distinta altura para que los números del borde coincidan con lo que se ve. Al empezar ya hay al menos una torre construida."
+    },
+    "pt": {
+      "title": "Arranha-céus",
+      "seoTitle": "Arranha-céus: puzzle de lógica grátis online",
+      "index": true,
+      "tagline": "Erga torres de alturas diferentes para que os números da borda batam com o que se vê.",
+      "description": "Você olha de cima para um pequeno quarteirão. Os números na borda dizem quantas torres alguém parado ali consegue ver, porque as altas escondem as baixas atrás delas. Só com isso você descobre a altura de cada torre.",
+      "howTo": [
+        "Cada linha e cada coluna tem uma torre de cada altura.",
+        "Um número na borda conta as torres visíveis dali. Uma torre esconde todas as mais baixas atrás dela.",
+        "Toque em um terreno e escolha a altura. A torre cresce na casa."
+      ],
+      "facts": [
+        "As cidades são 4 × 4, 5 × 5 e 6 × 6, e a torre mais alta tem a mesma medida da largura da cidade.",
+        "No fácil são dadas as 16 vistas. O médio mostra pelo menos 14 de 20 e o difícil pelo menos 16 de 24.",
+        "Já existe pelo menos uma torre construída no começo.",
+        "Uma linha só fica vermelha quando está completa e a vista não bate."
+      ],
+      "tips": [
+        "Um 1 na borda significa que a torre mais alta está bem ali.",
+        "Um número igual à largura significa que as torres sobem passo a passo: 1, 2, 3 e assim por diante.",
+        "Um 2 deixa a torre mais alta no fundo ou esconde tudo atrás de uma torre alta na frente. Anote os dois casos."
+      ],
+      "stuck": [
+        {
+          "q": "O que conta exatamente como visível?",
+          "a": "Uma torre mais alta que todas as que estão na frente dela. Na linha 2, 1, 4, 3 veem-se duas da esquerda: a 2 e a 4."
+        },
+        {
+          "q": "O que significa uma borda sem número?",
+          "a": "Essa vista foi omitida para deixar o puzzle mais difícil. Ali pode aparecer qualquer quantidade de torres."
+        }
+      ],
+      "shots": [
+        "Uma cidade 5 × 5 com algumas torres e as vistas ao redor."
+      ],
+      "aliases": [
+        "puzzle de prédios",
+        "torres",
+        "sudoku de arranha-céus"
+      ],
+      "seoDescription": "Erga torres de alturas diferentes para que os números da borda batam com o que se vê. Já existe pelo menos uma torre construída no começo."
+    }
+  }
+}

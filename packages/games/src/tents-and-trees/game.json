@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "puzzle",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 62,
+  "color": "#24472f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Tents and Trees",
+      "seoTitle": "Tents and Trees: Free Online Camping Logic Puzzle",
+      "index": true,
+      "tagline": "Pitch one tent beside every tree, with no two tents touching each other.",
+      "description": "A camping site with fussy guests. Everyone wants a tree next to the tent and nobody wants a neighbor. The numbers at the edge tell you how many tents belong in each row and column, and that is enough to find the one plan that works.",
+      "howTo": [
+        "Place a tent for every tree, directly beside it: above, below, left or right.",
+        "Tents never touch each other, not even at a corner.",
+        "The numbers at the edge give the tents in each row and column. Tap once for a tent, twice for grass, three times to clear."
+      ],
+      "facts": [
+        "The sites are 6 × 6 with 7 tents, 8 × 8 with 12 and 10 × 10 with 20.",
+        "There are exactly as many tents as trees.",
+        "A tent may stand beside two trees, but it belongs to only one of them.",
+        "A number at the edge fades when its line has the right number of tents."
+      ],
+      "tips": [
+        "Cells that touch no tree can never have a tent. Mark them as grass first.",
+        "A line with a 0 is all grass. A line whose free cells match its number is all tents.",
+        "Once a tent stands, all eight cells around it are grass."
+      ],
+      "stuck": [
+        {
+          "q": "Do I have to show which tent belongs to which tree?",
+          "a": "No. The game only checks that such a match is possible for all of them."
+        },
+        {
+          "q": "A tent turned red. What is wrong?",
+          "a": "It touches another tent, perhaps only at a corner, or there is no tree beside it."
+        }
+      ],
+      "shots": [
+        "An 8 × 8 camping site with the first tents pitched."
+      ],
+      "aliases": [
+        "camping puzzle",
+        "tents puzzle",
+        "tree and tent game"
+      ],
+      "seoDescription": "Pitch one tent beside every tree, with no two tents touching each other. The sites are 6 × 6 with 7 tents, 8 × 8 with 12 and 10 × 10 with 20."
+    },
+    "zh": {
+      "title": "帐篷与树",
+      "seoTitle": "帐篷与树：免费在线玩露营逻辑谜题",
+      "index": true,
+      "tagline": "给每棵树旁边搭一顶帐篷，任何两顶帐篷都不能挨着。",
+      "description": "这片营地的客人很挑剔：人人都想挨着树，谁也不想有邻居。边上的数字告诉你每行每列该有几顶帐篷，靠这些就能找到唯一可行的安排。",
+      "howTo": [
+        "给每棵树配一顶帐篷，必须紧挨着树的上、下、左或右。",
+        "帐篷之间不能相邻，斜角也不行。",
+        "边上的数字是该行或该列的帐篷数。点一下放帐篷，两下标草地，三下清空。"
+      ],
+      "facts": [
+        "营地有 6 × 6（7 顶帐篷）、8 × 8（12 顶）和 10 × 10（20 顶）。",
+        "帐篷和树的数量正好相等。",
+        "一顶帐篷可以挨着两棵树，但只属于其中一棵。",
+        "某行或某列的帐篷数对了，边上的数字会变淡。"
+      ],
+      "tips": [
+        "旁边没有树的格子不可能有帐篷，先标成草地。",
+        "数字是 0 的行全是草地；空格数等于数字的行全是帐篷。",
+        "放好一顶帐篷，它周围八格就都是草地。"
+      ],
+      "stuck": [
+        {
+          "q": "需要标出哪顶帐篷属于哪棵树吗？",
+          "a": "不用。游戏只检查能不能给每棵树都配上一顶。"
+        },
+        {
+          "q": "有顶帐篷变红了，哪里错了？",
+          "a": "它碰到了另一顶帐篷，可能只是斜角相碰，或者旁边没有树。"
+        }
+      ],
+      "shots": [
+        "8 × 8 的营地，已经搭好最初几顶帐篷。"
+      ],
+      "aliases": [
+        "露营谜题",
+        "搭帐篷游戏",
+        "树和帐篷"
+      ],
+      "seoDescription": "给每棵树旁边搭一顶帐篷，任何两顶帐篷都不能挨着。营地有 6 × 6（7 顶帐篷）、8 × 8（12 顶）和 10 × 10（20 顶）。帐篷和树的数量正好相等。一顶帐篷可以挨着两棵树，但只属于其中一棵。"
+    },
+    "ja": {
+      "title": "テントと木",
+      "seoTitle": "テントと木：無料で遊べるキャンプ場のロジックパズル",
+      "index": true,
+      "tagline": "すべての木の隣にテントを1つずつ。テントどうしは隣り合ってはいけません。",
+      "description": "注文の多いお客さんが集まるキャンプ場。みんな木のそばがよくて、隣にほかのテントがあるのは嫌がります。端の数字は、その行や列に張るテントの数。これだけを手がかりに、ただ1つの配置を見つけます。",
+      "howTo": [
+        "木1本につき1つのテントを、木の上下左右のどこかに張ります。",
+        "テントどうしは斜めでも触れてはいけません。",
+        "端の数字はその行や列のテントの数です。1回タップでテント、2回で草地、3回で空に戻ります。"
+      ],
+      "facts": [
+        "キャンプ場は6 × 6でテント7つ、8 × 8で12、10 × 10で20です。",
+        "テントと木の数は必ず同じです。",
+        "1つのテントが2本の木に接することもありますが、どちらか一方のものです。",
+        "行や列のテントの数が合うと、端の数字が薄くなります。"
+      ],
+      "tips": [
+        "木に接していないマスにテントは張れません。先に草地の印を付けましょう。",
+        "0の行はすべて草地。空きマスの数が数字と同じなら、すべてテントです。",
+        "テントを1つ張ったら、周りの8マスは草地です。"
+      ],
+      "stuck": [
+        {
+          "q": "どのテントがどの木のものか示す必要はありますか？",
+          "a": "ありません。すべての木に1つずつ割り当てられるかどうかだけを確認します。"
+        },
+        {
+          "q": "テントが赤くなりました。",
+          "a": "ほかのテントに触れているか（斜めも含みます）、隣に木がありません。"
+        }
+      ],
+      "shots": [
+        "最初のテントを張った8 × 8のキャンプ場。"
+      ],
+      "aliases": [
+        "キャンプパズル",
+        "テントパズル",
+        "木とテント"
+      ],
+      "seoDescription": "すべての木の隣にテントを1つずつ。テントどうしは隣り合ってはいけません。キャンプ場は6 × 6でテント7つ、8 × 8で12、10 × 10で20です。テントと木の数は必ず同じです。"
+    },
+    "es": {
+      "title": "Carpas y árboles",
+      "seoTitle": "Carpas y árboles: puzle de campamento gratis en línea",
+      "index": true,
+      "tagline": "Arma una carpa junto a cada árbol sin que dos carpas se toquen.",
+      "description": "Un campamento con huéspedes exigentes: todos quieren un árbol al lado y nadie quiere vecinos. Los números del borde dicen cuántas carpas van en cada fila y columna, y con eso basta para encontrar el único plano que funciona.",
+      "howTo": [
+        "Coloca una carpa por cada árbol, justo al lado: arriba, abajo, a la izquierda o a la derecha.",
+        "Las carpas nunca se tocan, ni siquiera en una esquina.",
+        "Los números del borde dan las carpas de cada fila y columna. Un toque pone una carpa, dos ponen pasto y tres vacían la casilla."
+      ],
+      "facts": [
+        "Los campamentos son de 6 × 6 con 7 carpas, 8 × 8 con 12 y 10 × 10 con 20.",
+        "Hay exactamente tantas carpas como árboles.",
+        "Una carpa puede estar junto a dos árboles, pero pertenece solo a uno.",
+        "Un número del borde se atenúa cuando su línea tiene las carpas correctas."
+      ],
+      "tips": [
+        "Las casillas que no tocan ningún árbol nunca tienen carpa. Márcalas primero como pasto.",
+        "Una línea con 0 es todo pasto. Si las casillas libres coinciden con el número, todas son carpas.",
+        "Cuando pones una carpa, las ocho casillas de alrededor son pasto."
+      ],
+      "stuck": [
+        {
+          "q": "¿Tengo que indicar qué carpa es de cada árbol?",
+          "a": "No. El juego solo comprueba que esa pareja sea posible para todos."
+        },
+        {
+          "q": "Una carpa se puso roja. ¿Qué está mal?",
+          "a": "Toca otra carpa, quizá solo en una esquina, o no tiene ningún árbol al lado."
+        }
+      ],
+      "shots": [
+        "Un campamento de 8 × 8 con las primeras carpas armadas."
+      ],
+      "aliases": [
+        "puzle de campamento",
+        "tiendas y árboles",
+        "juego de carpas"
+      ],
+      "seoDescription": "Arma una carpa junto a cada árbol sin que dos carpas se toquen. Los campamentos son de 6 × 6 con 7 carpas, 8 × 8 con 12 y 10 × 10 con 20."
+    },
+    "pt": {
+      "title": "Barracas e árvores",
+      "seoTitle": "Barracas e árvores: puzzle de acampamento grátis",
+      "index": true,
+      "tagline": "Monte uma barraca ao lado de cada árvore, sem que duas barracas se encostem.",
+      "description": "Um acampamento de hóspedes exigentes: todos querem uma árvore ao lado e ninguém quer vizinhos. Os números na borda dizem quantas barracas vão em cada linha e coluna, e isso basta para achar o único plano que funciona.",
+      "howTo": [
+        "Coloque uma barraca para cada árvore, bem ao lado: acima, abaixo, à esquerda ou à direita.",
+        "As barracas nunca se encostam, nem mesmo na diagonal.",
+        "Os números na borda dão as barracas de cada linha e coluna. Um toque põe uma barraca, dois põem grama e três limpam a casa."
+      ],
+      "facts": [
+        "Os acampamentos são 6 × 6 com 7 barracas, 8 × 8 com 12 e 10 × 10 com 20.",
+        "Há exatamente tantas barracas quanto árvores.",
+        "Uma barraca pode ficar ao lado de duas árvores, mas pertence a uma só.",
+        "Um número da borda fica apagado quando a linha tem as barracas certas."
+      ],
+      "tips": [
+        "Casas que não encostam em nenhuma árvore nunca têm barraca. Marque-as primeiro como grama.",
+        "Uma linha com 0 é toda de grama. Se as casas livres batem com o número, todas são barracas.",
+        "Quando você monta uma barraca, as oito casas em volta são grama."
+      ],
+      "stuck": [
+        {
+          "q": "Preciso mostrar qual barraca é de qual árvore?",
+          "a": "Não. O jogo só confere se esse par é possível para todas."
+        },
+        {
+          "q": "Uma barraca ficou vermelha. O que está errado?",
+          "a": "Ela encosta em outra barraca, talvez só na diagonal, ou não há árvore ao lado."
+        }
+      ],
+      "shots": [
+        "Um acampamento 8 × 8 com as primeiras barracas montadas."
+      ],
+      "aliases": [
+        "puzzle de acampamento",
+        "tendas e árvores",
+        "jogo de barracas"
+      ],
+      "seoDescription": "Monte uma barraca ao lado de cada árvore, sem que duas barracas se encostem. Os acampamentos são 6 × 6 com 7 barracas, 8 × 8 com 12 e 10 × 10 com 20."
+    }
+  }
+}

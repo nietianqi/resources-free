@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 54,
+  "color": "#2b2440",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Killer Sudoku",
+      "seoTitle": "Killer Sudoku: Play Free Online with Notes and Hints",
+      "index": true,
+      "tagline": "Fill the grid like a sudoku, with dotted cages that tell you what their digits add up to.",
+      "description": "Sudoku with a second language on top. Dotted cages cover the board, and each shows the sum of its digits. Few digits are given, so you work with sums instead: a cage of two cells with a 3 can only hold 1 and 2, and from there the board opens up.",
+      "howTo": [
+        "Every row, every column and every thick box holds each digit once.",
+        "The digits in a dotted cage add up to the small number in its corner, and no digit repeats inside a cage.",
+        "Tap a cell and then a number. Turn on Notes to pencil in several candidates."
+      ],
+      "facts": [
+        "Easy is a 6 × 6 board with boxes of six cells. Medium and hard are full 9 × 9 boards.",
+        "Every board has exactly one solution, which is checked before you see it.",
+        "Cages have up to three cells on easy and medium and up to four on hard.",
+        "A hint fills in one cell, corrects a mistake first if there is one, and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Look for sums with a single answer: 3 is 1 + 2, and 17 is 8 + 9.",
+        "A full row or box adds up to 45 on the big board. Subtract the cages that lie inside it and you know the cell that is left.",
+        "Write down notes for the cages of two cells first. They cross out the most."
+      ],
+      "stuck": [
+        {
+          "q": "My digits look right, but the cage turns red. Why?",
+          "a": "The cage is full and its sum is wrong, or a digit appears twice inside it. Change one of its cells and the red goes away."
+        },
+        {
+          "q": "What is the difference between the dotted and the solid lines?",
+          "a": "Dotted lines show the cages with sums. Solid lines show the boxes of normal sudoku. A cage may reach across several boxes."
+        }
+      ],
+      "shots": [
+        "A 9 × 9 board with cages and the first digits in place."
+      ],
+      "aliases": [
+        "sum sudoku",
+        "sumdoku",
+        "sudoku with cages"
+      ],
+      "seoDescription": "Fill the grid like a sudoku, with dotted cages that tell you what their digits add up to."
+    },
+    "zh": {
+      "title": "杀手数独",
+      "seoTitle": "杀手数独：免费在线玩，带笔记和提示",
+      "index": true,
+      "tagline": "规则和数独一样，再加上虚线框，框里的数字要凑成标出的和。",
+      "description": "在数独之上再加一层线索。棋盘被虚线框分成小块，每块左上角写着里面数字的总和。给出的数字很少，你要靠加法来推：两格的框写着 3，就只能是 1 和 2，局面从这里慢慢打开。",
+      "howTo": [
+        "每行、每列、每个粗线宫里，每个数字各出现一次。",
+        "虚线框里的数字相加，要等于角上的小数字，同一个框里数字不能重复。",
+        "先点格子，再点数字。打开“笔记”可以同时记下几个候选数。"
+      ],
+      "facts": [
+        "简单是 6 × 6 的棋盘，每宫六格；中等和困难是完整的 9 × 9。",
+        "每道题只有一个答案，出题时已经检查过。",
+        "简单和中等的框最多三格，困难最多四格。",
+        "提示会填好一格；如果有填错的，会先改正错误。每次提示加 20 秒。"
+      ],
+      "tips": [
+        "先找只有一种拆法的和：3 是 1 + 2，17 是 8 + 9。",
+        "9 × 9 棋盘上，每行、每宫的总和都是 45。减去完全在里面的框，就能算出剩下的那一格。",
+        "先给两格的框记笔记，它们排除得最多。"
+      ],
+      "stuck": [
+        {
+          "q": "数字看起来没错，为什么整个框变红了？",
+          "a": "说明框已经填满但总和不对，或者框里有重复的数字。改掉其中一格，红色就会消失。"
+        },
+        {
+          "q": "虚线和实线有什么区别？",
+          "a": "虚线是要算总和的框，实线是普通数独的宫。一个虚线框可以跨过好几个宫。"
+        }
+      ],
+      "shots": [
+        "9 × 9 的棋盘，已经填好最初的几个数字。"
+      ],
+      "aliases": [
+        "杀手数独游戏",
+        "和数独",
+        "算式数独"
+      ],
+      "seoDescription": "规则和数独一样，再加上虚线框，框里的数字要凑成标出的和。简单是 6 × 6 的棋盘，每宫六格；中等和困难是完整的 9 × 9。每道题只有一个答案，出题时已经检查过。简单和中等的框最多三格，困难最多四格。"
+    },
+    "ja": {
+      "title": "サムナンプレ",
+      "seoTitle": "サムナンプレ：ヒントとメモ付きで無料で遊べる足し算の数字パズル",
+      "index": true,
+      "tagline": "ナンプレのルールに、合計の数字が書かれた点線の枠が加わったパズルです。",
+      "description": "ナンプレに足し算の手がかりを重ねました。盤は点線の枠に分かれ、左上の小さな数字が枠の中の合計を示します。最初から入っている数字はわずか。2マスで合計3なら入るのは1と2だけ、というところから盤が開けていきます。",
+      "howTo": [
+        "どの行、列、太線のブロックにも、同じ数字は1回だけ入ります。",
+        "点線の枠の数字を足すと、隅の小さな数字になります。枠の中でも同じ数字は使えません。",
+        "マスをタップしてから数字を選びます。「メモ」をオンにすると候補をいくつも書けます。"
+      ],
+      "facts": [
+        "「かんたん」は6 × 6で1ブロック6マス、「ふつう」と「むずかしい」は9 × 9です。",
+        "どの問題も答えは1つだけで、出題前に確認しています。",
+        "枠の大きさは「かんたん」と「ふつう」で3マスまで、「むずかしい」で4マスまでです。",
+        "ヒントは1マスを埋めます。間違いがあれば先に直します。1回につき20秒加算されます。"
+      ],
+      "tips": [
+        "組み合わせが1通りの合計を探しましょう。3は1と2、17は8と9だけです。",
+        "9 × 9では行もブロックも合計45。中に収まる枠を引けば、残ったマスの数字がわかります。",
+        "2マスの枠から先にメモを書くと、候補が一気に減ります。"
+      ],
+      "stuck": [
+        {
+          "q": "正しいはずなのに枠が赤くなります。",
+          "a": "枠が埋まったのに合計が違うか、枠の中で数字が重なっています。どれか1マスを直すと赤が消えます。"
+        },
+        {
+          "q": "点線と太線は何が違いますか？",
+          "a": "点線は合計を出す枠、太線は普通のナンプレのブロックです。1つの枠が複数のブロックにまたがることもあります。"
+        }
+      ],
+      "shots": [
+        "9 × 9の盤に最初の数字が入ったところ。"
+      ],
+      "aliases": [
+        "サム数独",
+        "足し算ナンプレ",
+        "キラーナンプレ"
+      ],
+      "seoDescription": "ナンプレのルールに、合計の数字が書かれた点線の枠が加わったパズルです。「かんたん」は6 × 6で1ブロック6マス、「ふつう」と「むずかしい」は9 × 9です。どの問題も答えは1つだけで、出題前に確認しています。"
+    },
+    "es": {
+      "title": "Sudoku killer",
+      "seoTitle": "Sudoku killer: gratis en línea, con notas y pistas",
+      "index": true,
+      "tagline": "Completa la cuadrícula como un sudoku, con jaulas punteadas que indican cuánto suman sus cifras.",
+      "description": "Un sudoku con una segunda capa de pistas. El tablero está cubierto de jaulas punteadas y cada una muestra la suma de sus cifras. Hay pocos números dados, así que trabajas con sumas: una jaula de dos casillas con un 3 solo puede tener 1 y 2, y desde ahí se abre el resto.",
+      "howTo": [
+        "Cada fila, cada columna y cada caja de línea gruesa contiene cada cifra una sola vez.",
+        "Las cifras de una jaula punteada suman el número pequeño de la esquina y no se repiten dentro de ella.",
+        "Toca una casilla y luego un número. Activa Notas para apuntar varios candidatos."
+      ],
+      "facts": [
+        "El nivel fácil es de 6 × 6 con cajas de seis casillas. El medio y el difícil son tableros completos de 9 × 9.",
+        "Cada tablero tiene una única solución, comprobada antes de mostrártelo.",
+        "Las jaulas tienen hasta tres casillas en fácil y medio, y hasta cuatro en difícil.",
+        "Una pista completa una casilla, corrige primero un error si lo hay y suma 20 segundos a tu tiempo."
+      ],
+      "tips": [
+        "Busca sumas con una sola respuesta: 3 es 1 + 2 y 17 es 8 + 9.",
+        "En el tablero grande, cada fila y cada caja suman 45. Resta las jaulas que están dentro y sabrás la casilla que queda.",
+        "Anota primero las jaulas de dos casillas: son las que más descartan."
+      ],
+      "stuck": [
+        {
+          "q": "Mis cifras parecen correctas, pero la jaula se pone roja. ¿Por qué?",
+          "a": "La jaula está llena y la suma no coincide, o hay una cifra repetida dentro. Cambia una de sus casillas y el rojo desaparece."
+        },
+        {
+          "q": "¿Qué diferencia hay entre las líneas punteadas y las continuas?",
+          "a": "Las punteadas marcan las jaulas con sumas. Las continuas marcan las cajas del sudoku normal. Una jaula puede ocupar varias cajas."
+        }
+      ],
+      "shots": [
+        "Un tablero de 9 × 9 con jaulas y las primeras cifras puestas."
+      ],
+      "aliases": [
+        "sudoku asesino",
+        "sudoku con sumas",
+        "sudoku de jaulas"
+      ],
+      "seoDescription": "Completa la cuadrícula como un sudoku, con jaulas punteadas que indican cuánto suman sus cifras."
+    },
+    "pt": {
+      "title": "Sudoku killer",
+      "seoTitle": "Sudoku killer: grátis online, com notas e dicas",
+      "index": true,
+      "tagline": "Preencha a grade como um sudoku, com gaiolas pontilhadas que dizem quanto somam os números.",
+      "description": "Um sudoku com uma segunda camada de pistas. O tabuleiro é coberto por gaiolas pontilhadas, e cada uma mostra a soma dos seus números. Há poucos números dados, então você trabalha com somas: uma gaiola de duas casas com 3 só pode ter 1 e 2, e a partir daí o resto se abre.",
+      "howTo": [
+        "Cada linha, cada coluna e cada bloco de borda grossa tem cada número uma única vez.",
+        "Os números de uma gaiola pontilhada somam o valor pequeno do canto e não se repetem dentro dela.",
+        "Toque em uma casa e depois em um número. Ative Notas para anotar vários candidatos."
+      ],
+      "facts": [
+        "O nível fácil é 6 × 6 com blocos de seis casas. O médio e o difícil são tabuleiros completos de 9 × 9.",
+        "Cada tabuleiro tem uma única solução, conferida antes de aparecer para você.",
+        "As gaiolas têm até três casas no fácil e no médio, e até quatro no difícil.",
+        "Uma dica preenche uma casa, corrige antes um erro se houver e soma 20 segundos ao seu tempo."
+      ],
+      "tips": [
+        "Procure somas com uma só resposta: 3 é 1 + 2, e 17 é 8 + 9.",
+        "No tabuleiro grande, cada linha e cada bloco somam 45. Subtraia as gaiolas que ficam dentro e você descobre a casa que sobra.",
+        "Anote primeiro as gaiolas de duas casas: são as que mais eliminam."
+      ],
+      "stuck": [
+        {
+          "q": "Meus números parecem certos, mas a gaiola fica vermelha. Por quê?",
+          "a": "A gaiola está cheia e a soma não bate, ou há um número repetido dentro dela. Troque uma das casas e o vermelho some."
+        },
+        {
+          "q": "Qual é a diferença entre as linhas pontilhadas e as contínuas?",
+          "a": "As pontilhadas marcam as gaiolas com somas. As contínuas marcam os blocos do sudoku comum. Uma gaiola pode passar por vários blocos."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 9 × 9 com gaiolas e os primeiros números no lugar."
+      ],
+      "aliases": [
+        "sudoku assassino",
+        "sudoku com somas",
+        "sudoku de gaiolas"
+      ],
+      "seoDescription": "Preencha a grade como um sudoku, com gaiolas pontilhadas que dizem quanto somam os números."
+    }
+  }
+}

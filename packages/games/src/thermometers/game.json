@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "puzzle",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 70,
+  "color": "#4a1f2a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Thermometers",
+      "seoTitle": "Thermometers: Free Online Logic Puzzle with Mercury",
+      "index": true,
+      "tagline": "Warm up the thermometers so every row and column holds the given number of red cells.",
+      "description": "Glass tubes wind across the whole board. The red always rises from the bulb, so a warm tip means that the whole tube is warm. This one rule and the numbers at the edge settle how high each one stands.",
+      "howTo": [
+        "Mark warm cells. In every tube the red starts at the round bulb and has no gaps.",
+        "A thermometer may be empty, full or anything in between.",
+        "The numbers at the edge give the warm cells in each row and column."
+      ],
+      "facts": [
+        "The boards are 5 × 5, 7 × 7 and 9 × 9, and the tubes cover every cell.",
+        "The longest tubes have four cells on easy, five on medium and seven on hard.",
+        "Some boards start with a few cells marked, because the numbers alone would leave two answers.",
+        "Tap once for warm, twice for a × and three times to clear."
+      ],
+      "tips": [
+        "A × on a cell means that the rest of the tube up to the tip is cold too.",
+        "If a line needs almost all of its cells, look at the bulbs in it. They are nearly always warm.",
+        "In a line with a small number, a long tube lying along it can only be warm at its bulb end."
+      ],
+      "stuck": [
+        {
+          "q": "How do I tell where a tube begins?",
+          "a": "The thick round end is the bulb. The red always starts there, whichever way the tube turns."
+        },
+        {
+          "q": "Why is my warm cell red all over?",
+          "a": "Somewhere between it and the bulb is a cell marked with a ×. The red cannot jump over it."
+        }
+      ],
+      "shots": [
+        "A 7 × 7 board with several warm tubes."
+      ],
+      "aliases": [
+        "thermometer puzzle",
+        "mercury puzzle",
+        "temperature puzzle"
+      ],
+      "seoDescription": "Warm up the thermometers so every row and column holds the given number of red cells. The boards are 5 × 5, 7 × 7 and 9 × 9, and the tubes cover every cell."
+    },
+    "zh": {
+      "title": "温度计",
+      "seoTitle": "温度计：免费在线玩水银柱推理谜题",
+      "index": true,
+      "tagline": "给温度计升温，让每行每列的红色格数等于给出的数字。",
+      "description": "玻璃管弯弯曲曲地铺满整个棋盘。红色总是从圆球开始往上升，所以顶端是热的，整根管就都是热的。靠这一条规则和边上的数字，就能确定每根升到哪里。",
+      "howTo": [
+        "标出热的格子。每根管里，红色从圆球开始，中间不能断。",
+        "温度计可以是空的、满的，或者只升到一半。",
+        "边上的数字是该行或该列热的格数。"
+      ],
+      "facts": [
+        "棋盘有 5 × 5、7 × 7 和 9 × 9，玻璃管铺满每一格。",
+        "最长的管：简单四格，中等五格，困难七格。",
+        "有些棋盘一开始就标好几格，因为只靠数字会有两种答案。",
+        "点一下是热，两下打 ×，三下清空。"
+      ],
+      "tips": [
+        "一格打了 ×，从它到顶端的部分也都是冷的。",
+        "如果某行几乎全是热的，先看这一行里的圆球，它们多半是热的。",
+        "数字很小的行里，顺着这一行躺着的长管只可能在圆球那头是热的。"
+      ],
+      "stuck": [
+        {
+          "q": "怎么看出管子从哪里开始？",
+          "a": "又粗又圆的一头是圆球。不管管子怎么拐弯，红色都从那里开始。"
+        },
+        {
+          "q": "为什么我标的热格整格变红了？",
+          "a": "在它和圆球之间有一格打了 ×，红色不能跳过去。"
+        }
+      ],
+      "shots": [
+        "7 × 7 的棋盘，有几根已经升温的管子。"
+      ],
+      "aliases": [
+        "温度计谜题",
+        "水银柱游戏",
+        "温度推理"
+      ],
+      "seoDescription": "给温度计升温，让每行每列的红色格数等于给出的数字。棋盘有 5 × 5、7 × 7 和 9 × 9，玻璃管铺满每一格。最长的管：简单四格，中等五格，困难七格。有些棋盘一开始就标好几格，因为只靠数字会有两种答案。"
+    },
+    "ja": {
+      "title": "温度計パズル",
+      "seoTitle": "温度計パズル：無料で遊べるロジックパズル",
+      "index": true,
+      "tagline": "どの行と列も数字どおりの赤いマスになるように、温度計を温めましょう。",
+      "description": "ガラスの管が盤いっぱいに曲がりくねっています。赤い液は必ず丸い球から上がるので、先端が赤ければ管全体が赤。このルールと端の数字だけで、それぞれの高さが決まります。",
+      "howTo": [
+        "温かいマスに印を付けます。赤は丸い球から始まり、途中で途切れません。",
+        "温度計は空でも、満タンでも、途中まででもかまいません。",
+        "端の数字は、その行や列の温かいマスの数です。"
+      ],
+      "facts": [
+        "盤は5 × 5、7 × 7、9 × 9で、すべてのマスに管が通っています。",
+        "いちばん長い管は「かんたん」で4マス、「ふつう」で5マス、「むずかしい」で7マスです。",
+        "数字だけでは答えが決まらない盤では、最初からいくつか印が付いています。",
+        "1回タップで温かい、2回で×、3回で空に戻ります。"
+      ],
+      "tips": [
+        "×を付けたら、そこから先端までもすべて冷たいマスです。",
+        "ほとんどのマスが温かい行では、その中の球に注目。たいてい温かいマスです。",
+        "数字の小さい行に沿って長い管があるときは、温かいのは球に近い側だけです。"
+      ],
+      "stuck": [
+        {
+          "q": "管の始まりはどこですか？",
+          "a": "太くて丸い方が球です。管がどう曲がっていても、赤はそこから始まります。"
+        },
+        {
+          "q": "温かいマス全体が赤い背景になりました。",
+          "a": "球との間に×を付けたマスがあります。赤は飛び越えられません。"
+        }
+      ],
+      "shots": [
+        "何本かの管が温まった7 × 7の盤。"
+      ],
+      "aliases": [
+        "体温計パズル",
+        "水銀パズル",
+        "温度ロジック"
+      ],
+      "seoDescription": "どの行と列も数字どおりの赤いマスになるように、温度計を温めましょう。盤は5 × 5、7 × 7、9 × 9で、すべてのマスに管が通っています。数字だけでは答えが決まらない盤では、最初からいくつか印が付いています。"
+    },
+    "es": {
+      "title": "Termómetros",
+      "seoTitle": "Termómetros: puzle de lógica gratis en línea",
+      "index": true,
+      "tagline": "Calienta los termómetros para que cada fila y columna tenga las casillas rojas indicadas.",
+      "description": "Los tubos de vidrio serpentean por todo el tablero. El rojo siempre sube desde el bulbo, así que una punta caliente significa que todo el tubo lo está. Con esa regla y los números del borde se decide la altura de cada uno.",
+      "howTo": [
+        "Marca las casillas calientes. En cada tubo el rojo empieza en el bulbo redondo y no tiene huecos.",
+        "Un termómetro puede estar vacío, lleno o a medias.",
+        "Los números del borde dan las casillas calientes de cada fila y columna."
+      ],
+      "facts": [
+        "Los tableros son de 5 × 5, 7 × 7 y 9 × 9, y los tubos cubren todas las casillas.",
+        "Los tubos más largos tienen cuatro casillas en fácil, cinco en medio y siete en difícil.",
+        "Algunos tableros empiezan con casillas marcadas, porque los números solos dejarían dos respuestas.",
+        "Un toque la calienta, dos ponen una × y tres la vacían."
+      ],
+      "tips": [
+        "Una × en una casilla significa que el resto del tubo hasta la punta también está frío.",
+        "Si una línea necesita casi todas sus casillas, mira los bulbos que contiene: casi siempre están calientes.",
+        "En una línea con un número pequeño, un tubo largo acostado en ella solo puede estar caliente por el lado del bulbo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo sé dónde empieza un tubo?",
+          "a": "El extremo grueso y redondo es el bulbo. El rojo siempre empieza ahí, gire como gire el tubo."
+        },
+        {
+          "q": "¿Por qué mi casilla caliente se pone toda roja?",
+          "a": "Entre ella y el bulbo hay una casilla marcada con ×. El rojo no puede saltarla."
+        }
+      ],
+      "shots": [
+        "Un tablero de 7 × 7 con varios tubos calientes."
+      ],
+      "aliases": [
+        "puzle de termómetros",
+        "puzle de mercurio",
+        "puzle de temperatura"
+      ],
+      "seoDescription": "Calienta los termómetros para que cada fila y columna tenga las casillas rojas indicadas. Un toque la calienta, dos ponen una × y tres la vacían."
+    },
+    "pt": {
+      "title": "Termômetros",
+      "seoTitle": "Termômetros: puzzle de lógica grátis online",
+      "index": true,
+      "tagline": "Aqueça os termômetros para que cada linha e coluna tenha as casas vermelhas indicadas.",
+      "description": "Tubos de vidro serpenteiam por todo o tabuleiro. O vermelho sempre sobe a partir do bulbo, então uma ponta quente significa que o tubo inteiro está quente. Com essa regra e os números da borda se decide a altura de cada um.",
+      "howTo": [
+        "Marque as casas quentes. Em cada tubo o vermelho começa no bulbo redondo e não tem falhas.",
+        "Um termômetro pode estar vazio, cheio ou pela metade.",
+        "Os números da borda dão as casas quentes de cada linha e coluna."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 7 × 7 e 9 × 9 casas, e os tubos cobrem todas elas.",
+        "Os tubos mais longos têm quatro casas no fácil, cinco no médio e sete no difícil.",
+        "Alguns tabuleiros começam com casas marcadas, porque só os números deixariam duas respostas.",
+        "Um toque aquece, dois põem um × e três limpam a casa."
+      ],
+      "tips": [
+        "Um × em uma casa significa que o resto do tubo até a ponta também está frio.",
+        "Se uma linha precisa de quase todas as casas, olhe os bulbos nela: quase sempre estão quentes.",
+        "Em uma linha de número pequeno, um tubo longo deitado nela só pode estar quente do lado do bulbo."
+      ],
+      "stuck": [
+        {
+          "q": "Como sei onde um tubo começa?",
+          "a": "A ponta grossa e redonda é o bulbo. O vermelho sempre começa ali, seja qual for a curva do tubo."
+        },
+        {
+          "q": "Por que minha casa quente ficou toda vermelha?",
+          "a": "Entre ela e o bulbo há uma casa marcada com ×. O vermelho não pode pular por cima dela."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 7 × 7 com vários tubos quentes."
+      ],
+      "aliases": [
+        "puzzle de termômetros",
+        "puzzle de mercúrio",
+        "puzzle de temperatura"
+      ],
+      "seoDescription": "Aqueça os termômetros para que cada linha e coluna tenha as casas vermelhas indicadas. Um toque aquece, dois põem um × e três limpam a casa."
+    }
+  }
+}

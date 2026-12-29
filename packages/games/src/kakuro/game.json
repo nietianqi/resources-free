@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 59,
+  "color": "#26323a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Kakuro",
+      "seoTitle": "Kakuro: Free Online Cross Sums with Notes and Hints",
+      "index": true,
+      "tagline": "A crossword made of sums: fill each run with different digits that add up to its clue.",
+      "description": "It looks like a crossword, but the clues are numbers. Every line of white cells has a total in the black cell before it, and you find digits from 1 to 9 that reach it without repeating. Where two lines cross, both have to agree.",
+      "howTo": [
+        "Fill the white cells with digits from 1 to 9.",
+        "The number at the start of a run is its sum. The upper right one belongs to the row, the lower left one to the column.",
+        "No digit appears twice in the same run."
+      ],
+      "facts": [
+        "The boards have 5 × 5, 6 × 6 and 8 × 8 cells inside the frame, and some of them are black.",
+        "Runs have at most three cells on easy, four on medium and five on hard.",
+        "A few digits may be filled in at the start, just enough to leave one solution.",
+        "A run turns red when a digit repeats or when its sum can no longer be right."
+      ],
+      "tips": [
+        "Learn the sums with only one answer: 3, 4, 16 and 17 for two cells, 6, 7, 23 and 24 for three.",
+        "Start where two of those cross. Often only one digit belongs to both.",
+        "In long runs, ask which digit is missing instead of which are there."
+      ],
+      "stuck": [
+        {
+          "q": "Can a digit repeat in the same row?",
+          "a": "Yes, if a black cell stands between the two. The rule covers each unbroken run only."
+        },
+        {
+          "q": "How is this different from sudoku?",
+          "a": "There are no boxes and no fixed set of digits. Each run uses any digits that reach its sum, and the crossings do the rest."
+        }
+      ],
+      "shots": [
+        "A board with diagonal clue cells and the first runs filled."
+      ],
+      "aliases": [
+        "cross sums",
+        "number crossword",
+        "sum crossword"
+      ],
+      "seoDescription": "A crossword made of sums: fill each run with different digits that add up to its clue. Runs have at most three cells on easy, four on medium and five on hard."
+    },
+    "zh": {
+      "title": "数和谜题",
+      "seoTitle": "数和谜题：免费在线玩数字版填字游戏",
+      "index": true,
+      "tagline": "用加法做的填字游戏：每一段填入不同的数字，加起来等于提示的和。",
+      "description": "看起来像填字游戏，但提示是数字。每一段白格前面的黑格里写着总和，你要用 1 到 9 填出这个和，而且不能重复。两段交叉的地方，必须同时满足两边。",
+      "howTo": [
+        "在白格里填入 1 到 9。",
+        "每段开头的数字是这一段的和。右上角的管横行，左下角的管竖列。",
+        "同一段里不能有重复的数字。"
+      ],
+      "facts": [
+        "边框以内的棋盘是 5 × 5、6 × 6 和 8 × 8，其中有一些黑格。",
+        "每段最多几格：简单三格，中等四格，困难五格。",
+        "开局可能先填好几个数字，刚好保证只有一个答案。",
+        "有重复数字，或者总和不可能再凑对时，这一段会变红。"
+      ],
+      "tips": [
+        "记住只有一种拆法的和：两格的 3、4、16、17，三格的 6、7、23、24。",
+        "从这样的两段交叉处开始，往往只有一个数字同时属于两边。",
+        "很长的段，想“缺哪个数字”比想“有哪些数字”更快。"
+      ],
+      "stuck": [
+        {
+          "q": "同一行里数字可以重复吗？",
+          "a": "可以，只要中间隔着黑格。规则只管每一段连续的白格。"
+        },
+        {
+          "q": "它和数独有什么不同？",
+          "a": "没有宫，也没有固定的一组数字。每段只要凑出总和就行，靠交叉的地方来确定答案。"
+        }
+      ],
+      "shots": [
+        "带斜线提示格的棋盘，已经填好最初几段。"
+      ],
+      "aliases": [
+        "数字填字",
+        "加法填字",
+        "数谜"
+      ],
+      "seoDescription": "用加法做的填字游戏：每一段填入不同的数字，加起来等于提示的和。边框以内的棋盘是 5 × 5、6 × 6 和 8 × 8，其中有一些黑格。每段最多几格：简单三格，中等四格，困难五格。"
+    },
+    "ja": {
+      "title": "足し算クロス",
+      "seoTitle": "足し算クロス：無料で遊べる数字のクロスワード",
+      "index": true,
+      "tagline": "足し算で作るクロスワード。並びごとに、違う数字で合計を作りましょう。",
+      "description": "見た目はクロスワード、手がかりは数字です。白いマスの並びの手前にある黒いマスに合計が書かれていて、1から9までの数字を重ならないように入れてその合計を作ります。2つの並びが交わるマスは、両方に合わなければなりません。",
+      "howTo": [
+        "白いマスに1から9の数字を入れます。",
+        "並びの始まりにある数字がその合計です。右上は横の並び、左下は縦の並びのものです。",
+        "1つの並びの中で同じ数字は使えません。"
+      ],
+      "facts": [
+        "枠の内側は5 × 5、6 × 6、8 × 8で、その一部が黒いマスです。",
+        "1つの並びは「かんたん」で3マス、「ふつう」で4マス、「むずかしい」で5マスまでです。",
+        "答えが1つに決まるように、最初からいくつか数字が入っていることがあります。",
+        "数字が重なったり、もう合計に届かなくなったりすると、その並びが赤くなります。"
+      ],
+      "tips": [
+        "組み合わせが1通りの合計を覚えましょう。2マスなら3、4、16、17、3マスなら6、7、23、24です。",
+        "そうした並びが交わるところから始めます。両方に入る数字は1つだけのことが多いです。",
+        "長い並びでは、入る数字より「入らない数字」を考えると早く解けます。"
+      ],
+      "stuck": [
+        {
+          "q": "同じ行に同じ数字が出てもいいですか？",
+          "a": "間に黒いマスがあればかまいません。ルールは途切れない1つの並びだけに当てはまります。"
+        },
+        {
+          "q": "ナンプレとの違いは？",
+          "a": "ブロックがなく、使う数字も決まっていません。合計さえ合えばよく、交わるマスが答えを絞ってくれます。"
+        }
+      ],
+      "shots": [
+        "斜め線の手がかりマスと、最初の並びが埋まった盤。"
+      ],
+      "aliases": [
+        "加算クロス",
+        "数字クロスワード",
+        "合計パズル"
+      ],
+      "seoDescription": "足し算で作るクロスワード。並びごとに、違う数字で合計を作りましょう。枠の内側は5 × 5、6 × 6、8 × 8で、その一部が黒いマスです。答えが1つに決まるように、最初からいくつか数字が入っていることがあります。"
+    },
+    "es": {
+      "title": "Kakuro",
+      "seoTitle": "Kakuro: crucigrama de sumas gratis, con notas y pistas",
+      "index": true,
+      "tagline": "Un crucigrama hecho de sumas: completa cada tramo con cifras distintas que den su total.",
+      "description": "Parece un crucigrama, pero las pistas son números. Cada línea de casillas blancas tiene su total en la casilla negra anterior, y tú buscas cifras del 1 al 9 que lo alcancen sin repetirse. Donde se cruzan dos líneas, ambas deben cumplirse.",
+      "howTo": [
+        "Completa las casillas blancas con cifras del 1 al 9.",
+        "El número al inicio de un tramo es su suma. El de arriba a la derecha es de la fila y el de abajo a la izquierda, de la columna.",
+        "Ninguna cifra aparece dos veces en el mismo tramo."
+      ],
+      "facts": [
+        "Los tableros tienen 5 × 5, 6 × 6 y 8 × 8 casillas dentro del marco, y algunas son negras.",
+        "Los tramos tienen como máximo tres casillas en fácil, cuatro en medio y cinco en difícil.",
+        "Puede haber algunas cifras puestas al inicio, las justas para dejar una sola solución.",
+        "Un tramo se pone rojo cuando se repite una cifra o cuando la suma ya no puede ser correcta."
+      ],
+      "tips": [
+        "Aprende las sumas con una sola respuesta: 3, 4, 16 y 17 para dos casillas; 6, 7, 23 y 24 para tres.",
+        "Empieza donde se cruzan dos de ellas. A menudo solo una cifra pertenece a ambas.",
+        "En tramos largos, piensa qué cifra falta en lugar de cuáles están."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puede repetirse una cifra en la misma fila?",
+          "a": "Sí, si hay una casilla negra entre las dos. La regla solo vale para cada tramo sin cortes."
+        },
+        {
+          "q": "¿En qué se diferencia del sudoku?",
+          "a": "No hay cajas ni un conjunto fijo de cifras. Cada tramo usa las que den su suma, y los cruces hacen el resto."
+        }
+      ],
+      "shots": [
+        "Un tablero con casillas de pista en diagonal y los primeros tramos completos."
+      ],
+      "aliases": [
+        "sumas cruzadas",
+        "crucigrama numérico",
+        "crucigrama de números"
+      ],
+      "seoDescription": "Un crucigrama hecho de sumas: completa cada tramo con cifras distintas que den su total."
+    },
+    "pt": {
+      "title": "Kakuro",
+      "seoTitle": "Kakuro: palavras cruzadas de somas, grátis e com dicas",
+      "index": true,
+      "tagline": "Palavras cruzadas feitas de somas: preencha cada trecho com números diferentes que deem o total.",
+      "description": "Parece um jogo de palavras cruzadas, mas as pistas são números. Cada linha de casas brancas tem o total na casa preta anterior, e você procura números de 1 a 9 que cheguem a ele sem repetir. Onde duas linhas se cruzam, as duas precisam estar certas.",
+      "howTo": [
+        "Preencha as casas brancas com números de 1 a 9.",
+        "O número no início de um trecho é a soma dele. O de cima, à direita, é da linha; o de baixo, à esquerda, é da coluna.",
+        "Nenhum número aparece duas vezes no mesmo trecho."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 6 × 6 e 8 × 8 casas dentro da moldura, e algumas são pretas.",
+        "Os trechos têm no máximo três casas no fácil, quatro no médio e cinco no difícil.",
+        "Alguns números podem vir preenchidos, só o bastante para haver uma única solução.",
+        "Um trecho fica vermelho quando um número se repete ou quando a soma já não pode dar certo."
+      ],
+      "tips": [
+        "Aprenda as somas com uma só resposta: 3, 4, 16 e 17 para duas casas; 6, 7, 23 e 24 para três.",
+        "Comece onde duas delas se cruzam. Muitas vezes só um número pertence às duas.",
+        "Em trechos longos, pense em qual número falta em vez de quais estão lá."
+      ],
+      "stuck": [
+        {
+          "q": "Um número pode se repetir na mesma linha?",
+          "a": "Sim, se houver uma casa preta entre os dois. A regra vale só para cada trecho sem interrupção."
+        },
+        {
+          "q": "Qual é a diferença para o sudoku?",
+          "a": "Não há blocos nem um conjunto fixo de números. Cada trecho usa os que derem a soma, e os cruzamentos fazem o resto."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro com casas de pista na diagonal e os primeiros trechos preenchidos."
+      ],
+      "aliases": [
+        "somas cruzadas",
+        "cruzadas numéricas",
+        "cruzadinha de números"
+      ],
+      "seoDescription": "Palavras cruzadas feitas de somas: preencha cada trecho com números diferentes que deem o total."
+    }
+  }
+}

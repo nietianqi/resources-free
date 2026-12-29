@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 57,
+  "color": "#1f3a2d",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Futoshiki",
+      "seoTitle": "Futoshiki: Free Online Greater-Than Number Puzzle",
+      "index": true,
+      "tagline": "Place the digits so every row, every column and every greater-than sign is right.",
+      "description": "Hardly any digits, but plenty of small arrows between the cells. Each arrow points at the smaller neighbor. Follow a chain of them across the board and you often know both of its ends before you have written down a single number.",
+      "howTo": [
+        "Use the digits from 1 up to the width of the board, each once in every row and column.",
+        "A sign between two cells points at the smaller digit.",
+        "Tap a cell, then a number. Use Notes for digits you are not sure about."
+      ],
+      "facts": [
+        "The boards are 4 × 4 with 6 signs, 5 × 5 with 12 signs and 6 × 6 with 19 signs.",
+        "At least two digits are given at the start, more when the signs alone leave two answers.",
+        "Both digits beside a sign turn red when they break it.",
+        "Your best time is kept for each level separately."
+      ],
+      "tips": [
+        "A cell that is smaller than a neighbor can never hold the highest digit, and one that is larger can never be 1.",
+        "Find the longest chain of signs. Four cells in a chain on a 5 × 5 board leave only two choices for each.",
+        "Then look at the row with the most digits and see where the missing ones still fit."
+      ],
+      "stuck": [
+        {
+          "q": "Which way does the sign point?",
+          "a": "The narrow tip points at the smaller digit, the open side at the larger one, as in 2 < 5."
+        },
+        {
+          "q": "Do neighbors without a sign have a rule?",
+          "a": "No. They only have to differ because they share a row or a column."
+        }
+      ],
+      "shots": [
+        "A 5 × 5 board with greater-than signs between the cells."
+      ],
+      "aliases": [
+        "greater than puzzle",
+        "more or less puzzle",
+        "inequality puzzle"
+      ],
+      "seoDescription": "Place the digits so every row, every column and every greater-than sign is right. Both digits beside a sign turn red when they break it."
+    },
+    "zh": {
+      "title": "不等式数独",
+      "seoTitle": "不等式数独：免费在线玩大于小于号谜题",
+      "index": true,
+      "tagline": "填入数字，让每行、每列和每个大于小于号都成立。",
+      "description": "数字给得很少，格子之间却有许多小箭头，每个都指向较小的那一格。顺着一串箭头看过去，往往一个数字都还没写，就已经知道两头是什么了。",
+      "howTo": [
+        "使用从 1 到棋盘边长的数字，每行每列各出现一次。",
+        "两格之间的符号，尖端指向较小的数字。",
+        "点格子，再点数字。拿不准的先记在“笔记”里。"
+      ],
+      "facts": [
+        "棋盘有 4 × 4（6 个符号）、5 × 5（12 个）和 6 × 6（19 个）。",
+        "开局至少给出两个数字；如果只靠符号会有两种答案，就会多给几个。",
+        "符号两边的数字不成立时，两格都会变红。",
+        "每个难度分别记录最快用时。"
+      ],
+      "tips": [
+        "比邻格小的格子不可能是最大的数字，比邻格大的格子不可能是 1。",
+        "找出最长的一串符号。5 × 5 棋盘上连着四格的话，每格只剩两种可能。",
+        "然后看数字最多的那一行，缺的数字还能放在哪里。"
+      ],
+      "stuck": [
+        {
+          "q": "符号是朝哪边的？",
+          "a": "尖的一头指向小的数字，开口的一头朝向大的，就像 2 < 5。"
+        },
+        {
+          "q": "没有符号的相邻格有要求吗？",
+          "a": "没有。只是因为在同一行或同一列，所以不能相同。"
+        }
+      ],
+      "shots": [
+        "5 × 5 的棋盘，格子之间有大于小于号。"
+      ],
+      "aliases": [
+        "大于小于数独",
+        "不等号谜题",
+        "比大小数独"
+      ],
+      "seoDescription": "填入数字，让每行、每列和每个大于小于号都成立。棋盘有 4 × 4（6 个符号）、5 × 5（12 个）和 6 × 6（19 个）。开局至少给出两个数字；如果只靠符号会有两种答案，就会多给几个。每个难度分别记录最快用时。"
+    },
+    "ja": {
+      "title": "不等号パズル",
+      "seoTitle": "不等号パズル：無料で遊べる大小くらべの数字パズル",
+      "index": true,
+      "tagline": "行と列、そして不等号がすべて正しくなるように数字を入れましょう。",
+      "description": "最初の数字はほとんどなく、代わりにマスの間に小さな不等号が並びます。どれもとがった方が小さい数字。不等号のつながりをたどると、数字を1つも書かないうちに両端がわかることもよくあります。",
+      "howTo": [
+        "1から盤の幅までの数字を、各行と各列に1回ずつ入れます。",
+        "マスの間の記号は、とがった方に小さい数字が入ります。",
+        "マスをタップして数字を選びます。迷ったら「メモ」に書いておきましょう。"
+      ],
+      "facts": [
+        "盤は4 × 4で記号6個、5 × 5で12個、6 × 6で19個です。",
+        "最初の数字は2つ以上。記号だけで答えが決まらないときは、もう少し多く入ります。",
+        "不等号に合わない2つの数字は赤くなります。",
+        "ベストタイムは難易度ごとに記録されます。"
+      ],
+      "tips": [
+        "隣より小さいマスに最大の数字は入らず、隣より大きいマスに1は入りません。",
+        "いちばん長い不等号のつながりを探しましょう。5 × 5で4マス続けば、どのマスも候補は2つだけです。",
+        "次に数字の多い行を見て、残りの数字が入る場所を考えます。"
+      ],
+      "stuck": [
+        {
+          "q": "不等号の向きはどう見ればいいですか？",
+          "a": "とがった方が小さい数字、開いた方が大きい数字です。2 < 5 と同じです。"
+        },
+        {
+          "q": "記号のない隣どうしにもルールはありますか？",
+          "a": "ありません。同じ行や列にあるので、違う数字になるだけです。"
+        }
+      ],
+      "shots": [
+        "マスの間に不等号が並ぶ5 × 5の盤。"
+      ],
+      "aliases": [
+        "不等号ナンプレ",
+        "大小パズル",
+        "不等式パズル"
+      ],
+      "seoDescription": "行と列、そして不等号がすべて正しくなるように数字を入れましょう。盤は4 × 4で記号6個、5 × 5で12個、6 × 6で19個です。最初の数字は2つ以上。記号だけで答えが決まらないときは、もう少し多く入ります。"
+    },
+    "es": {
+      "title": "Futoshiki",
+      "seoTitle": "Futoshiki: puzle gratis de mayor y menor con números",
+      "index": true,
+      "tagline": "Coloca las cifras para que se cumplan cada fila, cada columna y cada signo de mayor o menor.",
+      "description": "Casi no hay cifras, pero sí muchas flechitas entre las casillas, y cada una apunta al vecino menor. Sigue una cadena por el tablero y muchas veces sabrás sus dos extremos antes de haber escrito un solo número.",
+      "howTo": [
+        "Usa las cifras del 1 hasta el ancho del tablero, una vez en cada fila y columna.",
+        "El signo entre dos casillas apunta a la cifra menor.",
+        "Toca una casilla y luego un número. Usa Notas para lo que no tengas claro."
+      ],
+      "facts": [
+        "Los tableros son de 4 × 4 con 6 signos, 5 × 5 con 12 y 6 × 6 con 19.",
+        "Al principio hay al menos dos cifras dadas, y más si los signos solos dejan dos respuestas.",
+        "Las dos cifras junto a un signo se ponen rojas cuando no lo cumplen.",
+        "Tu mejor tiempo se guarda por separado en cada nivel."
+      ],
+      "tips": [
+        "Una casilla menor que un vecino nunca lleva la cifra más alta, y una mayor nunca lleva el 1.",
+        "Busca la cadena de signos más larga. Cuatro casillas seguidas en un tablero de 5 × 5 dejan solo dos opciones en cada una.",
+        "Después mira la fila con más cifras y dónde caben las que faltan."
+      ],
+      "stuck": [
+        {
+          "q": "¿Hacia dónde apunta el signo?",
+          "a": "La punta señala la cifra menor y el lado abierto la mayor, como en 2 < 5."
+        },
+        {
+          "q": "¿Las casillas vecinas sin signo tienen alguna regla?",
+          "a": "No. Solo deben ser distintas porque comparten fila o columna."
+        }
+      ],
+      "shots": [
+        "Un tablero de 5 × 5 con signos de mayor y menor entre las casillas."
+      ],
+      "aliases": [
+        "puzle de desigualdades",
+        "mayor que menor que",
+        "sudoku de desigualdad"
+      ],
+      "seoDescription": "Coloca las cifras para que se cumplan cada fila, cada columna y cada signo de mayor o menor. Tu mejor tiempo se guarda por separado en cada nivel."
+    },
+    "pt": {
+      "title": "Futoshiki",
+      "seoTitle": "Futoshiki: puzzle grátis de maior e menor com números",
+      "index": true,
+      "tagline": "Coloque os números para que cada linha, cada coluna e cada sinal de maior ou menor fique certo.",
+      "description": "Quase não há números, mas há muitas setinhas entre as casas, e cada uma aponta para o vizinho menor. Siga uma sequência delas pelo tabuleiro e muitas vezes você saberá as duas pontas antes de escrever um único número.",
+      "howTo": [
+        "Use os números de 1 até a largura do tabuleiro, uma vez em cada linha e coluna.",
+        "O sinal entre duas casas aponta para o número menor.",
+        "Toque em uma casa e depois em um número. Use Notas para o que ainda não tem certeza."
+      ],
+      "facts": [
+        "Os tabuleiros são 4 × 4 com 6 sinais, 5 × 5 com 12 e 6 × 6 com 19.",
+        "No começo há pelo menos dois números dados, e mais quando só os sinais deixam duas respostas.",
+        "Os dois números ao lado de um sinal ficam vermelhos quando não o respeitam.",
+        "O melhor tempo é guardado separadamente em cada nível."
+      ],
+      "tips": [
+        "Uma casa menor que um vizinho nunca tem o número mais alto, e uma maior nunca tem o 1.",
+        "Procure a sequência de sinais mais longa. Quatro casas seguidas em um tabuleiro 5 × 5 deixam só duas opções em cada uma.",
+        "Depois olhe a linha com mais números e veja onde cabem os que faltam."
+      ],
+      "stuck": [
+        {
+          "q": "Para que lado o sinal aponta?",
+          "a": "A ponta fina mostra o número menor e o lado aberto o maior, como em 2 < 5."
+        },
+        {
+          "q": "Casas vizinhas sem sinal têm alguma regra?",
+          "a": "Não. Só precisam ser diferentes porque estão na mesma linha ou coluna."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 5 × 5 com sinais de maior e menor entre as casas."
+      ],
+      "aliases": [
+        "puzzle de desigualdades",
+        "maior que menor que",
+        "sudoku de desigualdade"
+      ],
+      "seoDescription": "Coloque os números para que cada linha, cada coluna e cada sinal de maior ou menor fique certo. O melhor tempo é guardado separadamente em cada nível."
+    }
+  }
+}

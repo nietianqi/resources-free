@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 71,
+  "color": "#20433c",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Number Path",
+      "seoTitle": "Number Path: Free Online Counting Path Puzzle",
+      "index": true,
+      "tagline": "Connect 1 to the last number by a path that steps to a neighboring cell each time.",
+      "description": "A long walk across the whole board, one number at a time. Some of the steps are given, and between them you look for the only way that leaves no cell empty. Diagonal steps are allowed, and that makes it trickier than it sounds.",
+      "howTo": [
+        "Fill the board with all numbers from 1 to the last one. Each appears once.",
+        "Every number touches the next one, side by side or at a corner.",
+        "Tap an empty cell to place the number shown at the top. Tap a number to go on from there."
+      ],
+      "facts": [
+        "The boards are 5 × 5, 6 × 6 and 7 × 7, so the path ends at 25, 36 or 49.",
+        "The first and the last number are always given and shine in yellow.",
+        "Easy gives at least 9 numbers, medium at least 11 and hard at least 13.",
+        "A line joins numbers that touch and follow each other, so you see the path grow."
+      ],
+      "tips": [
+        "Look for two given numbers that are close in value. Between 7 and 9 the 8 must touch both.",
+        "Corners have only three neighbors. Ask early how the path gets in and out.",
+        "Work backwards as well: tap a high number to see where its neighbors can be."
+      ],
+      "stuck": [
+        {
+          "q": "How do I place a number from the middle of the path?",
+          "a": "Tap the number before it. The next missing number after it appears at the top, and an empty cell takes it."
+        },
+        {
+          "q": "How do I take a number away?",
+          "a": "Tap it and press Erase, or use Undo. The numbers from the start cannot be removed."
+        }
+      ],
+      "shots": [
+        "A 6 × 6 board with several parts of the path joined."
+      ],
+      "aliases": [
+        "number trail",
+        "number snake",
+        "connect the numbers in order"
+      ],
+      "seoDescription": "Connect 1 to the last number by a path that steps to a neighboring cell each time. The boards are 5 × 5, 6 × 6 and 7 × 7, so the path ends at 25, 36 or 49."
+    },
+    "zh": {
+      "title": "数字之路",
+      "seoTitle": "数字之路：免费在线玩连续数字路径谜题",
+      "index": true,
+      "tagline": "从 1 走到最后一个数字，每一步都走到相邻的格子。",
+      "description": "一条走遍整个棋盘的长路，一次一个数字。有些脚步已经给出，你要在它们之间找到唯一一条不留空格的路。可以斜着走，所以比听起来难。",
+      "howTo": [
+        "用 1 到最后一个数字填满棋盘，每个只出现一次。",
+        "每个数字都要和下一个相邻，上下左右或斜角都可以。",
+        "点空格，会填入上方显示的数字；点一个数字，就从它接着往下填。"
+      ],
+      "facts": [
+        "棋盘有 5 × 5、6 × 6 和 7 × 7，路的终点分别是 25、36 和 49。",
+        "第一个和最后一个数字总会给出，用黄色显示。",
+        "给出的数字：简单至少 9 个，中等至少 11 个，困难至少 13 个。",
+        "相邻而且连续的数字之间会画出一条线，能看到路一点点变长。"
+      ],
+      "tips": [
+        "找两个数值接近的已知数字。7 和 9 之间的 8 一定同时挨着它们。",
+        "角落只有三个邻格，早点想好路怎么进、怎么出。",
+        "也可以倒着推：点一个大的数字，看看它的邻居能放在哪里。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样填路中间的某个数字？",
+          "a": "点它前面的那个数字，上方会显示之后缺的第一个数字，再点空格就能填入。"
+        },
+        {
+          "q": "怎样去掉一个数字？",
+          "a": "点它，再按“擦除”，或者用“撤销”。开局给出的数字不能去掉。"
+        }
+      ],
+      "shots": [
+        "6 × 6 的棋盘，几段路已经连了起来。"
+      ],
+      "aliases": [
+        "数字连线",
+        "数字蛇",
+        "顺序连数"
+      ],
+      "seoDescription": "从 1 走到最后一个数字，每一步都走到相邻的格子。棋盘有 5 × 5、6 × 6 和 7 × 7，路的终点分别是 25、36 和 49。第一个和最后一个数字总会给出，用黄色显示。"
+    },
+    "ja": {
+      "title": "数字の道",
+      "seoTitle": "数字の道：無料で遊べる順番つなぎの数字パズル",
+      "index": true,
+      "tagline": "1から最後の数字まで、隣のマスへ1歩ずつ進む道をつなぎましょう。",
+      "description": "盤全体を1歩ずつ歩く長い道のり。ところどころの数字は最初から見えていて、その間を空きマスが残らないただ1つの道でつなぎます。斜めにも進めるので、見た目より手ごわいパズルです。",
+      "howTo": [
+        "1から最後の数字まで、すべてのマスを1回ずつの数字で埋めます。",
+        "どの数字も次の数字と、縦、横、斜めのどこかで隣り合います。",
+        "空きマスをタップすると上に出ている数字が入ります。数字をタップすると、そこから続けられます。"
+      ],
+      "facts": [
+        "盤は5 × 5、6 × 6、7 × 7で、道はそれぞれ25、36、49で終わります。",
+        "最初と最後の数字は必ず示され、黄色で表示されます。",
+        "最初の数字は「かんたん」で9個以上、「ふつう」で11個以上、「むずかしい」で13個以上です。",
+        "隣り合って続く数字は線で結ばれるので、道が伸びていく様子が見えます。"
+      ],
+      "tips": [
+        "近い数字の組を探しましょう。7と9の間の8は、両方に触れていなければなりません。",
+        "角のマスの隣は3つだけ。道の入り方と出方を早めに考えましょう。",
+        "後ろからも考えます。大きい数字の隣がどこに入るか見てみましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "途中の数字から置くには？",
+          "a": "1つ前の数字をタップします。その先で足りない数字が上に出るので、空きマスをタップすると入ります。"
+        },
+        {
+          "q": "数字を消すには？",
+          "a": "タップして「消す」を押すか、「元に戻す」を使います。最初からある数字は消せません。"
+        }
+      ],
+      "shots": [
+        "道の一部がつながった6 × 6の盤。"
+      ],
+      "aliases": [
+        "ナンバーパス",
+        "数字つなぎ",
+        "順番パズル"
+      ],
+      "seoDescription": "1から最後の数字まで、隣のマスへ1歩ずつ進む道をつなぎましょう。盤は5 × 5、6 × 6、7 × 7で、道はそれぞれ25、36、49で終わります。最初と最後の数字は必ず示され、黄色で表示されます。"
+    },
+    "es": {
+      "title": "Camino de números",
+      "seoTitle": "Camino de números: puzle de conteo gratis en línea",
+      "index": true,
+      "tagline": "Une el 1 con el último número por un camino que pasa siempre a una casilla vecina.",
+      "description": "Una larga caminata por todo el tablero, un número a la vez. Algunos pasos ya están dados, y entre ellos buscas el único camino que no deja casillas vacías. Se puede avanzar en diagonal, y eso lo hace más difícil de lo que parece.",
+      "howTo": [
+        "Completa el tablero con todos los números del 1 al último. Cada uno aparece una vez.",
+        "Cada número toca al siguiente, por un lado o por una esquina.",
+        "Toca una casilla vacía para poner el número que se muestra arriba. Toca un número para seguir desde ahí."
+      ],
+      "facts": [
+        "Los tableros son de 5 × 5, 6 × 6 y 7 × 7, así que el camino termina en 25, 36 o 49.",
+        "El primer número y el último siempre se dan y brillan en amarillo.",
+        "Fácil da al menos 9 números, medio al menos 11 y difícil al menos 13.",
+        "Una línea une los números seguidos que se tocan, así ves crecer el camino."
+      ],
+      "tips": [
+        "Busca dos números dados de valor cercano. Entre el 7 y el 9, el 8 debe tocar a los dos.",
+        "Las esquinas solo tienen tres vecinas. Piensa pronto cómo entra y sale el camino.",
+        "Trabaja también hacia atrás: toca un número alto y mira dónde pueden ir sus vecinos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo pongo un número de la mitad del camino?",
+          "a": "Toca el número anterior. Arriba aparece el siguiente que falta, y una casilla vacía lo recibe."
+        },
+        {
+          "q": "¿Cómo quito un número?",
+          "a": "Tócalo y presiona Borrar, o usa Deshacer. Los números del inicio no se pueden quitar."
+        }
+      ],
+      "shots": [
+        "Un tablero de 6 × 6 con varios tramos del camino unidos."
+      ],
+      "aliases": [
+        "serpiente de números",
+        "unir números en orden",
+        "números consecutivos"
+      ],
+      "seoDescription": "Une el 1 con el último número por un camino que pasa siempre a una casilla vecina. El primer número y el último siempre se dan y brillan en amarillo."
+    },
+    "pt": {
+      "title": "Caminho de números",
+      "seoTitle": "Caminho de números: puzzle de contagem grátis online",
+      "index": true,
+      "tagline": "Ligue o 1 ao último número por um caminho que passa sempre a uma casa vizinha.",
+      "description": "Uma longa caminhada por todo o tabuleiro, um número de cada vez. Alguns passos já estão dados, e entre eles você procura o único caminho que não deixa casas vazias. Dá para andar na diagonal, e isso torna tudo mais difícil do que parece.",
+      "howTo": [
+        "Preencha o tabuleiro com todos os números de 1 até o último. Cada um aparece uma vez.",
+        "Cada número toca o seguinte, pelo lado ou pela diagonal.",
+        "Toque em uma casa vazia para colocar o número mostrado no alto. Toque em um número para continuar dali."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 6 × 6 e 7 × 7 casas, então o caminho termina em 25, 36 ou 49.",
+        "O primeiro e o último número são sempre dados e brilham em amarelo.",
+        "O fácil dá pelo menos 9 números, o médio pelo menos 11 e o difícil pelo menos 13.",
+        "Uma linha une os números seguidos que se tocam, e assim você vê o caminho crescer."
+      ],
+      "tips": [
+        "Procure dois números dados de valor próximo. Entre o 7 e o 9, o 8 precisa tocar os dois.",
+        "Os cantos têm só três vizinhas. Pense cedo em como o caminho entra e sai.",
+        "Trabalhe também de trás para a frente: toque em um número alto e veja onde cabem os vizinhos."
+      ],
+      "stuck": [
+        {
+          "q": "Como coloco um número do meio do caminho?",
+          "a": "Toque no número anterior. No alto aparece o próximo que falta, e uma casa vazia o recebe."
+        },
+        {
+          "q": "Como tiro um número?",
+          "a": "Toque nele e pressione Apagar, ou use Desfazer. Os números do começo não podem ser removidos."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 6 × 6 com vários trechos do caminho ligados."
+      ],
+      "aliases": [
+        "cobra de números",
+        "ligar números em ordem",
+        "números consecutivos"
+      ],
+      "seoDescription": "Ligue o 1 ao último número por um caminho que passa sempre a uma casa vizinha. O primeiro e o último número são sempre dados e brilham em amarelo."
+    }
+  }
+}

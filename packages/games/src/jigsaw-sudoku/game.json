@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 55,
+  "color": "#17414a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Jigsaw Sudoku",
+      "seoTitle": "Jigsaw Sudoku: Free Online Sudoku with Crooked Boxes",
+      "index": true,
+      "tagline": "Sudoku without square boxes: the areas are crooked jigsaw pieces in their own colors.",
+      "description": "The rows and columns work as you know them, but the boxes have melted into crooked shapes. That small change breaks old habits. A long, thin piece can lie across six rows and rule out digits in places where a square box never could.",
+      "howTo": [
+        "Every row and every column holds each digit once.",
+        "Every colored piece also holds each digit once, whatever its shape.",
+        "Tap a cell, then a number. Notes keeps track of the digits that are still possible."
+      ],
+      "facts": [
+        "The boards are 6 × 6, 7 × 7 and 9 × 9, and each uses the digits up to its own width.",
+        "New pieces are cut for every game, so no two boards look alike.",
+        "Easy starts with 14 digits, medium with 16 and hard with 26.",
+        "A digit that is placed as often as it can be fades on the number pad."
+      ],
+      "tips": [
+        "Look where a piece sticks out into a row that is almost full.",
+        "When a piece covers most of a row, the cells of the row outside it and the cells of the piece outside the row hold the same digits.",
+        "Choose a digit on the board to light up all its copies, then look for pieces without one."
+      ],
+      "stuck": [
+        {
+          "q": "Is there a rule for the diagonals?",
+          "a": "No. Only rows, columns and colored pieces count."
+        },
+        {
+          "q": "Why is there a 7 × 7 board? Sudoku needs square boxes.",
+          "a": "Normal sudoku does. Crooked pieces fit any width, so seven rows with seven pieces of seven cells work well."
+        }
+      ],
+      "shots": [
+        "A 7 × 7 board whose pieces are told apart by color."
+      ],
+      "aliases": [
+        "irregular sudoku",
+        "squiggly sudoku",
+        "geometry sudoku"
+      ],
+      "seoDescription": "Sudoku without square boxes: the areas are crooked jigsaw pieces in their own colors. New pieces are cut for every game, so no two boards look alike."
+    },
+    "zh": {
+      "title": "锯齿数独",
+      "seoTitle": "锯齿数独：免费在线玩不规则宫数独",
+      "index": true,
+      "tagline": "没有方方正正的宫，每一块都是颜色不同、形状弯曲的拼图。",
+      "description": "行和列的规则照旧，但方形的宫变成了弯弯曲曲的拼块。小小的变化会打破你的老习惯：一条细长的拼块可能横跨六行，在普通数独排除不到的地方排除数字。",
+      "howTo": [
+        "每行、每列里，每个数字各出现一次。",
+        "每个颜色的拼块里，每个数字也只出现一次，不管它是什么形状。",
+        "先点格子，再点数字。用“笔记”记下还可能的数字。"
+      ],
+      "facts": [
+        "棋盘有 6 × 6、7 × 7 和 9 × 9 三种，用到的数字和边长一样多。",
+        "每局都会重新切割拼块，没有两盘是一样的。",
+        "简单给出 14 个数字，中等 16 个，困难 26 个。",
+        "某个数字全部填完后，下方对应的按键会变淡。"
+      ],
+      "tips": [
+        "先看哪个拼块伸进了快要填满的行。",
+        "如果一个拼块占了某行的大部分，那么这一行露在外面的格子，和拼块露在行外的格子，数字是一样的。",
+        "选中一个数字会点亮所有相同的数字，再去找还没有它的拼块。"
+      ],
+      "stuck": [
+        {
+          "q": "对角线有要求吗？",
+          "a": "没有。只要行、列和每个颜色拼块里都不重复就行，对角线可以重复。"
+        },
+        {
+          "q": "数独不是要方形的宫吗，怎么会有 7 × 7？",
+          "a": "普通数独才需要。弯曲的拼块适合任何边长，七行七列配七块、每块七格，正好合适。"
+        }
+      ],
+      "shots": [
+        "7 × 7 的棋盘，用颜色区分拼块。"
+      ],
+      "aliases": [
+        "不规则数独",
+        "异形数独",
+        "拼图数独"
+      ],
+      "seoDescription": "没有方方正正的宫，每一块都是颜色不同、形状弯曲的拼图。棋盘有 6 × 6、7 × 7 和 9 × 9 三种，用到的数字和边长一样多。每局都会重新切割拼块，没有两盘是一样的。某个数字全部填完后，下方对应的按键会变淡。"
+    },
+    "ja": {
+      "title": "ジグソーナンプレ",
+      "seoTitle": "ジグソーナンプレ：形の違うブロックで遊ぶ無料ナンプレ",
+      "index": true,
+      "tagline": "四角いブロックの代わりに、色分けされた曲がったピースで解くナンプレです。",
+      "description": "行と列のルールはいつもどおりですが、ブロックは曲がりくねった形になっています。この小さな違いが、慣れた解き方を崩します。細長いピースが6つの行にまたがり、普通のブロックでは消せない場所の候補を消してくれます。",
+      "howTo": [
+        "どの行と列にも、同じ数字は1回だけ入ります。",
+        "色分けされたピースの中でも、形に関係なく同じ数字は1回だけです。",
+        "マスをタップして数字を選びます。「メモ」で残りの候補を書いておけます。"
+      ],
+      "facts": [
+        "盤は6 × 6、7 × 7、9 × 9の3種類で、使う数字は1から盤の幅までです。",
+        "ピースは毎回新しく切り分けるので、同じ形の盤は出ません。",
+        "最初の数字は「かんたん」が14個、「ふつう」が16個、「むずかしい」が26個です。",
+        "すべて置き終えた数字は、数字ボタンが薄くなります。"
+      ],
+      "tips": [
+        "ほとんど埋まった行にはみ出しているピースを探しましょう。",
+        "ピースが行の大部分を占めるとき、行の残りのマスと、行からはみ出したマスには同じ数字が入ります。",
+        "数字を選ぶと同じ数字が光ります。まだその数字がないピースを探しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "対角線にもルールはありますか？",
+          "a": "ありません。行、列、色分けされたピースだけです。"
+        },
+        {
+          "q": "なぜ7 × 7の盤があるのですか？",
+          "a": "四角いブロックが必要なのは普通のナンプレだけです。曲がったピースならどんな幅でも作れるので、7マスのピース7つでちょうど収まります。"
+        }
+      ],
+      "shots": [
+        "色でピースを見分ける7 × 7の盤。"
+      ],
+      "aliases": [
+        "変形ナンプレ",
+        "不規則ナンプレ",
+        "ジグソー数独"
+      ],
+      "seoDescription": "四角いブロックの代わりに、色分けされた曲がったピースで解くナンプレです。盤は6 × 6、7 × 7、9 × 9の3種類で、使う数字は1から盤の幅までです。ピースは毎回新しく切り分けるので、同じ形の盤は出ません。"
+    },
+    "es": {
+      "title": "Sudoku irregular",
+      "seoTitle": "Sudoku irregular: gratis en línea, con piezas torcidas",
+      "index": true,
+      "tagline": "Un sudoku sin cajas cuadradas: las zonas son piezas torcidas, cada una de su color.",
+      "description": "Las filas y columnas funcionan como siempre, pero las cajas se han deformado en piezas torcidas. Ese pequeño cambio rompe las costumbres: una pieza larga y delgada puede cruzar seis filas y descartar cifras donde una caja cuadrada nunca podría.",
+      "howTo": [
+        "Cada fila y cada columna contiene cada cifra una sola vez.",
+        "Cada pieza de color también contiene cada cifra una vez, tenga la forma que tenga.",
+        "Toca una casilla y luego un número. Notas guarda las cifras que aún son posibles."
+      ],
+      "facts": [
+        "Los tableros son de 6 × 6, 7 × 7 y 9 × 9, y cada uno usa las cifras hasta su propio ancho.",
+        "Las piezas se cortan de nuevo en cada partida, así que no hay dos tableros iguales.",
+        "Fácil empieza con 14 cifras, medio con 16 y difícil con 26.",
+        "Cuando una cifra ya está puesta todas las veces posibles, su tecla se atenúa."
+      ],
+      "tips": [
+        "Mira dónde una pieza se asoma a una fila casi llena.",
+        "Si una pieza cubre casi toda una fila, las casillas de la fila que quedan fuera y las de la pieza que salen de la fila tienen las mismas cifras.",
+        "Elige una cifra para iluminar todas sus copias y busca las piezas que aún no la tienen."
+      ],
+      "stuck": [
+        {
+          "q": "¿Hay alguna regla para las diagonales?",
+          "a": "No. Solo cuentan las filas, las columnas y las piezas de color."
+        },
+        {
+          "q": "¿Por qué hay un tablero de 7 × 7 si el sudoku necesita cajas cuadradas?",
+          "a": "Eso vale para el sudoku normal. Las piezas torcidas sirven para cualquier ancho, y siete piezas de siete casillas encajan bien."
+        }
+      ],
+      "shots": [
+        "Un tablero de 7 × 7 con las piezas separadas por color."
+      ],
+      "aliases": [
+        "sudoku rompecabezas",
+        "sudoku de formas",
+        "sudoku geométrico"
+      ],
+      "seoDescription": "Un sudoku sin cajas cuadradas: las zonas son piezas torcidas, cada una de su color. Fácil empieza con 14 cifras, medio con 16 y difícil con 26."
+    },
+    "pt": {
+      "title": "Sudoku irregular",
+      "seoTitle": "Sudoku irregular: grátis online, com blocos tortos",
+      "index": true,
+      "tagline": "Um sudoku sem blocos quadrados: as áreas são peças tortas, cada uma com a sua cor.",
+      "description": "As linhas e colunas funcionam como sempre, mas os blocos viraram peças tortas. Essa pequena mudança quebra velhos hábitos: uma peça longa e fina pode atravessar seis linhas e eliminar números onde um bloco quadrado nunca conseguiria.",
+      "howTo": [
+        "Cada linha e cada coluna tem cada número uma única vez.",
+        "Cada peça colorida também tem cada número uma vez, seja qual for a forma.",
+        "Toque em uma casa e depois em um número. Notas guarda os números ainda possíveis."
+      ],
+      "facts": [
+        "Os tabuleiros são 6 × 6, 7 × 7 e 9 × 9, e cada um usa os números até a própria largura.",
+        "As peças são recortadas de novo a cada jogo, então nenhum tabuleiro se repete.",
+        "O fácil começa com 14 números, o médio com 16 e o difícil com 26.",
+        "Quando um número já foi colocado todas as vezes, a tecla dele fica apagada."
+      ],
+      "tips": [
+        "Veja onde uma peça avança sobre uma linha quase cheia.",
+        "Se uma peça cobre quase toda uma linha, as casas da linha que ficam fora e as da peça que saem da linha têm os mesmos números.",
+        "Escolha um número para acender todas as cópias e procure as peças que ainda não têm nenhuma."
+      ],
+      "stuck": [
+        {
+          "q": "Existe regra para as diagonais?",
+          "a": "Não. Só contam as linhas, as colunas e as peças coloridas."
+        },
+        {
+          "q": "Por que existe um tabuleiro 7 × 7 se o sudoku precisa de blocos quadrados?",
+          "a": "Isso vale para o sudoku comum. Peças tortas servem para qualquer largura, e sete peças de sete casas se encaixam bem."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 7 × 7 com as peças separadas por cor."
+      ],
+      "aliases": [
+        "sudoku quebra-cabeça",
+        "sudoku de formas",
+        "sudoku geométrico"
+      ],
+      "seoDescription": "Um sudoku sem blocos quadrados: as áreas são peças tortas, cada uma com a sua cor. O fácil começa com 14 números, o médio com 16 e o difícil com 26."
+    }
+  }
+}

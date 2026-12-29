@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 64,
+  "color": "#3b2f2a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Hitori",
+      "seoTitle": "Hitori: Free Online Number Shading Puzzle",
+      "index": true,
+      "tagline": "Paint over numbers until no row or column repeats one and all the rest stay connected.",
+      "description": "Here the board starts full, and you take things away. Every number that appears twice in a line has to lose a twin, but you may not paint two neighbors, and you may not cut the board in two. Each decision settles a few more around it.",
+      "howTo": [
+        "Paint cells until no number appears twice in any row or column.",
+        "Painted cells never lie side by side. Corners may touch.",
+        "All unpainted cells stay connected through their sides. Tap once to paint, twice for a green ring, three times to clear."
+      ],
+      "facts": [
+        "The boards are 5 × 5, 6 × 6 and 8 × 8 cells.",
+        "The green ring means you want to keep a number. It is a note for you and not part of the solution.",
+        "Two ringed twins in the same line turn red, and so do two painted neighbors.",
+        "Every board has exactly one solution."
+      ],
+      "tips": [
+        "Three equal numbers in a row: keep the middle one and paint the two outside.",
+        "When you paint a cell, ring all its neighbors. When you ring a cell, paint its twins in the row and the column.",
+        "A number between two equal ones always stays, because one of the two gets painted."
+      ],
+      "stuck": [
+        {
+          "q": "Must every number that appears once stay unpainted?",
+          "a": "Yes, on boards with one solution there is never a reason to paint it. It helps to ring those first."
+        },
+        {
+          "q": "There are no repeats left, but nothing happens. Why?",
+          "a": "A painted cell probably cuts off part of the board. Look for a cell or a group that is shut in by painted corners."
+        }
+      ],
+      "shots": [
+        "A 6 × 6 board with painted cells and green rings."
+      ],
+      "aliases": [
+        "number shading",
+        "alone puzzle",
+        "paint the numbers"
+      ],
+      "seoDescription": "Paint over numbers until no row or column repeats one and all the rest stay connected. The boards are 5 × 5, 6 × 6 and 8 × 8 cells."
+    },
+    "zh": {
+      "title": "数字涂黑",
+      "seoTitle": "数字涂黑：免费在线玩去掉重复数字的谜题",
+      "index": true,
+      "tagline": "涂黑多余的数字，让每行每列不重复，剩下的格子还要连在一起。",
+      "description": "这个游戏一开始就是满的，你要做的是减法。同一行里出现两次的数字，得涂掉一个；但不能涂相邻的两格，也不能把棋盘切成两半。每做一个决定，周围又会有几格跟着确定。",
+      "howTo": [
+        "涂黑一些格子，直到每行每列都没有重复的数字。",
+        "涂黑的格子不能上下左右相邻，斜角可以。",
+        "没涂的格子要连成一片。点一下涂黑，两下画绿圈，三下清空。"
+      ],
+      "facts": [
+        "棋盘有 5 × 5、6 × 6 和 8 × 8。",
+        "绿圈表示“这个要留下”，只是给自己看的记号，不算答案。",
+        "同一行里两个画了圈的相同数字会变红，相邻的两个黑格也会。",
+        "每盘只有一个答案。"
+      ],
+      "tips": [
+        "三个相同的数字连在一起：留中间，涂两边。",
+        "涂黑一格，就给它四周画圈；画圈一格，就把同行同列相同的数字涂黑。",
+        "夹在两个相同数字中间的那格一定留下，因为两边总有一个要涂黑。"
+      ],
+      "stuck": [
+        {
+          "q": "只出现一次的数字一定不用涂吗？",
+          "a": "对。在只有一个答案的棋盘上，没有理由涂它，先画上圈会很有帮助。"
+        },
+        {
+          "q": "已经没有重复了，为什么还没过关？",
+          "a": "多半是黑格把棋盘的一部分隔断了。找一找被黑格斜着围住的格子。"
+        }
+      ],
+      "shots": [
+        "6 × 6 的棋盘，有涂黑的格子和绿圈。"
+      ],
+      "aliases": [
+        "涂黑数字",
+        "去重谜题",
+        "数字涂格"
+      ],
+      "seoDescription": "涂黑多余的数字，让每行每列不重复，剩下的格子还要连在一起。棋盘有 5 × 5、6 × 6 和 8 × 8。绿圈表示“这个要留下”，只是给自己看的记号，不算答案。同一行里两个画了圈的相同数字会变红，相邻的两个黑格也会。"
+    },
+    "ja": {
+      "title": "数字ぬりつぶし",
+      "seoTitle": "数字ぬりつぶし：重なりを消していく無料パズル",
+      "index": true,
+      "tagline": "どの行や列にも同じ数字がなくなるまで、マスを塗りつぶしていきましょう。",
+      "description": "最初から数字で埋まった盤から、消していくパズルです。同じ行や列に2回出る数字は、どちらかを塗らなければなりません。ただし隣り合うマスは塗れず、盤を2つに分けてもいけません。1つ決まると、周りもいくつか決まります。",
+      "howTo": [
+        "どの行や列にも同じ数字がなくなるまで、マスを塗ります。",
+        "塗ったマスは縦や横に隣り合ってはいけません。斜めは大丈夫です。",
+        "残ったマスはすべて縦横でつながります。1回タップで塗り、2回で緑の丸、3回で空に戻ります。"
+      ],
+      "facts": [
+        "盤は5 × 5、6 × 6、8 × 8の3種類です。",
+        "緑の丸は「残す」という自分用の目印で、答えには関係ありません。",
+        "同じ行や列で丸を付けた同じ数字どうしや、隣り合って塗ったマスは赤くなります。",
+        "どの盤も答えは1つだけです。"
+      ],
+      "tips": [
+        "同じ数字が3つ並んだら、真ん中を残して両側を塗ります。",
+        "塗ったマスの隣には丸を、丸を付けたら同じ行や列の同じ数字を塗りましょう。",
+        "同じ数字に挟まれたマスは必ず残ります。両側のどちらかを塗るからです。"
+      ],
+      "stuck": [
+        {
+          "q": "1回しか出てこない数字は塗らなくていいですか？",
+          "a": "はい。答えが1つの盤では塗る理由がありません。先に丸を付けておくと楽です。"
+        },
+        {
+          "q": "重なりがなくなったのに終わりません。",
+          "a": "塗ったマスが盤の一部を切り離しているようです。斜めに並んだ塗りマスに囲まれた場所を探しましょう。"
+        }
+      ],
+      "shots": [
+        "塗ったマスと緑の丸が並ぶ6 × 6の盤。"
+      ],
+      "aliases": [
+        "塗りつぶしパズル",
+        "数字を消すパズル",
+        "重複消し"
+      ],
+      "seoDescription": "どの行や列にも同じ数字がなくなるまで、マスを塗りつぶしていきましょう。盤は5 × 5、6 × 6、8 × 8の3種類です。緑の丸は「残す」という自分用の目印で、答えには関係ありません。どの盤も答えは1つだけです。"
+    },
+    "es": {
+      "title": "Hitori",
+      "seoTitle": "Hitori: puzle gratis de tachar números en línea",
+      "index": true,
+      "tagline": "Pinta números hasta que ninguna fila ni columna repita uno y el resto siga conectado.",
+      "description": "Aquí el tablero empieza lleno y tú vas quitando. Cada número que aparece dos veces en una línea debe perder a su gemelo, pero no puedes pintar dos vecinos ni partir el tablero en dos. Cada decisión resuelve algunas más a su alrededor.",
+      "howTo": [
+        "Pinta casillas hasta que ningún número se repita en una fila o columna.",
+        "Las casillas pintadas nunca quedan lado a lado. En diagonal sí pueden tocarse.",
+        "Las casillas sin pintar siguen conectadas por sus lados. Un toque pinta, dos ponen un aro verde y tres vacían."
+      ],
+      "facts": [
+        "Los tableros son de 5 × 5, 6 × 6 y 8 × 8 casillas.",
+        "El aro verde significa que quieres conservar un número. Es una nota para ti y no parte de la solución.",
+        "Dos gemelos con aro en la misma línea se ponen rojos, igual que dos vecinos pintados.",
+        "Cada tablero tiene exactamente una solución."
+      ],
+      "tips": [
+        "Tres números iguales seguidos: conserva el del medio y pinta los dos de fuera.",
+        "Al pintar una casilla, pon aros en sus vecinas. Al poner un aro, pinta sus gemelos de la fila y la columna.",
+        "Un número entre dos iguales siempre se queda, porque uno de los dos se pinta."
+      ],
+      "stuck": [
+        {
+          "q": "¿Los números que aparecen una sola vez se quedan sin pintar?",
+          "a": "Sí. En tableros con una sola solución nunca hay razón para pintarlos. Conviene ponerles un aro primero."
+        },
+        {
+          "q": "Ya no hay repetidos, pero no pasa nada. ¿Por qué?",
+          "a": "Una casilla pintada seguramente corta una parte del tablero. Busca una casilla o un grupo encerrado por esquinas pintadas."
+        }
+      ],
+      "shots": [
+        "Un tablero de 6 × 6 con casillas pintadas y aros verdes."
+      ],
+      "aliases": [
+        "tachar números",
+        "pintar números",
+        "puzle de repetidos"
+      ],
+      "seoDescription": "Pinta números hasta que ninguna fila ni columna repita uno y el resto siga conectado. Los tableros son de 5 × 5, 6 × 6 y 8 × 8 casillas."
+    },
+    "pt": {
+      "title": "Hitori",
+      "seoTitle": "Hitori: puzzle grátis de pintar números online",
+      "index": true,
+      "tagline": "Pinte números até que nenhuma linha ou coluna repita um e o resto continue conectado.",
+      "description": "Aqui o tabuleiro começa cheio e você vai tirando. Cada número que aparece duas vezes em uma linha precisa perder o gêmeo, mas você não pode pintar dois vizinhos nem dividir o tabuleiro em dois. Cada decisão resolve mais algumas em volta.",
+      "howTo": [
+        "Pinte casas até que nenhum número se repita em uma linha ou coluna.",
+        "Casas pintadas nunca ficam lado a lado. Na diagonal podem se tocar.",
+        "As casas sem pintar continuam ligadas pelos lados. Um toque pinta, dois põem um anel verde e três limpam."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 6 × 6 e 8 × 8 casas.",
+        "O anel verde significa que você quer manter um número. É uma anotação sua e não parte da solução.",
+        "Dois gêmeos com anel na mesma linha ficam vermelhos, assim como dois vizinhos pintados.",
+        "Cada tabuleiro tem exatamente uma solução."
+      ],
+      "tips": [
+        "Três números iguais seguidos: mantenha o do meio e pinte os dois de fora.",
+        "Ao pintar uma casa, ponha anéis nas vizinhas. Ao pôr um anel, pinte os gêmeos da linha e da coluna.",
+        "Um número entre dois iguais sempre fica, porque um dos dois é pintado."
+      ],
+      "stuck": [
+        {
+          "q": "Os números que aparecem uma só vez ficam sem pintar?",
+          "a": "Sim. Em tabuleiros com uma única solução nunca há motivo para pintá-los. Vale pôr um anel neles primeiro."
+        },
+        {
+          "q": "Não há mais repetidos, mas nada acontece. Por quê?",
+          "a": "Uma casa pintada provavelmente isola parte do tabuleiro. Procure uma casa ou um grupo cercado por cantos pintados."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 6 × 6 com casas pintadas e anéis verdes."
+      ],
+      "aliases": [
+        "riscar números",
+        "pintar números",
+        "puzzle de repetidos"
+      ],
+      "seoDescription": "Pinte números até que nenhuma linha ou coluna repita um e o resto continue conectado. Os tabuleiros têm 5 × 5, 6 × 6 e 8 × 8 casas."
+    }
+  }
+}
