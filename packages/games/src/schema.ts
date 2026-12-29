@@ -1,7 +1,7 @@
 import { z } from 'zod';
 
 /** Categories appear on the site as soon as one published game uses them. */
-export const CATEGORIES = ['match', 'logic', 'arcade', 'racing', 'defense', 'simulation'] as const;
+export const CATEGORIES = ['match', 'logic', 'cards', 'board', 'words', 'arcade', 'racing', 'defense', 'simulation'] as const;
 export type Category = (typeof CATEGORIES)[number];
 
 /** How each kind of diagram is written. Every row or tube is one string. */
