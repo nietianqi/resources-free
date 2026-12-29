@@ -78,11 +78,14 @@ test('pipe garden: turning the pipes waters the whole garden', async ({ page }) 
 
 test('echo lights: repeating the order leads to the next round, a mistake ends the run', async ({ page }) => {
   const game = await open(page, 'echo-lights');
+  // A light is on for less time than expect() waits between two looks, so the page notes it down.
+  await game.locator('.pads').evaluate((pads) => new MutationObserver(() => {
+    const lit = pads.querySelector('.lit');
+    if (lit && !(pads as HTMLElement).dataset.first) (pads as HTMLElement).dataset.first = lit.textContent!;
+  }).observe(pads, { subtree: true, attributes: true, attributeFilter: ['class'] }));
   await game.locator('.gp-cta').click();
-  const lit = game.locator('.pads .lit');
-  await expect(lit).toHaveCount(1);
-  const first = await lit.textContent();
   await expect(game.locator('.pads.open')).toBeVisible();
+  const first = await game.locator('.pads').getAttribute('data-first');
   await page.keyboard.press(first!);
   await expect(stat(game, 0)).toHaveText('2');
   await expect(game.locator('.pads.open')).toBeVisible();
