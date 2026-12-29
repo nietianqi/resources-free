@@ -1,13 +1,14 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { expect, test, type Page } from '@playwright/test';
 
-const slugs = readdirSync(new URL('../../../packages/games/src', import.meta.url), { withFileTypes: true })
-  .filter((d) => {
+const games = readdirSync(new URL('../../../packages/games/src', import.meta.url), { withFileTypes: true })
+  .flatMap((d) => {
     const file = new URL(`../../../packages/games/src/${d.name}/game.json`, import.meta.url);
-    if (!d.isDirectory() || !existsSync(file)) return false;
+    if (!d.isDirectory() || !existsSync(file)) return [];
     const game = JSON.parse(readFileSync(file, 'utf8'));
-    return game.status === 'published' && game.source.type === 'internal';
-  }).map((d) => d.name);
+    return game.status === 'published' && game.source.type === 'internal' ? [{ slug: d.name, category: game.category as string }] : [];
+  });
+const slugs = games.map((game) => game.slug);
 const shot = (name: string, project: string) => (process.env.SHOTS ? { path: `${process.env.SHOTS}/${project}-${name}.png` } : null);
 
 function watch(page: Page) {
@@ -88,7 +89,7 @@ test('search suggests, and the full list filters', async ({ page }) => {
   await expect(page.locator('main .game-grid:visible li').first()).toContainText('Sudoku');
   await page.locator('main input[type=search]').fill('');
   await page.locator('main select').first().selectOption('arcade');
-  await expect(page.locator('main .game-grid:visible li')).toHaveCount(11);
+  await expect(page.locator('main .game-grid:visible li')).toHaveCount(games.filter((game) => game.category === 'arcade').length);
   await expect(page).toHaveURL('/games/?category=arcade');
   await page.locator('main input[type=search]').fill('zzzzzz');
   await expect(page.locator('main [role=status]')).toContainText('No game matches');
