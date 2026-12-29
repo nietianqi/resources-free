@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "casual",
+    "tiles",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 153,
+  "color": "#37503f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Picture Swap",
+      "seoTitle": "Picture Swap: Free Online Tile Swapping Picture Puzzle",
+      "index": true,
+      "tagline": "Swap the tiles until the picture is right again.",
+      "description": "Somebody has cut a picture into squares and put them back in the wrong order. Swap two tiles at a time and restore it. On the hard level, some tiles are turned as well.",
+      "howTo": [
+        "Drag a tile onto another one to swap them, or tap one after the other.",
+        "On hard, tap a selected tile again to turn it by a quarter.",
+        "The picture is finished when every tile is in the right place and the right way up."
+      ],
+      "facts": [
+        "Easy has 3 × 3 tiles, medium and hard have 5 × 5. There are six pictures, and one is picked at random for each game.",
+        "The counter shows how many tiles are right.",
+        "Any two tiles can be swapped, no matter how far apart they are.",
+        "A hint puts one tile right and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Start with tiles that show something special, such as a boat or a window.",
+        "Look for the horizon. It runs through a whole row of tiles.",
+        "Watch the counter: if it goes up after a swap, that tile was right."
+      ],
+      "stuck": [
+        {
+          "q": "Nearly everything is right, but one tile is not. What now?",
+          "a": "On hard, a tile in the right place may still be turned. In plain sky this is hard to see, so turn it and watch the counter."
+        },
+        {
+          "q": "Two tiles look the same. How do I tell them apart?",
+          "a": "Swap them and look at the counter at the top. Only one of the two orders makes it go up."
+        }
+      ],
+      "shots": [
+        "A picture of a snowy cabin in nine tiles, some in the wrong place."
+      ],
+      "aliases": [
+        "tile swap puzzle",
+        "picture puzzle",
+        "photo swap"
+      ],
+      "seoDescription": "Swap the tiles until the picture is right again. The counter shows how many tiles are right. Any two tiles can be swapped, no matter how far apart they are."
+    },
+    "zh": {
+      "title": "交换拼图",
+      "seoTitle": "交换拼图：免费在线玩图块交换拼图",
+      "index": true,
+      "tagline": "交换图块，让图画恢复原样。",
+      "description": "有人把一幅画切成方块，又乱放了回去。每次交换两块，把它复原。困难难度里，有些图块还被转了方向。",
+      "howTo": [
+        "把一块拖到另一块上就能交换，也可以依次点两块。",
+        "困难难度里，再点一次选中的图块，会转四分之一圈。",
+        "每一块都在正确的位置，而且方向正确，就完成了。"
+      ],
+      "facts": [
+        "简单是 3 × 3，中等和困难是 5 × 5。共有六幅图，每局随机选一幅。",
+        "计数器显示有几块是对的。",
+        "任意两块都能交换，离得多远都行。",
+        "提示会放好一块，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "先找有特别内容的图块，比如小船或窗户。",
+        "找到地平线，它会贯穿一整行图块。",
+        "注意计数器：交换后数字变大，说明这块放对了。"
+      ],
+      "stuck": [
+        {
+          "q": "几乎都对了，只差一块，怎么办？",
+          "a": "困难难度里，位置正确的图块也可能方向不对。纯色的天空很难看出来，转一转，再看计数器。"
+        },
+        {
+          "q": "两块看起来一样，怎么分辨？",
+          "a": "交换它们，看上方的计数器。只有一种顺序会让数字变大。"
+        }
+      ],
+      "shots": [
+        "九块组成的雪中小屋图，有几块位置不对。"
+      ],
+      "aliases": [
+        "图块交换",
+        "换位拼图",
+        "图片还原"
+      ],
+      "seoDescription": "交换图块，让图画恢复原样。简单是 3 × 3，中等和困难是 5 × 5。共有六幅图，每局随机选一幅。计数器显示有几块是对的。任意两块都能交换，离得多远都行。提示会放好一块，并给用时加 20 秒。"
+    },
+    "ja": {
+      "title": "絵の入れ替え",
+      "seoTitle": "絵の入れ替え：タイルを交換する無料の絵パズル",
+      "index": true,
+      "tagline": "タイルを入れ替えて、絵を元どおりにします。",
+      "description": "絵を四角く切って、でたらめに並べてしまいました。2枚ずつ入れ替えて元に戻しましょう。「むずかしい」では、向きの変わったタイルもあります。",
+      "howTo": [
+        "タイルを別のタイルの上へドラッグすると入れ替わります。順にタップしてもかまいません。",
+        "「むずかしい」では、選んだタイルをもう一度タップすると4分の1回ります。",
+        "すべてのタイルが正しい場所と向きになれば完成です。"
+      ],
+      "facts": [
+        "かんたんは3 × 3、ふつうとむずかしいは5 × 5です。絵は6枚あり、毎回どれか1枚が選ばれます。",
+        "カウンターは正しいタイルの数です。",
+        "どんなに離れていても、好きな2枚を入れ替えられます。",
+        "ヒントはタイルを1枚正しく置き、20秒を加えます。"
+      ],
+      "tips": [
+        "船や窓など、特徴のあるタイルから始めましょう。",
+        "地平線を探しましょう。横1行のタイルを通っています。",
+        "カウンターを見ましょう。入れ替えて増えたら、そのタイルは正解です。"
+      ],
+      "stuck": [
+        {
+          "q": "ほとんど合っているのに、1枚だけ違います。",
+          "a": "「むずかしい」では、場所が合っていても向きが違うことがあります。空だけのタイルは見分けにくいので、回してカウンターを確かめましょう。"
+        },
+        {
+          "q": "同じに見えるタイルが2枚あります。",
+          "a": "入れ替えて、上のカウンターを見ましょう。増えるほうが正しい並びです。"
+        }
+      ],
+      "shots": [
+        "9枚のタイルでできた雪の小屋の絵。何枚かは場所が違う。"
+      ],
+      "aliases": [
+        "タイル交換",
+        "絵合わせパズル",
+        "写真パズル"
+      ],
+      "seoDescription": "タイルを入れ替えて、絵を元どおりにします。かんたんは3 × 3、ふつうとむずかしいは5 × 5です。絵は6枚あり、毎回どれか1枚が選ばれます。カウンターは正しいタイルの数です。"
+    },
+    "es": {
+      "title": "Cambia las piezas",
+      "seoTitle": "Cambia las piezas: puzle gratis de reordenar un dibujo",
+      "index": true,
+      "tagline": "Intercambia los cuadros hasta que el dibujo vuelva a estar bien.",
+      "description": "Alguien cortó un dibujo en cuadros y los puso en desorden. Intercambia dos cada vez y arréglalo. En difícil, además, algunos están girados.",
+      "howTo": [
+        "Arrastra un cuadro sobre otro para intercambiarlos, o toca uno tras otro.",
+        "En difícil, toca otra vez el cuadro elegido para girarlo un cuarto de vuelta.",
+        "El dibujo está listo cuando cada cuadro está en su sitio y derecho."
+      ],
+      "facts": [
+        "Fácil tiene 3 × 3 cuadros; medio y difícil tienen 5 × 5. Hay seis dibujos, y en cada partida sale uno al azar.",
+        "El contador muestra cuántos cuadros están bien.",
+        "Se pueden intercambiar dos cuadros cualesquiera, por lejos que estén.",
+        "Una pista coloca bien un cuadro y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Empieza por cuadros con algo especial, como un barco o una ventana.",
+        "Busca el horizonte. Cruza una fila entera de cuadros.",
+        "Mira el contador: si sube tras un cambio, ese cuadro está bien."
+      ],
+      "stuck": [
+        {
+          "q": "Casi todo está bien, pero falla un cuadro. ¿Qué hago?",
+          "a": "En difícil, un cuadro en su sitio puede estar girado. En el cielo liso cuesta verlo, así que gíralo y mira el contador."
+        },
+        {
+          "q": "Dos cuadros parecen iguales. ¿Cómo los distingo?",
+          "a": "Intercámbialos y mira el contador de arriba. Solo uno de los dos órdenes lo hace subir."
+        }
+      ],
+      "shots": [
+        "Un dibujo de una cabaña en la nieve en nueve cuadros, algunos fuera de sitio."
+      ],
+      "aliases": [
+        "intercambiar piezas",
+        "puzle de imagen",
+        "ordenar foto"
+      ],
+      "seoDescription": "Intercambia los cuadros hasta que el dibujo vuelva a estar bien. El contador muestra cuántos cuadros están bien."
+    },
+    "pt": {
+      "title": "Troque as Peças",
+      "seoTitle": "Troque as Peças: puzzle grátis de reordenar um desenho",
+      "index": true,
+      "tagline": "Troque os quadros até o desenho voltar ao normal.",
+      "description": "Alguém cortou um desenho em quadros e os colocou fora de ordem. Troque dois por vez e conserte. No difícil, além disso, alguns estão girados.",
+      "howTo": [
+        "Arraste um quadro sobre outro para trocá-los, ou toque em um e depois no outro.",
+        "No difícil, toque de novo no quadro escolhido para girá-lo um quarto de volta.",
+        "O desenho está pronto quando cada quadro está no lugar e na posição certa."
+      ],
+      "facts": [
+        "O fácil tem 3 × 3 quadros; o médio e o difícil têm 5 × 5. São seis desenhos, e a cada partida um é sorteado.",
+        "O contador mostra quantos quadros estão certos.",
+        "Dá para trocar dois quadros quaisquer, por mais longe que estejam.",
+        "Uma dica acerta um quadro e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Comece por quadros com algo especial, como um barco ou uma janela.",
+        "Procure o horizonte. Ele atravessa uma linha inteira de quadros.",
+        "Olhe o contador: se sobe depois de uma troca, aquele quadro está certo."
+      ],
+      "stuck": [
+        {
+          "q": "Quase tudo está certo, mas falta um quadro. E agora?",
+          "a": "No difícil, um quadro no lugar certo ainda pode estar girado. No céu liso é difícil ver, então gire e olhe o contador."
+        },
+        {
+          "q": "Dois quadros parecem iguais. Como sei qual é qual?",
+          "a": "Troque-os e olhe o contador no alto. Só uma das duas ordens o faz subir."
+        }
+      ],
+      "shots": [
+        "Um desenho de uma cabana na neve em nove quadros, alguns fora do lugar."
+      ],
+      "aliases": [
+        "trocar peças",
+        "puzzle de imagem",
+        "ordenar foto"
+      ],
+      "seoDescription": "Troque os quadros até o desenho voltar ao normal. O fácil tem 3 × 3 quadros; o médio e o difícil têm 5 × 5. São seis desenhos, e a cada partida um é sorteado."
+    }
+  }
+}

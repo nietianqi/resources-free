@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "sliding",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 150,
+  "color": "#33384a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Turning Squares",
+      "seoTitle": "Turning Squares: Free Online Number Rotation Puzzle",
+      "index": true,
+      "tagline": "Turn blocks of tiles until all numbers stand in order.",
+      "description": "The tiles do not slide, they turn. Each move takes a whole block of squares and turns it by a quarter. Bring the numbers back into their rows, and feel how one turn undoes another.",
+      "howTo": [
+        "Tap the right half of a block to turn it clockwise, the left half to turn it back.",
+        "On easy and medium a block has 2 × 2 tiles. The round handles mark its middle.",
+        "The numbers have to run from left to right and from top to bottom, starting with 1."
+      ],
+      "facts": [
+        "The boards have 3 × 3 or 4 × 4 tiles, and on hard 5 × 5. On hard you turn blocks of 3 × 3 tiles at once.",
+        "Tiles in the same row have the same colour.",
+        "The counter shows how many tiles stand in the right place.",
+        "On easy a hint finds the shortest way. On larger boards it goes back along the way the tiles were mixed."
+      ],
+      "tips": [
+        "Solve the top row first, then the next one. Leave the last two rows for the end.",
+        "To fix a corner, turn the tile away, turn a neighbouring block, and turn it back.",
+        "Three turns to the right are the same as one to the left."
+      ],
+      "stuck": [
+        {
+          "q": "How do I choose the direction with a swipe?",
+          "a": "Drag around the middle of the block. If your finger goes clockwise, the block turns clockwise too."
+        },
+        {
+          "q": "A hint has mixed everything up again. Why?",
+          "a": "On the larger boards, a hint can only follow the way the tiles were mixed. If you have left it, the first hint goes back to the start, and the next ones solve from there."
+        }
+      ],
+      "shots": [
+        "Nine coloured number tiles with round handles between them."
+      ],
+      "aliases": [
+        "rotation puzzle",
+        "twist puzzle",
+        "number puzzle"
+      ],
+      "seoDescription": "Turn blocks of tiles until all numbers stand in order. The boards have 3 × 3 or 4 × 4 tiles, and on hard 5 × 5. On hard you turn blocks of 3 × 3 tiles at once."
+    },
+    "zh": {
+      "title": "转动方块",
+      "seoTitle": "转动方块：免费在线玩旋转数字排序谜题",
+      "index": true,
+      "tagline": "一块一块地转动，直到所有数字按顺序排好。",
+      "description": "这里的数字块不滑动，而是旋转。每一步把一整块方格转四分之一圈。把数字转回各自的行里，体会一次转动怎样抵消另一次。",
+      "howTo": [
+        "点一块的右半边顺时针转，点左半边逆时针转。",
+        "简单和中等每次转 2 × 2，圆形把手标出中心。",
+        "数字要从 1 开始，从左到右、从上到下排好。"
+      ],
+      "facts": [
+        "棋盘是 3 × 3 和 4 × 4，困难是 5 × 5。困难难度每次转动 3 × 3 的一整块。",
+        "同一行的数字块颜色相同。",
+        "计数器显示已经有几块在正确的位置。",
+        "简单难度的提示会找出最短解法，大棋盘上则沿着打乱的路线往回走。"
+      ],
+      "tips": [
+        "先排好最上面一行，再排下一行，最后两行留到最后。",
+        "修正角落时，先把那块转开，再转旁边的块，然后转回来。",
+        "向右转三次等于向左转一次。"
+      ],
+      "stuck": [
+        {
+          "q": "滑动时怎样决定方向？",
+          "a": "绕着这一块的中心拖动。手指顺时针移动，方块也顺时针转。"
+        },
+        {
+          "q": "用了提示反而又乱了，为什么？",
+          "a": "在大棋盘上，提示只能沿打乱的路线往回走。如果你已经偏离，第一次提示会回到开局，之后的提示再从那里解。"
+        }
+      ],
+      "shots": [
+        "九块彩色数字，中间有圆形把手。"
+      ],
+      "aliases": [
+        "旋转谜题",
+        "数字旋转",
+        "转转拼图"
+      ],
+      "seoDescription": "一块一块地转动，直到所有数字按顺序排好。棋盘是 3 × 3 和 4 × 4，困难是 5 × 5。困难难度每次转动 3 × 3 的一整块。同一行的数字块颜色相同。计数器显示已经有几块在正确的位置。"
+    },
+    "ja": {
+      "title": "回るタイル",
+      "seoTitle": "回るタイル：数字のブロックを回す無料パズル",
+      "index": true,
+      "tagline": "タイルのブロックを回して、数字を順番に並べます。",
+      "description": "このタイルはすべりません。回ります。1手で正方形のブロックを丸ごと4分の1回転させます。数字を元の行へ戻しながら、1つの回転が別の回転を打ち消す感覚を楽しみましょう。",
+      "howTo": [
+        "ブロックの右半分をタップすると右回り、左半分で左回りです。",
+        "かんたんとふつうは2 × 2を回します。丸い印がその中心です。",
+        "数字は1から、左から右、上から下の順に並べます。"
+      ],
+      "facts": [
+        "盤は3 × 3と4 × 4、むずかしいは5 × 5です。むずかしいでは3 × 3のブロックを一度に回します。",
+        "同じ行のタイルは同じ色です。",
+        "カウンターは正しい場所にあるタイルの数です。",
+        "かんたんのヒントは最短の手を示します。大きな盤では、混ぜた手順を逆にたどります。"
+      ],
+      "tips": [
+        "いちばん上の行からそろえ、下の2行は最後に残しましょう。",
+        "角を直すには、タイルを外へ回し、隣のブロックを回してから戻します。",
+        "右へ3回回すと、左へ1回回したのと同じです。"
+      ],
+      "stuck": [
+        {
+          "q": "なぞって回すときの向きは？",
+          "a": "ブロックの中心の周りをなぞります。指を右回りに動かせば、ブロックも右に回ります。"
+        },
+        {
+          "q": "ヒントを使ったら、また混ざってしまいました。",
+          "a": "大きな盤のヒントは、混ぜた手順をたどることしかできません。そこから外れていると、1回目で最初の並びに戻り、次からそこを起点に解いていきます。"
+        }
+      ],
+      "shots": [
+        "丸い印の付いた、9枚の色つき数字タイル。"
+      ],
+      "aliases": [
+        "回転パズル",
+        "数字パズル",
+        "ツイストパズル"
+      ],
+      "seoDescription": "タイルのブロックを回して、数字を順番に並べます。盤は3 × 3と4 × 4、むずかしいは5 × 5です。むずかしいでは3 × 3のブロックを一度に回します。同じ行のタイルは同じ色です。"
+    },
+    "es": {
+      "title": "Cuadros giratorios",
+      "seoTitle": "Cuadros giratorios: puzle gratis de números que rotan",
+      "index": true,
+      "tagline": "Gira bloques de fichas hasta que todos los números estén en orden.",
+      "description": "Aquí las fichas no se deslizan, giran. Cada jugada toma un bloque entero y lo gira un cuarto de vuelta. Devuelve los números a sus filas y siente cómo un giro deshace otro.",
+      "howTo": [
+        "Toca la mitad derecha de un bloque para girarlo a la derecha, y la izquierda para girarlo a la izquierda.",
+        "En fácil y medio el bloque tiene 2 × 2 fichas. Los botones redondos marcan su centro.",
+        "Los números van de izquierda a derecha y de arriba abajo, empezando por el 1."
+      ],
+      "facts": [
+        "Los tableros tienen 3 × 3 o 4 × 4 fichas, y en difícil 5 × 5. En difícil giras bloques de 3 × 3 fichas a la vez.",
+        "Las fichas de una misma fila tienen el mismo color.",
+        "El contador muestra cuántas fichas están en su sitio.",
+        "En fácil la pista busca el camino más corto. En tableros grandes vuelve por donde se mezclaron las fichas."
+      ],
+      "tips": [
+        "Resuelve primero la fila de arriba y luego la siguiente. Deja las dos últimas para el final.",
+        "Para arreglar una esquina, gira la ficha hacia fuera, gira un bloque vecino y vuelve atrás.",
+        "Tres giros a la derecha equivalen a uno a la izquierda."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo elijo la dirección al deslizar?",
+          "a": "Arrastra alrededor del centro del bloque. Si el dedo va a la derecha, como un reloj, el bloque también."
+        },
+        {
+          "q": "Una pista lo mezcló todo otra vez. ¿Por qué?",
+          "a": "En tableros grandes la pista solo puede seguir el camino de la mezcla. Si saliste de él, la primera vuelve al inicio y las siguientes resuelven desde allí."
+        }
+      ],
+      "shots": [
+        "Nueve fichas de colores con números y botones redondos entre ellas."
+      ],
+      "aliases": [
+        "puzle de rotación",
+        "girar números",
+        "puzle numérico"
+      ],
+      "seoDescription": "Gira bloques de fichas hasta que todos los números estén en orden. Las fichas de una misma fila tienen el mismo color."
+    },
+    "pt": {
+      "title": "Quadros Giratórios",
+      "seoTitle": "Quadros Giratórios: puzzle grátis de números que giram",
+      "index": true,
+      "tagline": "Gire blocos de peças até todos os números ficarem em ordem.",
+      "description": "Aqui as peças não deslizam, elas giram. Cada jogada pega um bloco inteiro e o gira um quarto de volta. Devolva os números às suas linhas e sinta como um giro desfaz outro.",
+      "howTo": [
+        "Toque na metade direita de um bloco para girar à direita, e na esquerda para girar à esquerda.",
+        "No fácil e no médio o bloco tem 2 × 2 peças. Os botões redondos marcam o centro.",
+        "Os números vão da esquerda para a direita e de cima para baixo, começando pelo 1."
+      ],
+      "facts": [
+        "Os tabuleiros têm 3 × 3 ou 4 × 4 peças, e no difícil 5 × 5. No difícil você gira blocos de 3 × 3 peças de uma vez.",
+        "Peças da mesma linha têm a mesma cor.",
+        "O contador mostra quantas peças estão no lugar.",
+        "No fácil a dica acha o caminho mais curto. Em tabuleiros maiores ela volta por onde as peças foram misturadas."
+      ],
+      "tips": [
+        "Resolva primeiro a linha de cima e depois a seguinte. Deixe as duas últimas para o fim.",
+        "Para arrumar um canto, gire a peça para fora, gire um bloco vizinho e volte.",
+        "Três giros à direita são iguais a um à esquerda."
+      ],
+      "stuck": [
+        {
+          "q": "Como escolho a direção ao arrastar?",
+          "a": "Arraste em volta do centro do bloco. Se o dedo vai no sentido do relógio, o bloco também vai."
+        },
+        {
+          "q": "Uma dica misturou tudo de novo. Por quê?",
+          "a": "Em tabuleiros maiores a dica só pode seguir o caminho da mistura. Se você saiu dele, a primeira volta ao início e as próximas resolvem a partir dali."
+        }
+      ],
+      "shots": [
+        "Nove peças coloridas com números e botões redondos entre elas."
+      ],
+      "aliases": [
+        "puzzle de rotação",
+        "girar números",
+        "puzzle numérico"
+      ],
+      "seoDescription": "Gire blocos de peças até todos os números ficarem em ordem. Peças da mesma linha têm a mesma cor. O contador mostra quantas peças estão no lugar."
+    }
+  }
+}

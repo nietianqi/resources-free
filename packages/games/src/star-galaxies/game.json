@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "puzzle",
+    "space"
+  ],
+  "added": "2026-12-29",
+  "rank": 132,
+  "color": "#171b3f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Star Galaxies",
+      "seoTitle": "Star Galaxies: Free Online Symmetry Puzzle",
+      "index": true,
+      "tagline": "Draw borders so that every galaxy looks the same after half a turn around its centre.",
+      "description": "The dots are the centres of galaxies. Split the sky so that each part holds exactly one dot and has perfect symmetry around it: turn it by half a turn and it covers itself.",
+      "howTo": [
+        "Tap a line between two squares to draw a border. Tap again to remove it.",
+        "Each area contains exactly one dot, and the dot is its centre.",
+        "Each area looks the same when it is turned by 180 degrees around its dot."
+      ],
+      "facts": [
+        "The skies have 5 × 5, 7 × 7 or 9 × 9 squares.",
+        "An area lights up in colour as soon as it is a proper galaxy.",
+        "Any division that follows the rules counts, even if there is more than one.",
+        "A hint sets one border right and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "A dot on a line belongs to both squares next to it, so never draw a border through a dot.",
+        "For each square think of its mirror square on the other side of the dot. If that is impossible, the square belongs elsewhere.",
+        "Squares at the edge can be reached by few dots. Start there."
+      ],
+      "stuck": [
+        {
+          "q": "What does symmetry by half a turn mean?",
+          "a": "Imagine a pin through the dot and turn the area upside down. It must land exactly on itself. The letters S and Z have this kind of symmetry."
+        },
+        {
+          "q": "A closed area does not light up. Why?",
+          "a": "It has no dot, more than one dot, or a square without a partner on the other side. Check the squares farthest from the dot first."
+        }
+      ],
+      "shots": [
+        "A 5 × 5 sky with dots, some borders and the first coloured galaxies."
+      ],
+      "aliases": [
+        "spiral galaxies",
+        "tentai show",
+        "symmetry puzzle"
+      ],
+      "seoDescription": "Draw borders so that every galaxy looks the same after half a turn around its centre. The skies have 5 × 5, 7 × 7 or 9 × 9 squares."
+    },
+    "zh": {
+      "title": "星系划分",
+      "seoTitle": "星系划分：免费在线玩对称图形谜题",
+      "index": true,
+      "tagline": "画出边界，让每个星系绕中心转半圈后与自己重合。",
+      "description": "圆点是星系的中心。把天空分成若干块，每块正好有一个圆点，并且绕它完全对称：转半圈，图形不变。",
+      "howTo": [
+        "点两格之间的线画边界，再点一次擦掉。",
+        "每个区域正好有一个圆点，圆点就是它的中心。",
+        "每个区域绕圆点旋转 180 度后和原来一样。"
+      ],
+      "facts": [
+        "天空有 5 × 5、7 × 7 和 9 × 9 三种大小。",
+        "区域一旦成为合格的星系，就会亮起颜色。",
+        "只要符合规则，任何分法都算对，即使不止一种。",
+        "每次提示会改好一段边界，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "圆点在线上时，两边的格子都属于它，所以不要让边界穿过圆点。",
+        "对每一格想想它在圆点另一侧的对应格。如果没有，这一格就属于别的星系。",
+        "边缘的格子只有少数圆点够得到，先从那里开始。"
+      ],
+      "stuck": [
+        {
+          "q": "转半圈对称是什么意思？",
+          "a": "想象用图钉钉住圆点，把区域倒过来，它必须正好盖住自己。字母 S 和 Z 就有这种对称。"
+        },
+        {
+          "q": "围好的区域为什么不亮？",
+          "a": "里面没有圆点、圆点太多，或者有一格在对面没有搭档。先检查离圆点最远的格子。"
+        }
+      ],
+      "shots": [
+        "5 × 5 的天空，有圆点、边界和几个彩色星系。"
+      ],
+      "aliases": [
+        "天体秀",
+        "旋转对称",
+        "星系谜题"
+      ],
+      "seoDescription": "画出边界，让每个星系绕中心转半圈后与自己重合。天空有 5 × 5、7 × 7 和 9 × 9 三种大小。区域一旦成为合格的星系，就会亮起颜色。只要符合规则，任何分法都算对，即使不止一种。"
+    },
+    "ja": {
+      "title": "銀河分け",
+      "seoTitle": "銀河分け：点対称で空を分ける無料パズル",
+      "index": true,
+      "tagline": "境界線を引き、半回転しても同じ形になる銀河に分けます。",
+      "description": "点は銀河の中心です。どの部分にも点が1つだけ入り、その点を中心に半回転するとぴったり重なるように、空を分けましょう。",
+      "howTo": [
+        "2つのマスの間の線をタップすると境界が引けます。もう一度で消えます。",
+        "どの区画にも点が1つだけあり、その点が中心になります。",
+        "どの区画も、点を中心に180度回すと同じ形に重なります。"
+      ],
+      "facts": [
+        "空は5 × 5、7 × 7、9 × 9の3種類です。",
+        "正しい銀河になった区画には、すぐに色が付きます。",
+        "決まりを守っていれば、分け方が複数あってもどれも正解です。",
+        "ヒントは境界を1か所直し、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "線の上の点は両側のマスのものです。点を通る境界は引けません。",
+        "マスごとに、点の反対側の相手を考えましょう。相手がなければ別の銀河のマスです。",
+        "端のマスに届く点は少ないので、そこから始めましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "半回転の対称とは何ですか？",
+          "a": "点に画びょうを刺して、区画をさかさまに回すところを想像してください。ぴったり重なれば正解です。SやZの字がその形です。"
+        },
+        {
+          "q": "囲んだのに色が付きません。",
+          "a": "点がないか2つ以上あるか、反対側に相手のいないマスがあります。点からいちばん遠いマスから確かめましょう。"
+        }
+      ],
+      "shots": [
+        "点と境界線があり、銀河に色が付き始めた5 × 5の空。"
+      ],
+      "aliases": [
+        "天体ショー",
+        "点対称パズル",
+        "銀河パズル"
+      ],
+      "seoDescription": "境界線を引き、半回転しても同じ形になる銀河に分けます。空は5 × 5、7 × 7、9 × 9の3種類です。正しい銀河になった区画には、すぐに色が付きます。決まりを守っていれば、分け方が複数あってもどれも正解です。"
+    },
+    "es": {
+      "title": "Galaxias de estrellas",
+      "seoTitle": "Galaxias de estrellas: puzle de simetría gratis en línea",
+      "index": true,
+      "tagline": "Traza bordes para que cada galaxia quede igual al girarla media vuelta.",
+      "description": "Los puntos son centros de galaxias. Divide el cielo para que cada parte tenga un solo punto y sea simétrica a su alrededor: si la giras media vuelta, se cubre a sí misma.",
+      "howTo": [
+        "Toca una línea entre dos casillas para trazar un borde. Tócala otra vez para quitarlo.",
+        "Cada zona contiene un solo punto, y ese punto es su centro.",
+        "Cada zona queda igual al girarla 180 grados alrededor de su punto."
+      ],
+      "facts": [
+        "Los cielos tienen 5 × 5, 7 × 7 o 9 × 9 casillas.",
+        "Una zona se colorea en cuanto es una galaxia correcta.",
+        "Vale cualquier división que cumpla las reglas, aunque haya más de una.",
+        "Una pista corrige un borde y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Un punto sobre una línea pertenece a las dos casillas, así que nunca pases un borde por un punto.",
+        "Para cada casilla piensa en su pareja al otro lado del punto. Si no existe, la casilla es de otra galaxia.",
+        "Pocos puntos alcanzan las casillas del borde. Empieza por allí."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué es la simetría de media vuelta?",
+          "a": "Imagina un alfiler en el punto y pon la zona cabeza abajo. Debe caer justo sobre sí misma. Las letras S y Z tienen esa simetría."
+        },
+        {
+          "q": "Una zona cerrada no se colorea. ¿Por qué?",
+          "a": "No tiene punto, tiene más de uno o alguna casilla no tiene pareja al otro lado. Revisa primero las más alejadas del punto."
+        }
+      ],
+      "shots": [
+        "Un cielo de 5 × 5 con puntos, bordes y las primeras galaxias de color."
+      ],
+      "aliases": [
+        "tentai show",
+        "galaxias espirales",
+        "puzle de simetría"
+      ],
+      "seoDescription": "Traza bordes para que cada galaxia quede igual al girarla media vuelta. Los cielos tienen 5 × 5, 7 × 7 o 9 × 9 casillas."
+    },
+    "pt": {
+      "title": "Galáxias de Estrelas",
+      "seoTitle": "Galáxias de Estrelas: puzzle de simetria grátis online",
+      "index": true,
+      "tagline": "Trace bordas para que cada galáxia fique igual depois de meia volta.",
+      "description": "Os pontos são centros de galáxias. Divida o céu para que cada parte tenha um só ponto e seja simétrica em volta dele: girando meia volta, ela cobre a si mesma.",
+      "howTo": [
+        "Toque em uma linha entre duas casas para traçar uma borda. Toque de novo para apagar.",
+        "Cada área contém um só ponto, e esse ponto é o seu centro.",
+        "Cada área fica igual quando gira 180 graus em volta do ponto."
+      ],
+      "facts": [
+        "Os céus têm 5 × 5, 7 × 7 ou 9 × 9 casas.",
+        "Uma área ganha cor assim que vira uma galáxia correta.",
+        "Vale qualquer divisão que siga as regras, mesmo que haja mais de uma.",
+        "Uma dica corrige uma borda e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Um ponto sobre uma linha pertence às duas casas, então nunca passe uma borda por um ponto.",
+        "Para cada casa, pense no par do outro lado do ponto. Se não existir, a casa é de outra galáxia.",
+        "Poucos pontos alcançam as casas da beirada. Comece por ali."
+      ],
+      "stuck": [
+        {
+          "q": "O que é simetria de meia volta?",
+          "a": "Imagine um alfinete no ponto e vire a área de cabeça para baixo. Ela deve cair exatamente sobre si mesma. As letras S e Z têm essa simetria."
+        },
+        {
+          "q": "Uma área fechada não ganha cor. Por quê?",
+          "a": "Ela não tem ponto, tem mais de um ou alguma casa não tem par do outro lado. Confira primeiro as mais distantes do ponto."
+        }
+      ],
+      "shots": [
+        "Um céu 5 × 5 com pontos, bordas e as primeiras galáxias coloridas."
+      ],
+      "aliases": [
+        "tentai show",
+        "galáxias espirais",
+        "puzzle de simetria"
+      ],
+      "seoDescription": "Trace bordas para que cada galáxia fique igual depois de meia volta. Os céus têm 5 × 5, 7 × 7 ou 9 × 9 casas."
+    }
+  }
+}

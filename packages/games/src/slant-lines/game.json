@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "lines",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 134,
+  "color": "#50311b",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Slant Lines",
+      "seoTitle": "Slant Lines: Free Online Puzzle with Diagonal Lines",
+      "index": true,
+      "tagline": "Put a slanted line in every square. The numbers count the lines that meet at a corner.",
+      "description": "One tap, one slanted line: that is all there is to do, and still it takes thought. The circles say how many lines touch their corner, and nowhere may the lines close to a ring.",
+      "howTo": [
+        "Tap a square for a line like \\. A second tap turns it into /, a third clears it.",
+        "A number says how many lines touch that corner of the squares.",
+        "The lines may never form a closed ring, not even a large one."
+      ],
+      "facts": [
+        "The boards have 5 × 5, 7 × 7 or 9 × 9 squares, and each square gets a line.",
+        "A circle turns grey when its number is done and red when it can no longer be reached.",
+        "Lines that form a ring are shown in red.",
+        "Every puzzle has exactly one solution. A hint fills one square and adds 20 seconds."
+      ],
+      "tips": [
+        "A 4 inside the board and a 0 decide all squares around them at once.",
+        "A 1 in a corner of the board has only one square, so its line is certain.",
+        "If three sides of a diamond are drawn, the fourth square has to lean the other way."
+      ],
+      "stuck": [
+        {
+          "q": "Some lines are red. What did I do wrong?",
+          "a": "They form a closed ring, which is not allowed. At least one of these lines has to lean the other way."
+        },
+        {
+          "q": "Every square has a line, but it is not solved. Why?",
+          "a": "At least one circle has the wrong number of lines. Look for red circles and check the squares around them."
+        }
+      ],
+      "shots": [
+        "A 5 × 5 board with blue slanted lines and numbered circles on the corners."
+      ],
+      "aliases": [
+        "gokigen naname",
+        "slant puzzle",
+        "diagonal lines"
+      ],
+      "seoDescription": "Put a slanted line in every square. The numbers count the lines that meet at a corner. Lines that form a ring are shown in red."
+    },
+    "zh": {
+      "title": "斜线谜题",
+      "seoTitle": "斜线谜题：免费在线玩每格一条斜线的推理",
+      "index": true,
+      "tagline": "每格画一条斜线，数字表示有几条线碰到这个角。",
+      "description": "点一下就是一条斜线，动作只有这一个，却要动脑筋。圆圈里的数字表示有几条线碰到这个角，而且线在任何地方都不能围成圈。",
+      "howTo": [
+        "点格子画出 \\ 方向的线，再点一次变成 /，第三次清空。",
+        "数字表示碰到这个角的斜线有几条。",
+        "斜线不能围成封闭的圈，大圈也不行。"
+      ],
+      "facts": [
+        "棋盘有 5 × 5、7 × 7 和 9 × 9 三种大小，每格都要有线。",
+        "数字完成时圆圈变灰，无法达到时变红。",
+        "围成圈的线会显示成红色。",
+        "每道题只有一个答案。提示会填好一格，并加 20 秒。"
+      ],
+      "tips": [
+        "棋盘中间的 4 和任何 0，能一下子决定周围所有格子。",
+        "棋盘角上的 1 只挨着一格，那条线是确定的。",
+        "菱形已经画了三边时，第四格一定要朝另一个方向。"
+      ],
+      "stuck": [
+        {
+          "q": "有些线变红了，哪里错了？",
+          "a": "它们围成了一个封闭的圈，这是不允许的。其中至少有一条要改成另一个方向。"
+        },
+        {
+          "q": "每格都有线了，为什么没过关？",
+          "a": "至少有一个圆圈的线数不对。找到红色的圆圈，检查它周围的格子。"
+        }
+      ],
+      "shots": [
+        "5 × 5 的棋盘，有蓝色斜线和角上的数字圆圈。"
+      ],
+      "aliases": [
+        "斜线推理",
+        "对角线谜题",
+        "画斜线"
+      ],
+      "seoDescription": "每格画一条斜线，数字表示有几条线碰到这个角。棋盘有 5 × 5、7 × 7 和 9 × 9 三种大小，每格都要有线。数字完成时圆圈变灰，无法达到时变红。围成圈的线会显示成红色。"
+    },
+    "ja": {
+      "title": "ななめ線",
+      "seoTitle": "ななめ線：マスごとに斜線を引く無料パズル",
+      "index": true,
+      "tagline": "すべてのマスに斜めの線を引きます。数字は角に集まる線の数です。",
+      "description": "することは1回のタップで斜線を1本引くだけ。それでも頭を使います。丸の数字はその角に触れる線の数で、線が輪になってはいけません。",
+      "howTo": [
+        "マスをタップすると \\ の線が入ります。2回目で / に変わり、3回目で消えます。",
+        "数字は、その角に触れる線の本数です。",
+        "線で閉じた輪を作ってはいけません。大きな輪もだめです。"
+      ],
+      "facts": [
+        "盤は5 × 5、7 × 7、9 × 9で、すべてのマスに線が入ります。",
+        "丸は数字がそろうと灰色に、もう届かないと赤になります。",
+        "輪になった線は赤く表示されます。",
+        "答えは1つだけです。ヒントは1マスを埋め、20秒を加えます。"
+      ],
+      "tips": [
+        "盤の内側の4と、すべての0は、周りのマスを一度に決めてくれます。",
+        "盤の角にある1は、接するマスが1つなので線が決まります。",
+        "ひし形の3辺が引けたら、4つ目のマスは反対向きです。"
+      ],
+      "stuck": [
+        {
+          "q": "線が赤くなりました。何が違いますか？",
+          "a": "閉じた輪になっています。その中の少なくとも1本を反対向きにしましょう。"
+        },
+        {
+          "q": "全部のマスに線があるのに終わりません。",
+          "a": "線の数が合わない丸があります。赤い丸を探して、周りのマスを確かめましょう。"
+        }
+      ],
+      "shots": [
+        "青い斜線と、角に数字の丸がある5 × 5の盤。"
+      ],
+      "aliases": [
+        "ごきげんななめ",
+        "斜線パズル",
+        "ななめパズル"
+      ],
+      "seoDescription": "すべてのマスに斜めの線を引きます。数字は角に集まる線の数です。盤は5 × 5、7 × 7、9 × 9で、すべてのマスに線が入ります。丸は数字がそろうと灰色に、もう届かないと赤になります。輪になった線は赤く表示されます。"
+    },
+    "es": {
+      "title": "Líneas inclinadas",
+      "seoTitle": "Líneas inclinadas: puzle gratis de diagonales y números",
+      "index": true,
+      "tagline": "Pon una diagonal en cada casilla. Los números cuentan las que se juntan en una esquina.",
+      "description": "Un toque, una diagonal: no hay más que hacer, y aun así hay que pensar. Los círculos dicen cuántas líneas tocan su esquina, y en ningún sitio las líneas pueden cerrar un anillo.",
+      "howTo": [
+        "Toca una casilla para una línea como \\. El segundo toque la cambia a / y el tercero la borra.",
+        "Un número dice cuántas líneas tocan esa esquina.",
+        "Las líneas nunca pueden formar un anillo cerrado, ni siquiera uno grande."
+      ],
+      "facts": [
+        "Los tableros tienen 5 × 5, 7 × 7 o 9 × 9 casillas, y todas llevan línea.",
+        "Un círculo se pone gris al cumplirse y rojo cuando ya no puede cumplirse.",
+        "Las líneas que forman un anillo se ven en rojo.",
+        "Cada puzle tiene una única solución. Una pista llena una casilla y suma 20 segundos."
+      ],
+      "tips": [
+        "Un 4 dentro del tablero y cualquier 0 deciden de golpe todas las casillas de alrededor.",
+        "Un 1 en la esquina del tablero toca una sola casilla, así que su línea es segura.",
+        "Si ya hay tres lados de un rombo, la cuarta casilla debe inclinarse al revés."
+      ],
+      "stuck": [
+        {
+          "q": "Algunas líneas están en rojo. ¿Qué hice mal?",
+          "a": "Forman un anillo cerrado, y eso no está permitido. Al menos una debe inclinarse hacia el otro lado."
+        },
+        {
+          "q": "Todas las casillas tienen línea, pero no se resuelve. ¿Por qué?",
+          "a": "Algún círculo tiene un número de líneas equivocado. Busca los rojos y revisa las casillas de alrededor."
+        }
+      ],
+      "shots": [
+        "Un tablero de 5 × 5 con diagonales azules y círculos numerados."
+      ],
+      "aliases": [
+        "gokigen naname",
+        "puzle de diagonales",
+        "slant"
+      ],
+      "seoDescription": "Pon una diagonal en cada casilla. Los números cuentan las que se juntan en una esquina. Las líneas que forman un anillo se ven en rojo."
+    },
+    "pt": {
+      "title": "Linhas Inclinadas",
+      "seoTitle": "Linhas Inclinadas: puzzle grátis de diagonais e números",
+      "index": true,
+      "tagline": "Ponha uma diagonal em cada casa. Os números contam as que se encontram em um canto.",
+      "description": "Um toque, uma diagonal: é só isso, e mesmo assim dá o que pensar. Os círculos dizem quantas linhas tocam o seu canto, e em nenhum lugar as linhas podem fechar um anel.",
+      "howTo": [
+        "Toque em uma casa para uma linha como \\. O segundo toque muda para / e o terceiro apaga.",
+        "Um número diz quantas linhas tocam aquele canto.",
+        "As linhas nunca podem formar um anel fechado, nem mesmo um grande."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 7 × 7 ou 9 × 9 casas, e todas recebem linha.",
+        "Um círculo fica cinza quando se completa e vermelho quando já não pode se completar.",
+        "Linhas que formam um anel aparecem em vermelho.",
+        "Cada puzzle tem uma única solução. Uma dica preenche uma casa e soma 20 segundos."
+      ],
+      "tips": [
+        "Um 4 dentro do tabuleiro e qualquer 0 decidem de uma vez todas as casas em volta.",
+        "Um 1 no canto do tabuleiro toca uma só casa, então sua linha é certa.",
+        "Se três lados de um losango já existem, a quarta casa deve inclinar para o outro lado."
+      ],
+      "stuck": [
+        {
+          "q": "Algumas linhas estão vermelhas. O que fiz de errado?",
+          "a": "Elas formam um anel fechado, o que não é permitido. Pelo menos uma deve inclinar para o outro lado."
+        },
+        {
+          "q": "Todas as casas têm linha, mas não resolve. Por quê?",
+          "a": "Algum círculo tem a quantidade errada de linhas. Procure os vermelhos e confira as casas em volta."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 5 × 5 com diagonais azuis e círculos numerados."
+      ],
+      "aliases": [
+        "gokigen naname",
+        "puzzle de diagonais",
+        "slant"
+      ],
+      "seoDescription": "Ponha uma diagonal em cada casa. Os números contam as que se encontram em um canto. Os tabuleiros têm 5 × 5, 7 × 7 ou 9 × 9 casas, e todas recebem linha."
+    }
+  }
+}

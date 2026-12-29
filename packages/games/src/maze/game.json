@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "maze",
+    "casual",
+    "kids"
+  ],
+  "added": "2026-12-29",
+  "rank": 147,
+  "color": "#28513b",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Maze",
+      "seoTitle": "Maze: Free Online Mazes, a New One Every Time",
+      "index": true,
+      "tagline": "Find the way from the green dot to the red star.",
+      "description": "Good old mazes, drawn fresh for every game. Follow the path with your finger, turn back at dead ends and reach the star. The small ones are fine for children, and the large ones keep adults busy.",
+      "howTo": [
+        "Drag the blue dot through the maze with finger or mouse.",
+        "You can also use the arrow keys.",
+        "Go back along your trail and the line gets shorter again."
+      ],
+      "facts": [
+        "The mazes have 10 × 10, 17 × 17 or 25 × 25 squares. There is exactly one way between any two places, so every maze has one solution.",
+        "Start and goal are the two ends of the longest way in the maze.",
+        "Mazes are built at random. You will hardly ever see the same one twice.",
+        "A hint walks a good part of the right way and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Look at the star first and follow its way back. There are often fewer turns near the goal.",
+        "Ignore short dead ends that you can see at a glance.",
+        "Keep one hand on the wall: in these mazes that always leads to the goal, though not quickly."
+      ],
+      "stuck": [
+        {
+          "q": "I can no longer drag the dot. What happened?",
+          "a": "Your finger has left the path. Put it on the way again, somewhere in line with the blue dot, and go on from there."
+        },
+        {
+          "q": "Can I print the mazes?",
+          "a": "There is no print button, but you can print the page or take a screenshot of the maze from your browser."
+        }
+      ],
+      "shots": [
+        "A maze with an orange trail from the green dot towards the red star."
+      ],
+      "aliases": [
+        "labyrinth",
+        "maze for kids",
+        "maze game"
+      ],
+      "seoDescription": "Find the way from the green dot to the red star. Start and goal are the two ends of the longest way in the maze."
+    },
+    "zh": {
+      "title": "走迷宫",
+      "seoTitle": "走迷宫：免费在线玩迷宫，每次都是新的",
+      "index": true,
+      "tagline": "从绿点走到红色星星。",
+      "description": "经典的迷宫，每一局都重新生成。用手指沿着路走，遇到死路就回头，直到碰到星星。小的适合孩子，大的够大人忙一阵。",
+      "howTo": [
+        "用手指或鼠标拖着蓝点走过迷宫。",
+        "也可以用方向键。",
+        "沿着走过的路往回走，线会跟着缩短。"
+      ],
+      "facts": [
+        "迷宫有 10 × 10、17 × 17 和 25 × 25 三种大小。任意两处之间正好只有一条路，所以每个迷宫只有一个答案。",
+        "起点和终点是迷宫里最长那条路的两端。",
+        "迷宫是随机生成的，几乎不会遇到两次相同的。",
+        "提示会沿正确的路走一大段，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "先看星星，从终点往回找，那边的岔路往往更少。",
+        "一眼能看到头的短死路直接忽略。",
+        "一直用一只手摸着墙走：在这些迷宫里一定能到终点，只是不快。"
+      ],
+      "stuck": [
+        {
+          "q": "蓝点拖不动了，怎么回事？",
+          "a": "手指离开了路。把手指重新放到和蓝点在一条直线上的路上，再接着走。"
+        },
+        {
+          "q": "可以打印迷宫吗？",
+          "a": "没有打印按钮，不过可以用浏览器打印网页，或者截一张图。"
+        }
+      ],
+      "shots": [
+        "迷宫里有一条橙色的路，从绿点通向红色星星。"
+      ],
+      "aliases": [
+        "迷宫游戏",
+        "儿童迷宫",
+        "走出迷宫"
+      ],
+      "seoDescription": "从绿点走到红色星星。迷宫有 10 × 10、17 × 17 和 25 × 25 三种大小。任意两处之间正好只有一条路，所以每个迷宫只有一个答案。起点和终点是迷宫里最长那条路的两端。"
+    },
+    "ja": {
+      "title": "迷路",
+      "seoTitle": "迷路：毎回新しい迷路が出る無料ゲーム",
+      "index": true,
+      "tagline": "緑の点から赤い星までの道を見つけます。",
+      "description": "昔ながらの迷路を、毎回新しく作ります。指で道をたどり、行き止まりなら戻って、星を目指しましょう。小さい迷路は子どもにちょうどよく、大きい迷路は大人でも手ごたえがあります。",
+      "howTo": [
+        "青い点を指かマウスで迷路の中へ動かします。",
+        "矢印キーでも動かせます。",
+        "来た道を戻ると、線も短くなります。"
+      ],
+      "facts": [
+        "迷路は10 × 10、17 × 17、25 × 25の3種類です。どの2か所の間も道は1本だけなので、答えは1つです。",
+        "スタートとゴールは、迷路でいちばん長い道の両端です。",
+        "迷路は毎回でたらめに作られ、同じものはまず出ません。",
+        "ヒントは正しい道をまとめて進み、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "まず星を見て、ゴールから逆にたどりましょう。分かれ道が少ないことがよくあります。",
+        "ひと目でわかる短い行き止まりは無視しましょう。",
+        "片手を壁に付けて進む方法なら、早くはなくても必ずゴールに着きます。"
+      ],
+      "stuck": [
+        {
+          "q": "青い点が動かなくなりました。",
+          "a": "指が道から外れています。青い点からまっすぐ続く道の上に指を戻して、続けましょう。"
+        },
+        {
+          "q": "迷路は印刷できますか？",
+          "a": "印刷ボタンはありませんが、ブラウザーでページを印刷するか、画面を撮って使えます。"
+        }
+      ],
+      "shots": [
+        "緑の点から赤い星へオレンジの線が伸びる迷路。"
+      ],
+      "aliases": [
+        "迷路ゲーム",
+        "子ども迷路",
+        "ラビリンス"
+      ],
+      "seoDescription": "緑の点から赤い星までの道を見つけます。迷路は10 × 10、17 × 17、25 × 25の3種類です。どの2か所の間も道は1本だけなので、答えは1つです。スタートとゴールは、迷路でいちばん長い道の両端です。"
+    },
+    "es": {
+      "title": "Laberinto",
+      "seoTitle": "Laberinto: laberintos gratis en línea, uno nuevo cada vez",
+      "index": true,
+      "tagline": "Encuentra el camino desde el punto verde hasta la estrella roja.",
+      "description": "Los laberintos de siempre, creados de nuevo en cada partida. Sigue el camino con el dedo, vuelve atrás en los callejones y llega a la estrella. Los pequeños van bien para niños y los grandes entretienen a los adultos.",
+      "howTo": [
+        "Arrastra el punto azul por el laberinto con el dedo o el ratón.",
+        "También puedes usar las flechas.",
+        "Vuelve por tu rastro y la línea se acorta otra vez."
+      ],
+      "facts": [
+        "Los laberintos tienen 10 × 10, 17 × 17 o 25 × 25 casillas. Entre dos lugares hay exactamente un camino, así que cada laberinto tiene una solución.",
+        "La salida y la meta son los dos extremos del camino más largo.",
+        "Se crean al azar. Casi nunca verás dos veces el mismo.",
+        "Una pista recorre un buen trozo del camino correcto y suma 20 segundos."
+      ],
+      "tips": [
+        "Mira primero la estrella y sigue su camino hacia atrás. Cerca de la meta suele haber menos desvíos.",
+        "Ignora los callejones cortos que se ven a simple vista.",
+        "Sigue siempre la misma pared con la mano: aquí siempre lleva a la meta, aunque no rápido."
+      ],
+      "stuck": [
+        {
+          "q": "Ya no puedo arrastrar el punto. ¿Qué pasó?",
+          "a": "El dedo salió del camino. Ponlo de nuevo en el camino, en línea recta con el punto azul, y sigue desde allí."
+        },
+        {
+          "q": "¿Puedo imprimir los laberintos?",
+          "a": "No hay botón de imprimir, pero puedes imprimir la página o hacer una captura desde el navegador."
+        }
+      ],
+      "shots": [
+        "Un laberinto con un rastro naranja del punto verde a la estrella roja."
+      ],
+      "aliases": [
+        "juego de laberinto",
+        "laberinto infantil",
+        "laberintos"
+      ],
+      "seoDescription": "Encuentra el camino desde el punto verde hasta la estrella roja. La salida y la meta son los dos extremos del camino más largo."
+    },
+    "pt": {
+      "title": "Labirinto",
+      "seoTitle": "Labirinto: labirintos grátis online, um novo a cada vez",
+      "index": true,
+      "tagline": "Ache o caminho do ponto verde até a estrela vermelha.",
+      "description": "Os labirintos de sempre, criados de novo a cada partida. Siga o caminho com o dedo, volte nos becos sem saída e chegue à estrela. Os pequenos servem para crianças, e os grandes ocupam os adultos.",
+      "howTo": [
+        "Arraste o ponto azul pelo labirinto com o dedo ou o mouse.",
+        "Você também pode usar as setas.",
+        "Volte pelo seu rastro e a linha encurta de novo."
+      ],
+      "facts": [
+        "Os labirintos têm 10 × 10, 17 × 17 ou 25 × 25 casas. Entre dois lugares há exatamente um caminho, então cada labirinto tem uma solução.",
+        "A partida e a chegada são as duas pontas do caminho mais longo.",
+        "São criados ao acaso. Você quase nunca verá o mesmo duas vezes.",
+        "Uma dica percorre um bom trecho do caminho certo e soma 20 segundos."
+      ],
+      "tips": [
+        "Olhe primeiro a estrela e siga o caminho dela para trás. Perto da chegada costuma haver menos desvios.",
+        "Ignore os becos curtos que dá para ver de relance.",
+        "Siga sempre a mesma parede com a mão: aqui isso sempre leva à chegada, embora não depressa."
+      ],
+      "stuck": [
+        {
+          "q": "Não consigo mais arrastar o ponto. O que houve?",
+          "a": "O dedo saiu do caminho. Ponha-o de novo no caminho, em linha reta com o ponto azul, e siga dali."
+        },
+        {
+          "q": "Posso imprimir os labirintos?",
+          "a": "Não há botão de imprimir, mas você pode imprimir a página ou fazer uma captura pelo navegador."
+        }
+      ],
+      "shots": [
+        "Um labirinto com um rastro laranja do ponto verde à estrela vermelha."
+      ],
+      "aliases": [
+        "jogo de labirinto",
+        "labirinto infantil",
+        "labirintos"
+      ],
+      "seoDescription": "Ache o caminho do ponto verde até a estrela vermelha. A partida e a chegada são as duas pontas do caminho mais longo."
+    }
+  }
+}

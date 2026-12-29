@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 130,
+  "color": "#4a2b1c",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Rectangle Rooms",
+      "seoTitle": "Rectangle Rooms: Free Online Area Puzzle with Numbers",
+      "index": true,
+      "tagline": "Cut the floor into rectangles. Each room holds one number, and that is its size.",
+      "description": "An architect's puzzle. The whole floor has to be split into rectangular rooms so that each room contains exactly one number and has exactly that many squares. Multiplication tables help more than you would think.",
+      "howTo": [
+        "Drag from one corner of a room to the opposite corner.",
+        "Each room contains exactly one number, and the number is the count of its squares.",
+        "Tap a room to remove it. A new room replaces the ones it overlaps."
+      ],
+      "facts": [
+        "The floors have 6 × 6, 8 × 8 or 10 × 10 squares.",
+        "The largest rooms have 6, 9 or 12 squares, depending on the level.",
+        "Rooms that are right turn colourful, wrong ones stay grey.",
+        "Every puzzle has exactly one solution. A hint builds one room and adds 20 seconds."
+      ],
+      "tips": [
+        "Large numbers have few places where they fit, so begin with those.",
+        "A 5 or a 7 can only be one long strip.",
+        "Look at an empty corner and ask which number can reach it at all."
+      ],
+      "stuck": [
+        {
+          "q": "A room stays grey although it has the right size. Why?",
+          "a": "It contains no number or more than one. Move it so that exactly one number lies inside."
+        },
+        {
+          "q": "Every number has a coloured room, but it is not solved. Why?",
+          "a": "Some squares are still outside all rooms. Every square of the floor has to belong to a room, so one of the shapes must be different."
+        }
+      ],
+      "shots": [
+        "A 6 × 6 floor with coloured rooms around the numbers."
+      ],
+      "aliases": [
+        "shikaku",
+        "rectangles puzzle",
+        "divide by box"
+      ],
+      "seoDescription": "Cut the floor into rectangles. Each room holds one number, and that is its size. The floors have 6 × 6, 8 × 8 or 10 × 10 squares."
+    },
+    "zh": {
+      "title": "矩形分房",
+      "seoTitle": "矩形分房：免费在线玩数方谜题，三种大小",
+      "index": true,
+      "tagline": "把地面切成长方形房间，每间只有一个数字，数字就是面积。",
+      "description": "建筑师的谜题。整块地面要分成长方形的房间，每间正好包含一个数字，格数也正好等于这个数字。乘法口诀比你想的更有用。",
+      "howTo": [
+        "从房间的一个角拖到对角。",
+        "每个房间正好有一个数字，数字就是它的格数。",
+        "点房间可以拆掉。新房间会替换与它重叠的旧房间。"
+      ],
+      "facts": [
+        "地面有 6 × 6、8 × 8 和 10 × 10 三种大小。",
+        "最大的房间按难度分别是 6 格、9 格和 12 格。",
+        "对的房间变成彩色，不对的保持灰色。",
+        "每道题只有一个答案。提示会建好一个房间，并加 20 秒。"
+      ],
+      "tips": [
+        "大数字能放的位置很少，先从它们开始。",
+        "5 和 7 只能是一条长条。",
+        "看着一个空角落，想一想哪个数字够得到它。"
+      ],
+      "stuck": [
+        {
+          "q": "大小对了，房间为什么还是灰色？",
+          "a": "里面没有数字，或者有不止一个。调整位置，让它正好包含一个数字。"
+        },
+        {
+          "q": "每个数字都有彩色房间，为什么没过关？",
+          "a": "还有格子不属于任何房间。地面的每一格都要在房间里，所以一定有某个形状要改。"
+        }
+      ],
+      "shots": [
+        "6 × 6 的地面，数字周围是彩色的房间。"
+      ],
+      "aliases": [
+        "数方",
+        "四方分割",
+        "面积谜题"
+      ],
+      "seoDescription": "把地面切成长方形房间，每间只有一个数字，数字就是面积。地面有 6 × 6、8 × 8 和 10 × 10 三种大小。最大的房间按难度分别是 6 格、9 格和 12 格。对的房间变成彩色，不对的保持灰色。"
+    },
+    "ja": {
+      "title": "四角い部屋分け",
+      "seoTitle": "四角い部屋分け：数字と面積の無料パズル",
+      "index": true,
+      "tagline": "床を長方形に分けます。部屋には数字が1つ、それが広さです。",
+      "description": "建築家のパズルです。床全体を長方形の部屋に分け、どの部屋にも数字が1つだけ入り、マスの数がその数字と同じになるようにします。九九が意外に役立ちます。",
+      "howTo": [
+        "部屋の角から向かいの角までなぞります。",
+        "どの部屋にも数字が1つだけ入り、数字はマスの数を表します。",
+        "部屋をタップすると消えます。新しい部屋は、重なる部屋と置き換わります。"
+      ],
+      "facts": [
+        "床は6 × 6、8 × 8、10 × 10の3種類です。",
+        "いちばん広い部屋は、難易度により6、9、12マスです。",
+        "正しい部屋は色が付き、違う部屋は灰色のままです。",
+        "答えは1つだけです。ヒントは部屋を1つ作り、20秒を加えます。"
+      ],
+      "tips": [
+        "大きな数字は置ける場所が少ないので、先に考えましょう。",
+        "5と7は細長い1列にしかなりません。",
+        "空いた角を見て、どの数字なら届くかを考えましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "広さは合っているのに灰色のままです。",
+          "a": "数字が入っていないか、2つ以上入っています。数字がちょうど1つになるように動かしましょう。"
+        },
+        {
+          "q": "全部の数字に色つきの部屋があるのに終わりません。",
+          "a": "どの部屋にも入っていないマスがあります。床のすべてのマスが部屋になるよう、どこかの形を変えましょう。"
+        }
+      ],
+      "shots": [
+        "数字の周りに色つきの部屋がある6 × 6の床。"
+      ],
+      "aliases": [
+        "四角に切れ",
+        "長方形パズル",
+        "面積パズル"
+      ],
+      "seoDescription": "床を長方形に分けます。部屋には数字が1つ、それが広さです。床は6 × 6、8 × 8、10 × 10の3種類です。いちばん広い部屋は、難易度により6、9、12マスです。正しい部屋は色が付き、違う部屋は灰色のままです。"
+    },
+    "es": {
+      "title": "Cuartos rectangulares",
+      "seoTitle": "Cuartos rectangulares: puzle de áreas y números gratis",
+      "index": true,
+      "tagline": "Corta el suelo en rectángulos. Cada cuarto tiene un número, que es su tamaño.",
+      "description": "Un puzle de arquitectos. Todo el suelo se reparte en cuartos rectangulares, cada uno con un solo número y con tantas casillas como ese número dice. Las tablas de multiplicar ayudan más de lo que parece.",
+      "howTo": [
+        "Arrastra desde una esquina del cuarto hasta la opuesta.",
+        "Cada cuarto contiene un solo número, que es la cantidad de sus casillas.",
+        "Toca un cuarto para quitarlo. Uno nuevo sustituye a los que pisa."
+      ],
+      "facts": [
+        "Los suelos tienen 6 × 6, 8 × 8 o 10 × 10 casillas.",
+        "Los cuartos más grandes tienen 6, 9 o 12 casillas según el nivel.",
+        "Los cuartos correctos toman color y los incorrectos quedan grises.",
+        "Cada puzle tiene una única solución. Una pista construye un cuarto y suma 20 segundos."
+      ],
+      "tips": [
+        "Los números grandes caben en pocos sitios, así que empieza por ellos.",
+        "Un 5 o un 7 solo puede ser una tira larga.",
+        "Mira una esquina vacía y piensa qué número puede alcanzarla."
+      ],
+      "stuck": [
+        {
+          "q": "Un cuarto tiene el tamaño correcto, pero sigue gris. ¿Por qué?",
+          "a": "No contiene ningún número o contiene más de uno. Muévelo para que haya exactamente uno dentro."
+        },
+        {
+          "q": "Cada número tiene su cuarto de color, pero no se resuelve. ¿Por qué?",
+          "a": "Quedan casillas fuera de los cuartos. Todo el suelo debe pertenecer a alguno, así que alguna forma tiene que ser distinta."
+        }
+      ],
+      "shots": [
+        "Un suelo de 6 × 6 con cuartos de colores alrededor de los números."
+      ],
+      "aliases": [
+        "shikaku",
+        "puzle de rectángulos",
+        "dividir en cajas"
+      ],
+      "seoDescription": "Corta el suelo en rectángulos. Cada cuarto tiene un número, que es su tamaño. Los suelos tienen 6 × 6, 8 × 8 o 10 × 10 casillas."
+    },
+    "pt": {
+      "title": "Salas Retangulares",
+      "seoTitle": "Salas Retangulares: puzzle de áreas e números grátis",
+      "index": true,
+      "tagline": "Corte o piso em retângulos. Cada sala tem um número, que é o seu tamanho.",
+      "description": "Um puzzle de arquiteto. Todo o piso é dividido em salas retangulares, cada uma com um só número e com exatamente essa quantidade de casas. A tabuada ajuda mais do que parece.",
+      "howTo": [
+        "Arraste de um canto da sala até o canto oposto.",
+        "Cada sala contém um só número, que é a quantidade de suas casas.",
+        "Toque em uma sala para tirar. Uma sala nova substitui as que ela cobre."
+      ],
+      "facts": [
+        "Os pisos têm 6 × 6, 8 × 8 ou 10 × 10 casas.",
+        "As maiores salas têm 6, 9 ou 12 casas, conforme o nível.",
+        "Salas certas ganham cor, as erradas ficam cinza.",
+        "Cada puzzle tem uma única solução. Uma dica constrói uma sala e soma 20 segundos."
+      ],
+      "tips": [
+        "Números grandes cabem em poucos lugares, então comece por eles.",
+        "Um 5 ou um 7 só pode ser uma tira comprida.",
+        "Olhe um canto vazio e pense que número consegue alcançá-lo."
+      ],
+      "stuck": [
+        {
+          "q": "Uma sala tem o tamanho certo, mas continua cinza. Por quê?",
+          "a": "Ela não contém número ou contém mais de um. Mude-a de lugar para que haja exatamente um dentro."
+        },
+        {
+          "q": "Cada número tem sua sala colorida, mas não resolve. Por quê?",
+          "a": "Restam casas fora das salas. Todo o piso precisa pertencer a alguma, então alguma forma deve mudar."
+        }
+      ],
+      "shots": [
+        "Um piso 6 × 6 com salas coloridas em volta dos números."
+      ],
+      "aliases": [
+        "shikaku",
+        "puzzle de retângulos",
+        "dividir em caixas"
+      ],
+      "seoDescription": "Corte o piso em retângulos. Cada sala tem um número, que é o seu tamanho. Os pisos têm 6 × 6, 8 × 8 ou 10 × 10 casas."
+    }
+  }
+}

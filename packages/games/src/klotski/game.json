@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "sliding",
+    "classic",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 137,
+  "color": "#3d2413",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Klotski",
+      "seoTitle": "Klotski: Free Online Sliding Block Puzzle, 35 Boards",
+      "index": true,
+      "tagline": "Slide the wooden blocks around and bring the large red one to the gate at the bottom.",
+      "description": "A classic of wooden puzzles, known in China as Huarong Dao. Ten blocks fill a small box and only two squares are free. The large block has to get out at the bottom, and everything else is in its way.",
+      "howTo": [
+        "Drag a block in any free direction. It moves square by square.",
+        "A tap is enough when the block has only one way to go.",
+        "Bring the large block to the middle of the bottom edge, right in front of the gate."
+      ],
+      "facts": [
+        "There are 35 boards: 7 easy, 14 medium and 14 hard ones.",
+        "At best, easy boards take 19 to 34 steps of one square, medium ones 48 to 68 and hard ones 84 to 147.",
+        "The hard boards include the famous classic layout, which needs 116 such steps.",
+        "A hint makes the next step of a shortest way and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Keep the two free squares together, because only then can larger blocks move.",
+        "Small blocks are helpers. Move them in pairs around the large ones.",
+        "First bring the lying blocks below or beside the large one, and then make room at the bottom."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not move this block?",
+          "a": "Every square it wants to move onto must be free. A block two squares wide needs both squares next to each other to be empty."
+        },
+        {
+          "q": "Do blocks have to go back to their old places?",
+          "a": "No. Only the large block matters. All others may stand wherever they like at the end."
+        }
+      ],
+      "shots": [
+        "A wooden box with a red block, long blue blocks and small yellow ones."
+      ],
+      "aliases": [
+        "huarong dao",
+        "sliding blocks",
+        "wooden block puzzle"
+      ],
+      "seoDescription": "Slide the wooden blocks around and bring the large red one to the gate at the bottom. There are 35 boards: 7 easy, 14 medium and 14 hard ones."
+    },
+    "zh": {
+      "title": "华容道",
+      "seoTitle": "华容道：免费在线玩滑块解谜，35 个布局",
+      "index": true,
+      "tagline": "移动木块，把最大的红色方块送到下方的出口。",
+      "description": "经典的木制益智玩具。十个木块装满小盒子，只剩两个空格。大方块要从下面出去，其他木块全都挡着路。",
+      "howTo": [
+        "把木块往空的方向拖，它会一格一格地移动。",
+        "木块只有一个方向可走时，点一下就行。",
+        "把大方块送到底边正中、出口的前面。"
+      ],
+      "facts": [
+        "一共有 35 个布局：简单 7 个，中等 14 个，困难 14 个。",
+        "按一次一格计算，最少步数：简单 19 到 34，中等 48 到 68，困难 84 到 147。",
+        "困难布局里有最著名的“横刀立马”，需要 116 个单格步。",
+        "提示会走出最短解法的下一步，并加 20 秒。"
+      ],
+      "tips": [
+        "让两个空格待在一起，这样大木块才能动。",
+        "小方块是帮手，成对地绕着大块移动。",
+        "先把横块挪到大方块的下面或旁边，再在底部腾地方。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么这个木块动不了？",
+          "a": "它要去的每一格都必须是空的。两格宽的木块，需要并排的两格都空着。"
+        },
+        {
+          "q": "别的木块要回到原位吗？",
+          "a": "不用。只看大方块，其他木块最后停在哪里都可以。"
+        }
+      ],
+      "shots": [
+        "木盒里有红色大方块、蓝色长块和黄色小块。"
+      ],
+      "aliases": [
+        "横刀立马",
+        "滑块游戏",
+        "曹操出关"
+      ],
+      "seoDescription": "移动木块，把最大的红色方块送到下方的出口。一共有 35 个布局：简单 7 个，中等 14 个，困难 14 个。按一次一格计算，最少步数：简单 19 到 34，中等 48 到 68，困难 84 到 147。"
+    },
+    "ja": {
+      "title": "箱入り娘",
+      "seoTitle": "箱入り娘：木のブロックを動かす無料スライドパズル",
+      "index": true,
+      "tagline": "木のブロックをずらして、大きな赤いブロックを下の出口へ運びます。",
+      "description": "昔ながらの木のパズルで、中国では華容道と呼ばれます。小さな箱に10個のブロックが詰まり、空きは2マスだけ。大きなブロックを下から出したいのに、ほかの全部がじゃまをします。",
+      "howTo": [
+        "空いている方向へブロックをドラッグします。1マスずつ動きます。",
+        "動ける方向が1つだけのブロックは、タップでも動きます。",
+        "大きなブロックを、下のふちの中央、出口の前まで運びます。"
+      ],
+      "facts": [
+        "配置は35種類。かんたん7、ふつう14、むずかしい14です。",
+        "1マスを1歩とした最短は、かんたん19～34歩、ふつう48～68歩、むずかしい84～147歩です。",
+        "むずかしい配置には、最短116歩の有名な並びも入っています。",
+        "ヒントは最短手順を1歩進め、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "空きの2マスを離さないようにしましょう。大きめのブロックが動けます。",
+        "小さなブロックは助っ人です。2個ずつ大きなブロックの周りを回しましょう。",
+        "横長のブロックを大きなブロックの下か横へ移してから、下に場所を作ります。"
+      ],
+      "stuck": [
+        {
+          "q": "このブロックはなぜ動かないのですか？",
+          "a": "進む先のマスが全部空いている必要があります。幅2マスのブロックなら、並んだ2マスが空いていなければなりません。"
+        },
+        {
+          "q": "ほかのブロックは元の場所に戻しますか？",
+          "a": "いいえ。大きなブロックだけが大事です。ほかはどこにあってもかまいません。"
+        }
+      ],
+      "shots": [
+        "赤い大きなブロック、長い青、小さな黄色が入った木の箱。"
+      ],
+      "aliases": [
+        "華容道",
+        "スライドブロック",
+        "木のパズル"
+      ],
+      "seoDescription": "木のブロックをずらして、大きな赤いブロックを下の出口へ運びます。配置は35種類。かんたん7、ふつう14、むずかしい14です。むずかしい配置には、最短116歩の有名な並びも入っています。"
+    },
+    "es": {
+      "title": "Klotski",
+      "seoTitle": "Klotski: puzle de bloques deslizantes gratis, 35 tableros",
+      "index": true,
+      "tagline": "Desliza los bloques de madera y lleva el rojo grande hasta la salida de abajo.",
+      "description": "Un clásico de los puzles de madera, conocido en China como Huarong Dao. Diez bloques llenan una cajita y solo quedan dos casillas libres. El bloque grande debe salir por abajo y todo lo demás estorba.",
+      "howTo": [
+        "Arrastra un bloque hacia un lado libre. Se mueve casilla a casilla.",
+        "Basta un toque cuando el bloque solo puede ir en una dirección.",
+        "Lleva el bloque grande al centro del borde de abajo, justo ante la salida."
+      ],
+      "facts": [
+        "Hay 35 tableros: 7 fáciles, 14 medios y 14 difíciles.",
+        "Como mínimo, los fáciles piden de 19 a 34 pasos de una casilla, los medios de 48 a 68 y los difíciles de 84 a 147.",
+        "Entre los difíciles está la famosa posición clásica, que necesita 116 pasos.",
+        "Una pista da el siguiente paso del camino más corto y suma 20 segundos."
+      ],
+      "tips": [
+        "Mantén juntas las dos casillas libres: solo así se mueven los bloques grandes.",
+        "Los bloques pequeños son ayudantes. Muévelos en pareja alrededor de los grandes.",
+        "Pon primero los bloques tumbados debajo o al lado del grande y luego haz sitio abajo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no se mueve este bloque?",
+          "a": "Todas las casillas a las que va deben estar libres. Un bloque de dos de ancho necesita dos casillas vacías juntas."
+        },
+        {
+          "q": "¿Los demás bloques deben volver a su sitio?",
+          "a": "No. Solo importa el bloque grande. Los otros pueden quedar donde sea."
+        }
+      ],
+      "shots": [
+        "Una caja de madera con un bloque rojo, bloques azules largos y amarillos pequeños."
+      ],
+      "aliases": [
+        "huarong dao",
+        "bloques deslizantes",
+        "puzle de madera"
+      ],
+      "seoDescription": "Desliza los bloques de madera y lleva el rojo grande hasta la salida de abajo. Hay 35 tableros: 7 fáciles, 14 medios y 14 difíciles."
+    },
+    "pt": {
+      "title": "Klotski",
+      "seoTitle": "Klotski: puzzle de blocos deslizantes grátis, 35 tabuleiros",
+      "index": true,
+      "tagline": "Deslize os blocos de madeira e leve o vermelho grande até a saída de baixo.",
+      "description": "Um clássico dos puzzles de madeira, conhecido na China como Huarong Dao. Dez blocos enchem uma caixinha e só restam duas casas livres. O bloco grande precisa sair por baixo, e todo o resto atrapalha.",
+      "howTo": [
+        "Arraste um bloco para um lado livre. Ele anda casa por casa.",
+        "Basta um toque quando o bloco só pode ir em uma direção.",
+        "Leve o bloco grande ao meio da borda de baixo, bem na frente da saída."
+      ],
+      "facts": [
+        "São 35 tabuleiros: 7 fáceis, 14 médios e 14 difíceis.",
+        "No mínimo, os fáceis pedem de 19 a 34 passos de uma casa, os médios de 48 a 68 e os difíceis de 84 a 147.",
+        "Entre os difíceis está a famosa posição clássica, que precisa de 116 passos.",
+        "Uma dica dá o próximo passo do caminho mais curto e soma 20 segundos."
+      ],
+      "tips": [
+        "Mantenha juntas as duas casas livres: só assim os blocos maiores andam.",
+        "Os blocos pequenos são ajudantes. Mova-os em dupla em volta dos grandes.",
+        "Primeiro ponha os blocos deitados embaixo ou ao lado do grande e depois abra espaço embaixo."
+      ],
+      "stuck": [
+        {
+          "q": "Por que este bloco não se move?",
+          "a": "Todas as casas para onde ele vai precisam estar livres. Um bloco de duas casas de largura precisa de duas casas vazias juntas."
+        },
+        {
+          "q": "Os outros blocos precisam voltar ao lugar?",
+          "a": "Não. Só o bloco grande importa. Os outros podem ficar em qualquer lugar."
+        }
+      ],
+      "shots": [
+        "Uma caixa de madeira com um bloco vermelho, blocos azuis compridos e amarelos pequenos."
+      ],
+      "aliases": [
+        "huarong dao",
+        "blocos deslizantes",
+        "puzzle de madeira"
+      ],
+      "seoDescription": "Deslize os blocos de madeira e leve o vermelho grande até a saída de baixo. São 35 tabuleiros: 7 fáceis, 14 médios e 14 difíceis."
+    }
+  }
+}

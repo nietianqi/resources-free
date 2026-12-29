@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "colors",
+    "sliding",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 151,
+  "color": "#40325c",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Row Shift",
+      "seoTitle": "Row Shift: Free Online Colour Sorting Puzzle",
+      "index": true,
+      "tagline": "Push rows and columns around until every row has a single colour.",
+      "description": "Whatever you push out on one side comes back in on the other. Move rows left and right and columns up and down until the jumble of colours has turned into neat stripes.",
+      "howTo": [
+        "Drag a row to the left or right, or a column up or down.",
+        "Tiles that leave the board come back on the opposite side.",
+        "The puzzle is solved when every row shows only one colour."
+      ],
+      "facts": [
+        "The boards have 3 × 3, 4 × 4 or 5 × 5 tiles. There are as many colours as rows, with an equal number of tiles each.",
+        "The order of the coloured rows does not matter.",
+        "Every board was mixed by pushing, so it can always be solved.",
+        "A hint makes one push of a solution and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Finish one row, then push it out of danger before you work on the next one.",
+        "To bring a tile in: push the column, push the row, and push the column back.",
+        "Leave the last two rows for the end and swap single tiles between them."
+      ],
+      "stuck": [
+        {
+          "q": "Each push breaks what I have just built. How do I avoid that?",
+          "a": "Always work in threes: move a column, change the row, and move the same column back. That leaves everything else in place."
+        },
+        {
+          "q": "A hint has set the board back. Why?",
+          "a": "If the board is far from solved, the hint goes back to the start and solves it from there. Near the goal it looks for the shortest way from your position."
+        }
+      ],
+      "shots": [
+        "A board of red, yellow and green tiles before sorting."
+      ],
+      "aliases": [
+        "color shift",
+        "sliding rows",
+        "stripe puzzle"
+      ],
+      "seoDescription": "Push rows and columns around until every row has a single colour. The order of the coloured rows does not matter."
+    },
+    "zh": {
+      "title": "推行推列",
+      "seoTitle": "推行推列：免费在线玩颜色排序谜题",
+      "index": true,
+      "tagline": "推动行和列，让每一行都只有一种颜色。",
+      "description": "从一边推出去的方块，会从另一边回来。左右推行，上下推列，直到乱糟糟的颜色变成整齐的条纹。",
+      "howTo": [
+        "左右拖动一行，或者上下拖动一列。",
+        "离开棋盘的方块会从对面回来。",
+        "每一行都只有一种颜色就完成了。"
+      ],
+      "facts": [
+        "棋盘有 3 × 3、4 × 4 和 5 × 5 三种大小。有几行就有几种颜色，每种颜色的方块一样多。",
+        "哪种颜色在哪一行都可以。",
+        "每个棋盘都是推乱的，所以一定能还原。",
+        "提示会推出解法中的一步，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "完成一行后，先把它挪到安全的地方，再做下一行。",
+        "要放进一个方块：推列，推行，再把列推回来。",
+        "最后两行留到最后，在它们之间交换单个方块。"
+      ],
+      "stuck": [
+        {
+          "q": "每推一下就弄乱刚排好的，怎么避免？",
+          "a": "总是三步一组：移动一列，改动一行，再把同一列移回来。这样其他方块都留在原位。"
+        },
+        {
+          "q": "用了提示后棋盘退回去了，为什么？",
+          "a": "离完成还很远时，提示会回到开局，从那里开始解。快完成时，它会从当前位置找最短的走法。"
+        }
+      ],
+      "shots": [
+        "还没排好的红、黄、绿方块棋盘。"
+      ],
+      "aliases": [
+        "颜色推移",
+        "滑动行列",
+        "条纹谜题"
+      ],
+      "seoDescription": "推动行和列，让每一行都只有一种颜色。棋盘有 3 × 3、4 × 4 和 5 × 5 三种大小。有几行就有几种颜色，每种颜色的方块一样多。哪种颜色在哪一行都可以。每个棋盘都是推乱的，所以一定能还原。"
+    },
+    "ja": {
+      "title": "行と列ずらし",
+      "seoTitle": "行と列ずらし：色をそろえる無料スライドパズル",
+      "index": true,
+      "tagline": "行と列を押して、どの行も1色にそろえます。",
+      "description": "片側へ押し出したタイルは、反対側から戻ってきます。行を左右に、列を上下に動かして、ばらばらの色をきれいなしま模様にしましょう。",
+      "howTo": [
+        "行は左右に、列は上下にドラッグします。",
+        "盤から出たタイルは反対側から入ってきます。",
+        "どの行も1色になれば完成です。"
+      ],
+      "facts": [
+        "盤は3 × 3、4 × 4、5 × 5の3種類です。色の数は行の数と同じで、どの色も同じ枚数です。",
+        "どの色がどの行に来てもかまいません。",
+        "どの盤も押して混ぜたものなので、必ず戻せます。",
+        "ヒントは答えの1手を進め、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "1行そろえたら、安全な所へ動かしてから次の行に取りかかりましょう。",
+        "タイルを入れるには、列を押し、行を押し、列を戻します。",
+        "最後の2行は後に残し、その間で1枚ずつ入れ替えましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "押すたびに、そろえた所が崩れます。",
+          "a": "いつも3手で考えましょう。列を動かし、行を変え、同じ列を戻します。ほかのタイルは元のままです。"
+        },
+        {
+          "q": "ヒントで盤が戻ってしまいました。",
+          "a": "完成から遠いときは最初の並びに戻り、そこから解いていきます。完成に近いときは、今の位置からの最短の手を探します。"
+        }
+      ],
+      "shots": [
+        "そろえる前の、赤、黄、緑のタイルの盤。"
+      ],
+      "aliases": [
+        "色そろえ",
+        "スライドパズル",
+        "しま模様パズル"
+      ],
+      "seoDescription": "行と列を押して、どの行も1色にそろえます。盤は3 × 3、4 × 4、5 × 5の3種類です。色の数は行の数と同じで、どの色も同じ枚数です。どの色がどの行に来てもかまいません。"
+    },
+    "es": {
+      "title": "Filas en marcha",
+      "seoTitle": "Filas en marcha: puzle gratis de ordenar colores",
+      "index": true,
+      "tagline": "Empuja filas y columnas hasta que cada fila tenga un solo color.",
+      "description": "Lo que sale por un lado vuelve a entrar por el otro. Mueve filas a izquierda y derecha y columnas arriba y abajo hasta que el revoltijo de colores se convierta en franjas ordenadas.",
+      "howTo": [
+        "Arrastra una fila a los lados o una columna arriba o abajo.",
+        "Las fichas que salen del tablero vuelven por el lado opuesto.",
+        "Se resuelve cuando cada fila tiene un solo color."
+      ],
+      "facts": [
+        "Los tableros tienen 3 × 3, 4 × 4 o 5 × 5 fichas. Hay tantos colores como filas, con el mismo número de fichas cada uno.",
+        "El orden de las filas de color no importa.",
+        "Cada tablero se mezcló empujando, así que siempre se puede resolver.",
+        "Una pista da un empujón de la solución y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Termina una fila y ponla a salvo antes de trabajar en la siguiente.",
+        "Para meter una ficha: empuja la columna, empuja la fila y devuelve la columna.",
+        "Deja las dos últimas filas para el final e intercambia fichas sueltas entre ellas."
+      ],
+      "stuck": [
+        {
+          "q": "Cada empujón rompe lo que acabo de ordenar. ¿Cómo lo evito?",
+          "a": "Trabaja siempre de tres en tres: mueve una columna, cambia la fila y devuelve la misma columna. Lo demás queda igual."
+        },
+        {
+          "q": "Una pista devolvió el tablero atrás. ¿Por qué?",
+          "a": "Si falta mucho, la pista vuelve al inicio y resuelve desde allí. Cerca de la meta busca el camino más corto desde tu posición."
+        }
+      ],
+      "shots": [
+        "Un tablero de fichas rojas, amarillas y verdes sin ordenar."
+      ],
+      "aliases": [
+        "ordenar colores",
+        "deslizar filas",
+        "puzle de franjas"
+      ],
+      "seoDescription": "Empuja filas y columnas hasta que cada fila tenga un solo color. El orden de las filas de color no importa."
+    },
+    "pt": {
+      "title": "Linhas em Movimento",
+      "seoTitle": "Linhas em Movimento: puzzle grátis de ordenar cores",
+      "index": true,
+      "tagline": "Empurre linhas e colunas até cada linha ter uma só cor.",
+      "description": "O que sai de um lado volta pelo outro. Mova linhas para os lados e colunas para cima e para baixo até a confusão de cores virar faixas arrumadas.",
+      "howTo": [
+        "Arraste uma linha para os lados ou uma coluna para cima ou para baixo.",
+        "As peças que saem do tabuleiro voltam pelo lado oposto.",
+        "Está resolvido quando cada linha tem uma só cor."
+      ],
+      "facts": [
+        "Os tabuleiros têm 3 × 3, 4 × 4 ou 5 × 5 peças. Há tantas cores quantas linhas, com o mesmo número de peças cada uma.",
+        "A ordem das linhas coloridas não importa.",
+        "Cada tabuleiro foi misturado empurrando, então sempre dá para resolver.",
+        "Uma dica dá um empurrão da solução e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Termine uma linha e deixe-a a salvo antes de trabalhar na próxima.",
+        "Para pôr uma peça: empurre a coluna, empurre a linha e devolva a coluna.",
+        "Deixe as duas últimas linhas para o fim e troque peças avulsas entre elas."
+      ],
+      "stuck": [
+        {
+          "q": "Cada empurrão estraga o que acabei de arrumar. Como evitar?",
+          "a": "Trabalhe sempre de três em três: mova uma coluna, mude a linha e devolva a mesma coluna. O resto fica igual."
+        },
+        {
+          "q": "Uma dica fez o tabuleiro voltar. Por quê?",
+          "a": "Se falta muito, a dica volta ao início e resolve a partir dali. Perto do fim ela procura o caminho mais curto da sua posição."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro de peças vermelhas, amarelas e verdes antes de arrumar."
+      ],
+      "aliases": [
+        "ordenar cores",
+        "deslizar linhas",
+        "puzzle de faixas"
+      ],
+      "seoDescription": "Empurre linhas e colunas até cada linha ter uma só cor. A ordem das linhas coloridas não importa."
+    }
+  }
+}

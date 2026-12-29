@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "blocks",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 145,
+  "color": "#1f3f3f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Shape Fill",
+      "seoTitle": "Shape Fill: Free Online Block Fitting Puzzle",
+      "index": true,
+      "tagline": "Fit all the shapes into the box so that no square stays empty.",
+      "description": "Like packing a suitcase, only that everything really does fit. The shapes lie ready below the board. Move them in, try things out and take them back until the box is full to the last square.",
+      "howTo": [
+        "Drag a shape onto the board. It drops into the nearest squares.",
+        "Shapes may not overlap or stick out over the edge.",
+        "Tap a shape on the board to send it back to the tray."
+      ],
+      "facts": [
+        "The boxes have 5 × 5, 6 × 6 or 8 × 7 squares. Easy boxes take 5 to 7 shapes, medium 7 or 8 and hard 10 to 12.",
+        "Shapes keep their direction. They cannot be turned or flipped.",
+        "All shapes are needed, and any arrangement that fills the box counts.",
+        "A hint puts one shape in its place and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Place the large and crooked shapes first. Small ones fit almost anywhere later.",
+        "Look at the corners: which shapes have a square corner at all?",
+        "Never leave a single empty square, because no shape is that small."
+      ],
+      "stuck": [
+        {
+          "q": "Two shapes are left and neither fits. What now?",
+          "a": "Take out the shapes next to the gaps, not all of them. Often two neighbours only have to trade places."
+        },
+        {
+          "q": "A shape jumps back to the tray. Why?",
+          "a": "You let it go below the board. If you let it go over other shapes, it returns to where it was before."
+        }
+      ],
+      "shots": [
+        "A box with three coloured shapes inside and more shapes below."
+      ],
+      "aliases": [
+        "block puzzle",
+        "polyomino puzzle",
+        "packing puzzle"
+      ],
+      "seoDescription": "Fit all the shapes into the box so that no square stays empty. Shapes keep their direction. They cannot be turned or flipped."
+    },
+    "zh": {
+      "title": "形状填满",
+      "seoTitle": "形状填满：免费在线玩积木填格谜题",
+      "index": true,
+      "tagline": "把所有形状放进盒子里，一格也不空着。",
+      "description": "就像收拾行李箱，只不过这次真的全都装得下。各种形状放在棋盘下方，把它们移进来试一试，不行就拿回去，直到盒子填到最后一格。",
+      "howTo": [
+        "把形状拖到棋盘上，它会落在最近的格子里。",
+        "形状不能重叠，也不能伸出边界。",
+        "点棋盘上的形状，可以把它送回托盘。"
+      ],
+      "facts": [
+        "盒子有 5 × 5、6 × 6 和 8 × 7 三种大小。简单有 5 到 7 个形状，中等 7 或 8 个，困难 10 到 12 个。",
+        "形状的方向固定，不能旋转或翻转。",
+        "所有形状都要用上，只要填满盒子，怎么摆都算对。",
+        "每次提示会放好一个形状，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "先放又大又歪的形状，小的后面几乎哪里都能放。",
+        "看看四个角：哪些形状真的有直角？",
+        "不要留下单独一个空格，因为没有那么小的形状。"
+      ],
+      "stuck": [
+        {
+          "q": "还剩两个形状都放不进去，怎么办？",
+          "a": "只取出空格旁边的几个，不用全部重来。常常只要两个相邻的形状换一下位置。"
+        },
+        {
+          "q": "形状为什么跳回托盘？",
+          "a": "你在棋盘下方松了手。如果在别的形状上面松手，它会回到移动之前的位置。"
+        }
+      ],
+      "shots": [
+        "盒子里已有三个彩色形状，下面还有更多。"
+      ],
+      "aliases": [
+        "积木拼图",
+        "方块填充",
+        "多格骨牌"
+      ],
+      "seoDescription": "把所有形状放进盒子里，一格也不空着。盒子有 5 × 5、6 × 6 和 8 × 7 三种大小。简单有 5 到 7 个形状，中等 7 或 8 个，困难 10 到 12 个。形状的方向固定，不能旋转或翻转。"
+    },
+    "ja": {
+      "title": "形をはめよう",
+      "seoTitle": "形をはめよう：ブロックを詰める無料パズル",
+      "index": true,
+      "tagline": "すべての形を箱に入れて、空きマスをなくします。",
+      "description": "スーツケースに荷物を詰めるのに似ていますが、こちらは必ず全部入ります。盤の下に並んだ形を中へ動かし、試したり戻したりしながら、最後の1マスまで埋めましょう。",
+      "howTo": [
+        "形を盤へドラッグすると、いちばん近いマスに収まります。",
+        "形は重ねられず、ふちからはみ出すこともできません。",
+        "盤の上の形をタップすると、トレイに戻ります。"
+      ],
+      "facts": [
+        "箱は5 × 5、6 × 6、8 × 7の3種類です。形の数は、かんたん5～7個、ふつう7～8個、むずかしい10～12個です。",
+        "形の向きは決まっていて、回したり裏返したりはできません。",
+        "すべての形を使います。箱が埋まれば、どんな並べ方でも正解です。",
+        "ヒントは形を1つ正しい場所に置き、20秒を加えます。"
+      ],
+      "tips": [
+        "大きくて曲がった形から置きましょう。小さい形は後からでも入ります。",
+        "角を見ましょう。四角い角を持つのはどの形ですか。",
+        "1マスだけの空きは残さないように。そんなに小さい形はありません。"
+      ],
+      "stuck": [
+        {
+          "q": "形が2つ残って、どちらも入りません。",
+          "a": "全部ではなく、空きの隣にある形だけを外しましょう。隣り合う2つを入れ替えるだけで済むことも多いです。"
+        },
+        {
+          "q": "形がトレイに戻ってしまいます。",
+          "a": "盤の下で指を離したからです。ほかの形の上で離した場合は、動かす前の場所に戻ります。"
+        }
+      ],
+      "shots": [
+        "色つきの形が3つ入った箱と、下に並ぶ残りの形。"
+      ],
+      "aliases": [
+        "ブロックパズル",
+        "ポリオミノ",
+        "箱詰めパズル"
+      ],
+      "seoDescription": "すべての形を箱に入れて、空きマスをなくします。箱は5 × 5、6 × 6、8 × 7の3種類です。形の数は、かんたん5～7個、ふつう7～8個、むずかしい10～12個です。"
+    },
+    "es": {
+      "title": "Llena la caja",
+      "seoTitle": "Llena la caja: puzle gratis de encajar formas y bloques",
+      "index": true,
+      "tagline": "Encaja todas las formas en la caja sin dejar ninguna casilla vacía.",
+      "description": "Como hacer la maleta, pero aquí de verdad cabe todo. Las formas esperan debajo del tablero. Mételas, prueba y sácalas hasta que la caja esté llena hasta la última casilla.",
+      "howTo": [
+        "Arrastra una forma al tablero. Cae en las casillas más cercanas.",
+        "Las formas no pueden montarse ni salirse del borde.",
+        "Toca una forma del tablero para devolverla a la bandeja."
+      ],
+      "facts": [
+        "Las cajas tienen 5 × 5, 6 × 6 u 8 × 7 casillas. Las fáciles llevan de 5 a 7 formas, las medias 7 u 8 y las difíciles de 10 a 12.",
+        "Las formas conservan su dirección. No se giran ni se voltean.",
+        "Se usan todas las formas, y vale cualquier orden que llene la caja.",
+        "Una pista coloca una forma en su sitio y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Coloca primero las formas grandes y torcidas. Las pequeñas caben luego casi en cualquier parte.",
+        "Mira las esquinas: ¿qué formas tienen de verdad un ángulo recto?",
+        "Nunca dejes una sola casilla vacía, porque no hay formas tan pequeñas."
+      ],
+      "stuck": [
+        {
+          "q": "Quedan dos formas y ninguna cabe. ¿Qué hago?",
+          "a": "Saca solo las formas junto a los huecos, no todas. A menudo basta con cambiar de sitio dos vecinas."
+        },
+        {
+          "q": "Una forma vuelve a la bandeja. ¿Por qué?",
+          "a": "La soltaste por debajo del tablero. Si la sueltas sobre otras formas, vuelve adonde estaba antes."
+        }
+      ],
+      "shots": [
+        "Una caja con tres formas de colores dentro y más formas abajo."
+      ],
+      "aliases": [
+        "puzle de bloques",
+        "poliominós",
+        "encajar piezas"
+      ],
+      "seoDescription": "Encaja todas las formas en la caja sin dejar ninguna casilla vacía. Las formas conservan su dirección. No se giran ni se voltean."
+    },
+    "pt": {
+      "title": "Encha a Caixa",
+      "seoTitle": "Encha a Caixa: puzzle grátis de encaixar formas e blocos",
+      "index": true,
+      "tagline": "Encaixe todas as formas na caixa sem deixar nenhuma casa vazia.",
+      "description": "Como fazer a mala, só que aqui realmente cabe tudo. As formas esperam embaixo do tabuleiro. Ponha, experimente e tire até a caixa ficar cheia até a última casa.",
+      "howTo": [
+        "Arraste uma forma para o tabuleiro. Ela cai nas casas mais próximas.",
+        "As formas não podem se sobrepor nem passar da borda.",
+        "Toque em uma forma do tabuleiro para devolvê-la à bandeja."
+      ],
+      "facts": [
+        "As caixas têm 5 × 5, 6 × 6 ou 8 × 7 casas. As fáceis levam de 5 a 7 formas, as médias 7 ou 8 e as difíceis de 10 a 12.",
+        "As formas mantêm a direção. Não podem ser giradas nem viradas.",
+        "Todas as formas são usadas, e vale qualquer arrumação que encha a caixa.",
+        "Uma dica põe uma forma no lugar e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Coloque primeiro as formas grandes e tortas. As pequenas depois cabem quase em qualquer lugar.",
+        "Olhe os cantos: que formas têm mesmo um ângulo reto?",
+        "Nunca deixe uma única casa vazia, porque não há formas tão pequenas."
+      ],
+      "stuck": [
+        {
+          "q": "Sobraram duas formas e nenhuma cabe. E agora?",
+          "a": "Tire só as formas ao lado dos vãos, não todas. Muitas vezes basta trocar duas vizinhas de lugar."
+        },
+        {
+          "q": "Uma forma volta para a bandeja. Por quê?",
+          "a": "Você a soltou abaixo do tabuleiro. Se soltar sobre outras formas, ela volta para onde estava antes."
+        }
+      ],
+      "shots": [
+        "Uma caixa com três formas coloridas dentro e mais formas embaixo."
+      ],
+      "aliases": [
+        "puzzle de blocos",
+        "poliminós",
+        "encaixar peças"
+      ],
+      "seoDescription": "Encaixe todas as formas na caixa sem deixar nenhuma casa vazia. As formas mantêm a direção. Não podem ser giradas nem viradas."
+    }
+  }
+}

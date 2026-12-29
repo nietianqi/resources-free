@@ -1,0 +1,2 @@
+:root { --bg: #28303b; --panel: #44505f; --muted: #cfd8e3; }
+.sketch .side { fill: #fff; } .sketch .side.met { opacity: 0.4; } .sketch .side.over { fill: #ff9d95; }

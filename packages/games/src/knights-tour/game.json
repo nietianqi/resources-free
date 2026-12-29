@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "classic",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 141,
+  "color": "#40311f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Knight's Tour",
+      "seoTitle": "Knight's Tour: Free Online Chess Knight Puzzle",
+      "index": true,
+      "tagline": "Jump with the knight and visit every square of the board exactly once.",
+      "description": "You only need to know one chess piece for this. The knight stands on its starting square and has to visit all the others without landing anywhere twice. It is a famous problem that people have enjoyed for more than a thousand years.",
+      "howTo": [
+        "Tap a square with a blue dot to jump there. The dots show all free jumps.",
+        "The knight moves two squares straight and one to the side, as in chess.",
+        "Every square has to be visited exactly once. The numbers show the order."
+      ],
+      "facts": [
+        "The boards have 5 × 5, 6 × 6 or 8 × 8 squares.",
+        "The start square is random, but on 5 × 5 it always has the colour from which a tour is possible.",
+        "The tour does not have to end next to where it began.",
+        "A hint goes back to where a tour is still possible if needed, makes one jump and adds 20 seconds."
+      ],
+      "tips": [
+        "Always jump to the square that has the fewest ways on. This rule was found by H. C. von Warnsdorf in 1823.",
+        "Visit the corners early. Each corner can be reached from only two squares.",
+        "Stay near the edge at first, and leave the middle for later."
+      ],
+      "stuck": [
+        {
+          "q": "There are no blue dots left. What now?",
+          "a": "The knight is stuck. Tap an earlier number to go back to that square, and choose another way from there."
+        },
+        {
+          "q": "Why is the 5 × 5 board not simply easier?",
+          "a": "It has fewer squares, but the knight also has fewer ways to go. Even so it is the shortest tour, with 24 jumps."
+        }
+      ],
+      "shots": [
+        "A chess board with a knight, numbered squares and the path so far."
+      ],
+      "aliases": [
+        "knight puzzle",
+        "chess knight tour",
+        "horse tour"
+      ],
+      "seoDescription": "Jump with the knight and visit every square of the board exactly once. The boards have 5 × 5, 6 × 6 or 8 × 8 squares."
+    },
+    "zh": {
+      "title": "骑士巡游",
+      "seoTitle": "骑士巡游：免费在线玩马走遍棋盘谜题",
+      "index": true,
+      "tagline": "用国际象棋的马跳遍棋盘，每一格正好到一次。",
+      "description": "只需要认识一个棋子就能玩。马站在起点，要跳遍其他所有的格子，而且不能重复。这是人们玩了一千多年的著名问题。",
+      "howTo": [
+        "点带蓝点的格子跳过去。蓝点标出所有能跳的地方。",
+        "马直走两格再横走一格，和国际象棋一样。",
+        "每一格正好到一次，数字表示先后顺序。"
+      ],
+      "facts": [
+        "棋盘有 5 × 5、6 × 6 和 8 × 8 三种大小。",
+        "起点是随机的，不过 5 × 5 的起点总在能走完全程的颜色上。",
+        "终点不需要和起点相邻。",
+        "提示会在必要时退回到还能走完的位置，再跳一步，并加 20 秒。"
+      ],
+      "tips": [
+        "总是跳到后续出路最少的格子。这条规则由冯·瓦恩斯多夫在 1823 年提出。",
+        "早点去角落，每个角只有两格能跳到。",
+        "先沿着边缘走，中间留到后面。"
+      ],
+      "stuck": [
+        {
+          "q": "没有蓝点了，怎么办？",
+          "a": "马被困住了。点前面的某个数字就能回到那一格，再换一条路。"
+        },
+        {
+          "q": "5 × 5 为什么没有简单很多？",
+          "a": "格子少了，马能走的路也少了。不过它仍是最短的巡游，一共 24 跳。"
+        }
+      ],
+      "shots": [
+        "棋盘上有马、编了号的格子和走过的路线。"
+      ],
+      "aliases": [
+        "马踏棋盘",
+        "骑士周游",
+        "跳马"
+      ],
+      "seoDescription": "用国际象棋的马跳遍棋盘，每一格正好到一次。棋盘有 5 × 5、6 × 6 和 8 × 8 三种大小。起点是随机的，不过 5 × 5 的起点总在能走完全程的颜色上。终点不需要和起点相邻。"
+    },
+    "ja": {
+      "title": "ナイトの巡回",
+      "seoTitle": "ナイトの巡回：チェスのナイトで全マスを回る無料パズル",
+      "index": true,
+      "tagline": "ナイトで跳び、盤のすべてのマスをちょうど1回ずつ訪れます。",
+      "description": "覚える駒は1つだけです。ナイトは最初のマスから出発し、同じ場所に2度降りることなく、残り全部を回ります。千年以上も親しまれてきた有名な問題です。",
+      "howTo": [
+        "青い点のあるマスをタップすると跳びます。点は今跳べる場所です。",
+        "チェスと同じく、まっすぐ2マスと横に1マス動きます。",
+        "どのマスもちょうど1回ずつ訪れます。数字は順番です。"
+      ],
+      "facts": [
+        "盤は5 × 5、6 × 6、8 × 8の3種類です。",
+        "出発点は毎回変わります。5 × 5では、必ず回りきれる色のマスから始まります。",
+        "最後のマスが最初のマスの近くである必要はありません。",
+        "ヒントは必要なら回りきれる所まで戻って1回跳び、20秒を加えます。"
+      ],
+      "tips": [
+        "次の行き先がいちばん少ないマスへ跳びましょう。1823年にワーンスドルフが見つけた方法です。",
+        "角には早めに行きましょう。2つのマスからしか入れません。",
+        "最初は端の近くを回り、真ん中は後に残します。"
+      ],
+      "stuck": [
+        {
+          "q": "青い点がなくなりました。",
+          "a": "ナイトが動けなくなっています。前の数字をタップするとそのマスまで戻れるので、別の道を選びましょう。"
+        },
+        {
+          "q": "5 × 5は小さいのに、なぜ簡単ではないのですか？",
+          "a": "マスが少ない分、行き先も少ないからです。それでも24回跳ぶだけの、いちばん短い巡回です。"
+        }
+      ],
+      "shots": [
+        "ナイトと番号の付いたマス、通った道が見える盤。"
+      ],
+      "aliases": [
+        "ナイトツアー",
+        "騎士の巡歴",
+        "チェスパズル"
+      ],
+      "seoDescription": "ナイトで跳び、盤のすべてのマスをちょうど1回ずつ訪れます。盤は5 × 5、6 × 6、8 × 8の3種類です。出発点は毎回変わります。5 × 5では、必ず回りきれる色のマスから始まります。"
+    },
+    "es": {
+      "title": "La ruta del caballo",
+      "seoTitle": "La ruta del caballo: puzle de ajedrez gratis en línea",
+      "index": true,
+      "tagline": "Salta con el caballo y pasa por cada casilla del tablero exactamente una vez.",
+      "description": "Solo hace falta conocer una pieza de ajedrez. El caballo empieza en su casilla y debe visitar todas las demás sin repetir ninguna. Es un problema famoso que entretiene desde hace más de mil años.",
+      "howTo": [
+        "Toca una casilla con punto azul para saltar. Los puntos muestran todos los saltos libres.",
+        "El caballo avanza dos casillas rectas y una de lado, como en el ajedrez.",
+        "Cada casilla se visita exactamente una vez. Los números muestran el orden."
+      ],
+      "facts": [
+        "Los tableros tienen 5 × 5, 6 × 6 u 8 × 8 casillas.",
+        "La salida es al azar, pero en 5 × 5 siempre tiene el color que permite una ruta completa.",
+        "La ruta no tiene que acabar cerca de donde empezó.",
+        "Una pista vuelve, si hace falta, adonde la ruta aún es posible, da un salto y suma 20 segundos."
+      ],
+      "tips": [
+        "Salta siempre a la casilla con menos salidas. La regla es de H. C. von Warnsdorf, de 1823.",
+        "Visita pronto las esquinas. A cada una solo se llega desde dos casillas.",
+        "Al principio quédate cerca del borde y deja el centro para después."
+      ],
+      "stuck": [
+        {
+          "q": "Ya no hay puntos azules. ¿Qué hago?",
+          "a": "El caballo está atascado. Toca un número anterior para volver a esa casilla y elige otro camino."
+        },
+        {
+          "q": "¿Por qué el tablero de 5 × 5 no es mucho más fácil?",
+          "a": "Tiene menos casillas, pero el caballo también tiene menos caminos. Aun así es la ruta más corta, con 24 saltos."
+        }
+      ],
+      "shots": [
+        "Un tablero de ajedrez con el caballo, casillas numeradas y el camino hecho."
+      ],
+      "aliases": [
+        "recorrido del caballo",
+        "puzle de ajedrez",
+        "salto del caballo"
+      ],
+      "seoDescription": "Salta con el caballo y pasa por cada casilla del tablero exactamente una vez. Los tableros tienen 5 × 5, 6 × 6 u 8 × 8 casillas."
+    },
+    "pt": {
+      "title": "Passeio do Cavalo",
+      "seoTitle": "Passeio do Cavalo: puzzle de xadrez grátis online",
+      "index": true,
+      "tagline": "Salte com o cavalo e passe por cada casa do tabuleiro exatamente uma vez.",
+      "description": "Só é preciso conhecer uma peça de xadrez. O cavalo começa na sua casa e deve visitar todas as outras sem repetir nenhuma. É um problema famoso que diverte há mais de mil anos.",
+      "howTo": [
+        "Toque em uma casa com ponto azul para saltar. Os pontos mostram todos os saltos livres.",
+        "O cavalo anda duas casas retas e uma de lado, como no xadrez.",
+        "Cada casa é visitada exatamente uma vez. Os números mostram a ordem."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 6 × 6 ou 8 × 8 casas.",
+        "O começo é sorteado, mas em 5 × 5 sempre tem a cor que permite um passeio completo.",
+        "O passeio não precisa acabar perto de onde começou.",
+        "Uma dica volta, se preciso, até onde o passeio ainda é possível, dá um salto e soma 20 segundos."
+      ],
+      "tips": [
+        "Salte sempre para a casa com menos saídas. A regra é de H. C. von Warnsdorf, de 1823.",
+        "Visite cedo os cantos. A cada um só se chega a partir de duas casas.",
+        "No começo fique perto da borda e deixe o meio para depois."
+      ],
+      "stuck": [
+        {
+          "q": "Não há mais pontos azuis. E agora?",
+          "a": "O cavalo está preso. Toque em um número anterior para voltar àquela casa e escolha outro caminho."
+        },
+        {
+          "q": "Por que o tabuleiro 5 × 5 não é bem mais fácil?",
+          "a": "Ele tem menos casas, mas o cavalo também tem menos caminhos. Mesmo assim é o passeio mais curto, com 24 saltos."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro de xadrez com o cavalo, casas numeradas e o caminho feito."
+      ],
+      "aliases": [
+        "percurso do cavalo",
+        "puzzle de xadrez",
+        "salto do cavalo"
+      ],
+      "seoDescription": "Salte com o cavalo e passe por cada casa do tabuleiro exatamente uma vez. Os tabuleiros têm 5 × 5, 6 × 6 ou 8 × 8 casas."
+    }
+  }
+}

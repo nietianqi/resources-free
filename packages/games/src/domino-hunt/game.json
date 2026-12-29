@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 131,
+  "color": "#3a1f2e",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Domino Hunt",
+      "seoTitle": "Domino Hunt: Free Online Puzzle with a Hidden Domino Set",
+      "index": true,
+      "tagline": "The dominoes lie face up, but the lines between them are gone. Find every tile once.",
+      "description": "Someone laid out a full set of dominoes and then wiped away the borders. Only the numbers are left. Work out where each tile lies: every pair of numbers occurs exactly once.",
+      "howTo": [
+        "Tap a square near the side it shares with its partner, or drag from one number to the other.",
+        "Every domino of the set lies on the board exactly once.",
+        "The list below the board shows the whole set. Tiles that you have found fade."
+      ],
+      "facts": [
+        "The sets go up to 4, 5 or 6, which makes 15, 21 or 28 dominoes.",
+        "If the same domino is marked twice, both copies turn red.",
+        "Every puzzle has exactly one solution.",
+        "A hint places one domino and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Look for pairs of numbers that stand next to each other in only one place.",
+        "Doubles such as 3|3 are easy to check: two equal neighbours are rarer than you think.",
+        "Once a tile is found, the same pair elsewhere can be ruled out."
+      ],
+      "stuck": [
+        {
+          "q": "Two dominoes turned red. What does that mean?",
+          "a": "Both show the same pair of numbers, and that pair exists only once in the set. At least one of them is wrong."
+        },
+        {
+          "q": "How do I take a domino apart again?",
+          "a": "Tap it. You can also draw a new one over it, which frees the old partners."
+        }
+      ],
+      "shots": [
+        "A board of numbers with yellow dominoes marked and the full set below."
+      ],
+      "aliases": [
+        "dominosa",
+        "domino puzzle",
+        "find the dominoes"
+      ],
+      "seoDescription": "The dominoes lie face up, but the lines between them are gone. Find every tile once. The sets go up to 4, 5 or 6, which makes 15, 21 or 28 dominoes."
+    },
+    "zh": {
+      "title": "多米诺寻踪",
+      "seoTitle": "多米诺寻踪：免费在线玩找出整套骨牌的谜题",
+      "index": true,
+      "tagline": "骨牌正面朝上摆着，中间的边线却不见了。找出每一张牌。",
+      "description": "有人摆好了一整套多米诺骨牌，又把边线全擦掉，只剩下数字。推理每张牌在哪里：每一对数字正好出现一次。",
+      "howTo": [
+        "点格子靠近搭档的那一侧，或者从一个数字拖到另一个。",
+        "整套骨牌里的每一张在棋盘上正好出现一次。",
+        "棋盘下方列出整套牌，找到的牌会变淡。"
+      ],
+      "facts": [
+        "牌的最大数字是 4、5 或 6，分别有 15、21 和 28 张。",
+        "同一张牌标了两次时，两处都会变红。",
+        "每道题都只有一个答案。",
+        "每次提示会放好一张牌，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "找只在一个地方相邻的数字对。",
+        "对子（比如 3|3）很好查：两个相同的数字挨着，比想象中少。",
+        "找到一张牌之后，别处相同的数字对就可以排除。"
+      ],
+      "stuck": [
+        {
+          "q": "两张牌变红是什么意思？",
+          "a": "它们是同一对数字，而整套牌里只有一张，所以至少有一处是错的。"
+        },
+        {
+          "q": "怎样把标好的牌拆开？",
+          "a": "点它一下就行。也可以直接在上面画新的牌，原来的搭档会自动放开。"
+        }
+      ],
+      "shots": [
+        "数字棋盘上标出了黄色骨牌，下方是整套牌。"
+      ],
+      "aliases": [
+        "骨牌谜题",
+        "多米诺推理",
+        "找骨牌"
+      ],
+      "seoDescription": "骨牌正面朝上摆着，中间的边线却不见了。找出每一张牌。牌的最大数字是 4、5 或 6，分别有 15、21 和 28 张。同一张牌标了两次时，两处都会变红。每道题都只有一个答案。每次提示会放好一张牌，并给用时加 20 秒。"
+    },
+    "ja": {
+      "title": "ドミノさがし",
+      "seoTitle": "ドミノさがし：隠れたドミノ一式を見つける無料パズル",
+      "index": true,
+      "tagline": "境目の消えたドミノから、すべての牌を1枚ずつ見つけます。",
+      "description": "ドミノ一式が表向きに並んでいますが、境目の線が消えて数字だけが残りました。どこにどの牌があるかを考えましょう。数字の組はどれも1回だけ出てきます。",
+      "howTo": [
+        "相手のマスに近い側をタップするか、数字から数字へなぞります。",
+        "一式のどの牌も、盤の上にちょうど1枚ずつあります。",
+        "盤の下に一式の一覧があり、見つけた牌は薄くなります。"
+      ],
+      "facts": [
+        "数字は4、5、6までの3種類で、牌は15、21、28枚です。",
+        "同じ牌を2か所に付けると、両方が赤くなります。",
+        "どの問題も答えは1つだけです。",
+        "ヒントは牌を1枚置き、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "1か所でしか隣り合っていない数字の組を探しましょう。",
+        "3|3のようなぞろ目は確かめやすい牌です。同じ数字の隣り合いは意外と少ないものです。",
+        "牌が見つかったら、ほかの場所の同じ組は候補から外せます。"
+      ],
+      "stuck": [
+        {
+          "q": "2枚が赤くなりました。なぜですか？",
+          "a": "同じ数字の組になっています。一式には1枚しかないので、少なくとも片方は間違いです。"
+        },
+        {
+          "q": "付けた牌を外すには？",
+          "a": "その牌をタップします。上から新しい牌を引いてもよく、元の組は自動で外れます。"
+        }
+      ],
+      "shots": [
+        "黄色いドミノを付けた数字の盤と、下に並ぶ一式。"
+      ],
+      "aliases": [
+        "ドミノパズル",
+        "ドミノ推理",
+        "牌さがし"
+      ],
+      "seoDescription": "境目の消えたドミノから、すべての牌を1枚ずつ見つけます。数字は4、5、6までの3種類で、牌は15、21、28枚です。同じ牌を2か所に付けると、両方が赤くなります。どの問題も答えは1つだけです。"
+    },
+    "es": {
+      "title": "Caza de dominós",
+      "seoTitle": "Caza de dominós: puzle gratis con un juego de fichas oculto",
+      "index": true,
+      "tagline": "Las fichas están boca arriba, pero sin bordes. Encuentra cada una.",
+      "description": "Alguien colocó un juego completo de dominó y luego borró las líneas. Solo quedan los números. Deduce dónde está cada ficha: cada pareja de números aparece exactamente una vez.",
+      "howTo": [
+        "Toca una casilla cerca del lado que comparte con su pareja, o arrastra de un número al otro.",
+        "Cada ficha del juego está en el tablero exactamente una vez.",
+        "La lista de abajo muestra el juego completo. Las fichas encontradas se atenúan."
+      ],
+      "facts": [
+        "Los juegos llegan hasta 4, 5 o 6, con 15, 21 o 28 fichas.",
+        "Si marcas la misma ficha dos veces, las dos se ponen rojas.",
+        "Cada puzle tiene una única solución.",
+        "Una pista coloca una ficha y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Busca parejas de números que solo estén juntas en un sitio.",
+        "Los dobles como 3|3 se comprueban rápido: hay pocos números iguales vecinos.",
+        "Cuando encuentras una ficha, puedes descartar la misma pareja en otros sitios."
+      ],
+      "stuck": [
+        {
+          "q": "Dos fichas se pusieron rojas. ¿Qué significa?",
+          "a": "Tienen la misma pareja de números, que solo existe una vez en el juego. Al menos una está mal."
+        },
+        {
+          "q": "¿Cómo separo una ficha?",
+          "a": "Tócala. También puedes dibujar otra encima y las antiguas parejas quedan libres."
+        }
+      ],
+      "shots": [
+        "Un tablero de números con fichas amarillas marcadas y el juego completo abajo."
+      ],
+      "aliases": [
+        "dominosa",
+        "puzle de dominó",
+        "buscar fichas"
+      ],
+      "seoDescription": "Las fichas están boca arriba, pero sin bordes. Encuentra cada una. Los juegos llegan hasta 4, 5 o 6, con 15, 21 o 28 fichas."
+    },
+    "pt": {
+      "title": "Caça ao Dominó",
+      "seoTitle": "Caça ao Dominó: puzzle grátis com um jogo de peças escondido",
+      "index": true,
+      "tagline": "As peças estão viradas para cima, mas sem bordas. Ache cada uma.",
+      "description": "Alguém montou um jogo completo de dominó e depois apagou as linhas. Só restam os números. Descubra onde está cada peça: cada par de números aparece exatamente uma vez.",
+      "howTo": [
+        "Toque em uma casa perto do lado que ela divide com o par, ou arraste de um número ao outro.",
+        "Cada peça do jogo está no tabuleiro exatamente uma vez.",
+        "A lista abaixo mostra o jogo completo. As peças achadas ficam apagadas."
+      ],
+      "facts": [
+        "Os jogos vão até 4, 5 ou 6, com 15, 21 ou 28 peças.",
+        "Se a mesma peça for marcada duas vezes, as duas ficam vermelhas.",
+        "Cada puzzle tem uma única solução.",
+        "Uma dica coloca uma peça e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Procure pares de números que só estão juntos em um lugar.",
+        "Duplas como 3|3 são rápidas de conferir: números iguais vizinhos são raros.",
+        "Quando achar uma peça, descarte o mesmo par em outros lugares."
+      ],
+      "stuck": [
+        {
+          "q": "Duas peças ficaram vermelhas. O que significa?",
+          "a": "Elas têm o mesmo par de números, que só existe uma vez no jogo. Pelo menos uma está errada."
+        },
+        {
+          "q": "Como separo uma peça?",
+          "a": "Toque nela. Você também pode desenhar outra por cima e os pares antigos ficam livres."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro de números com peças amarelas marcadas e o jogo completo abaixo."
+      ],
+      "aliases": [
+        "dominosa",
+        "puzzle de dominó",
+        "achar peças"
+      ],
+      "seoDescription": "As peças estão viradas para cima, mas sem bordas. Ache cada uma. Os jogos vão até 4, 5 ou 6, com 15, 21 ou 28 peças. Cada puzzle tem uma única solução."
+    }
+  }
+}

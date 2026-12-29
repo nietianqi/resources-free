@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "lines",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 133,
+  "color": "#24452a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Train Tracks",
+      "seoTitle": "Train Tracks: Free Online Railway Logic Puzzle",
+      "index": true,
+      "tagline": "Lay one railway line across the country. The numbers count the squares with track.",
+      "description": "A train comes in from the left and wants to leave at the bottom. Some pieces of track are already there. The numbers at the edge tell you how many squares of each row and column the line runs through.",
+      "howTo": [
+        "Drag through the squares to lay track, or tap between two squares to join them.",
+        "The numbers show how many squares of a row or column contain track.",
+        "There is one single line from the entrance on the left to the exit at the bottom. It never branches or crosses."
+      ],
+      "facts": [
+        "The countries have 6 × 6, 8 × 8 or 10 × 10 squares.",
+        "Five to seven pieces of track are given and cannot be removed.",
+        "A number fades when it is reached and turns red when there is too much track.",
+        "A hint lays or corrects one piece and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Work out from the given pieces: both ends have to go on somewhere.",
+        "Rows with a full number are done. Mark their other sides with ×.",
+        "Rows with a number as large as the board are track from end to end."
+      ],
+      "stuck": [
+        {
+          "q": "All numbers have faded, but the train does not leave. Why?",
+          "a": "Part of the track is not joined to the main line, or a piece forms a ring. Follow the line from the left and look for the gap."
+        },
+        {
+          "q": "What is the × tool for?",
+          "a": "It marks sides where no track can go. It changes nothing in the puzzle, but keeps your reasoning visible."
+        }
+      ],
+      "shots": [
+        "A 6 × 6 map with given track pieces and numbers at the edge."
+      ],
+      "aliases": [
+        "railway puzzle",
+        "rail logic",
+        "train puzzle"
+      ],
+      "seoDescription": "Lay one railway line across the country. The numbers count the squares with track. The countries have 6 × 6, 8 × 8 or 10 × 10 squares."
+    },
+    "zh": {
+      "title": "铺设铁轨",
+      "seoTitle": "铺设铁轨：免费在线玩铁路逻辑谜题",
+      "index": true,
+      "tagline": "铺一条横穿全境的铁路，数字表示每行每列有几格铁轨。",
+      "description": "火车从左边开进来，要从下边开出去。有几段铁轨已经铺好，边上的数字告诉你铁路经过每行每列的几个格子。",
+      "howTo": [
+        "在格子间拖动铺轨，也可以点两格之间把它们接上。",
+        "数字表示这一行或这一列有几格铁轨。",
+        "从左边入口到下边出口只有一条铁路，不分叉，也不交叉。"
+      ],
+      "facts": [
+        "地图有 6 × 6、8 × 8 和 10 × 10 三种大小。",
+        "开局给出五到七段铁轨，不能拆除。",
+        "数量正好时数字变淡，铁轨太多时变红。",
+        "每次提示会铺好或改正一段，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "从给定的铁轨往外推：两头都得接到别的地方。",
+        "数量够了的行列就完成了，其他的边可以标上 ×。",
+        "数字和边长一样大的行，从头到尾全是铁轨。"
+      ],
+      "stuck": [
+        {
+          "q": "数字都变淡了，为什么火车还没开走？",
+          "a": "有一段铁轨没有接到主线上，或者绕成了圈。从左边入口顺着走，找到断开的地方。"
+        },
+        {
+          "q": "× 工具有什么用？",
+          "a": "它标出不能铺轨的边，不影响答案，只是帮你记住推理的结果。"
+        }
+      ],
+      "shots": [
+        "6 × 6 的地图，有给定的铁轨，边上是数字。"
+      ],
+      "aliases": [
+        "铁路谜题",
+        "铺铁路",
+        "火车推理"
+      ],
+      "seoDescription": "铺一条横穿全境的铁路，数字表示每行每列有几格铁轨。地图有 6 × 6、8 × 8 和 10 × 10 三种大小。开局给出五到七段铁轨，不能拆除。数量正好时数字变淡，铁轨太多时变红。"
+    },
+    "ja": {
+      "title": "線路をつなげ",
+      "seoTitle": "線路をつなげ：数字で考える無料の鉄道パズル",
+      "index": true,
+      "tagline": "1本の線路を敷きます。数字は線路が通るマスの数です。",
+      "description": "列車は左から入り、下から出ていきます。いくつかの線路はもう敷かれています。端の数字は、各行と各列で線路が通るマスの数です。",
+      "howTo": [
+        "マスをなぞって線路を敷きます。2つのマスの間をタップしてもつながります。",
+        "数字は、その行や列で線路があるマスの数です。",
+        "左の入口から下の出口まで線路は1本だけで、枝分かれも交差もしません。"
+      ],
+      "facts": [
+        "地図は6 × 6、8 × 8、10 × 10の3種類です。",
+        "最初から5～7本の線路があり、外せません。",
+        "数字はちょうどになると薄くなり、多すぎると赤くなります。",
+        "ヒントは1か所を敷くか直し、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "最初からある線路から考えましょう。両端とも必ずどこかへ続きます。",
+        "数がそろった行や列は完成です。残りの辺に×を付けましょう。",
+        "盤の幅と同じ数字の行は、端から端まで線路です。"
+      ],
+      "stuck": [
+        {
+          "q": "数字が全部薄くなったのに終わりません。",
+          "a": "本線につながっていない線路か、輪になった線路があります。左の入口からたどって切れ目を探しましょう。"
+        },
+        {
+          "q": "×ツールは何に使いますか？",
+          "a": "線路を敷けない辺の目印です。答えには影響せず、考えたことを残しておけます。"
+        }
+      ],
+      "shots": [
+        "最初の線路と端の数字がある6 × 6の地図。"
+      ],
+      "aliases": [
+        "鉄道パズル",
+        "線路パズル",
+        "列車パズル"
+      ],
+      "seoDescription": "1本の線路を敷きます。数字は線路が通るマスの数です。地図は6 × 6、8 × 8、10 × 10の3種類です。最初から5～7本の線路があり、外せません。数字はちょうどになると薄くなり、多すぎると赤くなります。"
+    },
+    "es": {
+      "title": "Vías de tren",
+      "seoTitle": "Vías de tren: puzle lógico de ferrocarril gratis en línea",
+      "index": true,
+      "tagline": "Tiende una sola vía por el país. Los números cuentan las casillas con vía.",
+      "description": "Un tren entra por la izquierda y quiere salir por abajo. Algunos tramos ya están puestos. Los números del borde dicen por cuántas casillas de cada fila y columna pasa la vía.",
+      "howTo": [
+        "Arrastra por las casillas para poner vía, o toca entre dos casillas para unirlas.",
+        "Los números muestran cuántas casillas de una fila o columna tienen vía.",
+        "Hay una sola línea desde la entrada de la izquierda hasta la salida de abajo. No se divide ni se cruza."
+      ],
+      "facts": [
+        "Los mapas tienen 6 × 6, 8 × 8 o 10 × 10 casillas.",
+        "Se dan de cinco a siete tramos, que no se pueden quitar.",
+        "Un número se atenúa cuando se cumple y se pone rojo si sobra vía.",
+        "Una pista pone o corrige un tramo y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Parte de los tramos dados: los dos extremos tienen que seguir hacia algún lado.",
+        "Las filas con el número completo están listas. Marca con × sus otros lados.",
+        "Una fila con un número igual al ancho del mapa es vía de punta a punta."
+      ],
+      "stuck": [
+        {
+          "q": "Todos los números se atenuaron, pero no termina. ¿Por qué?",
+          "a": "Hay vía sin unir a la línea principal o un tramo en anillo. Sigue la línea desde la izquierda y busca el corte."
+        },
+        {
+          "q": "¿Para qué sirve la herramienta ×?",
+          "a": "Marca lados donde no puede haber vía. No cambia el puzle, solo deja a la vista tu razonamiento."
+        }
+      ],
+      "shots": [
+        "Un mapa de 6 × 6 con tramos dados y números en el borde."
+      ],
+      "aliases": [
+        "puzle de trenes",
+        "ferrocarril",
+        "vías"
+      ],
+      "seoDescription": "Tiende una sola vía por el país. Los números cuentan las casillas con vía. Los mapas tienen 6 × 6, 8 × 8 o 10 × 10 casillas."
+    },
+    "pt": {
+      "title": "Trilhos de Trem",
+      "seoTitle": "Trilhos de Trem: puzzle lógico de ferrovia grátis online",
+      "index": true,
+      "tagline": "Monte uma única linha pelo país. Os números contam as casas com trilho.",
+      "description": "Um trem entra pela esquerda e quer sair por baixo. Alguns trechos já estão prontos. Os números da borda dizem por quantas casas de cada linha e coluna o trilho passa.",
+      "howTo": [
+        "Arraste pelas casas para pôr trilhos, ou toque entre duas casas para ligá-las.",
+        "Os números mostram quantas casas de uma linha ou coluna têm trilho.",
+        "Há uma só linha da entrada à esquerda até a saída embaixo. Ela não se divide nem se cruza."
+      ],
+      "facts": [
+        "Os mapas têm 6 × 6, 8 × 8 ou 10 × 10 casas.",
+        "São dados de cinco a sete trechos, que não podem ser tirados.",
+        "Um número fica apagado quando é atingido e vermelho quando há trilho demais.",
+        "Uma dica põe ou corrige um trecho e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Parta dos trechos dados: as duas pontas precisam continuar para algum lado.",
+        "Linhas com o número completo estão prontas. Marque com × os outros lados.",
+        "Uma linha com número igual à largura do mapa é trilho de ponta a ponta."
+      ],
+      "stuck": [
+        {
+          "q": "Todos os números se apagaram, mas não termina. Por quê?",
+          "a": "Há trilho sem ligação com a linha principal ou um trecho em anel. Siga a linha a partir da esquerda e procure a falha."
+        },
+        {
+          "q": "Para que serve a ferramenta ×?",
+          "a": "Ela marca lados onde não pode haver trilho. Não muda o puzzle, só deixa à vista o seu raciocínio."
+        }
+      ],
+      "shots": [
+        "Um mapa 6 × 6 com trechos dados e números na borda."
+      ],
+      "aliases": [
+        "puzzle de trem",
+        "ferrovia",
+        "trilhos"
+      ],
+      "seoDescription": "Monte uma única linha pelo país. Os números contam as casas com trilho. Os mapas têm 6 × 6, 8 × 8 ou 10 × 10 casas."
+    }
+  }
+}

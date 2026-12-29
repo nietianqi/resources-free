@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "casual",
+    "quick",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 148,
+  "color": "#2a3a55",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Arrow Escape",
+      "seoTitle": "Arrow Escape: Clear All Arrows in the Right Order Online",
+      "index": true,
+      "tagline": "Tap an arrow and it flies off the board, if nothing is in its way.",
+      "description": "A knot of arrows covers the board. Each one can only leave in the direction its tip points, and only when the way is free. Find the order in which all of them get out.",
+      "howTo": [
+        "Tap an arrow. If its way to the edge is free, it leaves the board.",
+        "An arrow flies straight ahead from its tip. Its tail does not matter.",
+        "The puzzle is solved when the board is empty."
+      ],
+      "facts": [
+        "The boards have 7 × 7, 10 × 10 or 14 × 14 squares. An arrow that is blocked stays where it is, and the mistake adds 5 seconds.",
+        "Every board can be cleared. You can never spoil it by a wrong order.",
+        "The counter shows how many arrows are left.",
+        "A hint removes one free arrow and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Begin at the edge. Arrows that point outwards there are usually free.",
+        "If an arrow is blocked, look at what blocks it and follow that chain.",
+        "Guessing is slow. A quick look along the row costs less than 5 seconds."
+      ],
+      "stuck": [
+        {
+          "q": "Why can the order not go wrong?",
+          "a": "Removing an arrow only makes room and never blocks anything. So every free arrow you take away is a good move."
+        },
+        {
+          "q": "No arrow seems to be free. What now?",
+          "a": "There is always at least one. Go along all four edges and check the arrows whose tips point towards the edge, or use a hint."
+        }
+      ],
+      "shots": [
+        "A light board with bent arrows in many colours."
+      ],
+      "aliases": [
+        "arrows puzzle",
+        "tap arrows",
+        "arrow game"
+      ],
+      "seoDescription": "Tap an arrow and it flies off the board, if nothing is in its way. Every board can be cleared. You can never spoil it by a wrong order."
+    },
+    "zh": {
+      "title": "箭头出逃",
+      "seoTitle": "箭头出逃：免费在线玩按顺序清空箭头",
+      "index": true,
+      "tagline": "点一个箭头，前方没有阻挡，它就会飞出棋盘。",
+      "description": "棋盘上盘满了箭头。每个箭头只能朝箭尖的方向离开，而且前面的路必须畅通。找出让它们全部离开的顺序。",
+      "howTo": [
+        "点一个箭头，如果到边缘的路是空的，它就飞出去。",
+        "箭头从箭尖笔直向前飞，尾巴的形状没有影响。",
+        "棋盘清空就完成了。"
+      ],
+      "facts": [
+        "棋盘有 7 × 7、10 × 10 和 14 × 14 三种大小。被挡住的箭头不会动，这次失误会加 5 秒。",
+        "每个棋盘都能清空，顺序也不会把局面弄坏。",
+        "计数器显示还剩几个箭头。",
+        "提示会移走一个能动的箭头，并加 20 秒。"
+      ],
+      "tips": [
+        "从边缘开始，那里朝外的箭头通常能走。",
+        "箭头被挡住时，看看是谁挡着它，再顺着往下找。",
+        "乱点很慢。沿着那一行看一眼，用不了 5 秒。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么顺序不会走错？",
+          "a": "移走箭头只会腾出地方，不会挡住别的。所以每移走一个能动的箭头都是好棋。"
+        },
+        {
+          "q": "好像没有能动的箭头，怎么办？",
+          "a": "至少会有一个。沿四条边检查箭尖朝外的箭头，或者用一次提示。"
+        }
+      ],
+      "shots": [
+        "浅色棋盘上有许多颜色的弯曲箭头。"
+      ],
+      "aliases": [
+        "箭头解谜",
+        "点箭头",
+        "箭头消除"
+      ],
+      "seoDescription": "点一个箭头，前方没有阻挡，它就会飞出棋盘。棋盘有 7 × 7、10 × 10 和 14 × 14 三种大小。被挡住的箭头不会动，这次失误会加 5 秒。每个棋盘都能清空，顺序也不会把局面弄坏。计数器显示还剩几个箭头。"
+    },
+    "ja": {
+      "title": "矢印の脱出",
+      "seoTitle": "矢印の脱出：順番に飛ばして盤を空にする無料パズル",
+      "index": true,
+      "tagline": "矢印をタップすると、じゃまがなければ盤の外へ飛んでいきます。",
+      "description": "盤を埋めつくす矢印のかたまり。どの矢印も先の向く方向にしか出られず、道が空いていなければ動けません。全部が抜け出せる順番を見つけましょう。",
+      "howTo": [
+        "矢印をタップします。ふちまでの道が空いていれば出ていきます。",
+        "矢印は先からまっすぐ進みます。しっぽの形は関係ありません。",
+        "盤が空になれば完成です。"
+      ],
+      "facts": [
+        "盤は7 × 7、10 × 10、14 × 14の3種類です。じゃまのある矢印は動かず、ミスとして5秒が加わります。",
+        "どの盤も必ず空にできます。順番のせいで解けなくなることはありません。",
+        "カウンターは残りの矢印の数です。",
+        "ヒントは動ける矢印を1つ取り除き、20秒を加えます。"
+      ],
+      "tips": [
+        "端から始めましょう。外を向いた矢印はたいてい動けます。",
+        "動けない矢印は、何がじゃまをしているかを順にたどりましょう。",
+        "当てずっぽうは時間がかかります。列をさっと見るほうが5秒より早いです。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜ順番を間違えても大丈夫なのですか？",
+          "a": "矢印を取り除くと場所が空くだけで、何かをふさぐことはないからです。動ける矢印を取るのは、いつでもよい手です。"
+        },
+        {
+          "q": "動ける矢印が見つかりません。",
+          "a": "必ず1つはあります。4つの端をたどって外を向いた矢印を確かめるか、ヒントを使いましょう。"
+        }
+      ],
+      "shots": [
+        "いろいろな色の曲がった矢印がある明るい盤。"
+      ],
+      "aliases": [
+        "矢印パズル",
+        "矢印タップ",
+        "アローパズル"
+      ],
+      "seoDescription": "矢印をタップすると、じゃまがなければ盤の外へ飛んでいきます。盤は7 × 7、10 × 10、14 × 14の3種類です。じゃまのある矢印は動かず、ミスとして5秒が加わります。カウンターは残りの矢印の数です。"
+    },
+    "es": {
+      "title": "Fuga de flechas",
+      "seoTitle": "Fuga de flechas: despeja el tablero en el orden correcto",
+      "index": true,
+      "tagline": "Toca una flecha y saldrá volando del tablero si nada le corta el paso.",
+      "description": "Un nudo de flechas cubre el tablero. Cada una solo puede salir hacia donde apunta, y solo si el camino está libre. Encuentra el orden en que salen todas.",
+      "howTo": [
+        "Toca una flecha. Si su camino hasta el borde está libre, sale del tablero.",
+        "La flecha vuela recta desde la punta. La forma de la cola no importa.",
+        "Se resuelve cuando el tablero queda vacío."
+      ],
+      "facts": [
+        "Los tableros tienen 7 × 7, 10 × 10 o 14 × 14 casillas. Una flecha bloqueada no se mueve, y el error suma 5 segundos.",
+        "Todos los tableros se pueden vaciar. Ningún orden los estropea.",
+        "El contador muestra cuántas flechas quedan.",
+        "Una pista quita una flecha libre y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Empieza por el borde. Las flechas que allí apuntan hacia fuera suelen estar libres.",
+        "Si una está bloqueada, mira qué la bloquea y sigue la cadena.",
+        "Adivinar es lento. Mirar la fila cuesta menos de 5 segundos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puede salir mal el orden?",
+          "a": "Quitar una flecha solo hace sitio y nunca bloquea nada. Por eso cualquier flecha libre que quites es buena jugada."
+        },
+        {
+          "q": "Parece que ninguna flecha está libre. ¿Qué hago?",
+          "a": "Siempre hay al menos una. Recorre los cuatro bordes y revisa las que apuntan hacia fuera, o usa una pista."
+        }
+      ],
+      "shots": [
+        "Un tablero claro con flechas dobladas de muchos colores."
+      ],
+      "aliases": [
+        "puzle de flechas",
+        "tocar flechas",
+        "juego de flechas"
+      ],
+      "seoDescription": "Toca una flecha y saldrá volando del tablero si nada le corta el paso. Todos los tableros se pueden vaciar. Ningún orden los estropea."
+    },
+    "pt": {
+      "title": "Fuga das Setas",
+      "seoTitle": "Fuga das Setas: limpe o tabuleiro na ordem certa, grátis",
+      "index": true,
+      "tagline": "Toque em uma seta e ela sai voando do tabuleiro, se nada estiver no caminho.",
+      "description": "Um nó de setas cobre o tabuleiro. Cada uma só pode sair para onde aponta, e só se o caminho estiver livre. Ache a ordem em que todas saem.",
+      "howTo": [
+        "Toque em uma seta. Se o caminho até a borda estiver livre, ela sai do tabuleiro.",
+        "A seta voa reto a partir da ponta. A forma da cauda não importa.",
+        "Está resolvido quando o tabuleiro fica vazio."
+      ],
+      "facts": [
+        "Os tabuleiros têm 7 × 7, 10 × 10 ou 14 × 14 casas. Uma seta bloqueada não se move, e o erro soma 5 segundos.",
+        "Todos os tabuleiros podem ser esvaziados. Nenhuma ordem os estraga.",
+        "O contador mostra quantas setas restam.",
+        "Uma dica tira uma seta livre e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Comece pela borda. As setas que apontam para fora ali costumam estar livres.",
+        "Se uma está bloqueada, veja o que a bloqueia e siga a corrente.",
+        "Adivinhar é lento. Olhar a linha custa menos de 5 segundos."
+      ],
+      "stuck": [
+        {
+          "q": "Por que a ordem não pode dar errado?",
+          "a": "Tirar uma seta só abre espaço e nunca bloqueia nada. Por isso toda seta livre que você tira é uma boa jogada."
+        },
+        {
+          "q": "Parece que nenhuma seta está livre. E agora?",
+          "a": "Sempre há pelo menos uma. Percorra as quatro bordas e confira as que apontam para fora, ou use uma dica."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro claro com setas dobradas de muitas cores."
+      ],
+      "aliases": [
+        "puzzle de setas",
+        "tocar setas",
+        "jogo de setas"
+      ],
+      "seoDescription": "Toque em uma seta e ela sai voando do tabuleiro, se nada estiver no caminho. Todos os tabuleiros podem ser esvaziados. Nenhuma ordem os estraga."
+    }
+  }
+}

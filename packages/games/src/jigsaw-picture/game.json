@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "casual",
+    "kids",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 144,
+  "color": "#33424a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Picture Jigsaw",
+      "seoTitle": "Picture Jigsaw: Free Online Jigsaw with 12, 24 or 48 Pieces",
+      "index": true,
+      "tagline": "Drag the pieces onto the board and watch the picture come together.",
+      "description": "A jigsaw puzzle without a box and without lost pieces. Six colourful pictures are cut into interlocking pieces anew every time. A faint copy of the picture on the board shows where things belong.",
+      "howTo": [
+        "Drag a piece from the tray onto the board.",
+        "Close to its right place a piece snaps in and stays there.",
+        "The picture is finished when all pieces lie in place."
+      ],
+      "facts": [
+        "You can choose 12, 24 or 48 pieces. There are six pictures: a harbour, balloons, a reef, a town at night, a cabin in the snow and a garden.",
+        "The knobs are cut at random, so the same picture has different pieces each time.",
+        "Pieces already lie the right way up. Nothing has to be turned.",
+        "A hint puts one piece in its place and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Begin with the corners and the edge. Their straight sides give them away.",
+        "Then collect pieces of one colour, for example everything that is red.",
+        "Use the faint picture on the board and compare small details."
+      ],
+      "stuck": [
+        {
+          "q": "A piece does not snap in although it looks right. Why?",
+          "a": "It is probably a neighbour that looks similar, such as another piece of sky. Compare the knobs, or try the same piece one place further."
+        },
+        {
+          "q": "Can I stop and go on later?",
+          "a": "Yes. The puzzle is saved in this browser, and all pieces lie where you left them when you open the game again."
+        }
+      ],
+      "shots": [
+        "A jigsaw with some pieces in place and the others waiting below."
+      ],
+      "aliases": [
+        "jigsaw puzzle",
+        "puzzle pieces",
+        "photo puzzle"
+      ],
+      "seoDescription": "Drag the pieces onto the board and watch the picture come together. The knobs are cut at random, so the same picture has different pieces each time."
+    },
+    "zh": {
+      "title": "图画拼图",
+      "seoTitle": "图画拼图：免费在线拼图，12、24、48 片可选",
+      "index": true,
+      "tagline": "把拼图片拖到底板上，看着图画一点点完整起来。",
+      "description": "不用盒子，也不会丢片的拼图。六幅彩色图画，每次都重新切成互相咬合的小片。底板上有淡淡的原图，提示每样东西的位置。",
+      "howTo": [
+        "从下面的托盘把一片拖到底板上。",
+        "靠近正确位置时，它会自动吸附并固定。",
+        "所有拼图片都到位，图画就完成了。"
+      ],
+      "facts": [
+        "可以选择 12 片、24 片或 48 片。共有六幅图：港口、热气球、珊瑚礁、夜晚的城市、雪中小屋和花园。",
+        "凸起和凹槽是随机切的，同一幅图每次的片都不同。",
+        "所有拼图片方向都是正的，不需要旋转。",
+        "每次提示会放好一片，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "先拼四个角和边缘，直边一眼就能认出来。",
+        "然后按颜色收集，比如先找所有红色的。",
+        "对照底板上淡淡的原图，比较小细节。"
+      ],
+      "stuck": [
+        {
+          "q": "看起来是对的，为什么不吸附？",
+          "a": "很可能是长得相似的邻居，比如另一片天空。对比一下凸起的形状，或者往旁边挪一格试试。"
+        },
+        {
+          "q": "可以先停下，以后再接着拼吗？",
+          "a": "可以。进度保存在这个浏览器里，再次打开时，每一片都在你上次放的地方。"
+        }
+      ],
+      "shots": [
+        "拼图已经拼好几片，其余的在下方等着。"
+      ],
+      "aliases": [
+        "拼图游戏",
+        "拼图块",
+        "益智拼图"
+      ],
+      "seoDescription": "把拼图片拖到底板上，看着图画一点点完整起来。可以选择 12 片、24 片或 48 片。共有六幅图：港口、热气球、珊瑚礁、夜晚的城市、雪中小屋和花园。凸起和凹槽是随机切的，同一幅图每次的片都不同。"
+    },
+    "ja": {
+      "title": "絵のジグソー",
+      "seoTitle": "絵のジグソー：12、24、48ピースの無料ジグソーパズル",
+      "index": true,
+      "tagline": "ピースを盤へ運んで、絵が仕上がっていくのを楽しみましょう。",
+      "description": "箱もいらず、ピースもなくならないジグソーパズルです。6枚のカラフルな絵が、毎回新しい形のピースに切り分けられます。盤にうっすら見える絵が場所の手がかりです。",
+      "howTo": [
+        "下のトレイから盤へピースをドラッグします。",
+        "正しい場所の近くで放すと、ぴたりとはまって固定されます。",
+        "すべてのピースがはまれば完成です。"
+      ],
+      "facts": [
+        "12、24、48ピースから選べます。絵は港、気球、サンゴ礁、夜の街、雪の小屋、庭の6枚です。",
+        "でっぱりの向きは毎回変わるので、同じ絵でもピースの形が違います。",
+        "ピースは最初から正しい向きです。回す必要はありません。",
+        "ヒントはピースを1つはめ、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "角と端から始めましょう。まっすぐな辺が目印です。",
+        "次に、赤いものなど、同じ色のピースを集めます。",
+        "盤にうっすら見える絵と、細かい部分を見比べましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "合っていそうなのに、はまりません。",
+          "a": "空の別の部分など、よく似た隣のピースかもしれません。でっぱりの形を比べるか、1つ隣の場所で試しましょう。"
+        },
+        {
+          "q": "途中でやめて、後で続けられますか？",
+          "a": "はい。このブラウザーに保存されます。次に開いたとき、ピースはすべて置いた場所にあります。"
+        }
+      ],
+      "shots": [
+        "何ピースかがはまり、残りが下で待っているジグソー。"
+      ],
+      "aliases": [
+        "ジグソーパズル",
+        "はめ絵",
+        "絵合わせ"
+      ],
+      "seoDescription": "ピースを盤へ運んで、絵が仕上がっていくのを楽しみましょう。12、24、48ピースから選べます。絵は港、気球、サンゴ礁、夜の街、雪の小屋、庭の6枚です。でっぱりの向きは毎回変わるので、同じ絵でもピースの形が違います。"
+    },
+    "es": {
+      "title": "Rompecabezas de dibujos",
+      "seoTitle": "Rompecabezas de dibujos: gratis con 12, 24 o 48 piezas",
+      "index": true,
+      "tagline": "Arrastra las piezas al tablero y mira cómo se completa el dibujo.",
+      "description": "Un rompecabezas sin caja y sin piezas perdidas. Seis dibujos de colores se cortan cada vez en piezas nuevas que encajan entre sí. Una copia tenue en el tablero muestra dónde va cada cosa.",
+      "howTo": [
+        "Arrastra una pieza desde la bandeja hasta el tablero.",
+        "Cerca de su lugar, la pieza encaja sola y se queda fija.",
+        "El dibujo está listo cuando todas las piezas están en su sitio."
+      ],
+      "facts": [
+        "Puedes elegir 12, 24 o 48 piezas. Hay seis dibujos: un puerto, globos, un arrecife, una ciudad de noche, una cabaña en la nieve y un jardín.",
+        "Las lengüetas se cortan al azar, así que el mismo dibujo tiene piezas distintas cada vez.",
+        "Las piezas ya están derechas. No hay que girar nada.",
+        "Una pista coloca una pieza y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Empieza por las esquinas y el borde. Sus lados rectos las delatan.",
+        "Luego junta piezas de un mismo color, por ejemplo todo lo rojo.",
+        "Usa el dibujo tenue del tablero y compara los detalles."
+      ],
+      "stuck": [
+        {
+          "q": "Una pieza no encaja aunque parece correcta. ¿Por qué?",
+          "a": "Quizá sea una vecina parecida, como otro trozo de cielo. Compara las lengüetas o prueba un lugar más allá."
+        },
+        {
+          "q": "¿Puedo parar y seguir más tarde?",
+          "a": "Sí. Se guarda en este navegador, y al abrir el juego otra vez todas las piezas están donde las dejaste."
+        }
+      ],
+      "shots": [
+        "Un rompecabezas con piezas ya colocadas y las demás esperando abajo."
+      ],
+      "aliases": [
+        "puzle de piezas",
+        "puzzle online",
+        "rompecabezas infantil"
+      ],
+      "seoDescription": "Arrastra las piezas al tablero y mira cómo se completa el dibujo. Las lengüetas se cortan al azar, así que el mismo dibujo tiene piezas distintas cada vez."
+    },
+    "pt": {
+      "title": "Quebra-cabeça de Desenhos",
+      "seoTitle": "Quebra-cabeça de Desenhos: grátis com 12, 24 ou 48 peças",
+      "index": true,
+      "tagline": "Arraste as peças para o tabuleiro e veja o desenho se completar.",
+      "description": "Um quebra-cabeça sem caixa e sem peças perdidas. Seis desenhos coloridos são cortados a cada vez em peças novas que se encaixam. Uma cópia clara no tabuleiro mostra onde cada coisa fica.",
+      "howTo": [
+        "Arraste uma peça da bandeja para o tabuleiro.",
+        "Perto do lugar certo a peça se encaixa sozinha e fica presa.",
+        "O desenho está pronto quando todas as peças estão no lugar."
+      ],
+      "facts": [
+        "Você pode escolher 12, 24 ou 48 peças. São seis desenhos: um porto, balões, um recife, uma cidade à noite, uma cabana na neve e um jardim.",
+        "Os encaixes são cortados ao acaso, então o mesmo desenho tem peças diferentes a cada vez.",
+        "As peças já estão na posição certa. Nada precisa ser girado.",
+        "Uma dica encaixa uma peça e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Comece pelos cantos e pela borda. Os lados retos entregam essas peças.",
+        "Depois junte peças da mesma cor, por exemplo tudo o que é vermelho.",
+        "Use o desenho claro do tabuleiro e compare os detalhes."
+      ],
+      "stuck": [
+        {
+          "q": "Uma peça não encaixa, embora pareça certa. Por quê?",
+          "a": "Talvez seja uma vizinha parecida, como outro pedaço de céu. Compare os encaixes ou tente um lugar ao lado."
+        },
+        {
+          "q": "Posso parar e continuar depois?",
+          "a": "Sim. Fica salvo neste navegador, e ao abrir o jogo de novo todas as peças estão onde você deixou."
+        }
+      ],
+      "shots": [
+        "Um quebra-cabeça com algumas peças no lugar e as outras esperando embaixo."
+      ],
+      "aliases": [
+        "jogo de quebra-cabeça",
+        "puzzle de peças",
+        "quebra-cabeça infantil"
+      ],
+      "seoDescription": "Arraste as peças para o tabuleiro e veja o desenho se completar. Os encaixes são cortados ao acaso, então o mesmo desenho tem peças diferentes a cada vez."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+:root { --paper: #fbf8f1; --line: #cfc7b5; --thick: #4a4437; --dark: #2b2721; --own: #1d6fb8; --bad: #d1343f; --soft: #8e8673; }
+.sketch { width: 98cqw; height: 98cqh; touch-action: none; overflow: visible; }
+.sketch text { font-family: system-ui, sans-serif; font-weight: 700; text-anchor: middle; dominant-baseline: central; pointer-events: none; fill: var(--dark); font-variant-numeric: tabular-nums; }
+.sketch .glide { transition: transform 140ms ease-out; } .sketch.held .glide.now { transition: none; }
+.sketch.done .cheer { animation: cheer 700ms; } @keyframes cheer { 40% { filter: brightness(1.35); } }

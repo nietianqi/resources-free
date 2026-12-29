@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "lines",
+    "casual",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 138,
+  "color": "#17495a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Untangle",
+      "seoTitle": "Untangle: Free Online Knot Puzzle with Points and Lines",
+      "index": true,
+      "tagline": "Drag the points until no two lines cross. Every knot can be undone.",
+      "description": "A bunch of points joined by a mess of lines. Move the points wherever you want until the whole net lies flat without a single crossing. There are no numbers and no words, just the good feeling of tidying up.",
+      "howTo": [
+        "Drag a point to a new place. Its lines come along.",
+        "Red lines cross another line. Green lines are free.",
+        "The puzzle is solved when all lines are green."
+      ],
+      "facts": [
+        "The nets have 8 points with 12 lines, 14 with 23 or 22 with 38.",
+        "Every net was drawn without crossings before it was mixed up, so a solution always exists.",
+        "There are many solutions. Any net without crossings counts.",
+        "A hint moves the worst point to its place in the original net and adds 20 seconds."
+      ],
+      "tips": [
+        "Move points with few lines to the outside, and keep the ones with many lines in the middle.",
+        "Look for triangles and small rings first and spread them out.",
+        "Use the whole area. More space means fewer crossings."
+      ],
+      "stuck": [
+        {
+          "q": "Only two lines are left and they still cross. What now?",
+          "a": "Often one end is on the wrong side of a neighbouring line. Move one of the four end points across to the other side and tidy up behind it."
+        },
+        {
+          "q": "Are lines allowed to touch?",
+          "a": "They may meet in a shared point, but a point must not lie on a line it does not belong to."
+        }
+      ],
+      "shots": [
+        "A net of white points with red crossing lines and green free ones."
+      ],
+      "aliases": [
+        "planarity",
+        "knot puzzle",
+        "line puzzle"
+      ],
+      "seoDescription": "Drag the points until no two lines cross. Every knot can be undone. The nets have 8 points with 12 lines, 14 with 23 or 22 with 38."
+    },
+    "zh": {
+      "title": "解开乱线",
+      "seoTitle": "解开乱线：免费在线玩拖动圆点理清线条",
+      "index": true,
+      "tagline": "拖动圆点，直到没有两条线交叉。每个线团都能解开。",
+      "description": "一堆圆点被乱糟糟的线连在一起。把点拖到任何地方，直到整张网平整地铺开，没有一处交叉。没有数字，也没有文字，只有收拾整齐的舒心。",
+      "howTo": [
+        "把圆点拖到新位置，它的线会跟着走。",
+        "红线和别的线交叉，绿线没有交叉。",
+        "所有线都变绿就完成了。"
+      ],
+      "facts": [
+        "线网有三种：8 个点 12 条线，14 个点 23 条线，22 个点 38 条线。",
+        "每张网在打乱之前都没有交叉，所以一定有解。",
+        "解法很多，只要没有交叉都算对。",
+        "提示会把最乱的点放回原图的位置，并加 20 秒。"
+      ],
+      "tips": [
+        "线少的点往外挪，线多的点留在中间。",
+        "先找三角形和小圈，把它们展开。",
+        "把整个区域都用上，地方越大交叉越少。"
+      ],
+      "stuck": [
+        {
+          "q": "只剩两条线，还是交叉，怎么办？",
+          "a": "常常是某个端点在旁边那条线的错误一侧。把四个端点中的一个挪到另一侧，再整理一下就好。"
+        },
+        {
+          "q": "线可以碰在一起吗？",
+          "a": "可以在共同的圆点相接，但圆点不能压在不属于它的线上。"
+        }
+      ],
+      "shots": [
+        "白色圆点的网，红线交叉，绿线已经理顺。"
+      ],
+      "aliases": [
+        "解线团",
+        "理线游戏",
+        "解绳结"
+      ],
+      "seoDescription": "拖动圆点，直到没有两条线交叉。每个线团都能解开。线网有三种：8 个点 12 条线，14 个点 23 条线，22 个点 38 条线。每张网在打乱之前都没有交叉，所以一定有解。解法很多，只要没有交叉都算对。"
+    },
+    "ja": {
+      "title": "からまった線",
+      "seoTitle": "からまった線：点を動かして交差をほどく無料パズル",
+      "index": true,
+      "tagline": "どの線も交わらなくなるまで点を動かします。必ずほどけます。",
+      "description": "たくさんの点が、もつれた線で結ばれています。点を好きな場所へ動かして、交差が1つもない網に広げましょう。数字も文字もなく、片付いていく気持ちよさだけがあります。",
+      "howTo": [
+        "点をドラッグして動かします。線も一緒に付いてきます。",
+        "赤い線はほかの線と交わっています。緑の線は大丈夫です。",
+        "すべての線が緑になれば完成です。"
+      ],
+      "facts": [
+        "網は8点と12本、14点と23本、22点と38本の3種類です。",
+        "どの網も交差のない形から混ぜたので、必ず答えがあります。",
+        "答えはたくさんあります。交差がなければどれでも正解です。",
+        "ヒントは最も乱れた点を元の場所へ動かし、20秒を加えます。"
+      ],
+      "tips": [
+        "線の少ない点は外側へ、多い点は真ん中に置きましょう。",
+        "まず三角形や小さな輪を見つけて広げます。",
+        "画面全体を使いましょう。広いほど交差は減ります。"
+      ],
+      "stuck": [
+        {
+          "q": "最後の2本だけが交わったままです。",
+          "a": "端の点が、隣の線の反対側にあることが多いです。4つの端の点のどれかを線の向こうへ移し、その周りを整えましょう。"
+        },
+        {
+          "q": "線は触れてもいいですか？",
+          "a": "同じ点で出会うのはかまいません。関係のない線の上に点が乗るのはだめです。"
+        }
+      ],
+      "shots": [
+        "白い点の網に、交差した赤い線とほどけた緑の線。"
+      ],
+      "aliases": [
+        "線ほどき",
+        "点と線のパズル",
+        "もつれ"
+      ],
+      "seoDescription": "どの線も交わらなくなるまで点を動かします。必ずほどけます。網は8点と12本、14点と23本、22点と38本の3種類です。どの網も交差のない形から混ぜたので、必ず答えがあります。"
+    },
+    "es": {
+      "title": "Desenreda las líneas",
+      "seoTitle": "Desenreda las líneas: puzle gratis de puntos y nudos",
+      "index": true,
+      "tagline": "Arrastra los puntos hasta que no se cruce ninguna línea. Todo nudo tiene solución.",
+      "description": "Un montón de puntos unidos por un lío de líneas. Mueve los puntos adonde quieras hasta que la red quede plana y sin cruces. No hay números ni palabras, solo el gusto de poner orden.",
+      "howTo": [
+        "Arrastra un punto a otro lugar. Sus líneas lo siguen.",
+        "Las líneas rojas cruzan otra línea. Las verdes están libres.",
+        "Se resuelve cuando todas las líneas son verdes."
+      ],
+      "facts": [
+        "Las redes tienen 8 puntos con 12 líneas, 14 con 23 o 22 con 38.",
+        "Cada red se dibujó sin cruces antes de mezclarla, así que siempre hay solución.",
+        "Hay muchas soluciones. Vale cualquier red sin cruces.",
+        "Una pista lleva el peor punto a su sitio en la red original y suma 20 segundos."
+      ],
+      "tips": [
+        "Lleva hacia fuera los puntos con pocas líneas y deja en el centro los que tienen muchas.",
+        "Busca primero triángulos y anillos pequeños y ábrelos.",
+        "Usa todo el espacio. Con más sitio hay menos cruces."
+      ],
+      "stuck": [
+        {
+          "q": "Solo quedan dos líneas y siguen cruzadas. ¿Qué hago?",
+          "a": "Muchas veces un extremo está en el lado equivocado de una línea vecina. Pasa uno de los cuatro extremos al otro lado y ordena lo de alrededor."
+        },
+        {
+          "q": "¿Las líneas pueden tocarse?",
+          "a": "Pueden juntarse en un punto común, pero un punto no debe quedar sobre una línea que no es suya."
+        }
+      ],
+      "shots": [
+        "Una red de puntos blancos con líneas rojas cruzadas y verdes libres."
+      ],
+      "aliases": [
+        "planarity",
+        "nudos",
+        "puzle de líneas"
+      ],
+      "seoDescription": "Arrastra los puntos hasta que no se cruce ninguna línea. Todo nudo tiene solución. Las redes tienen 8 puntos con 12 líneas, 14 con 23 o 22 con 38."
+    },
+    "pt": {
+      "title": "Desembarace as Linhas",
+      "seoTitle": "Desembarace as Linhas: puzzle grátis de pontos e nós",
+      "index": true,
+      "tagline": "Arraste os pontos até nenhuma linha se cruzar. Todo nó tem solução.",
+      "description": "Um monte de pontos ligados por uma confusão de linhas. Mova os pontos para onde quiser até a rede ficar plana e sem cruzamentos. Não há números nem palavras, só o prazer de arrumar.",
+      "howTo": [
+        "Arraste um ponto para outro lugar. As linhas dele vão junto.",
+        "Linhas vermelhas cruzam outra linha. As verdes estão livres.",
+        "Está resolvido quando todas as linhas são verdes."
+      ],
+      "facts": [
+        "As redes têm 8 pontos com 12 linhas, 14 com 23 ou 22 com 38.",
+        "Cada rede foi desenhada sem cruzamentos antes de ser misturada, então sempre há solução.",
+        "Há muitas soluções. Vale qualquer rede sem cruzamentos.",
+        "Uma dica leva o pior ponto ao lugar dele na rede original e soma 20 segundos."
+      ],
+      "tips": [
+        "Leve para fora os pontos com poucas linhas e deixe no meio os que têm muitas.",
+        "Procure primeiro triângulos e anéis pequenos e abra-os.",
+        "Use a área toda. Com mais espaço há menos cruzamentos."
+      ],
+      "stuck": [
+        {
+          "q": "Só restam duas linhas e elas ainda se cruzam. E agora?",
+          "a": "Muitas vezes uma ponta está do lado errado de uma linha vizinha. Passe uma das quatro pontas para o outro lado e arrume em volta."
+        },
+        {
+          "q": "As linhas podem se tocar?",
+          "a": "Podem se encontrar em um ponto comum, mas um ponto não pode ficar sobre uma linha que não é dele."
+        }
+      ],
+      "shots": [
+        "Uma rede de pontos brancos com linhas vermelhas cruzadas e verdes livres."
+      ],
+      "aliases": [
+        "planarity",
+        "nós",
+        "puzzle de linhas"
+      ],
+      "seoDescription": "Arraste os pontos até nenhuma linha se cruzar. Todo nó tem solução. As redes têm 8 pontos com 12 linhas, 14 com 23 ou 22 com 38."
+    }
+  }
+}

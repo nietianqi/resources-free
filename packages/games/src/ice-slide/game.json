@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "sliding",
+    "maze",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 146,
+  "color": "#234860",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Penguin Slide",
+      "seoTitle": "Penguin Slide: Free Online Ice Maze Puzzle",
+      "index": true,
+      "tagline": "The ice is smooth and there is no stopping. Slide from rock to rock to the flag.",
+      "description": "A penguin on perfectly smooth ice: once it starts, it slides on until a rock or the edge stops it. Plan where it will come to rest, and find the way to the flag.",
+      "howTo": [
+        "Swipe in a direction, use the arrow keys, or tap beside the penguin.",
+        "It slides until a rock or the edge is in the way.",
+        "The puzzle is solved when the penguin reaches the flag. It stops there by itself."
+      ],
+      "facts": [
+        "The fields have 8 × 8, 11 × 11 or 14 × 14 squares with 10, 20 or 34 rocks. The shortest ways take 5 to 7 slides on easy, 8 to 11 on medium and at least 12 on hard.",
+        "The counter shows your slides and the number of slides of the shortest way.",
+        "You can never get trapped: the flag can be reached from everywhere.",
+        "A hint makes the best next slide and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Work backwards from the flag: from which row or column could you slide onto it?",
+        "Look for rocks that would stop you there, and then for the way to them.",
+        "Try the directions that you have not used yet. Often a detour along the edge helps."
+      ],
+      "stuck": [
+        {
+          "q": "Do I have to find the shortest way?",
+          "a": "No. Any way to the flag counts, and only the time decides about your best result. The counter is an extra challenge."
+        },
+        {
+          "q": "Can I take back a slide?",
+          "a": "Yes, with the undo button at the top. You may also just slide on, since no position is a dead end."
+        }
+      ],
+      "shots": [
+        "A penguin on blue ice between rocks, and a flag at the edge."
+      ],
+      "aliases": [
+        "ice puzzle",
+        "sliding maze",
+        "ice maze"
+      ],
+      "seoDescription": "The ice is smooth and there is no stopping. Slide from rock to rock to the flag. The counter shows your slides and the number of slides of the shortest way."
+    },
+    "zh": {
+      "title": "企鹅滑冰",
+      "seoTitle": "企鹅滑冰：免费在线玩冰面迷宫谜题",
+      "index": true,
+      "tagline": "冰面太滑，停不下来。从一块石头滑到另一块，直到旗子。",
+      "description": "企鹅站在光滑无比的冰面上：一旦出发，就会一直滑到被石头或边缘挡住。想好它会停在哪里，找出通往旗子的路。",
+      "howTo": [
+        "朝一个方向滑动手指，用方向键，或者点企鹅旁边。",
+        "它会一直滑，直到石头或边缘挡住去路。",
+        "企鹅到达旗子就完成了，它会自动停在那里。"
+      ],
+      "facts": [
+        "冰面有 8 × 8、11 × 11 和 14 × 14，分别有 10、20 和 34 块石头。最短路线：简单 5 到 7 次，中等 8 到 11 次，困难至少 12 次。",
+        "计数器显示你滑了几次，以及最短路线需要几次。",
+        "永远不会被困住，从任何位置都能到达旗子。",
+        "提示会走出最好的下一步，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "从旗子倒着推：能从哪一行或哪一列滑过去？",
+        "找出能让你停在那里的石头，再找通往它的路。",
+        "试试还没走过的方向。沿着边缘绕一圈常常有用。"
+      ],
+      "stuck": [
+        {
+          "q": "一定要走最短路线吗？",
+          "a": "不用，能到旗子就行，最佳成绩只看时间。计数器只是额外的挑战。"
+        },
+        {
+          "q": "可以撤回一次滑动吗？",
+          "a": "可以，用上方的撤销按钮。也可以继续往前滑，因为没有死路。"
+        }
+      ],
+      "shots": [
+        "企鹅在石头之间的蓝色冰面上，边上有一面旗子。"
+      ],
+      "aliases": [
+        "滑冰迷宫",
+        "冰面谜题",
+        "滑行解谜"
+      ],
+      "seoDescription": "冰面太滑，停不下来。从一块石头滑到另一块，直到旗子。计数器显示你滑了几次，以及最短路线需要几次。永远不会被困住，从任何位置都能到达旗子。提示会走出最好的下一步，并给用时加 20 秒。"
+    },
+    "ja": {
+      "title": "ペンギンすべり",
+      "seoTitle": "ペンギンすべり：氷の上をすべる無料迷路パズル",
+      "index": true,
+      "tagline": "氷はつるつるで止まれません。岩から岩へすべって旗を目指します。",
+      "description": "つるつるの氷に立つペンギンは、動き出すと岩かふちに当たるまで止まりません。どこで止まるかを考えて、旗までの道を見つけましょう。",
+      "howTo": [
+        "進みたい方向へスワイプします。矢印キーや、ペンギンの横のタップでも動きます。",
+        "岩かふちに当たるまですべり続けます。",
+        "旗に着けば完成です。旗の上では自然に止まります。"
+      ],
+      "facts": [
+        "氷は8 × 8、11 × 11、14 × 14で、岩は10、20、34個です。最短は、かんたん5～7回、ふつう8～11回、むずかしい12回以上です。",
+        "カウンターには、すべった回数と最短の回数が出ます。",
+        "行き止まりはありません。どこからでも旗に着けます。",
+        "ヒントは最善の1回を進め、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "旗から逆に考えましょう。どの行や列からすべり込めますか。",
+        "そこで止めてくれる岩を探し、次にその岩への道を探します。",
+        "まだ試していない方向へ行きましょう。ふちに沿った遠回りが役立つこともあります。"
+      ],
+      "stuck": [
+        {
+          "q": "最短で行かなければいけませんか？",
+          "a": "いいえ。旗に着けばよく、ベストはタイムだけで決まります。カウンターはおまけの挑戦です。"
+        },
+        {
+          "q": "1回分を取り消せますか？",
+          "a": "上の「元に戻す」ボタンで戻せます。行き止まりはないので、そのまま進んでも大丈夫です。"
+        }
+      ],
+      "shots": [
+        "岩のある青い氷の上のペンギンと、端にある旗。"
+      ],
+      "aliases": [
+        "氷の迷路",
+        "すべるパズル",
+        "氷パズル"
+      ],
+      "seoDescription": "氷はつるつるで止まれません。岩から岩へすべって旗を目指します。氷は8 × 8、11 × 11、14 × 14で、岩は10、20、34個です。最短は、かんたん5～7回、ふつう8～11回、むずかしい12回以上です。"
+    },
+    "es": {
+      "title": "Pingüino deslizante",
+      "seoTitle": "Pingüino deslizante: puzle gratis de laberinto de hielo",
+      "index": true,
+      "tagline": "El hielo resbala y no hay forma de frenar. Ve de roca en roca hasta la bandera.",
+      "description": "Un pingüino sobre hielo perfecto: cuando arranca, sigue hasta que una roca o el borde lo para. Piensa dónde se detendrá y encuentra el camino a la bandera.",
+      "howTo": [
+        "Desliza el dedo en una dirección, usa las flechas o toca al lado del pingüino.",
+        "Se desliza hasta que una roca o el borde le corta el paso.",
+        "Se resuelve cuando el pingüino llega a la bandera. Allí se para solo."
+      ],
+      "facts": [
+        "Los campos tienen 8 × 8, 11 × 11 o 14 × 14 casillas con 10, 20 o 34 rocas. El camino más corto lleva de 5 a 7 deslizamientos en fácil, de 8 a 11 en medio y al menos 12 en difícil.",
+        "El contador muestra tus deslizamientos y los del camino más corto.",
+        "Nunca te quedas atrapado: a la bandera se llega desde cualquier sitio.",
+        "Una pista hace el mejor deslizamiento y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Piensa desde la bandera hacia atrás: ¿desde qué fila o columna puedes llegar?",
+        "Busca rocas que te paren allí y luego el camino hasta ellas.",
+        "Prueba direcciones que aún no usaste. Un rodeo por el borde suele ayudar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Tengo que encontrar el camino más corto?",
+          "a": "No. Vale cualquier camino, y para el récord solo cuenta el tiempo. El contador es un reto extra."
+        },
+        {
+          "q": "¿Puedo deshacer un deslizamiento?",
+          "a": "Sí, con el botón de deshacer de arriba. También puedes seguir, porque ninguna posición es un callejón sin salida."
+        }
+      ],
+      "shots": [
+        "Un pingüino sobre hielo azul entre rocas y una bandera en el borde."
+      ],
+      "aliases": [
+        "laberinto de hielo",
+        "puzle de hielo",
+        "deslizar"
+      ],
+      "seoDescription": "El hielo resbala y no hay forma de frenar. Ve de roca en roca hasta la bandera. El contador muestra tus deslizamientos y los del camino más corto."
+    },
+    "pt": {
+      "title": "Pinguim no Gelo",
+      "seoTitle": "Pinguim no Gelo: puzzle grátis de labirinto de gelo",
+      "index": true,
+      "tagline": "O gelo é liso e não dá para frear. Vá de pedra em pedra até a bandeira.",
+      "description": "Um pinguim no gelo perfeito: quando sai, desliza até uma pedra ou a borda parar. Pense onde ele vai parar e ache o caminho até a bandeira.",
+      "howTo": [
+        "Deslize o dedo em uma direção, use as setas ou toque ao lado do pinguim.",
+        "Ele desliza até uma pedra ou a borda fechar o caminho.",
+        "Está resolvido quando o pinguim chega à bandeira. Ali ele para sozinho."
+      ],
+      "facts": [
+        "Os campos têm 8 × 8, 11 × 11 ou 14 × 14 casas com 10, 20 ou 34 pedras. O caminho mais curto leva de 5 a 7 deslizes no fácil, de 8 a 11 no médio e pelo menos 12 no difícil.",
+        "O contador mostra os seus deslizes e os do caminho mais curto.",
+        "Você nunca fica preso: dá para chegar à bandeira de qualquer lugar.",
+        "Uma dica faz o melhor deslize e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Pense da bandeira para trás: de que linha ou coluna dá para chegar?",
+        "Procure pedras que parem você ali e depois o caminho até elas.",
+        "Experimente direções que ainda não usou. Um desvio pela borda costuma ajudar."
+      ],
+      "stuck": [
+        {
+          "q": "Preciso achar o caminho mais curto?",
+          "a": "Não. Vale qualquer caminho, e para o recorde só conta o tempo. O contador é um desafio extra."
+        },
+        {
+          "q": "Posso desfazer um deslize?",
+          "a": "Sim, com o botão de desfazer no alto. Também dá para seguir em frente, porque nenhuma posição é sem saída."
+        }
+      ],
+      "shots": [
+        "Um pinguim no gelo azul entre pedras e uma bandeira na borda."
+      ],
+      "aliases": [
+        "labirinto de gelo",
+        "puzzle de gelo",
+        "deslizar"
+      ],
+      "seoDescription": "O gelo é liso e não dá para frear. Vá de pedra em pedra até a bandeira. O contador mostra os seus deslizes e os do caminho mais curto."
+    }
+  }
+}

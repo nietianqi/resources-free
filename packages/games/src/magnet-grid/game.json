@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 135,
+  "color": "#28303b",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Magnet Grid",
+      "seoTitle": "Magnet Grid: Free Online Logic Puzzle with Plus and Minus",
+      "index": true,
+      "tagline": "Turn the magnets so that equal poles never touch and all counts are right.",
+      "description": "Every slot holds either a magnet with a plus and a minus end or a blank piece. The numbers at the edge count the plus and minus poles in each row and column. Equal poles push each other away, so they can never be neighbours.",
+      "howTo": [
+        "Tap a slot: the square you tap becomes plus, then minus, then blank, then open again.",
+        "The red side counts the plus poles in each row and column, the blue side counts the minus poles.",
+        "Two plus poles or two minus poles may never lie next to each other, except diagonally."
+      ],
+      "facts": [
+        "The boards have 4 × 5, 6 × 6 or 8 × 7 squares.",
+        "Some numbers are left out. Those rows can hold any number of poles.",
+        "Poles that push each other away get a yellow ring.",
+        "Every puzzle has exactly one solution. A hint sets one slot and adds 20 seconds."
+      ],
+      "tips": [
+        "Rows with a 0 are a good start, because one pole is ruled out at once.",
+        "Once a magnet lies, every neighbouring slot is limited too. Follow the chain.",
+        "Add plus and minus of a row. If the sum is the length of the row, it holds no blanks."
+      ],
+      "stuck": [
+        {
+          "q": "What does a yellow ring mean?",
+          "a": "This pole lies next to an equal pole of another magnet. One of the two magnets has to be turned or replaced by a blank."
+        },
+        {
+          "q": "Do I have to fill the blanks too?",
+          "a": "Yes. A slot counts as finished only when it holds a magnet or a blank piece. With the × tool one tap makes it blank."
+        }
+      ],
+      "shots": [
+        "A 4 × 5 board with red plus and blue minus poles and numbers all around."
+      ],
+      "aliases": [
+        "magnets puzzle",
+        "plus minus logic",
+        "polarity"
+      ],
+      "seoDescription": "Turn the magnets so that equal poles never touch and all counts are right. The boards have 4 × 5, 6 × 6 or 8 × 7 squares."
+    },
+    "zh": {
+      "title": "磁铁方阵",
+      "seoTitle": "磁铁方阵：免费在线玩正负极逻辑谜题",
+      "index": true,
+      "tagline": "摆好磁铁，相同的磁极不能相邻，数量也要全部正确。",
+      "description": "每个槽里要么是一块有正极和负极的磁铁，要么是空白块。边上的数字是每行每列的正极数和负极数。同极相斥，所以相同的磁极不能挨着。",
+      "howTo": [
+        "点槽里的格子：依次变成正极、负极、空白，再回到未填。",
+        "红色一侧的数字是正极数，蓝色一侧是负极数。",
+        "两个正极或两个负极不能相邻，斜着挨在一起可以。"
+      ],
+      "facts": [
+        "棋盘有 4 × 5、6 × 6 和 8 × 7 三种大小。",
+        "有些数字没有给出，那些行列的数量不限。",
+        "互相排斥的磁极会出现黄色圆环。",
+        "每道题只有一个答案。提示会放好一个槽，并加 20 秒。"
+      ],
+      "tips": [
+        "从数字 0 的行列开始，可以马上排除一种磁极。",
+        "一块磁铁确定以后，旁边的槽也受到限制，顺着往下推。",
+        "把一行的正负极数相加，如果等于行的长度，这一行就没有空白。"
+      ],
+      "stuck": [
+        {
+          "q": "黄色圆环是什么意思？",
+          "a": "这个磁极旁边有另一块磁铁的相同磁极。两块中有一块要掉头，或者换成空白。"
+        },
+        {
+          "q": "空白块也要填吗？",
+          "a": "要。每个槽放上磁铁或空白块才算完成。选中 × 工具后，点一下就是空白。"
+        }
+      ],
+      "shots": [
+        "4 × 5 的棋盘，有红色正极、蓝色负极，四周是数字。"
+      ],
+      "aliases": [
+        "磁铁谜题",
+        "正负极推理",
+        "磁极"
+      ],
+      "seoDescription": "摆好磁铁，相同的磁极不能相邻，数量也要全部正确。棋盘有 4 × 5、6 × 6 和 8 × 7 三种大小。有些数字没有给出，那些行列的数量不限。互相排斥的磁极会出现黄色圆环。"
+    },
+    "ja": {
+      "title": "磁石の盤",
+      "seoTitle": "磁石の盤：プラスとマイナスの無料ロジックパズル",
+      "index": true,
+      "tagline": "同じ極が隣り合わず、数もすべて合うように磁石を置きます。",
+      "description": "どの枠にも、プラスとマイナスの端を持つ磁石か、何もない板が入ります。端の数字は各行と各列のプラスとマイナスの数です。同じ極は反発するので、隣には置けません。",
+      "howTo": [
+        "枠をタップすると、そのマスがプラス、マイナス、空白、未定の順に変わります。",
+        "赤い側の数字はプラスの数、青い側の数字はマイナスの数です。",
+        "プラスどうし、マイナスどうしは隣り合えません。斜めならかまいません。"
+      ],
+      "facts": [
+        "盤は4 × 5、6 × 6、8 × 7の3種類です。",
+        "数字のない行や列もあり、そこはいくつでもかまいません。",
+        "反発している極には黄色い輪が付きます。",
+        "答えは1つだけです。ヒントは枠を1つ決め、20秒を加えます。"
+      ],
+      "tips": [
+        "0の行や列から始めましょう。片方の極がすぐに消せます。",
+        "磁石が1つ決まると、隣の枠も絞られます。順にたどりましょう。",
+        "行のプラスとマイナスの合計がマスの数と同じなら、空白はありません。"
+      ],
+      "stuck": [
+        {
+          "q": "黄色い輪は何ですか？",
+          "a": "隣の磁石の同じ極と並んでいます。どちらかの向きを変えるか、空白にしましょう。"
+        },
+        {
+          "q": "空白も入れる必要がありますか？",
+          "a": "はい。どの枠も磁石か空白が入って完成です。×ツールを選ぶと1回のタップで空白になります。"
+        }
+      ],
+      "shots": [
+        "赤いプラスと青いマイナス、周りに数字がある4 × 5の盤。"
+      ],
+      "aliases": [
+        "磁石パズル",
+        "プラスマイナス",
+        "極性パズル"
+      ],
+      "seoDescription": "同じ極が隣り合わず、数もすべて合うように磁石を置きます。盤は4 × 5、6 × 6、8 × 7の3種類です。数字のない行や列もあり、そこはいくつでもかまいません。反発している極には黄色い輪が付きます。"
+    },
+    "es": {
+      "title": "Tablero de imanes",
+      "seoTitle": "Tablero de imanes: puzle lógico gratis de polos más y menos",
+      "index": true,
+      "tagline": "Coloca los imanes sin que se toquen polos iguales y con todas las cuentas bien.",
+      "description": "Cada hueco guarda un imán con un polo más y otro menos, o una pieza en blanco. Los números del borde cuentan los polos de cada fila y columna. Los polos iguales se repelen, así que nunca pueden ser vecinos.",
+      "howTo": [
+        "Toca un hueco: la casilla tocada pasa a más, a menos, a blanco y otra vez a vacía.",
+        "El lado rojo cuenta los polos más de cada fila y columna, y el azul los polos menos.",
+        "Dos polos iguales no pueden estar juntos, salvo en diagonal."
+      ],
+      "facts": [
+        "Los tableros tienen 4 × 5, 6 × 6 u 8 × 7 casillas.",
+        "Faltan algunos números. Esas filas admiten cualquier cantidad de polos.",
+        "Los polos que se repelen llevan un anillo amarillo.",
+        "Cada puzle tiene una única solución. Una pista llena un hueco y suma 20 segundos."
+      ],
+      "tips": [
+        "Las filas con un 0 son un buen comienzo, porque descartan un polo enseguida.",
+        "Cuando un imán está puesto, limita los huecos vecinos. Sigue la cadena.",
+        "Suma los más y los menos de una fila. Si dan su largo, no hay blancos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué significa el anillo amarillo?",
+          "a": "Ese polo está junto a uno igual de otro imán. Hay que girar uno de los dos o cambiarlo por una pieza en blanco."
+        },
+        {
+          "q": "¿También hay que poner los blancos?",
+          "a": "Sí. Un hueco solo está listo cuando tiene un imán o una pieza en blanco. Con la herramienta × basta un toque."
+        }
+      ],
+      "shots": [
+        "Un tablero de 4 × 5 con polos rojos y azules y números alrededor."
+      ],
+      "aliases": [
+        "puzle de imanes",
+        "magnets",
+        "polos"
+      ],
+      "seoDescription": "Coloca los imanes sin que se toquen polos iguales y con todas las cuentas bien. Los tableros tienen 4 × 5, 6 × 6 u 8 × 7 casillas."
+    },
+    "pt": {
+      "title": "Tabuleiro de Ímãs",
+      "seoTitle": "Tabuleiro de Ímãs: puzzle lógico grátis de polos mais e menos",
+      "index": true,
+      "tagline": "Coloque os ímãs sem encostar polos iguais e com todas as contas certas.",
+      "description": "Cada espaço guarda um ímã com um polo mais e outro menos, ou uma peça em branco. Os números da borda contam os polos de cada linha e coluna. Polos iguais se repelem, então nunca podem ser vizinhos.",
+      "howTo": [
+        "Toque em um espaço: a casa tocada vira mais, depois menos, depois branco e volta a ficar vazia.",
+        "O lado vermelho conta os polos mais de cada linha e coluna, e o azul os polos menos.",
+        "Dois polos iguais não podem ficar juntos, a não ser na diagonal."
+      ],
+      "facts": [
+        "Os tabuleiros têm 4 × 5, 6 × 6 ou 8 × 7 casas.",
+        "Alguns números faltam. Essas linhas aceitam qualquer quantidade de polos.",
+        "Polos que se repelem ganham um anel amarelo.",
+        "Cada puzzle tem uma única solução. Uma dica preenche um espaço e soma 20 segundos."
+      ],
+      "tips": [
+        "Linhas com 0 são um bom começo, porque descartam um polo na hora.",
+        "Quando um ímã está no lugar, limita os espaços vizinhos. Siga a corrente.",
+        "Some os mais e os menos de uma linha. Se der o comprimento dela, não há brancos."
+      ],
+      "stuck": [
+        {
+          "q": "O que significa o anel amarelo?",
+          "a": "Esse polo está ao lado de um igual de outro ímã. É preciso virar um dos dois ou trocá-lo por uma peça em branco."
+        },
+        {
+          "q": "Também preciso colocar os brancos?",
+          "a": "Sim. Um espaço só está pronto com um ímã ou uma peça em branco. Com a ferramenta × basta um toque."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 4 × 5 com polos vermelhos e azuis e números em volta."
+      ],
+      "aliases": [
+        "puzzle de ímãs",
+        "magnets",
+        "polos"
+      ],
+      "seoDescription": "Coloque os ímãs sem encostar polos iguais e com todas as contas certas. Os tabuleiros têm 4 × 5, 6 × 6 ou 8 × 7 casas."
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "sliding",
+    "cars",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 136,
+  "color": "#233043",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Car Park Exit",
+      "seoTitle": "Car Park Exit: Slide the Cars and Free the Red One Online",
+      "index": true,
+      "tagline": "Everyone parked badly. Slide the cars out of the way until the red one can leave.",
+      "description": "The car park is full and the red car wants to go home. Cars move only forwards and backwards, so one car has to make room for the next, and sometimes you have to push one the wrong way first.",
+      "howTo": [
+        "Drag a car along its lane. It stops at the next car or at the wall.",
+        "Cars never turn and never leave their lane.",
+        "The puzzle is solved when the red car reaches the exit on the right."
+      ],
+      "facts": [
+        "There are 114 car parks: 40 easy, 40 medium and 34 hard ones.",
+        "Easy ones need 4 to 8 moves at best, medium ones 9 to 15 and hard ones 14 to 22.",
+        "Every car park can be solved. The shortest way was checked by computer.",
+        "A hint makes the next move of a shortest way from where you are and adds 20 seconds."
+      ],
+      "tips": [
+        "Look at the car right in front of the red one and ask what keeps it from moving.",
+        "Work backwards: which square has to be free, and who is standing on it?",
+        "Long cars need a whole free lane, so make room for them early."
+      ],
+      "stuck": [
+        {
+          "q": "I am going round in circles. What helps?",
+          "a": "Undo as far as you like, or use a hint. It always shows the shortest way from the current position, no matter how you got there."
+        },
+        {
+          "q": "Does the number of moves count?",
+          "a": "No, only the time counts for your best result. Moving back and forth costs nothing but seconds."
+        }
+      ],
+      "shots": [
+        "A car park seen from above with the red car and the exit on the right."
+      ],
+      "aliases": [
+        "unblock car",
+        "parking puzzle",
+        "sliding cars"
+      ],
+      "seoDescription": "Everyone parked badly. Slide the cars out of the way until the red one can leave. There are 114 car parks: 40 easy, 40 medium and 34 hard ones."
+    },
+    "zh": {
+      "title": "停车场出口",
+      "seoTitle": "停车场出口：免费在线玩移车解谜，帮红车开出去",
+      "index": true,
+      "tagline": "大家都没停好。把车一辆辆挪开，让红车开出去。",
+      "description": "停车场满了，红车想回家。车只能前后移动，所以要一辆给另一辆让路，有时还得先把某辆车往反方向挪。",
+      "howTo": [
+        "沿着车道拖动车辆，碰到别的车或墙就会停下。",
+        "车不能转弯，也不能离开自己的车道。",
+        "红车到达右边的出口就算完成。"
+      ],
+      "facts": [
+        "一共有 114 个停车场：简单 40 个，中等 40 个，困难 34 个。",
+        "最少步数：简单 4 到 8 步，中等 9 到 15 步，困难 14 到 22 步。",
+        "每一关都能解开，最短走法由电脑验证过。",
+        "提示会从当前位置走出最短解法的下一步，并加 20 秒。"
+      ],
+      "tips": [
+        "看看红车正前方的那辆，想想是什么挡住了它。",
+        "倒着推：哪一格要空出来，谁停在那里？",
+        "长车需要整条空车道，要早点给它们腾地方。"
+      ],
+      "stuck": [
+        {
+          "q": "总是绕来绕去，怎么办？",
+          "a": "可以一直撤销，也可以用提示。不管你是怎么走到这里的，提示总会给出从当前位置出发的最短走法。"
+        },
+        {
+          "q": "步数会影响成绩吗？",
+          "a": "不会，最佳成绩只看时间。来回挪车只是多花几秒。"
+        }
+      ],
+      "shots": [
+        "从上往下看的停车场，有红车和右边的出口。"
+      ],
+      "aliases": [
+        "移车游戏",
+        "挪车",
+        "华容道停车"
+      ],
+      "seoDescription": "大家都没停好。把车一辆辆挪开，让红车开出去。一共有 114 个停车场：简单 40 个，中等 40 个，困难 34 个。最少步数：简单 4 到 8 步，中等 9 到 15 步，困难 14 到 22 步。"
+    },
+    "ja": {
+      "title": "駐車場から脱出",
+      "seoTitle": "駐車場から脱出：車をずらして赤い車を出す無料パズル",
+      "index": true,
+      "tagline": "みんなの止め方がばらばらです。車をどけて赤い車を外へ出しましょう。",
+      "description": "駐車場は満車で、赤い車は家に帰りたがっています。車は前後にしか動けません。1台がどくために別の1台が動き、ときには一度逆の方向へ動かす必要もあります。",
+      "howTo": [
+        "車を車線に沿ってドラッグします。ほかの車か壁で止まります。",
+        "車は曲がれず、自分の車線からも出られません。",
+        "赤い車が右の出口に着けば完成です。"
+      ],
+      "facts": [
+        "駐車場は全部で114面。かんたん40、ふつう40、むずかしい34です。",
+        "最短手数は、かんたん4～8手、ふつう9～15手、むずかしい14～22手です。",
+        "どの面も解けます。最短の手順はコンピューターで確かめました。",
+        "ヒントは今の位置からの最短手順を1手進め、20秒を加えます。"
+      ],
+      "tips": [
+        "赤い車のすぐ前の車を見て、何がその動きを止めているか考えましょう。",
+        "逆から考えます。どのマスを空けたいか、そこにいるのはどの車か。",
+        "長い車には広い空きが必要です。早めに場所を作りましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "同じところを回ってしまいます。",
+          "a": "何手でも元に戻せます。ヒントも使えます。どう動かした後でも、今の位置からの最短の手を示します。"
+        },
+        {
+          "q": "手数は記録に影響しますか？",
+          "a": "いいえ。ベストはタイムだけで決まります。行ったり来たりしても、数秒かかるだけです。"
+        }
+      ],
+      "shots": [
+        "赤い車と右の出口がある、上から見た駐車場。"
+      ],
+      "aliases": [
+        "車パズル",
+        "駐車場パズル",
+        "スライドパズル"
+      ],
+      "seoDescription": "みんなの止め方がばらばらです。車をどけて赤い車を外へ出しましょう。駐車場は全部で114面。かんたん40、ふつう40、むずかしい34です。最短手数は、かんたん4～8手、ふつう9～15手、むずかしい14～22手です。"
+    },
+    "es": {
+      "title": "Salida del aparcamiento",
+      "seoTitle": "Salida del aparcamiento: mueve los coches y libera el rojo",
+      "index": true,
+      "tagline": "Todos aparcaron mal. Aparta los coches hasta que el rojo pueda salir.",
+      "description": "El aparcamiento está lleno y el coche rojo quiere irse a casa. Los coches solo van hacia delante y hacia atrás, así que uno debe hacer sitio al otro, y a veces hay que mover uno al revés primero.",
+      "howTo": [
+        "Arrastra un coche por su carril. Se detiene en el siguiente coche o en la pared.",
+        "Los coches no giran ni salen de su carril.",
+        "Se resuelve cuando el coche rojo llega a la salida de la derecha."
+      ],
+      "facts": [
+        "Hay 114 aparcamientos: 40 fáciles, 40 medios y 34 difíciles.",
+        "Los fáciles piden de 4 a 8 movimientos como mínimo, los medios de 9 a 15 y los difíciles de 14 a 22.",
+        "Todos tienen solución. El camino más corto se comprobó por computadora.",
+        "Una pista hace el siguiente movimiento del camino más corto y suma 20 segundos."
+      ],
+      "tips": [
+        "Mira el coche que está justo delante del rojo y piensa qué le impide moverse.",
+        "Piensa al revés: qué casilla debe quedar libre y quién está encima.",
+        "Los coches largos necesitan un carril entero, así que hazles sitio pronto."
+      ],
+      "stuck": [
+        {
+          "q": "Doy vueltas en círculo. ¿Qué ayuda?",
+          "a": "Deshaz tantos pasos como quieras o usa una pista. Siempre muestra el camino más corto desde la posición actual, sin importar cómo llegaste."
+        },
+        {
+          "q": "¿Cuenta la cantidad de movimientos?",
+          "a": "No, para el récord solo cuenta el tiempo. Ir y venir solo cuesta segundos."
+        }
+      ],
+      "shots": [
+        "Un aparcamiento visto desde arriba con el coche rojo y la salida a la derecha."
+      ],
+      "aliases": [
+        "mover coches",
+        "estacionamiento",
+        "desbloquear auto"
+      ],
+      "seoDescription": "Todos aparcaron mal. Aparta los coches hasta que el rojo pueda salir. Hay 114 aparcamientos: 40 fáciles, 40 medios y 34 difíciles."
+    },
+    "pt": {
+      "title": "Saída do Estacionamento",
+      "seoTitle": "Saída do Estacionamento: mova os carros e solte o vermelho",
+      "index": true,
+      "tagline": "Todo mundo estacionou mal. Tire os carros do caminho até o vermelho poder sair.",
+      "description": "O estacionamento está cheio e o carro vermelho quer ir para casa. Os carros só andam para a frente e para trás, então um precisa dar lugar ao outro, e às vezes é preciso mover um deles para o lado errado primeiro.",
+      "howTo": [
+        "Arraste um carro pela sua faixa. Ele para no próximo carro ou na parede.",
+        "Os carros não viram e não saem da faixa.",
+        "Está resolvido quando o carro vermelho chega à saída da direita."
+      ],
+      "facts": [
+        "São 114 estacionamentos: 40 fáceis, 40 médios e 34 difíceis.",
+        "Os fáceis pedem no mínimo de 4 a 8 movimentos, os médios de 9 a 15 e os difíceis de 14 a 22.",
+        "Todos têm solução. O caminho mais curto foi conferido por computador.",
+        "Uma dica faz o próximo movimento do caminho mais curto e soma 20 segundos."
+      ],
+      "tips": [
+        "Olhe o carro logo à frente do vermelho e pense no que o impede de andar.",
+        "Pense de trás para a frente: que casa precisa ficar livre e quem está nela?",
+        "Carros compridos precisam de uma faixa inteira, então abra espaço para eles cedo."
+      ],
+      "stuck": [
+        {
+          "q": "Estou andando em círculos. O que ajuda?",
+          "a": "Desfaça quantos passos quiser ou use uma dica. Ela sempre mostra o caminho mais curto a partir da posição atual, não importa como você chegou lá."
+        },
+        {
+          "q": "A quantidade de movimentos conta?",
+          "a": "Não, para o recorde só conta o tempo. Ir e voltar custa apenas segundos."
+        }
+      ],
+      "shots": [
+        "Um estacionamento visto de cima com o carro vermelho e a saída à direita."
+      ],
+      "aliases": [
+        "mover carros",
+        "estacionamento",
+        "desbloquear carro"
+      ],
+      "seoDescription": "Todo mundo estacionou mal. Tire os carros do caminho até o vermelho poder sair. São 114 estacionamentos: 40 fáceis, 40 médios e 34 difíceis."
+    }
+  }
+}

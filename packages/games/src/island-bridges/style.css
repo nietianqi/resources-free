@@ -1,0 +1,2 @@
+:root { --bg: #0f3a55; --panel: #1b5a80; --muted: #bfe0f2; }
+.sketch .over { fill: var(--bad); }

@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "lines",
+    "casual",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 139,
+  "color": "#3a2459",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "One Stroke",
+      "seoTitle": "One Stroke: Free Online One Line Drawing Puzzle",
+      "index": true,
+      "tagline": "Draw the whole figure without lifting your finger and without using a line twice.",
+      "description": "Everyone knows the little house that is drawn in one go. Here the figures are new every time. Find a point to start from and a way that takes every line exactly once.",
+      "howTo": [
+        "Start on a point and drag along the lines from point to point.",
+        "Every line has to be drawn exactly once. Points may be passed several times.",
+        "Go back to the previous point to take back the last line."
+      ],
+      "facts": [
+        "The figures have 10, 19 or 32 lines on 3 × 3, 4 × 4 or 5 × 5 points.",
+        "Every figure can be drawn in one stroke. It was made that way.",
+        "You can also tap the points one after another instead of dragging.",
+        "A hint goes back to the last point that still works, draws one line on and adds 20 seconds."
+      ],
+      "tips": [
+        "Count the lines at each point. If two points have an odd number, start at one of them and you will end at the other.",
+        "If all points have an even number, you can start anywhere and end where you began.",
+        "Do not cross a line that is the only link between two parts before the first part is finished."
+      ],
+      "stuck": [
+        {
+          "q": "Is there a trick that always works?",
+          "a": "Yes, it is more than 280 years old and comes from Leonhard Euler. Count the lines at each point: only points with an odd number can be the start and the end."
+        },
+        {
+          "q": "I am stuck and some lines are left. What now?",
+          "a": "Go back step by step to a point from which an unused line leads to the forgotten part, and take that line first."
+        }
+      ],
+      "shots": [
+        "A figure of points and lines, half of it drawn in purple."
+      ],
+      "aliases": [
+        "one line drawing",
+        "euler path",
+        "draw in one go"
+      ],
+      "seoDescription": "Draw the whole figure without lifting your finger and without using a line twice. The figures have 10, 19 or 32 lines on 3 × 3, 4 × 4 or 5 × 5 points."
+    },
+    "zh": {
+      "title": "一笔画",
+      "seoTitle": "一笔画：免费在线玩一笔画完图形的谜题",
+      "index": true,
+      "tagline": "手指不离开，每条线只走一次，把整个图形画完。",
+      "description": "大家都玩过一笔画成的小房子。这里的图形每次都是新的。找到合适的起点，走出一条路线，让每条线正好经过一次。",
+      "howTo": [
+        "从一个点开始，沿着线从点拖到点。",
+        "每条线正好画一次，点可以经过多次。",
+        "退回上一个点，就能收回刚画的那条线。"
+      ],
+      "facts": [
+        "图形有 10、19 或 32 条线，分布在 3 × 3、4 × 4 或 5 × 5 的点阵上。",
+        "每个图形都是按一笔画出来的，所以一定能完成。",
+        "也可以不拖动，依次点各个点。",
+        "提示会退回到还能画完的位置，再往前画一条线，并加 20 秒。"
+      ],
+      "tips": [
+        "数每个点上的线。如果有两个点是奇数，就从其中一个开始，到另一个结束。",
+        "如果所有点都是偶数，从哪里开始都行，最后会回到起点。",
+        "如果某条线是两部分之间唯一的通道，先画完这一边再过去。"
+      ],
+      "stuck": [
+        {
+          "q": "有没有一定管用的窍门？",
+          "a": "有，它已有 280 多年历史，来自数学家欧拉。数一数每个点的线，只有奇数条线的点才能当起点和终点。"
+        },
+        {
+          "q": "卡住了，还剩几条线，怎么办？",
+          "a": "一步步退回到有一条线通向遗漏部分的点，先走那条线。"
+        }
+      ],
+      "shots": [
+        "由点和线组成的图形，一半已经画成紫色。"
+      ],
+      "aliases": [
+        "一笔连线",
+        "一笔画图形",
+        "欧拉路径"
+      ],
+      "seoDescription": "手指不离开，每条线只走一次，把整个图形画完。图形有 10、19 或 32 条线，分布在 3 × 3、4 × 4 或 5 × 5 的点阵上。每个图形都是按一笔画出来的，所以一定能完成。也可以不拖动，依次点各个点。"
+    },
+    "ja": {
+      "title": "一筆書き",
+      "seoTitle": "一筆書き：線を1回ずつ通る無料パズル",
+      "index": true,
+      "tagline": "指を離さず、同じ線を2度通らずに、図形全体を描きます。",
+      "description": "一気に描く小さな家の絵は、だれもが知っている遊びです。ここでは毎回新しい図形が出ます。始める点と、すべての線をちょうど1回ずつ通る道を見つけましょう。",
+      "howTo": [
+        "点から始めて、線に沿って点から点へなぞります。",
+        "どの線もちょうど1回ずつ描きます。点は何度通ってもかまいません。",
+        "1つ前の点に戻ると、最後の線が消えます。"
+      ],
+      "facts": [
+        "線は10本、19本、32本。点は3 × 3、4 × 4、5 × 5に並びます。",
+        "どの図形も一筆で作られているので、必ず描けます。",
+        "なぞる代わりに、点を順番にタップしてもかまいません。",
+        "ヒントはまだ間に合う点まで戻って線を1本進め、20秒を加えます。"
+      ],
+      "tips": [
+        "点ごとに線の数を数えましょう。奇数の点が2つあれば、片方で始まり、もう片方で終わります。",
+        "どの点も偶数なら、どこから始めても最初の点に戻ります。",
+        "2つの部分を結ぶ唯一の線は、手前の部分を描き終えてから渡りましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "必ずうまくいくコツはありますか？",
+          "a": "あります。280年以上前に数学者オイラーが見つけました。線の数が奇数の点だけが、始まりと終わりになれます。"
+        },
+        {
+          "q": "線が残ったまま動けなくなりました。",
+          "a": "1歩ずつ戻って、残った部分へ続く線がある点を探し、その線を先に通りましょう。"
+        }
+      ],
+      "shots": [
+        "点と線の図形の半分を紫で描いたところ。"
+      ],
+      "aliases": [
+        "一筆書きパズル",
+        "オイラー路",
+        "線なぞり"
+      ],
+      "seoDescription": "指を離さず、同じ線を2度通らずに、図形全体を描きます。線は10本、19本、32本。点は3 × 3、4 × 4、5 × 5に並びます。どの図形も一筆で作られているので、必ず描けます。"
+    },
+    "es": {
+      "title": "De un solo trazo",
+      "seoTitle": "De un solo trazo: puzle gratis de dibujar sin levantar el dedo",
+      "index": true,
+      "tagline": "Dibuja toda la figura sin levantar el dedo y sin repetir ninguna línea.",
+      "description": "Todos conocen la casita que se dibuja de una vez. Aquí las figuras son nuevas en cada partida. Encuentra un punto de salida y un camino que pase por cada línea exactamente una vez.",
+      "howTo": [
+        "Empieza en un punto y arrastra por las líneas de punto a punto.",
+        "Cada línea se dibuja exactamente una vez. Por los puntos se puede pasar varias veces.",
+        "Vuelve al punto anterior para quitar la última línea."
+      ],
+      "facts": [
+        "Las figuras tienen 10, 19 o 32 líneas sobre 3 × 3, 4 × 4 o 5 × 5 puntos.",
+        "Todas las figuras salen de un solo trazo. Así se crearon.",
+        "También puedes tocar los puntos uno tras otro en vez de arrastrar.",
+        "Una pista vuelve al último punto que aún sirve, dibuja una línea más y suma 20 segundos."
+      ],
+      "tips": [
+        "Cuenta las líneas de cada punto. Si dos tienen un número impar, empieza en uno y acabarás en el otro.",
+        "Si todos los puntos tienen un número par, puedes empezar en cualquiera y acabarás donde empezaste.",
+        "No cruces la única línea que une dos partes antes de terminar la primera."
+      ],
+      "stuck": [
+        {
+          "q": "¿Hay un truco que siempre funcione?",
+          "a": "Sí, tiene más de 280 años y es de Leonhard Euler. Cuenta las líneas de cada punto: solo los que tienen un número impar pueden ser principio y final."
+        },
+        {
+          "q": "Me quedé atascado y faltan líneas. ¿Qué hago?",
+          "a": "Retrocede paso a paso hasta un punto con una línea libre hacia la parte olvidada, y toma primero esa línea."
+        }
+      ],
+      "shots": [
+        "Una figura de puntos y líneas con la mitad dibujada en morado."
+      ],
+      "aliases": [
+        "dibujar sin levantar",
+        "camino de euler",
+        "una línea"
+      ],
+      "seoDescription": "Dibuja toda la figura sin levantar el dedo y sin repetir ninguna línea. Las figuras tienen 10, 19 o 32 líneas sobre 3 × 3, 4 × 4 o 5 × 5 puntos."
+    },
+    "pt": {
+      "title": "De um Só Traço",
+      "seoTitle": "De um Só Traço: puzzle grátis de desenhar sem tirar o dedo",
+      "index": true,
+      "tagline": "Desenhe a figura inteira sem tirar o dedo e sem repetir nenhuma linha.",
+      "description": "Todo mundo conhece a casinha que se desenha de uma vez. Aqui as figuras são novas a cada partida. Ache um ponto de partida e um caminho que passe por cada linha exatamente uma vez.",
+      "howTo": [
+        "Comece em um ponto e arraste pelas linhas de ponto a ponto.",
+        "Cada linha é desenhada exatamente uma vez. Pelos pontos dá para passar várias vezes.",
+        "Volte ao ponto anterior para apagar a última linha."
+      ],
+      "facts": [
+        "As figuras têm 10, 19 ou 32 linhas sobre 3 × 3, 4 × 4 ou 5 × 5 pontos.",
+        "Todas as figuras saem de um só traço. Foram criadas assim.",
+        "Você também pode tocar nos pontos um depois do outro em vez de arrastar.",
+        "Uma dica volta ao último ponto que ainda serve, desenha mais uma linha e soma 20 segundos."
+      ],
+      "tips": [
+        "Conte as linhas de cada ponto. Se dois têm número ímpar, comece em um e você acabará no outro.",
+        "Se todos os pontos têm número par, comece em qualquer um e você acabará onde começou.",
+        "Não atravesse a única linha que liga duas partes antes de terminar a primeira."
+      ],
+      "stuck": [
+        {
+          "q": "Existe um truque que sempre funciona?",
+          "a": "Sim, tem mais de 280 anos e vem de Leonhard Euler. Conte as linhas de cada ponto: só os de número ímpar podem ser começo e fim."
+        },
+        {
+          "q": "Travei e sobraram linhas. E agora?",
+          "a": "Volte passo a passo até um ponto com uma linha livre para a parte esquecida e siga primeiro por ela."
+        }
+      ],
+      "shots": [
+        "Uma figura de pontos e linhas com metade desenhada em roxo."
+      ],
+      "aliases": [
+        "desenhar sem tirar",
+        "caminho de euler",
+        "uma linha"
+      ],
+      "seoDescription": "Desenhe a figura inteira sem tirar o dedo e sem repetir nenhuma linha. As figuras têm 10, 19 ou 32 linhas sobre 3 × 3, 4 × 4 ou 5 × 5 pontos."
+    }
+  }
+}

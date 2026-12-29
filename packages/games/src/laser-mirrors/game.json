@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "aiming",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 143,
+  "color": "#20243f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Laser Mirrors",
+      "seoTitle": "Laser Mirrors: Free Online Light Beam Puzzle",
+      "index": true,
+      "tagline": "Turn the mirrors until the laser beams light up every gem.",
+      "description": "A lamp sends its beam straight ahead until it meets a mirror and turns off to the side. Only some of the mirrors matter. Find out which, and send the light on a long journey past all the gems.",
+      "howTo": [
+        "Tap a mirror to turn it. The beam follows at once.",
+        "A mirror always sends the beam off at a right angle.",
+        "Gems light up when a beam passes through them. The beam goes on behind them."
+      ],
+      "facts": [
+        "The boards have 6 × 6, 8 × 8 or 10 × 10 squares with one, two or three lamps.",
+        "There are 3, 6 or 8 gems and 7, 14 or 24 mirrors.",
+        "Grey blocks and lamps stop a beam. Beams may cross each other freely.",
+        "Any setting that lights all gems counts. A hint turns one mirror and adds 20 seconds."
+      ],
+      "tips": [
+        "Follow the beam from the lamp and look at each mirror: which of the two ways leads to a gem?",
+        "Start from a gem and ask along which row or column the light could come in.",
+        "Mirrors that no beam can reach are only there to confuse you."
+      ],
+      "stuck": [
+        {
+          "q": "Two gems need the same mirror in different positions. What now?",
+          "a": "Then one of them has to be reached another way, perhaps from the other side or by another lamp. Beams can come from four directions."
+        },
+        {
+          "q": "The beam runs in a loop. Is that a problem?",
+          "a": "No. It only means that it does not reach new gems there. Turn one of the mirrors in the loop to let it out."
+        }
+      ],
+      "shots": [
+        "A dark board with a red laser beam, mirrors and glowing gems."
+      ],
+      "aliases": [
+        "mirror puzzle",
+        "laser game",
+        "light reflection"
+      ],
+      "seoDescription": "Turn the mirrors until the laser beams light up every gem. The boards have 6 × 6, 8 × 8 or 10 × 10 squares with one, two or three lamps."
+    },
+    "zh": {
+      "title": "激光与镜子",
+      "seoTitle": "激光与镜子：免费在线玩光线反射谜题",
+      "index": true,
+      "tagline": "转动镜子，让激光点亮每一颗宝石。",
+      "description": "灯射出的光一直向前，遇到镜子就拐弯。只有一部分镜子有用。找出是哪几面，让光绕一大圈，经过所有宝石。",
+      "howTo": [
+        "点镜子让它转向，光线会马上跟着改变。",
+        "镜子总是让光线转一个直角。",
+        "光线穿过宝石时宝石会亮，光会继续往前走。"
+      ],
+      "facts": [
+        "棋盘有 6 × 6、8 × 8 和 10 × 10，分别有一、二、三盏灯。",
+        "宝石有 3、6 或 8 颗，镜子有 7、14 或 24 面。",
+        "灰色方块和灯会挡住光线，光线之间可以交叉。",
+        "只要点亮所有宝石就算对。提示会转好一面镜子，并加 20 秒。"
+      ],
+      "tips": [
+        "从灯开始跟着光走，在每面镜子前想想：哪个方向通向宝石？",
+        "也可以从宝石倒推：光能从哪一行或哪一列照进来？",
+        "光照不到的镜子只是用来迷惑你的。"
+      ],
+      "stuck": [
+        {
+          "q": "两颗宝石需要同一面镜子朝不同方向，怎么办？",
+          "a": "那其中一颗要换条路照到，比如从另一边，或者用另一盏灯。光可以从四个方向过来。"
+        },
+        {
+          "q": "光线绕成了一个圈，有问题吗？",
+          "a": "没有，只是它到不了新的宝石。转动圈里的一面镜子，把光放出去就行。"
+        }
+      ],
+      "shots": [
+        "深色棋盘上有红色激光、镜子和发光的宝石。"
+      ],
+      "aliases": [
+        "激光反射",
+        "镜子谜题",
+        "光线游戏"
+      ],
+      "seoDescription": "转动镜子，让激光点亮每一颗宝石。棋盘有 6 × 6、8 × 8 和 10 × 10，分别有一、二、三盏灯。宝石有 3、6 或 8 颗，镜子有 7、14 或 24 面。灰色方块和灯会挡住光线，光线之间可以交叉。"
+    },
+    "ja": {
+      "title": "レーザーと鏡",
+      "seoTitle": "レーザーと鏡：光を反射させて宝石を照らす無料パズル",
+      "index": true,
+      "tagline": "鏡を回して、レーザーですべての宝石を光らせます。",
+      "description": "ランプの光はまっすぐ進み、鏡に当たると横へ曲がります。役に立つ鏡は一部だけです。どれが必要かを見つけて、すべての宝石を通る長い旅に光を送り出しましょう。",
+      "howTo": [
+        "鏡をタップすると向きが変わり、光もすぐに変わります。",
+        "鏡は光をいつも直角に曲げます。",
+        "光が通った宝石は輝きます。光は宝石の先へも進みます。"
+      ],
+      "facts": [
+        "盤は6 × 6、8 × 8、10 × 10で、ランプは1つ、2つ、3つです。",
+        "宝石は3、6、8個、鏡は7、14、24枚です。",
+        "灰色のブロックとランプは光を止めます。光どうしは交差できます。",
+        "全部の宝石が光れば正解です。ヒントは鏡を1枚回し、20秒を加えます。"
+      ],
+      "tips": [
+        "ランプから光をたどり、鏡ごとにどちらへ曲がれば宝石に届くか考えましょう。",
+        "宝石から逆に、どの行や列から光が入れるかを考えるのも手です。",
+        "光が届かない鏡は、迷わせるために置いてあるだけです。"
+      ],
+      "stuck": [
+        {
+          "q": "2つの宝石が、同じ鏡の違う向きを必要としています。",
+          "a": "どちらかを別の道で照らします。反対側から当てるか、別のランプを使ってみましょう。光は4方向から入れます。"
+        },
+        {
+          "q": "光が輪になって回っています。問題ですか？",
+          "a": "いいえ。そこでは新しい宝石に届かないだけです。輪の中の鏡を1枚回せば、光が外へ出ます。"
+        }
+      ],
+      "shots": [
+        "赤いレーザーと鏡、輝く宝石がある暗い盤。"
+      ],
+      "aliases": [
+        "鏡パズル",
+        "光の反射",
+        "レーザーパズル"
+      ],
+      "seoDescription": "鏡を回して、レーザーですべての宝石を光らせます。盤は6 × 6、8 × 8、10 × 10で、ランプは1つ、2つ、3つです。宝石は3、6、8個、鏡は7、14、24枚です。"
+    },
+    "es": {
+      "title": "Láser y espejos",
+      "seoTitle": "Láser y espejos: puzle gratis de reflejos de luz",
+      "index": true,
+      "tagline": "Gira los espejos hasta que los rayos láser iluminen todas las gemas.",
+      "description": "Una lámpara lanza su rayo recto hasta que encuentra un espejo y se desvía. Solo algunos espejos importan. Descubre cuáles y manda la luz de viaje por todas las gemas.",
+      "howTo": [
+        "Toca un espejo para girarlo. El rayo cambia al instante.",
+        "Un espejo siempre desvía el rayo en ángulo recto.",
+        "Las gemas se encienden cuando un rayo las atraviesa. El rayo sigue adelante."
+      ],
+      "facts": [
+        "Los tableros tienen 6 × 6, 8 × 8 o 10 × 10 casillas con una, dos o tres lámparas.",
+        "Hay 3, 6 u 8 gemas y 7, 14 o 24 espejos.",
+        "Los bloques grises y las lámparas paran el rayo. Los rayos pueden cruzarse.",
+        "Vale cualquier posición que encienda todas las gemas. Una pista gira un espejo y suma 20 segundos."
+      ],
+      "tips": [
+        "Sigue el rayo desde la lámpara y mira cada espejo: ¿qué lado lleva a una gema?",
+        "Empieza por una gema y piensa por qué fila o columna podría entrar la luz.",
+        "Los espejos a los que no llega ningún rayo solo están para confundir."
+      ],
+      "stuck": [
+        {
+          "q": "Dos gemas necesitan el mismo espejo en posiciones distintas. ¿Qué hago?",
+          "a": "Entonces una se ilumina por otro camino, quizá desde el otro lado o con otra lámpara. La luz puede llegar desde cuatro direcciones."
+        },
+        {
+          "q": "El rayo da vueltas en círculo. ¿Es un problema?",
+          "a": "No. Solo significa que allí no llega a gemas nuevas. Gira un espejo del círculo para dejarlo salir."
+        }
+      ],
+      "shots": [
+        "Un tablero oscuro con un láser rojo, espejos y gemas brillantes."
+      ],
+      "aliases": [
+        "puzle de espejos",
+        "rayo láser",
+        "reflejos"
+      ],
+      "seoDescription": "Gira los espejos hasta que los rayos láser iluminen todas las gemas. Los tableros tienen 6 × 6, 8 × 8 o 10 × 10 casillas con una, dos o tres lámparas."
+    },
+    "pt": {
+      "title": "Laser e Espelhos",
+      "seoTitle": "Laser e Espelhos: puzzle grátis de reflexos de luz",
+      "index": true,
+      "tagline": "Gire os espelhos até os raios laser acenderem todas as gemas.",
+      "description": "Uma lâmpada lança seu raio reto até encontrar um espelho e desviar. Só alguns espelhos importam. Descubra quais e mande a luz em viagem por todas as gemas.",
+      "howTo": [
+        "Toque em um espelho para girar. O raio muda na hora.",
+        "Um espelho sempre desvia o raio em ângulo reto.",
+        "As gemas se acendem quando um raio passa por elas. O raio segue adiante."
+      ],
+      "facts": [
+        "Os tabuleiros têm 6 × 6, 8 × 8 ou 10 × 10 casas com uma, duas ou três lâmpadas.",
+        "São 3, 6 ou 8 gemas e 7, 14 ou 24 espelhos.",
+        "Blocos cinza e lâmpadas param o raio. Os raios podem se cruzar.",
+        "Vale qualquer posição que acenda todas as gemas. Uma dica gira um espelho e soma 20 segundos."
+      ],
+      "tips": [
+        "Siga o raio desde a lâmpada e olhe cada espelho: que lado leva a uma gema?",
+        "Comece por uma gema e pense por qual linha ou coluna a luz poderia entrar.",
+        "Espelhos que nenhum raio alcança só estão ali para confundir."
+      ],
+      "stuck": [
+        {
+          "q": "Duas gemas precisam do mesmo espelho em posições diferentes. E agora?",
+          "a": "Então uma delas é iluminada por outro caminho, talvez pelo outro lado ou por outra lâmpada. A luz pode vir de quatro direções."
+        },
+        {
+          "q": "O raio anda em círculo. Isso é problema?",
+          "a": "Não. Só quer dizer que ali ele não chega a gemas novas. Gire um espelho do círculo para deixá-lo sair."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro escuro com um laser vermelho, espelhos e gemas brilhantes."
+      ],
+      "aliases": [
+        "puzzle de espelhos",
+        "raio laser",
+        "reflexos"
+      ],
+      "seoDescription": "Gire os espelhos até os raios laser acenderem todas as gemas. Os tabuleiros têm 6 × 6, 8 × 8 ou 10 × 10 casas com uma, duas ou três lâmpadas."
+    }
+  }
+}

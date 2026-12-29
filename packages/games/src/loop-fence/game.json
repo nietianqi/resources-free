@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "lines",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 126,
+  "color": "#17453a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Loop Fence",
+      "seoTitle": "Loop Fence: Free Online Loop Puzzle with Number Clues",
+      "index": true,
+      "tagline": "Draw one closed fence. Each number says how many of its sides are part of it.",
+      "description": "A quiet line puzzle on a grid of dots. The numbers count how many of the four sides around a square belong to the fence, and in the end all lines form one single loop without loose ends or crossings.",
+      "howTo": [
+        "Tap between two dots to draw a line. Tap it again to remove it.",
+        "A number tells you how many sides of its square carry a line. Squares without a number may have any amount.",
+        "All lines together form one closed loop that never crosses or branches."
+      ],
+      "facts": [
+        "The boards have 5 × 5, 7 × 7 or 9 × 9 squares.",
+        "Every puzzle has exactly one solution, checked before you get to see it.",
+        "The × tool or a right click marks a place where no line can be. The marks are only for you.",
+        "A hint draws or corrects one line and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Put × on all four sides of every 0 first.",
+        "A 3 in a corner of the board always uses both outer sides.",
+        "If a line reaches a dot, it must leave it again. With one way left, that way is certain."
+      ],
+      "stuck": [
+        {
+          "q": "All numbers are right, but nothing happens. Why?",
+          "a": "The lines probably form two separate loops or leave a loose end. The puzzle only counts as solved with one single closed loop."
+        },
+        {
+          "q": "How do I start when no 0 is on the board?",
+          "a": "Look for two 3s next to each other. The line between them and the two outer lines parallel to it are always part of the fence."
+        }
+      ],
+      "shots": [
+        "A 5 × 5 board with half of the fence drawn around the numbers."
+      ],
+      "aliases": [
+        "slitherlink",
+        "fences puzzle",
+        "loop the loop"
+      ],
+      "seoDescription": "Draw one closed fence. Each number says how many of its sides are part of it. The boards have 5 × 5, 7 × 7 or 9 × 9 squares."
+    },
+    "zh": {
+      "title": "数字围栏",
+      "seoTitle": "数字围栏：免费在线玩数回线条谜题，三种大小",
+      "index": true,
+      "tagline": "画出一圈封闭的围栏，数字表示它四周有几条边属于围栏。",
+      "description": "在点阵上玩的安静线条谜题。数字说明方格四条边里有几条是围栏，最后所有的线要连成唯一的一个圈，没有断头，也不交叉。",
+      "howTo": [
+        "点两个点之间的位置画线，再点一次擦掉。",
+        "数字表示这一格四周有几条线。没有数字的格子几条都可以。",
+        "所有的线合起来是一个封闭的圈，不分叉，也不交叉。"
+      ],
+      "facts": [
+        "棋盘有 5 × 5、7 × 7 和 9 × 9 三种大小。",
+        "每道题都只有一个答案，出题时已经验证过。",
+        "用 × 工具或鼠标右键可以标出不能画线的位置，只作参考。",
+        "每次提示会画好或改正一条线，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "先把每个 0 的四条边都标上 ×。",
+        "棋盘角落里的 3，靠外的两条边一定有线。",
+        "线到了一个点就必须再离开。只剩一条路时，那条路就是确定的。"
+      ],
+      "stuck": [
+        {
+          "q": "数字全对了，为什么没有过关？",
+          "a": "多半是线连成了两个分开的圈，或者留了断头。只有一个完整封闭的圈才算完成。"
+        },
+        {
+          "q": "棋盘上没有 0，从哪里开始？",
+          "a": "找两个挨在一起的 3。它们中间的那条边，以及外侧与之平行的两条边，一定都是围栏。"
+        }
+      ],
+      "shots": [
+        "5 × 5 的棋盘，围栏已经画了一半。"
+      ],
+      "aliases": [
+        "数回",
+        "数回谜题",
+        "围圈"
+      ],
+      "seoDescription": "画出一圈封闭的围栏，数字表示它四周有几条边属于围栏。棋盘有 5 × 5、7 × 7 和 9 × 9 三种大小。每道题都只有一个答案，出题时已经验证过。用 × 工具或鼠标右键可以标出不能画线的位置，只作参考。"
+    },
+    "ja": {
+      "title": "数字のフェンス",
+      "seoTitle": "数字のフェンス：1本の輪を描く無料パズル、3つの広さ",
+      "index": true,
+      "tagline": "ひとつながりのフェンスを描きます。数字は、そのマスの周りの線の数です。",
+      "description": "点の並んだ盤で遊ぶ、静かな線引きパズルです。数字はマスの4辺のうち何辺がフェンスかを表します。最後はすべての線が、切れ目も枝分かれもない1つの輪になります。",
+      "howTo": [
+        "点と点の間をタップすると線が引けます。もう一度タップすると消えます。",
+        "数字は、そのマスを囲む線の本数です。数字のないマスは何本でもかまいません。",
+        "線は全部で1つの閉じた輪になり、交差も枝分かれもしません。"
+      ],
+      "facts": [
+        "盤は5 × 5、7 × 7、9 × 9の3種類です。",
+        "どの問題も答えは1つだけで、出題前に確認しています。",
+        "×ツールか右クリックで、線が引けない場所に印を付けられます。",
+        "ヒントは線を1本引くか直し、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "まず0の周りの4辺に×を付けましょう。",
+        "盤の角にある3は、外側の2辺に必ず線が入ります。",
+        "点に来た線は必ず出ていきます。道が1つなら、それで決まりです。"
+      ],
+      "stuck": [
+        {
+          "q": "数字は全部合っているのに終わりません。",
+          "a": "輪が2つに分かれているか、線が途中で切れている可能性があります。1つの閉じた輪になって初めて完成です。"
+        },
+        {
+          "q": "0がない盤はどこから始めますか？",
+          "a": "隣り合う2つの3を探しましょう。間の線と、それに平行な外側の2本は必ずフェンスになります。"
+        }
+      ],
+      "shots": [
+        "数字の周りにフェンスを半分ほど描いた5 × 5の盤。"
+      ],
+      "aliases": [
+        "スリザーリンク",
+        "ループパズル",
+        "輪を作るパズル"
+      ],
+      "seoDescription": "ひとつながりのフェンスを描きます。数字は、そのマスの周りの線の数です。盤は5 × 5、7 × 7、9 × 9の3種類です。どの問題も答えは1つだけで、出題前に確認しています。"
+    },
+    "es": {
+      "title": "Cerca en bucle",
+      "seoTitle": "Cerca en bucle: puzle de líneas y números gratis en línea",
+      "index": true,
+      "tagline": "Dibuja una sola cerca cerrada. Cada número dice cuántos de sus lados forman parte de ella.",
+      "description": "Un puzle tranquilo de líneas sobre puntos. Los números cuentan cuántos de los cuatro lados de una casilla pertenecen a la cerca, y al final todas las líneas forman un único bucle sin cabos sueltos ni cruces.",
+      "howTo": [
+        "Toca entre dos puntos para trazar una línea. Tócala otra vez para quitarla.",
+        "El número indica cuántos lados de su casilla llevan línea. Las casillas sin número admiten cualquier cantidad.",
+        "Todas las líneas juntas forman un bucle cerrado que no se cruza ni se divide."
+      ],
+      "facts": [
+        "Los tableros tienen 5 × 5, 7 × 7 o 9 × 9 casillas.",
+        "Cada puzle tiene una única solución, comprobada antes de mostrarlo.",
+        "La herramienta × o el clic derecho marcan dónde no puede haber línea. Es solo una ayuda.",
+        "Una pista traza o corrige una línea y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Pon primero × en los cuatro lados de cada 0.",
+        "Un 3 en una esquina del tablero siempre usa los dos lados de fuera.",
+        "Si una línea llega a un punto, tiene que salir. Si solo queda un camino, es seguro."
+      ],
+      "stuck": [
+        {
+          "q": "Todos los números están bien, pero no termina. ¿Por qué?",
+          "a": "Seguramente hay dos bucles separados o un cabo suelto. Solo cuenta como resuelto un único bucle cerrado."
+        },
+        {
+          "q": "¿Por dónde empiezo si no hay ningún 0?",
+          "a": "Busca dos 3 juntos. La línea entre ellos y las dos líneas exteriores paralelas siempre forman parte de la cerca."
+        }
+      ],
+      "shots": [
+        "Un tablero de 5 × 5 con media cerca dibujada."
+      ],
+      "aliases": [
+        "slitherlink",
+        "puzle de bucle",
+        "cercas"
+      ],
+      "seoDescription": "Dibuja una sola cerca cerrada. Cada número dice cuántos de sus lados forman parte de ella. Los tableros tienen 5 × 5, 7 × 7 o 9 × 9 casillas."
+    },
+    "pt": {
+      "title": "Cerca em Laço",
+      "seoTitle": "Cerca em Laço: puzzle de linhas e números grátis online",
+      "index": true,
+      "tagline": "Desenhe uma única cerca fechada. Cada número diz quantos dos seus lados fazem parte dela.",
+      "description": "Um puzzle tranquilo de linhas sobre pontos. Os números contam quantos dos quatro lados de uma casa pertencem à cerca, e no fim todas as linhas formam um único laço, sem pontas soltas nem cruzamentos.",
+      "howTo": [
+        "Toque entre dois pontos para traçar uma linha. Toque de novo para apagar.",
+        "O número diz quantos lados da sua casa têm linha. Casas sem número aceitam qualquer quantidade.",
+        "Todas as linhas juntas formam um laço fechado que não se cruza nem se divide."
+      ],
+      "facts": [
+        "Os tabuleiros têm 5 × 5, 7 × 7 ou 9 × 9 casas.",
+        "Cada puzzle tem uma única solução, conferida antes de aparecer.",
+        "A ferramenta × ou o botão direito marcam onde não pode haver linha. É só um lembrete.",
+        "Uma dica traça ou corrige uma linha e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Primeiro ponha × nos quatro lados de cada 0.",
+        "Um 3 no canto do tabuleiro sempre usa os dois lados de fora.",
+        "Se uma linha chega a um ponto, precisa sair dele. Se só resta um caminho, ele é certo."
+      ],
+      "stuck": [
+        {
+          "q": "Todos os números batem, mas não termina. Por quê?",
+          "a": "Provavelmente há dois laços separados ou uma ponta solta. Só vale um único laço fechado."
+        },
+        {
+          "q": "Por onde começo se não houver nenhum 0?",
+          "a": "Procure dois 3 lado a lado. A linha entre eles e as duas linhas externas paralelas sempre fazem parte da cerca."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 5 × 5 com metade da cerca desenhada."
+      ],
+      "aliases": [
+        "slitherlink",
+        "puzzle de laço",
+        "cercas"
+      ],
+      "seoDescription": "Desenhe uma única cerca fechada. Cada número diz quantos dos seus lados fazem parte dela. Os tabuleiros têm 5 × 5, 7 × 7 ou 9 × 9 casas."
+    }
+  }
+}

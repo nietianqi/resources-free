@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "lines",
+    "colors",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 129,
+  "color": "#2b2350",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Connect the Pairs",
+      "seoTitle": "Connect the Pairs: Free Online Dot Connecting Puzzle",
+      "index": true,
+      "tagline": "Lead a line from each letter to its twin and fill the whole board without crossing.",
+      "description": "Every colour appears twice. Draw a path between the two, turn around the other paths and leave no square empty. The first pairs are easy, and the last one shows whether the plan was right.",
+      "howTo": [
+        "Start on a letter and drag to the other one with the same colour.",
+        "Paths go up, down, left and right. They may not cross.",
+        "The puzzle is solved when all pairs are connected and every square is filled."
+      ],
+      "facts": [
+        "The boards have 5 × 5 squares with 5 pairs, 7 × 7 with 7 and 9 × 9 with 10.",
+        "If you draw through another path, that path is cut at this spot.",
+        "Sometimes there is more than one answer. Any answer that fills the board counts.",
+        "A hint draws the complete path of one colour and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "Start with pairs at the edge. Their paths often follow the border.",
+        "Do not close off a corner: every square needs a way in and a way out.",
+        "Short straight connections are tempting, but long detours are what fills the board."
+      ],
+      "stuck": [
+        {
+          "q": "All pairs are connected, but it is not solved. Why?",
+          "a": "There are still empty squares. The counter at the top shows how much of the board is filled, and it has to reach 100%."
+        },
+        {
+          "q": "How do I change a path that I have drawn?",
+          "a": "Drag on from any square of the path, and everything after it disappears. Starting on the letter begins the path again."
+        }
+      ],
+      "shots": [
+        "A 5 × 5 board with coloured letters, three of the pairs already connected."
+      ],
+      "aliases": [
+        "numberlink",
+        "connect dots",
+        "line link"
+      ],
+      "seoDescription": "Lead a line from each letter to its twin and fill the whole board without crossing. The boards have 5 × 5 squares with 5 pairs, 7 × 7 with 7 and 9 × 9 with 10."
+    },
+    "zh": {
+      "title": "彩点连线",
+      "seoTitle": "彩点连线：免费在线玩同色连线填满棋盘",
+      "index": true,
+      "tagline": "把相同颜色的字母连起来，线不交叉，还要填满整个棋盘。",
+      "description": "每种颜色出现两次。在两点之间画一条路，绕开别的路，不留一个空格。前几对很容易，最后一对才能看出计划对不对。",
+      "howTo": [
+        "从一个字母开始，拖到相同颜色的另一个字母。",
+        "路只能上下左右走，不能交叉。",
+        "所有的对都连好，并且每一格都填满，就算完成。"
+      ],
+      "facts": [
+        "5 × 5 的棋盘有 5 对，7 × 7 有 7 对，9 × 9 有 10 对。",
+        "如果画线穿过别的路，那条路会在这里被剪断。",
+        "有时答案不止一个，只要填满棋盘都算对。",
+        "每次提示会画好一种颜色的整条路，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "先连靠边的对，它们的路常常贴着边走。",
+        "不要把角落堵死：每一格都要有进有出。",
+        "短直线很诱人，但填满棋盘靠的是绕远路。"
+      ],
+      "stuck": [
+        {
+          "q": "都连好了，为什么没有过关？",
+          "a": "还有空格。上方的数字显示已经填了多少，要到 100% 才行。"
+        },
+        {
+          "q": "怎样修改已经画好的路？",
+          "a": "从路上任意一格接着拖，后面的部分就会消失。从字母开始则会重新画这条路。"
+        }
+      ],
+      "shots": [
+        "5 × 5 的棋盘上有彩色字母，三对已经连好。"
+      ],
+      "aliases": [
+        "连点成线",
+        "同色连线",
+        "一笔连线"
+      ],
+      "seoDescription": "把相同颜色的字母连起来，线不交叉，还要填满整个棋盘。5 × 5 的棋盘有 5 对，7 × 7 有 7 对，9 × 9 有 10 对。如果画线穿过别的路，那条路会在这里被剪断。有时答案不止一个，只要填满棋盘都算对。"
+    },
+    "ja": {
+      "title": "ペアつなぎ",
+      "seoTitle": "ペアつなぎ：同じ色を線で結ぶ無料パズル",
+      "index": true,
+      "tagline": "同じ色の文字を線で結び、交差させずに盤全体を埋めます。",
+      "description": "どの色も2つずつあります。2つの間に道を引き、ほかの道をよけながら、空きマスを残さないようにします。最初は簡単で、最後のペアで計画の良しあしがわかります。",
+      "howTo": [
+        "文字から始めて、同じ色のもう1つの文字までなぞります。",
+        "道は上下左右に進み、交差できません。",
+        "すべてのペアがつながり、すべてのマスが埋まれば完成です。"
+      ],
+      "facts": [
+        "盤は5 × 5で5組、7 × 7で7組、9 × 9で10組です。",
+        "ほかの道を横切ると、その道はそこで切れます。",
+        "答えが1つでないこともあります。盤が埋まればどれでも正解です。",
+        "ヒントは1色の道をすべて引き、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "端にあるペアから始めましょう。道はふちに沿うことが多いです。",
+        "角をふさがないように。どのマスにも入口と出口が必要です。",
+        "短くまっすぐ結びたくなりますが、盤を埋めるのは遠回りの道です。"
+      ],
+      "stuck": [
+        {
+          "q": "全部つながったのに終わりません。",
+          "a": "空きマスが残っています。上の数字が埋まった割合で、100%になれば完成です。"
+        },
+        {
+          "q": "引いた道はどう直しますか？",
+          "a": "道の途中のマスからなぞると、その先が消えます。文字から始めると最初から引き直せます。"
+        }
+      ],
+      "shots": [
+        "色つきの文字があり、3組がつながった5 × 5の盤。"
+      ],
+      "aliases": [
+        "ナンバーリンク",
+        "線つなぎ",
+        "点つなぎ"
+      ],
+      "seoDescription": "同じ色の文字を線で結び、交差させずに盤全体を埋めます。盤は5 × 5で5組、7 × 7で7組、9 × 9で10組です。ほかの道を横切ると、その道はそこで切れます。ヒントは1色の道をすべて引き、タイムに20秒を加えます。"
+    },
+    "es": {
+      "title": "Une las parejas",
+      "seoTitle": "Une las parejas: puzle gratis de conectar puntos de color",
+      "index": true,
+      "tagline": "Lleva una línea de cada letra a su gemela y llena todo el tablero sin cruces.",
+      "description": "Cada color aparece dos veces. Traza un camino entre los dos puntos, rodea los demás caminos y no dejes ninguna casilla vacía. Las primeras parejas son fáciles y la última muestra si el plan era bueno.",
+      "howTo": [
+        "Empieza en una letra y arrastra hasta la otra del mismo color.",
+        "Los caminos van arriba, abajo, a la izquierda y a la derecha. No pueden cruzarse.",
+        "Se resuelve cuando todas las parejas están unidas y todas las casillas llenas."
+      ],
+      "facts": [
+        "Hay tableros de 5 × 5 con 5 parejas, 7 × 7 con 7 y 9 × 9 con 10.",
+        "Si dibujas a través de otro camino, ese camino se corta allí.",
+        "A veces hay más de una respuesta. Vale cualquiera que llene el tablero.",
+        "Una pista dibuja el camino entero de un color y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Empieza por las parejas del borde. Sus caminos suelen seguir la orilla.",
+        "No cierres una esquina: cada casilla necesita entrada y salida.",
+        "Las uniones cortas y rectas tientan, pero son los rodeos los que llenan el tablero."
+      ],
+      "stuck": [
+        {
+          "q": "Todas las parejas están unidas, pero no se resuelve. ¿Por qué?",
+          "a": "Aún hay casillas vacías. El contador de arriba muestra cuánto está lleno y debe llegar al 100%."
+        },
+        {
+          "q": "¿Cómo cambio un camino ya dibujado?",
+          "a": "Arrastra desde cualquier casilla del camino y lo que sigue desaparece. Si empiezas en la letra, el camino comienza de nuevo."
+        }
+      ],
+      "shots": [
+        "Un tablero de 5 × 5 con letras de colores y tres parejas unidas."
+      ],
+      "aliases": [
+        "numberlink",
+        "conectar puntos",
+        "unir colores"
+      ],
+      "seoDescription": "Lleva una línea de cada letra a su gemela y llena todo el tablero sin cruces. Hay tableros de 5 × 5 con 5 parejas, 7 × 7 con 7 y 9 × 9 con 10."
+    },
+    "pt": {
+      "title": "Ligue os Pares",
+      "seoTitle": "Ligue os Pares: puzzle grátis de conectar pontos coloridos",
+      "index": true,
+      "tagline": "Leve uma linha de cada letra até sua gêmea e encha o tabuleiro sem cruzar.",
+      "description": "Cada cor aparece duas vezes. Trace um caminho entre os dois pontos, contorne os outros caminhos e não deixe nenhuma casa vazia. Os primeiros pares são fáceis, e o último mostra se o plano estava certo.",
+      "howTo": [
+        "Comece em uma letra e arraste até a outra da mesma cor.",
+        "Os caminhos vão para cima, para baixo, para a esquerda e para a direita. Não podem se cruzar.",
+        "Está resolvido quando todos os pares estão ligados e todas as casas cheias."
+      ],
+      "facts": [
+        "Há tabuleiros 5 × 5 com 5 pares, 7 × 7 com 7 e 9 × 9 com 10.",
+        "Se você desenhar por cima de outro caminho, ele é cortado ali.",
+        "Às vezes há mais de uma resposta. Vale qualquer uma que encha o tabuleiro.",
+        "Uma dica desenha o caminho inteiro de uma cor e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Comece pelos pares da borda. Os caminhos deles costumam seguir a beirada.",
+        "Não feche um canto: cada casa precisa de entrada e saída.",
+        "Ligações curtas e retas são tentadoras, mas são os desvios que enchem o tabuleiro."
+      ],
+      "stuck": [
+        {
+          "q": "Todos os pares estão ligados, mas não resolve. Por quê?",
+          "a": "Ainda há casas vazias. O contador no alto mostra quanto está cheio e precisa chegar a 100%."
+        },
+        {
+          "q": "Como mudo um caminho já desenhado?",
+          "a": "Arraste a partir de qualquer casa do caminho e o que vem depois some. Se começar na letra, o caminho recomeça."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 5 × 5 com letras coloridas e três pares ligados."
+      ],
+      "aliases": [
+        "numberlink",
+        "ligar pontos",
+        "conectar cores"
+      ],
+      "seoDescription": "Leve uma linha de cada letra até sua gêmea e encha o tabuleiro sem cruzar. Há tabuleiros 5 × 5 com 5 pares, 7 × 7 com 7 e 9 × 9 com 10."
+    }
+  }
+}

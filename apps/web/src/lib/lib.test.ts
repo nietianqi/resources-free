@@ -85,7 +85,7 @@ describe('recommendations', () => {
 });
 
 describe('search', () => {
-  it.each([['zh', '数独', 'sudoku'], ['en', 'sudko', 'sudoku'], ['es', 'lineas', 'gem-match'], ['ja', 'snake', 'snake'], ['pt', 'memoria', 'memory-match']] as const)(
+  it.each([['zh', '数独', 'sudoku'], ['en', 'sudko', 'sudoku'], ['es', 'lineas', 'untangle'], ['ja', 'snake', 'snake'], ['pt', 'memoria', 'memory-match']] as const)(
     '%s: %s finds %s', (lang, query, slug) => {
       const search = createSearch(published.map((g) => toCard(g, lang)));
       expect(search(query).slice(0, 3).map((g) => g.slug)).toContain(slug);

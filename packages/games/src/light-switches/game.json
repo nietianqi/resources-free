@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "quick",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 142,
+  "color": "#1c2740",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Light Switches",
+      "seoTitle": "Light Switches: Turn Off All the Lamps, Free Online",
+      "index": true,
+      "tagline": "Every lamp you press also switches its neighbours. Get all of them to go out.",
+      "description": "The wiring in this house is a mess. Press one lamp and it changes, together with the lamps above, below, left and right of it. Turn off the whole wall, and the room is dark at last.",
+      "howTo": [
+        "Tap a lamp. It changes, and so do its direct neighbours.",
+        "Lamps that were on go off, and lamps that were off go on.",
+        "The puzzle is solved when every lamp is off."
+      ],
+      "facts": [
+        "The walls have 3 × 3, 5 × 5 or 6 × 6 lamps.",
+        "Easy walls need 3 to 6 presses at best, medium 7 to 10 and hard 15 to 18.",
+        "The order of the presses does not matter, and pressing a lamp twice changes nothing.",
+        "A hint presses one lamp of a shortest solution and adds 20 seconds."
+      ],
+      "tips": [
+        "Work row by row: press the lamps right below those that are still on in the row above.",
+        "At the end only the last row is left. It tells you what to change in the first one.",
+        "No lamp ever has to be pressed twice."
+      ],
+      "stuck": [
+        {
+          "q": "What is the row by row method exactly?",
+          "a": "Leave the first row as it is. In the second row press every lamp below a burning one, then go on down. The first row is dark now, then the second, and so on."
+        },
+        {
+          "q": "The last row stays lit. What now?",
+          "a": "Press one or two lamps in the first row and go through the rows again. There are only a few patterns to try, and one of them works."
+        }
+      ],
+      "shots": [
+        "A wall of 3 × 3 lamps, some shining yellow and some dark."
+      ],
+      "aliases": [
+        "lamps puzzle",
+        "turn off the lights",
+        "toggle puzzle"
+      ],
+      "seoDescription": "Every lamp you press also switches its neighbours. Get all of them to go out. The walls have 3 × 3, 5 × 5 or 6 × 6 lamps."
+    },
+    "zh": {
+      "title": "关灯游戏",
+      "seoTitle": "关灯游戏：免费在线玩熄灭所有灯的谜题",
+      "index": true,
+      "tagline": "按一盏灯，旁边的灯也会跟着变。想办法让所有灯都熄灭。",
+      "description": "这房子的电线接得一团糟。按下一盏灯，它自己和上下左右的灯都会改变。把整面墙的灯都关掉，房间才会真正暗下来。",
+      "howTo": [
+        "点一盏灯，它和紧挨着的灯都会改变。",
+        "亮的变暗，暗的变亮。",
+        "所有灯都熄灭就完成了。"
+      ],
+      "facts": [
+        "灯墙有 3 × 3、5 × 5 和 6 × 6 三种大小。",
+        "最少按键次数：简单 3 到 6 次，中等 7 到 10 次，困难 15 到 18 次。",
+        "按的先后顺序没有影响，同一盏按两次等于没按。",
+        "提示会按下最短解法中的一盏，并加 20 秒。"
+      ],
+      "tips": [
+        "一行一行来：上一行哪里还亮着，就按它正下方的灯。",
+        "最后只剩末行，它会告诉你第一行该怎么改。",
+        "没有哪盏灯需要按两次。"
+      ],
+      "stuck": [
+        {
+          "q": "一行一行的方法具体怎么做？",
+          "a": "第一行先不动。在第二行，按下亮灯正下方的每一盏，然后往下继续。这样第一行先灭，接着第二行，依次下去。"
+        },
+        {
+          "q": "最后一行还亮着，怎么办？",
+          "a": "在第一行按一两盏，再从头走一遍。可能的组合不多，其中总有一种行得通。"
+        }
+      ],
+      "shots": [
+        "3 × 3 的灯墙，有的亮着黄光，有的暗着。"
+      ],
+      "aliases": [
+        "熄灯游戏",
+        "点灯游戏",
+        "灯泡谜题"
+      ],
+      "seoDescription": "按一盏灯，旁边的灯也会跟着变。想办法让所有灯都熄灭。灯墙有 3 × 3、5 × 5 和 6 × 6 三种大小。最少按键次数：简单 3 到 6 次，中等 7 到 10 次，困难 15 到 18 次。"
+    },
+    "ja": {
+      "title": "明かりを消そう",
+      "seoTitle": "明かりを消そう：全部のランプを消す無料パズル",
+      "index": true,
+      "tagline": "押したランプの隣も一緒に切り替わります。全部消しましょう。",
+      "description": "この家の配線はめちゃくちゃです。ランプを1つ押すと、それと上下左右のランプが切り替わります。壁の明かりを全部消せば、ようやく部屋が暗くなります。",
+      "howTo": [
+        "ランプをタップすると、それとすぐ隣のランプが切り替わります。",
+        "ついていたものは消え、消えていたものはつきます。",
+        "すべてのランプが消えれば完成です。"
+      ],
+      "facts": [
+        "壁は3 × 3、5 × 5、6 × 6の3種類です。",
+        "最短はかんたん3～6回、ふつう7～10回、むずかしい15～18回です。",
+        "押す順番は関係ありません。同じランプを2回押すと元に戻ります。",
+        "ヒントは最短の答えのランプを1つ押し、20秒を加えます。"
+      ],
+      "tips": [
+        "上から1行ずつ進めます。上の行で光っているランプの真下を押しましょう。",
+        "最後の行だけが残ります。それが最初の行をどう変えるかの手がかりです。",
+        "同じランプを2回押す必要はありません。"
+      ],
+      "stuck": [
+        {
+          "q": "1行ずつの方法をくわしく教えてください。",
+          "a": "1行目はそのままにします。2行目で、光っているランプの真下をすべて押し、順に下へ進みます。1行目、2行目と上から消えていきます。"
+        },
+        {
+          "q": "最後の行が消えません。",
+          "a": "1行目のランプを1つか2つ押してから、もう一度上から進めましょう。試す組み合わせは少なく、そのどれかでうまくいきます。"
+        }
+      ],
+      "shots": [
+        "黄色く光るランプと消えたランプがある3 × 3の壁。"
+      ],
+      "aliases": [
+        "ランプパズル",
+        "消灯パズル",
+        "ライト消し"
+      ],
+      "seoDescription": "押したランプの隣も一緒に切り替わります。全部消しましょう。壁は3 × 3、5 × 5、6 × 6の3種類です。最短はかんたん3～6回、ふつう7～10回、むずかしい15～18回です。"
+    },
+    "es": {
+      "title": "Apaga las luces",
+      "seoTitle": "Apaga las luces: puzle gratis de lámparas e interruptores",
+      "index": true,
+      "tagline": "Cada lámpara que pulsas cambia también a sus vecinas. Consigue apagarlas todas.",
+      "description": "El cableado de esta casa es un desastre. Pulsa una lámpara y cambia junto con las de arriba, abajo, izquierda y derecha. Apaga toda la pared y por fin habrá oscuridad.",
+      "howTo": [
+        "Toca una lámpara. Cambian ella y sus vecinas directas.",
+        "Las encendidas se apagan y las apagadas se encienden.",
+        "Se resuelve cuando todas las lámparas están apagadas."
+      ],
+      "facts": [
+        "Las paredes tienen 3 × 3, 5 × 5 o 6 × 6 lámparas.",
+        "Como mínimo hacen falta de 3 a 6 pulsaciones en fácil, de 7 a 10 en medio y de 15 a 18 en difícil.",
+        "El orden no importa, y pulsar dos veces la misma lámpara no cambia nada.",
+        "Una pista pulsa una lámpara de la solución más corta y suma 20 segundos."
+      ],
+      "tips": [
+        "Ve fila por fila: pulsa las lámparas justo debajo de las que siguen encendidas arriba.",
+        "Al final solo queda la última fila, que te dice qué cambiar en la primera.",
+        "Nunca hace falta pulsar una lámpara dos veces."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo es exactamente el método fila por fila?",
+          "a": "Deja la primera fila. En la segunda pulsa cada lámpara que esté bajo una encendida y sigue hacia abajo. Así se apaga la primera, luego la segunda y las demás."
+        },
+        {
+          "q": "La última fila sigue encendida. ¿Qué hago?",
+          "a": "Pulsa una o dos lámparas de la primera fila y repite el recorrido. Hay pocas combinaciones y una de ellas funciona."
+        }
+      ],
+      "shots": [
+        "Una pared de 3 × 3 lámparas, unas amarillas y otras apagadas."
+      ],
+      "aliases": [
+        "apagar lámparas",
+        "interruptores",
+        "puzle de luces"
+      ],
+      "seoDescription": "Cada lámpara que pulsas cambia también a sus vecinas. Consigue apagarlas todas. Las paredes tienen 3 × 3, 5 × 5 o 6 × 6 lámparas."
+    },
+    "pt": {
+      "title": "Apague as Luzes",
+      "seoTitle": "Apague as Luzes: puzzle grátis de lâmpadas e interruptores",
+      "index": true,
+      "tagline": "Cada lâmpada que você aperta muda também as vizinhas. Consiga apagar todas.",
+      "description": "A fiação desta casa é uma bagunça. Aperte uma lâmpada e ela muda junto com as de cima, de baixo, da esquerda e da direita. Apague a parede inteira e enfim ficará escuro.",
+      "howTo": [
+        "Toque em uma lâmpada. Ela e as vizinhas diretas mudam.",
+        "As acesas se apagam e as apagadas se acendem.",
+        "Está resolvido quando todas as lâmpadas estão apagadas."
+      ],
+      "facts": [
+        "As paredes têm 3 × 3, 5 × 5 ou 6 × 6 lâmpadas.",
+        "No mínimo são de 3 a 6 toques no fácil, de 7 a 10 no médio e de 15 a 18 no difícil.",
+        "A ordem não importa, e apertar a mesma lâmpada duas vezes não muda nada.",
+        "Uma dica aperta uma lâmpada da solução mais curta e soma 20 segundos."
+      ],
+      "tips": [
+        "Vá linha por linha: aperte as lâmpadas logo abaixo das que seguem acesas em cima.",
+        "No fim só resta a última linha, que diz o que mudar na primeira.",
+        "Nunca é preciso apertar uma lâmpada duas vezes."
+      ],
+      "stuck": [
+        {
+          "q": "Como é exatamente o método linha por linha?",
+          "a": "Deixe a primeira linha. Na segunda, aperte cada lâmpada que está sob uma acesa e continue descendo. Assim se apaga a primeira, depois a segunda e as demais."
+        },
+        {
+          "q": "A última linha continua acesa. E agora?",
+          "a": "Aperte uma ou duas lâmpadas da primeira linha e repita o percurso. São poucas combinações e uma delas funciona."
+        }
+      ],
+      "shots": [
+        "Uma parede de 3 × 3 lâmpadas, algumas amarelas e outras apagadas."
+      ],
+      "aliases": [
+        "apagar lâmpadas",
+        "interruptores",
+        "puzzle de luzes"
+      ],
+      "seoDescription": "Cada lâmpada que você aperta muda também as vizinhas. Consiga apagar todas. As paredes têm 3 × 3, 5 × 5 ou 6 × 6 lâmpadas."
+    }
+  }
+}

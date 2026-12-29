@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "lines",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 127,
+  "color": "#14384a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Pearl Loop",
+      "seoTitle": "Pearl Loop: Free Online Line Puzzle with Black and White Pearls",
+      "index": true,
+      "tagline": "Thread every pearl on one closed string. Black pearls bend it, white ones keep it straight.",
+      "description": "There are no numbers here, only pearls. One string runs through the squares, passes every pearl and comes back to its start. The colour of a pearl decides whether the string turns there or goes straight on.",
+      "howTo": [
+        "Drag through the squares to draw the string, or tap between two squares for a single piece.",
+        "On a white pearl the string goes straight on, and it turns in the square just before or just after it, or both.",
+        "On a black pearl the string turns, and it goes straight through the next square on both sides."
+      ],
+      "facts": [
+        "The boards have 6 × 6, 7 × 7 or 8 × 8 squares.",
+        "The string forms one closed loop, but it does not have to visit every square.",
+        "Every puzzle has exactly one solution.",
+        "A hint draws or corrects one piece and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "A black pearl at the edge must send the string two squares away from that edge.",
+        "Three white pearls in a row next to each other are all crossed sideways, not along the row.",
+        "Two black pearls side by side always point away from each other."
+      ],
+      "stuck": [
+        {
+          "q": "What is the difference between the two pearls again?",
+          "a": "Black means turn here and go straight before and after. White means go straight here and turn right before or right after."
+        },
+        {
+          "q": "The string passes all pearls, but the puzzle is not solved. Why?",
+          "a": "Check each white pearl: at least one neighbour on the string must be a corner. Also make sure there is only one loop."
+        }
+      ],
+      "shots": [
+        "A 6 × 6 board with white and black pearls and the first parts of the string."
+      ],
+      "aliases": [
+        "masyu",
+        "pearl puzzle",
+        "string loop"
+      ],
+      "seoDescription": "Thread every pearl on one closed string. Black pearls bend it, white ones keep it straight. The boards have 6 × 6, 7 × 7 or 8 × 8 squares."
+    },
+    "zh": {
+      "title": "珍珠串线",
+      "seoTitle": "珍珠串线：免费在线玩黑白珍珠回路谜题",
+      "index": true,
+      "tagline": "用一条首尾相接的线穿过所有珍珠，黑珠转弯，白珠直行。",
+      "description": "这里没有数字，只有珍珠。一条线在格子间穿行，经过每一颗珍珠，最后回到起点。珍珠的颜色决定线在那里转弯还是直走。",
+      "howTo": [
+        "在格子间拖动画线，也可以点两格之间，单独画一段。",
+        "线在白珠处直着通过，并且在它的前一格或后一格转弯，两边都转也行。",
+        "线在黑珠处转弯，并且前后两边都要再直行一格。"
+      ],
+      "facts": [
+        "棋盘有 6 × 6、7 × 7 和 8 × 8 三种大小。",
+        "线是一个封闭的圈，但不需要走遍所有格子。",
+        "每道题都只有一个答案。",
+        "每次提示会画好或改正一段，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "靠边的黑珠，线一定会从那条边往里直走两格。",
+        "三颗白珠连成一排时，线都是横穿过这一排，而不是顺着排走。",
+        "两颗黑珠挨在一起时，线总是朝相反方向离开。"
+      ],
+      "stuck": [
+        {
+          "q": "两种珍珠的规则怎么记？",
+          "a": "黑珠：在这里转弯，前后都直行。白珠：在这里直行，紧挨着的前面或后面转弯。"
+        },
+        {
+          "q": "线经过了所有珍珠，为什么没有过关？",
+          "a": "检查每颗白珠：线上相邻的两格里至少有一格是拐角。另外确认线只形成了一个圈。"
+        }
+      ],
+      "shots": [
+        "6 × 6 的棋盘，有黑白珍珠和刚画的几段线。"
+      ],
+      "aliases": [
+        "珍珠回路",
+        "黑白珍珠",
+        "串珠谜题"
+      ],
+      "seoDescription": "用一条首尾相接的线穿过所有珍珠，黑珠转弯，白珠直行。棋盘有 6 × 6、7 × 7 和 8 × 8 三种大小。线是一个封闭的圈，但不需要走遍所有格子。每道题都只有一个答案。每次提示会画好或改正一段，并给用时加 20 秒。"
+    },
+    "ja": {
+      "title": "真珠の糸",
+      "seoTitle": "真珠の糸：白と黒の真珠をつなぐ無料の線引きパズル",
+      "index": true,
+      "tagline": "1本の輪ですべての真珠を通します。黒は曲がり、白はまっすぐです。",
+      "description": "数字はなく、あるのは真珠だけです。1本の糸がマスを通り、すべての真珠を通って最初に戻ります。そこで曲がるか、まっすぐ進むかは真珠の色で決まります。",
+      "howTo": [
+        "マスをなぞって糸を引きます。2つのマスの間をタップすると1本だけ引けます。",
+        "白い真珠では糸がまっすぐ進み、その直前か直後の少なくとも一方で曲がります。",
+        "黒い真珠では糸が曲がり、その前後のマスはどちらもまっすぐ通ります。"
+      ],
+      "facts": [
+        "盤は6 × 6、7 × 7、8 × 8の3種類です。",
+        "糸は1つの閉じた輪になりますが、すべてのマスを通る必要はありません。",
+        "どの問題も答えは1つだけです。",
+        "ヒントは1か所を引くか直し、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "端にある黒い真珠からは、糸が必ず内側へ2マス進みます。",
+        "白い真珠が3つ並んでいたら、糸は並びに沿わず、横切って通ります。",
+        "隣り合う2つの黒い真珠からは、糸が互いに反対へ出ていきます。"
+      ],
+      "stuck": [
+        {
+          "q": "2種類の真珠の決まりがわからなくなりました。",
+          "a": "黒は「ここで曲がり、前後はまっすぐ」。白は「ここはまっすぐ、すぐ前かすぐ後で曲がる」です。"
+        },
+        {
+          "q": "全部の真珠を通ったのに終わりません。",
+          "a": "白い真珠ごとに、前後のどちらかが曲がり角か確かめましょう。輪が1つだけかどうかも見てください。"
+        }
+      ],
+      "shots": [
+        "白と黒の真珠があり、糸を引き始めた6 × 6の盤。"
+      ],
+      "aliases": [
+        "ましゅ",
+        "真珠パズル",
+        "輪パズル"
+      ],
+      "seoDescription": "1本の輪ですべての真珠を通します。黒は曲がり、白はまっすぐです。盤は6 × 6、7 × 7、8 × 8の3種類です。糸は1つの閉じた輪になりますが、すべてのマスを通る必要はありません。どの問題も答えは1つだけです。"
+    },
+    "es": {
+      "title": "Hilo de perlas",
+      "seoTitle": "Hilo de perlas: puzle gratis con perlas blancas y negras",
+      "index": true,
+      "tagline": "Ensarta todas las perlas en un hilo cerrado. Las negras lo doblan, las blancas lo dejan recto.",
+      "description": "Aquí no hay números, solo perlas. Un hilo recorre las casillas, pasa por todas las perlas y vuelve al principio. El color de cada perla decide si el hilo gira allí o sigue recto.",
+      "howTo": [
+        "Arrastra por las casillas para trazar el hilo, o toca entre dos casillas para un solo tramo.",
+        "En una perla blanca el hilo sigue recto, y gira en la casilla justo anterior, en la siguiente o en ambas.",
+        "En una perla negra el hilo gira, y cruza recto la casilla siguiente por los dos lados."
+      ],
+      "facts": [
+        "Los tableros tienen 6 × 6, 7 × 7 u 8 × 8 casillas.",
+        "El hilo forma un bucle cerrado, pero no tiene que visitar todas las casillas.",
+        "Cada puzle tiene una única solución.",
+        "Una pista traza o corrige un tramo y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Una perla negra en el borde obliga al hilo a alejarse dos casillas de ese borde.",
+        "Tres perlas blancas seguidas en fila se cruzan de través, no a lo largo.",
+        "Dos perlas negras juntas siempre mandan el hilo en sentidos opuestos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuál era la diferencia entre las dos perlas?",
+          "a": "Negra: gira aquí y sigue recto antes y después. Blanca: sigue recto aquí y gira justo antes o justo después."
+        },
+        {
+          "q": "El hilo pasa por todas las perlas, pero no se resuelve. ¿Por qué?",
+          "a": "Revisa cada perla blanca: al menos una casilla vecina del hilo debe ser una esquina. Comprueba también que haya un solo bucle."
+        }
+      ],
+      "shots": [
+        "Un tablero de 6 × 6 con perlas y los primeros tramos del hilo."
+      ],
+      "aliases": [
+        "masyu",
+        "puzle de perlas",
+        "collar de perlas"
+      ],
+      "seoDescription": "Ensarta todas las perlas en un hilo cerrado. Las negras lo doblan, las blancas lo dejan recto. Los tableros tienen 6 × 6, 7 × 7 u 8 × 8 casillas."
+    },
+    "pt": {
+      "title": "Fio de Pérolas",
+      "seoTitle": "Fio de Pérolas: puzzle grátis com pérolas pretas e brancas",
+      "index": true,
+      "tagline": "Passe um fio fechado por todas as pérolas. As pretas fazem curva, as brancas seguem reto.",
+      "description": "Aqui não há números, só pérolas. Um fio percorre as casas, passa por todas as pérolas e volta ao começo. A cor de cada pérola decide se o fio vira ali ou segue reto.",
+      "howTo": [
+        "Arraste pelas casas para desenhar o fio, ou toque entre duas casas para um só trecho.",
+        "Na pérola branca o fio segue reto e vira na casa logo antes, na logo depois ou nas duas.",
+        "Na pérola preta o fio vira e atravessa reto a casa seguinte dos dois lados."
+      ],
+      "facts": [
+        "Os tabuleiros têm 6 × 6, 7 × 7 ou 8 × 8 casas.",
+        "O fio forma um laço fechado, mas não precisa passar por todas as casas.",
+        "Cada puzzle tem uma única solução.",
+        "Uma dica desenha ou corrige um trecho e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Uma pérola preta na borda faz o fio se afastar duas casas dessa borda.",
+        "Três pérolas brancas seguidas em linha são cruzadas de través, não ao longo dela.",
+        "Duas pérolas pretas lado a lado sempre mandam o fio para lados opostos."
+      ],
+      "stuck": [
+        {
+          "q": "Qual é mesmo a diferença entre as duas pérolas?",
+          "a": "Preta: vire aqui e siga reto antes e depois. Branca: siga reto aqui e vire logo antes ou logo depois."
+        },
+        {
+          "q": "O fio passa por todas as pérolas, mas não resolve. Por quê?",
+          "a": "Confira cada pérola branca: pelo menos uma casa vizinha no fio deve ser uma curva. Veja também se há só um laço."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 6 × 6 com pérolas e os primeiros trechos do fio."
+      ],
+      "aliases": [
+        "masyu",
+        "puzzle de pérolas",
+        "colar de pérolas"
+      ],
+      "seoDescription": "Passe um fio fechado por todas as pérolas. As pretas fazem curva, as brancas seguem reto. Os tabuleiros têm 6 × 6, 7 × 7 ou 8 × 8 casas."
+    }
+  }
+}

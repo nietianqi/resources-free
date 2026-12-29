@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 128,
+  "color": "#0f3a55",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Island Bridges",
+      "seoTitle": "Island Bridges: Free Online Bridge Puzzle in Three Sizes",
+      "index": true,
+      "tagline": "Join all islands with bridges. Each number says how many bridges end there.",
+      "description": "The islands lie in the sea, and each one knows how many bridges it needs. Build single or double bridges along rows and columns until you could walk from any island to any other.",
+      "howTo": [
+        "Swipe from an island towards the next one to build a bridge. A second swipe makes it double, a third removes it.",
+        "The number on an island is the number of bridges that end there. Finished islands turn green.",
+        "Bridges never cross each other, and in the end all islands are connected."
+      ],
+      "facts": [
+        "The seas hold 9 islands on 6 × 6, 16 on 8 × 8 and 25 on 10 × 10.",
+        "There are never more than two bridges between the same two islands.",
+        "Every puzzle has exactly one solution.",
+        "A hint sets the bridges between two islands right and adds 20 seconds to your time."
+      ],
+      "tips": [
+        "An 8 needs double bridges in all four directions.",
+        "A corner island with a 4 has two double bridges, and a side island with a 6 has three.",
+        "Two islands with a 1 are never joined to each other, because they would be cut off from the rest."
+      ],
+      "stuck": [
+        {
+          "q": "Can I tap the water instead of swiping?",
+          "a": "Yes. Tap the water between two islands that see each other, and a bridge appears there."
+        },
+        {
+          "q": "All numbers are green, but the puzzle goes on. Why?",
+          "a": "The islands form two or more separate groups. Look for a place where the groups can be joined and move a bridge."
+        }
+      ],
+      "shots": [
+        "A blue sea with nine numbered islands, joined by single and double bridges."
+      ],
+      "aliases": [
+        "hashi",
+        "hashiwokakero",
+        "bridges puzzle"
+      ],
+      "seoDescription": "Join all islands with bridges. Each number says how many bridges end there. The seas hold 9 islands on 6 × 6, 16 on 8 × 8 and 25 on 10 × 10."
+    },
+    "zh": {
+      "title": "岛屿搭桥",
+      "seoTitle": "岛屿搭桥：免费在线玩数桥谜题，三种大小",
+      "index": true,
+      "tagline": "用桥把所有岛连起来，数字表示这座岛上有几座桥。",
+      "description": "海面上的每座岛都知道自己需要几座桥。沿着行和列搭单桥或双桥，直到从任何一座岛都能走到其他所有的岛。",
+      "howTo": [
+        "从一座岛向旁边的岛滑动就能搭桥。再滑一次变成双桥，第三次拆掉。",
+        "岛上的数字是连到这里的桥数。桥数正好时岛会变绿。",
+        "桥不能交叉，最后所有的岛要连成一体。"
+      ],
+      "facts": [
+        "6 × 6 的海有 9 座岛，8 × 8 有 16 座，10 × 10 有 25 座。",
+        "同样两座岛之间最多只有两座桥。",
+        "每道题都只有一个答案。",
+        "每次提示会改好两座岛之间的桥，并给用时加 20 秒。"
+      ],
+      "tips": [
+        "数字 8 的岛，四个方向都是双桥。",
+        "角落里的 4 有两组双桥，边上的 6 有三组双桥。",
+        "两座数字都是 1 的岛不会互相连接，否则它们就和别的岛断开了。"
+      ],
+      "stuck": [
+        {
+          "q": "可以不滑动，直接点水面吗？",
+          "a": "可以。点两座能互相看见的岛之间的水面，桥就会搭在那里。"
+        },
+        {
+          "q": "所有的岛都变绿了，为什么还没结束？",
+          "a": "岛分成了两组或更多组。找一个能把它们连起来的地方，挪动一座桥。"
+        }
+      ],
+      "shots": [
+        "蓝色海面上的九座岛，用单桥和双桥相连。"
+      ],
+      "aliases": [
+        "数桥",
+        "桥梁谜题",
+        "连岛"
+      ],
+      "seoDescription": "用桥把所有岛连起来，数字表示这座岛上有几座桥。6 × 6 的海有 9 座岛，8 × 8 有 16 座，10 × 10 有 25 座。同样两座岛之间最多只有两座桥。每道题都只有一个答案。"
+    },
+    "ja": {
+      "title": "島の橋",
+      "seoTitle": "島の橋：橋を架けて島をつなぐ無料パズル、3つの広さ",
+      "index": true,
+      "tagline": "橋を架けてすべての島をつなぎます。数字はその島の橋の本数です。",
+      "description": "海に浮かぶ島は、それぞれ必要な橋の数を知っています。縦と横に1本か2本の橋を架け、どの島からもすべての島へ歩いて行けるようにしましょう。",
+      "howTo": [
+        "島から隣の島へ向けてスワイプすると橋が架かります。2回目で2本になり、3回目で消えます。",
+        "島の数字は、そこに架かる橋の本数です。ぴったりになった島は緑になります。",
+        "橋は交差できません。最後にすべての島がつながります。"
+      ],
+      "facts": [
+        "島は6 × 6で9つ、8 × 8で16、10 × 10で25です。",
+        "同じ2つの島の間の橋は最大2本です。",
+        "どの問題も答えは1つだけです。",
+        "ヒントは2つの島の間を正しく直し、タイムに20秒を加えます。"
+      ],
+      "tips": [
+        "8の島は、4方向すべてに2本ずつ架かります。",
+        "角の4は2方向とも2本、辺の6は3方向とも2本です。",
+        "1の島どうしはつなぎません。その2つだけで孤立してしまうからです。"
+      ],
+      "stuck": [
+        {
+          "q": "海をタップしても架けられますか？",
+          "a": "はい。向かい合う2つの島の間の海をタップすると、そこに橋が架かります。"
+        },
+        {
+          "q": "全部緑なのに終わりません。",
+          "a": "島が2つ以上のグループに分かれています。つなげられる場所を探して、橋を1本動かしてみましょう。"
+        }
+      ],
+      "shots": [
+        "1本や2本の橋でつながった、9つの島がある青い海。"
+      ],
+      "aliases": [
+        "橋をかけろ",
+        "橋パズル",
+        "島つなぎ"
+      ],
+      "seoDescription": "橋を架けてすべての島をつなぎます。数字はその島の橋の本数です。島は6 × 6で9つ、8 × 8で16、10 × 10で25です。同じ2つの島の間の橋は最大2本です。どの問題も答えは1つだけです。"
+    },
+    "es": {
+      "title": "Puentes entre islas",
+      "seoTitle": "Puentes entre islas: puzle de puentes gratis en línea",
+      "index": true,
+      "tagline": "Une todas las islas con puentes. Cada número dice cuántos puentes llegan allí.",
+      "description": "Las islas están en el mar y cada una sabe cuántos puentes necesita. Construye puentes simples o dobles por filas y columnas hasta que se pueda ir a pie de cualquier isla a cualquier otra.",
+      "howTo": [
+        "Desliza desde una isla hacia la siguiente para construir un puente. La segunda vez es doble y la tercera se quita.",
+        "El número de una isla es la cantidad de puentes que terminan en ella. Las islas completas se ponen verdes.",
+        "Los puentes no se cruzan y al final todas las islas están unidas."
+      ],
+      "facts": [
+        "Hay 9 islas en 6 × 6, 16 en 8 × 8 y 25 en 10 × 10.",
+        "Entre dos islas nunca hay más de dos puentes.",
+        "Cada puzle tiene una única solución.",
+        "Una pista corrige los puentes entre dos islas y suma 20 segundos al tiempo."
+      ],
+      "tips": [
+        "Un 8 necesita puentes dobles en las cuatro direcciones.",
+        "Un 4 en una esquina tiene dos puentes dobles, y un 6 en un lado tiene tres.",
+        "Dos islas con un 1 nunca se unen entre sí, porque quedarían aisladas del resto."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo tocar el agua en vez de deslizar?",
+          "a": "Sí. Toca el agua entre dos islas que se ven y el puente aparece allí."
+        },
+        {
+          "q": "Todas las islas están verdes, pero no termina. ¿Por qué?",
+          "a": "Las islas forman dos o más grupos separados. Busca dónde se pueden unir y cambia un puente de sitio."
+        }
+      ],
+      "shots": [
+        "Un mar azul con nueve islas numeradas, unidas por puentes simples y dobles."
+      ],
+      "aliases": [
+        "hashi",
+        "hashiwokakero",
+        "puzle de puentes"
+      ],
+      "seoDescription": "Une todas las islas con puentes. Cada número dice cuántos puentes llegan allí. Hay 9 islas en 6 × 6, 16 en 8 × 8 y 25 en 10 × 10."
+    },
+    "pt": {
+      "title": "Pontes entre Ilhas",
+      "seoTitle": "Pontes entre Ilhas: puzzle de pontes grátis online",
+      "index": true,
+      "tagline": "Ligue todas as ilhas com pontes. Cada número diz quantas pontes chegam ali.",
+      "description": "As ilhas estão no mar e cada uma sabe de quantas pontes precisa. Construa pontes simples ou duplas por linhas e colunas até que dê para ir a pé de qualquer ilha a qualquer outra.",
+      "howTo": [
+        "Deslize de uma ilha em direção à próxima para construir uma ponte. Na segunda vez ela fica dupla, na terceira some.",
+        "O número da ilha é a quantidade de pontes que terminam nela. Ilhas completas ficam verdes.",
+        "As pontes não se cruzam e no fim todas as ilhas estão ligadas."
+      ],
+      "facts": [
+        "São 9 ilhas em 6 × 6, 16 em 8 × 8 e 25 em 10 × 10.",
+        "Entre duas ilhas nunca há mais de duas pontes.",
+        "Cada puzzle tem uma única solução.",
+        "Uma dica corrige as pontes entre duas ilhas e soma 20 segundos ao tempo."
+      ],
+      "tips": [
+        "Um 8 precisa de pontes duplas nas quatro direções.",
+        "Um 4 no canto tem duas pontes duplas, e um 6 na lateral tem três.",
+        "Duas ilhas com 1 nunca se ligam entre si, porque ficariam isoladas do resto."
+      ],
+      "stuck": [
+        {
+          "q": "Posso tocar na água em vez de deslizar?",
+          "a": "Sim. Toque na água entre duas ilhas que se enxergam e a ponte aparece ali."
+        },
+        {
+          "q": "Todas as ilhas estão verdes, mas não termina. Por quê?",
+          "a": "As ilhas formam dois ou mais grupos separados. Procure onde eles podem se unir e mude uma ponte."
+        }
+      ],
+      "shots": [
+        "Um mar azul com nove ilhas numeradas, ligadas por pontes simples e duplas."
+      ],
+      "aliases": [
+        "hashi",
+        "hashiwokakero",
+        "puzzle de pontes"
+      ],
+      "seoDescription": "Ligue todas as ilhas com pontes. Cada número diz quantas pontes chegam ali. São 9 ilhas em 6 × 6, 16 em 8 × 8 e 25 em 10 × 10."
+    }
+  }
+}

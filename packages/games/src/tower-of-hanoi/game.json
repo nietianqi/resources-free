@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "classic",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 140,
+  "color": "#1d4037",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Tower of Hanoi",
+      "seoTitle": "Tower of Hanoi: Play Online Free with 4, 5 or 7 Disks",
+      "index": true,
+      "tagline": "Move the whole tower to the last peg, one disk at a time and never a larger one on a smaller one.",
+      "description": "Three pegs, a few disks and one rule that makes it hard. The puzzle was published in 1883 by the French mathematician Édouard Lucas and is still a favourite in classrooms, because its solution is as neat as it is long.",
+      "howTo": [
+        "Drag the top disk of a peg to another one, or tap the two pegs one after the other.",
+        "Only the top disk of a peg can be moved.",
+        "A larger disk may never lie on a smaller one."
+      ],
+      "facts": [
+        "Easy has 4 disks, medium 5 and hard 7.",
+        "The shortest solutions take 15, 31 and 127 moves.",
+        "Each additional disk doubles the number of moves and adds one.",
+        "The golden peg on the right is the goal. A hint makes the best next move and adds 20 seconds."
+      ],
+      "tips": [
+        "Move the smallest disk every second time, always in the same direction round the pegs.",
+        "With an odd number of disks the smallest one first goes to the goal, with an even number to the middle peg.",
+        "To move the largest disk, all others must stand together on the peg in the middle."
+      ],
+      "stuck": [
+        {
+          "q": "The keys do not seem to work. How do I use them?",
+          "a": "Press 1, 2 or 3 for the peg to take a disk from, and then the number of the peg to put it on."
+        },
+        {
+          "q": "Is there a rule I can follow without thinking?",
+          "a": "Yes. Alternate two moves: the smallest disk goes one peg on, then you make the only possible move that does not use the smallest disk."
+        }
+      ],
+      "shots": [
+        "Three pegs with coloured disks, spread over two of them."
+      ],
+      "aliases": [
+        "hanoi towers",
+        "lucas tower",
+        "disk puzzle"
+      ],
+      "seoDescription": "Move the whole tower to the last peg, one disk at a time and never a larger one on a smaller one. Easy has 4 disks, medium 5 and hard 7."
+    },
+    "zh": {
+      "title": "汉诺塔",
+      "seoTitle": "汉诺塔：免费在线玩 4、5、7 层圆盘移动",
+      "index": true,
+      "tagline": "把整座塔移到最后一根柱子，一次一个圆盘，大盘不能压小盘。",
+      "description": "三根柱子、几个圆盘，加上一条让它变难的规则。这个谜题由法国数学家爱德华·卢卡斯在 1883 年发表，至今仍是课堂上的最爱，因为解法又长又漂亮。",
+      "howTo": [
+        "把柱子最上面的圆盘拖到另一根，或者依次点两根柱子。",
+        "只能移动每根柱子最上面的圆盘。",
+        "大圆盘不能放在小圆盘上面。"
+      ],
+      "facts": [
+        "简单是 4 个圆盘，中等 5 个，困难 7 个。",
+        "最少需要 15、31 和 127 步。",
+        "每多一个圆盘，步数就是原来的两倍再加一。",
+        "右边的金色柱子是目标。提示会走出最好的下一步，并加 20 秒。"
+      ],
+      "tips": [
+        "每隔一步移动一次最小的圆盘，并且总是朝同一个方向。",
+        "圆盘数是奇数时，最小的先去目标柱；是偶数时，先去中间的柱子。",
+        "要移动最大的圆盘，其他圆盘必须全部集中在中间那根柱子上。"
+      ],
+      "stuck": [
+        {
+          "q": "键盘怎么操作？",
+          "a": "先按 1、2 或 3 选择要拿圆盘的柱子，再按要放上去的那根柱子的数字。"
+        },
+        {
+          "q": "有没有不用想就能照做的规律？",
+          "a": "有。两种走法交替进行：最小的圆盘前进一根柱子，然后走唯一一步不动最小圆盘的走法。"
+        }
+      ],
+      "shots": [
+        "三根柱子，彩色圆盘分布在其中两根上。"
+      ],
+      "aliases": [
+        "河内塔",
+        "梵塔",
+        "圆盘移动"
+      ],
+      "seoDescription": "把整座塔移到最后一根柱子，一次一个圆盘，大盘不能压小盘。简单是 4 个圆盘，中等 5 个，困难 7 个。最少需要 15、31 和 127 步。每多一个圆盘，步数就是原来的两倍再加一。"
+    },
+    "ja": {
+      "title": "ハノイの塔",
+      "seoTitle": "ハノイの塔：4枚、5枚、7枚の円盤で遊ぶ無料パズル",
+      "index": true,
+      "tagline": "塔を最後の柱へ移します。1度に1枚、小さい円盤の上に大きい円盤は置けません。",
+      "description": "3本の柱と何枚かの円盤、そして難しくしている1つの決まり。1883年にフランスの数学者エドゥアール・リュカが発表しました。長くて美しい解き方のため、今も授業で親しまれています。",
+      "howTo": [
+        "柱のいちばん上の円盤を別の柱へドラッグするか、2本の柱を順にタップします。",
+        "動かせるのは、柱のいちばん上の円盤だけです。",
+        "小さい円盤の上に大きい円盤は置けません。"
+      ],
+      "facts": [
+        "かんたんは4枚、ふつうは5枚、むずかしいは7枚です。",
+        "最短は15手、31手、127手です。",
+        "円盤が1枚増えると、手数は2倍に1を足した数になります。",
+        "右の金色の柱がゴールです。ヒントは最善の1手を進め、20秒を加えます。"
+      ],
+      "tips": [
+        "1手おきにいちばん小さい円盤を、いつも同じ方向へ動かしましょう。",
+        "枚数が奇数なら最小の円盤をまずゴールへ、偶数なら真ん中の柱へ動かします。",
+        "いちばん大きい円盤を動かすには、残りが全部真ん中の柱に集まっている必要があります。"
+      ],
+      "stuck": [
+        {
+          "q": "キーボードではどう動かしますか？",
+          "a": "円盤を取る柱を1、2、3のキーで選び、続けて置く柱の番号を押します。"
+        },
+        {
+          "q": "考えずに解ける決まった手順はありますか？",
+          "a": "あります。最小の円盤を次の柱へ動かす手と、最小の円盤を使わない唯一の手を、交互に繰り返します。"
+        }
+      ],
+      "shots": [
+        "3本の柱のうち2本に、色つきの円盤が分かれているところ。"
+      ],
+      "aliases": [
+        "ハノイタワー",
+        "円盤パズル",
+        "リュカの塔"
+      ],
+      "seoDescription": "塔を最後の柱へ移します。1度に1枚、小さい円盤の上に大きい円盤は置けません。かんたんは4枚、ふつうは5枚、むずかしいは7枚です。最短は15手、31手、127手です。円盤が1枚増えると、手数は2倍に1を足した数になります。"
+    },
+    "es": {
+      "title": "Torre de Hanói",
+      "seoTitle": "Torre de Hanói: juega gratis en línea con 4, 5 o 7 discos",
+      "index": true,
+      "tagline": "Lleva la torre a la última varilla, disco a disco y nunca uno grande sobre uno pequeño.",
+      "description": "Tres varillas, unos discos y una regla que lo complica todo. Lo publicó en 1883 el matemático francés Édouard Lucas y sigue siendo un favorito en las aulas, porque su solución es tan elegante como larga.",
+      "howTo": [
+        "Arrastra el disco de arriba a otra varilla, o toca las dos varillas una tras otra.",
+        "Solo se mueve el disco de arriba de cada varilla.",
+        "Un disco grande nunca puede quedar sobre uno más pequeño."
+      ],
+      "facts": [
+        "Fácil tiene 4 discos, medio 5 y difícil 7.",
+        "Las soluciones más cortas llevan 15, 31 y 127 movimientos.",
+        "Cada disco más duplica los movimientos y suma uno.",
+        "La varilla dorada de la derecha es la meta. Una pista hace la mejor jugada y suma 20 segundos."
+      ],
+      "tips": [
+        "Mueve el disco más pequeño una vez sí y otra no, siempre en el mismo sentido.",
+        "Con un número impar de discos, el pequeño va primero a la meta; con uno par, a la varilla del medio.",
+        "Para mover el disco mayor, todos los demás deben estar juntos en la varilla del medio."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo se usa el teclado?",
+          "a": "Pulsa 1, 2 o 3 para elegir la varilla de la que sacas un disco y luego el número de la varilla donde lo pones."
+        },
+        {
+          "q": "¿Hay una regla para resolverlo sin pensar?",
+          "a": "Sí. Alterna dos jugadas: el disco más pequeño avanza una varilla, y luego haces la única jugada posible sin el más pequeño."
+        }
+      ],
+      "shots": [
+        "Tres varillas con discos de colores repartidos en dos de ellas."
+      ],
+      "aliases": [
+        "torres de hanoi",
+        "torre de lucas",
+        "discos"
+      ],
+      "seoDescription": "Lleva la torre a la última varilla, disco a disco y nunca uno grande sobre uno pequeño. Fácil tiene 4 discos, medio 5 y difícil 7."
+    },
+    "pt": {
+      "title": "Torre de Hanói",
+      "seoTitle": "Torre de Hanói: jogue grátis online com 4, 5 ou 7 discos",
+      "index": true,
+      "tagline": "Leve a torre para o último pino, um disco por vez e nunca um grande sobre um pequeno.",
+      "description": "Três pinos, alguns discos e uma regra que complica tudo. Foi publicado em 1883 pelo matemático francês Édouard Lucas e continua um favorito nas salas de aula, porque a solução é tão elegante quanto longa.",
+      "howTo": [
+        "Arraste o disco de cima para outro pino, ou toque nos dois pinos um depois do outro.",
+        "Só o disco de cima de cada pino pode ser movido.",
+        "Um disco grande nunca pode ficar sobre um menor."
+      ],
+      "facts": [
+        "O fácil tem 4 discos, o médio 5 e o difícil 7.",
+        "As soluções mais curtas levam 15, 31 e 127 movimentos.",
+        "Cada disco a mais dobra os movimentos e soma um.",
+        "O pino dourado à direita é a meta. Uma dica faz a melhor jogada e soma 20 segundos."
+      ],
+      "tips": [
+        "Mova o menor disco uma vez sim, outra não, sempre no mesmo sentido.",
+        "Com número ímpar de discos, o menor vai primeiro para a meta; com número par, para o pino do meio.",
+        "Para mover o maior disco, todos os outros devem estar juntos no pino do meio."
+      ],
+      "stuck": [
+        {
+          "q": "Como uso o teclado?",
+          "a": "Aperte 1, 2 ou 3 para escolher o pino de onde tirar um disco e depois o número do pino onde colocar."
+        },
+        {
+          "q": "Existe uma regra para resolver sem pensar?",
+          "a": "Sim. Alterne duas jogadas: o menor disco avança um pino, e depois você faz a única jogada possível sem o menor."
+        }
+      ],
+      "shots": [
+        "Três pinos com discos coloridos espalhados em dois deles."
+      ],
+      "aliases": [
+        "torres de hanoi",
+        "torre de lucas",
+        "discos"
+      ],
+      "seoDescription": "Leve a torre para o último pino, um disco por vez e nunca um grande sobre um pequeno. O fácil tem 4 discos, o médio 5 e o difícil 7."
+    }
+  }
+}

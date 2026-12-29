@@ -1,0 +1,2 @@
+:root { --bg: #2a3a55; --panel: #42587d; --muted: #cbd8ee; }
+.sketch { overflow: hidden; } .sketch .arrow { transition: transform 420ms ease-in, opacity 420ms ease-in; } .sketch .gone { transform: translate(var(--x), var(--y)); opacity: 0; }

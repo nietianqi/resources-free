@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "brain",
+    "blocks",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 152,
+  "color": "#2b3548",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Rolling Block",
+      "seoTitle": "Rolling Block: Free Online Block Tipping Puzzle",
+      "index": true,
+      "tagline": "Tip the long block over the floor and stand it upright on the goal.",
+      "description": "A block twice as long as it is wide, a floor with gaps and one dark square. Tip the block over its edges until it stands upright exactly on that square. Lying across it is not enough.",
+      "howTo": [
+        "Swipe, use the arrow keys, or tap beside the block to tip it that way.",
+        "A standing block falls onto its side and covers two squares. A lying one can roll or stand up.",
+        "The puzzle is solved when the block stands upright on the square with the yellow frame."
+      ],
+      "facts": [
+        "The block can never fall off. Moves that would leave the floor are not carried out. At best, easy floors take 7 to 12 moves, medium ones 14 to 22 and hard ones 20 or more.",
+        "The counter shows your moves and the number of moves of the shortest way.",
+        "Floors are built at random and checked by computer.",
+        "A hint makes the best next move from any position and adds 20 seconds."
+      ],
+      "tips": [
+        "Think from the goal: the block must lie in line with it, its end right next to the goal.",
+        "Two moves in one direction carry the block three squares on, from standing to standing.",
+        "Wide areas are for turning. Use them to change the row in which the block lies."
+      ],
+      "stuck": [
+        {
+          "q": "The block lies on the goal, but nothing happens. Why?",
+          "a": "It has to stand upright there. Roll it away and come back so that the last move sets it up on the square."
+        },
+        {
+          "q": "I always arrive one square off. What helps?",
+          "a": "Change the rhythm: roll the lying block sideways once or twice. That shifts it by single squares, while tipping shifts it by more."
+        }
+      ],
+      "shots": [
+        "An orange block on a grey floor with a dark goal square."
+      ],
+      "aliases": [
+        "block tipping",
+        "cuboid puzzle",
+        "tilt block"
+      ],
+      "seoDescription": "Tip the long block over the floor and stand it upright on the goal. The counter shows your moves and the number of moves of the shortest way."
+    },
+    "zh": {
+      "title": "翻滚长方块",
+      "seoTitle": "翻滚长方块：免费在线玩翻方块解谜",
+      "index": true,
+      "tagline": "在地板上翻动长方块，让它直立在目标格上。",
+      "description": "一个长是宽两倍的方块，一块有缺口的地板，一个深色格子。沿着边翻动方块，直到它正好直立在那一格上，横着压住不算。",
+      "howTo": [
+        "滑动手指、用方向键，或者点方块旁边，让它朝那边翻。",
+        "直立的方块倒下后占两格，躺着的可以滚动，也可以立起来。",
+        "方块直立在黄框格子上就完成了。"
+      ],
+      "facts": [
+        "方块不会掉下去，会离开地板的动作不会执行。最少步数：简单 7 到 12 步，中等 14 到 22 步，困难 20 步以上。",
+        "计数器显示你的步数和最短解法的步数。",
+        "地板随机生成，并由电脑验证过。",
+        "提示会从任何位置走出最好的下一步，并加 20 秒。"
+      ],
+      "tips": [
+        "从目标往回想：方块要横躺在它的直线上，一端紧挨着目标。",
+        "朝同一方向走两步，从直立到直立，方块前进三格。",
+        "宽敞的地方适合转向，用来换到另一行。"
+      ],
+      "stuck": [
+        {
+          "q": "方块压在目标上了，为什么没过关？",
+          "a": "它必须直立。先滚开，再回来，让最后一步正好把它立在那一格上。"
+        },
+        {
+          "q": "总是差一格，怎么办？",
+          "a": "换个节奏：让躺着的方块横着滚一两次。这样每次只移动一格，而翻倒会移动更多。"
+        }
+      ],
+      "shots": [
+        "灰色地板上的橙色方块和深色目标格。"
+      ],
+      "aliases": [
+        "翻方块",
+        "滚动方块",
+        "立方体谜题"
+      ],
+      "seoDescription": "在地板上翻动长方块，让它直立在目标格上。方块不会掉下去，会离开地板的动作不会执行。最少步数：简单 7 到 12 步，中等 14 到 22 步，困难 20 步以上。计数器显示你的步数和最短解法的步数。"
+    },
+    "ja": {
+      "title": "転がるブロック",
+      "seoTitle": "転がるブロック：倒して立てる無料パズル",
+      "index": true,
+      "tagline": "長いブロックを倒しながら進め、ゴールの上にまっすぐ立てます。",
+      "description": "幅の2倍の長さのブロックと、すき間のある床、そして暗いマスが1つ。ブロックを倒しながら進み、そのマスの上にぴったり立たせましょう。横になって乗るだけでは足りません。",
+      "howTo": [
+        "スワイプか矢印キー、またはブロックの横のタップで、その方向へ倒します。",
+        "立ったブロックは倒れて2マスを占めます。横のブロックは転がるか、立ち上がります。",
+        "黄色い枠のマスにまっすぐ立てば完成です。"
+      ],
+      "facts": [
+        "ブロックが落ちることはありません。床から出る動きはできません。最短は、かんたん7～12手、ふつう14～22手、むずかしい20手以上です。",
+        "カウンターには、自分の手数と最短の手数が出ます。",
+        "床は毎回新しく作られ、コンピューターで確かめてあります。",
+        "ヒントはどこからでも最善の1手を進め、20秒を加えます。"
+      ],
+      "tips": [
+        "ゴールから考えましょう。ブロックを一直線に寝かせ、端がゴールのすぐ隣に来るようにします。",
+        "同じ方向へ2手進むと、立った状態から立った状態まで3マス動きます。",
+        "広い所は向きを変える場所です。別の行へ移るのに使いましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "ゴールの上にあるのに終わりません。",
+          "a": "まっすぐ立っている必要があります。いったん離れて、最後の1手で立ち上がるように戻りましょう。"
+        },
+        {
+          "q": "いつも1マスずれてしまいます。",
+          "a": "リズムを変えましょう。横になったブロックを横向きに1、2回転がすと、1マスずつずれます。"
+        }
+      ],
+      "shots": [
+        "灰色の床のオレンジのブロックと、暗いゴールのマス。"
+      ],
+      "aliases": [
+        "ブロック転がし",
+        "直方体パズル",
+        "倒すパズル"
+      ],
+      "seoDescription": "長いブロックを倒しながら進め、ゴールの上にまっすぐ立てます。ブロックが落ちることはありません。床から出る動きはできません。最短は、かんたん7～12手、ふつう14～22手、むずかしい20手以上です。"
+    },
+    "es": {
+      "title": "Bloque rodante",
+      "seoTitle": "Bloque rodante: puzle gratis de volcar un bloque",
+      "index": true,
+      "tagline": "Vuelca el bloque largo por el suelo y ponlo de pie sobre la meta.",
+      "description": "Un bloque el doble de largo que de ancho, un suelo con huecos y una casilla oscura. Vuelca el bloque sobre sus bordes hasta que quede de pie justo en esa casilla. No basta con que esté tumbado encima.",
+      "howTo": [
+        "Desliza, usa las flechas o toca al lado del bloque para volcarlo hacia allí.",
+        "De pie, el bloque cae y ocupa dos casillas. Tumbado, puede rodar o levantarse.",
+        "Se resuelve cuando el bloque está de pie en la casilla con marco amarillo."
+      ],
+      "facts": [
+        "El bloque nunca se cae. Las jugadas que salen del suelo no se hacen. Como mínimo hacen falta de 7 a 12 jugadas en fácil, de 14 a 22 en medio y 20 o más en difícil.",
+        "El contador muestra tus jugadas y las del camino más corto.",
+        "Los suelos se crean al azar y se comprueban por computadora.",
+        "Una pista hace la mejor jugada desde cualquier posición y suma 20 segundos."
+      ],
+      "tips": [
+        "Piensa desde la meta: el bloque debe estar tumbado en línea con ella, con un extremo justo al lado.",
+        "Dos jugadas en la misma dirección llevan el bloque tres casillas más allá, de pie a de pie.",
+        "Las zonas anchas sirven para girar. Úsalas para cambiar de fila."
+      ],
+      "stuck": [
+        {
+          "q": "El bloque está sobre la meta, pero no pasa nada. ¿Por qué?",
+          "a": "Tiene que estar de pie. Aléjalo y vuelve de modo que la última jugada lo levante en esa casilla."
+        },
+        {
+          "q": "Siempre llego a una casilla de distancia. ¿Qué ayuda?",
+          "a": "Cambia el ritmo: haz rodar el bloque tumbado de lado una o dos veces. Así se mueve de una en una casilla."
+        }
+      ],
+      "shots": [
+        "Un bloque naranja sobre un suelo gris con una casilla oscura de meta."
+      ],
+      "aliases": [
+        "volcar bloque",
+        "puzle de bloque",
+        "rodar bloque"
+      ],
+      "seoDescription": "Vuelca el bloque largo por el suelo y ponlo de pie sobre la meta. El contador muestra tus jugadas y las del camino más corto."
+    },
+    "pt": {
+      "title": "Bloco Rolante",
+      "seoTitle": "Bloco Rolante: puzzle grátis de tombar um bloco",
+      "index": true,
+      "tagline": "Tombe o bloco comprido pelo piso e deixe-o em pé sobre a meta.",
+      "description": "Um bloco com o dobro do comprimento da largura, um piso com vãos e uma casa escura. Tombe o bloco sobre as bordas até ele ficar em pé bem naquela casa. Não basta estar deitado em cima dela.",
+      "howTo": [
+        "Deslize, use as setas ou toque ao lado do bloco para tombá-lo para lá.",
+        "Em pé, o bloco cai e ocupa duas casas. Deitado, pode rolar ou se levantar.",
+        "Está resolvido quando o bloco está em pé na casa com moldura amarela."
+      ],
+      "facts": [
+        "O bloco nunca cai do piso. Jogadas que sairiam dele não acontecem. No mínimo são de 7 a 12 jogadas no fácil, de 14 a 22 no médio e 20 ou mais no difícil.",
+        "O contador mostra as suas jogadas e as do caminho mais curto.",
+        "Os pisos são criados ao acaso e conferidos por computador.",
+        "Uma dica faz a melhor jogada de qualquer posição e soma 20 segundos."
+      ],
+      "tips": [
+        "Pense a partir da meta: o bloco deve estar deitado em linha com ela, com uma ponta bem ao lado.",
+        "Duas jogadas na mesma direção levam o bloco três casas adiante, de pé a de pé.",
+        "Áreas largas servem para virar. Use-as para mudar de linha."
+      ],
+      "stuck": [
+        {
+          "q": "O bloco está sobre a meta, mas nada acontece. Por quê?",
+          "a": "Ele precisa estar em pé. Afaste-o e volte de modo que a última jogada o levante naquela casa."
+        },
+        {
+          "q": "Sempre chego uma casa ao lado. O que ajuda?",
+          "a": "Mude o ritmo: role o bloco deitado de lado uma ou duas vezes. Assim ele anda de uma em uma casa."
+        }
+      ],
+      "shots": [
+        "Um bloco laranja sobre um piso cinza com uma casa escura de meta."
+      ],
+      "aliases": [
+        "tombar bloco",
+        "puzzle de bloco",
+        "rolar bloco"
+      ],
+      "seoDescription": "Tombe o bloco comprido pelo piso e deixe-o em pé sobre a meta. O contador mostra as suas jogadas e as do caminho mais curto."
+    }
+  }
+}

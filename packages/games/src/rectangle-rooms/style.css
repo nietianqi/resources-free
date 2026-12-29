@@ -1,0 +1,2 @@
+:root { --bg: #4a2b1c; --panel: #75472f; --muted: #f0d3c1; }
+.sketch .size { fill: var(--own); }

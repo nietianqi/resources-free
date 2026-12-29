@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "jumping",
+    "classic",
+    "kids"
+  ],
+  "added": "2026-12-29",
+  "rank": 149,
+  "color": "#1e4d3a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Frog Swap",
+      "seoTitle": "Frog Swap: Free Online Frogs and Toads Puzzle",
+      "index": true,
+      "tagline": "Green frogs want to go right, orange ones left. Let them change sides.",
+      "description": "Two groups of frogs meet on a row of stones with one free stone between them. Nobody goes backwards. With steps and jumps all of them can swap sides, but one careless move is enough to get everybody stuck.",
+      "howTo": [
+        "Tap a frog. It moves onto the free stone if it can.",
+        "A frog steps forward one stone or jumps over exactly one frog of the other colour.",
+        "Green frogs only go right, orange ones only left."
+      ],
+      "facts": [
+        "There are 3, 4 or 6 frogs on each side. The solution always takes 15, 24 or 48 moves, never more and never fewer.",
+        "A yellow arrow marks the frogs that can move now.",
+        "There are two solutions: you can begin with either colour.",
+        "A hint makes the right next move and adds 20 seconds. If the frogs are stuck, it starts over."
+      ],
+      "tips": [
+        "Avoid putting two frogs of the same colour next to each other in the middle.",
+        "After each step comes a series of jumps with the other colour. Watch for that rhythm.",
+        "Practise with three frogs until it works without thinking, then take more."
+      ],
+      "stuck": [
+        {
+          "q": "No frog can move. What now?",
+          "a": "The frogs have blocked each other. Take back some moves with the undo button until green and orange still alternate in the middle."
+        },
+        {
+          "q": "Is there a pattern?",
+          "a": "Yes. With three frogs the colours move 1, 2, 3, 3, 3, 2 and 1 times in turn. With more frogs the pattern simply gets longer."
+        }
+      ],
+      "shots": [
+        "Green and orange frogs on stones in a pond, with one free stone."
+      ],
+      "aliases": [
+        "frogs and toads",
+        "jumping frogs",
+        "leap frog puzzle"
+      ],
+      "seoDescription": "Green frogs want to go right, orange ones left. Let them change sides. A yellow arrow marks the frogs that can move now."
+    },
+    "zh": {
+      "title": "青蛙换位",
+      "seoTitle": "青蛙换位：免费在线玩经典青蛙跳石头谜题",
+      "index": true,
+      "tagline": "绿青蛙要去右边，橙青蛙要去左边，让它们交换位置。",
+      "description": "两队青蛙在一排石头上相遇，中间只有一块空石头，谁也不后退。靠迈步和跳跃，大家都能换到对面，但走错一步就会全部卡住。",
+      "howTo": [
+        "点一只青蛙，如果可以，它就会移到空石头上。",
+        "青蛙可以向前走一块石头，或者正好跳过一只另一种颜色的青蛙。",
+        "绿青蛙只能往右，橙青蛙只能往左。"
+      ],
+      "facts": [
+        "每边有 3 只、4 只或 6 只青蛙。解法总是正好 15、24 或 48 步，不多也不少。",
+        "黄色小箭头标出现在能动的青蛙。",
+        "有两种解法，先动哪种颜色都可以。",
+        "提示会走出正确的下一步，并加 20 秒。如果卡死了，就重新开始。"
+      ],
+      "tips": [
+        "中间不要让两只同色的青蛙挨在一起。",
+        "每迈一步之后，会有另一种颜色连续跳几次，注意这个节奏。",
+        "先用三只练到不用想，再增加数量。"
+      ],
+      "stuck": [
+        {
+          "q": "没有青蛙能动了，怎么办？",
+          "a": "它们互相堵住了。用撤销按钮退几步，直到中间的绿色和橙色还是交替的。"
+        },
+        {
+          "q": "有规律吗？",
+          "a": "有。三只青蛙时，两种颜色轮流走 1、2、3、3、3、2、1 步。青蛙更多时，规律只是变得更长。"
+        }
+      ],
+      "shots": [
+        "池塘的石头上有绿色和橙色青蛙，中间空一块。"
+      ],
+      "aliases": [
+        "青蛙跳",
+        "青蛙过河",
+        "跳石头"
+      ],
+      "seoDescription": "绿青蛙要去右边，橙青蛙要去左边，让它们交换位置。每边有 3 只、4 只或 6 只青蛙。解法总是正好 15、24 或 48 步，不多也不少。黄色小箭头标出现在能动的青蛙。有两种解法，先动哪种颜色都可以。"
+    },
+    "ja": {
+      "title": "カエルの入れ替え",
+      "seoTitle": "カエルの入れ替え：石の上を跳ぶ昔ながらの無料パズル",
+      "index": true,
+      "tagline": "緑は右へ、オレンジは左へ。カエルたちの場所を入れ替えます。",
+      "description": "並んだ石の上で、2組のカエルが出会いました。間に空いた石は1つだけ、だれも後ろへは下がりません。進んだり跳び越えたりすれば全員が入れ替われますが、うっかり1手で全員が動けなくなります。",
+      "howTo": [
+        "カエルをタップすると、動けるときは空いた石へ移ります。",
+        "1つ前の石へ進むか、違う色のカエルをちょうど1匹跳び越えます。",
+        "緑は右にだけ、オレンジは左にだけ進みます。"
+      ],
+      "facts": [
+        "カエルは片側に3匹、4匹、6匹です。手数は必ず15、24、48手で、多くも少なくもなりません。",
+        "黄色い矢印は、今動けるカエルの目印です。",
+        "答えは2通りあり、どちらの色から始めてもかまいません。",
+        "ヒントは正しい1手を進め、20秒を加えます。動けないときは最初に戻ります。"
+      ],
+      "tips": [
+        "真ん中で同じ色のカエルを隣どうしにしないようにしましょう。",
+        "1歩進むと、次は違う色のジャンプが続きます。そのリズムを見つけましょう。",
+        "まず3匹で、考えなくてもできるまで練習しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "どのカエルも動けません。",
+          "a": "お互いに道をふさいでいます。真ん中で緑とオレンジが交互に並ぶ所まで、「元に戻す」で戻りましょう。"
+        },
+        {
+          "q": "決まった並びはありますか？",
+          "a": "あります。3匹なら、2つの色が交互に1、2、3、3、3、2、1回ずつ動きます。増えても、この並びが長くなるだけです。"
+        }
+      ],
+      "shots": [
+        "池の石に乗った緑とオレンジのカエルと、空いた石。"
+      ],
+      "aliases": [
+        "カエル跳び",
+        "入れ替えパズル",
+        "カエルのジャンプ"
+      ],
+      "seoDescription": "緑は右へ、オレンジは左へ。カエルたちの場所を入れ替えます。カエルは片側に3匹、4匹、6匹です。手数は必ず15、24、48手で、多くも少なくもなりません。黄色い矢印は、今動けるカエルの目印です。"
+    },
+    "es": {
+      "title": "Ranas al otro lado",
+      "seoTitle": "Ranas al otro lado: puzle clásico de saltos gratis",
+      "index": true,
+      "tagline": "Las ranas verdes van a la derecha y las naranjas a la izquierda. Haz que se crucen.",
+      "description": "Dos grupos de ranas se encuentran en una fila de piedras con una sola piedra libre. Nadie retrocede. Con pasos y saltos todas pueden cambiar de lado, pero basta un descuido para que todas queden atascadas.",
+      "howTo": [
+        "Toca una rana. Si puede, pasa a la piedra libre.",
+        "Una rana avanza una piedra o salta sobre exactamente una rana del otro color.",
+        "Las verdes solo van a la derecha y las naranjas solo a la izquierda."
+      ],
+      "facts": [
+        "Hay 3, 4 o 6 ranas en cada lado. La solución siempre lleva 15, 24 o 48 movimientos, ni más ni menos.",
+        "Una flecha amarilla marca las ranas que pueden moverse.",
+        "Hay dos soluciones: puedes empezar con cualquier color.",
+        "Una pista hace la jugada correcta y suma 20 segundos. Si están atascadas, vuelve a empezar."
+      ],
+      "tips": [
+        "Evita que dos ranas del mismo color queden juntas en el centro.",
+        "Tras cada paso viene una serie de saltos del otro color. Fíjate en ese ritmo.",
+        "Practica con tres ranas hasta que salga sin pensar y luego sube."
+      ],
+      "stuck": [
+        {
+          "q": "Ninguna rana puede moverse. ¿Qué hago?",
+          "a": "Se bloquearon entre ellas. Deshaz jugadas hasta que en el centro se alternen verdes y naranjas."
+        },
+        {
+          "q": "¿Hay un patrón?",
+          "a": "Sí. Con tres ranas los colores se mueven por turnos 1, 2, 3, 3, 3, 2 y 1 veces. Con más ranas el patrón solo se alarga."
+        }
+      ],
+      "shots": [
+        "Ranas verdes y naranjas sobre piedras en un estanque, con una piedra libre."
+      ],
+      "aliases": [
+        "ranas y sapos",
+        "ranas saltarinas",
+        "cruce de ranas"
+      ],
+      "seoDescription": "Las ranas verdes van a la derecha y las naranjas a la izquierda. Haz que se crucen. Una flecha amarilla marca las ranas que pueden moverse."
+    },
+    "pt": {
+      "title": "Troca dos Sapos",
+      "seoTitle": "Troca dos Sapos: puzzle clássico de saltos grátis",
+      "index": true,
+      "tagline": "Os sapos verdes vão para a direita e os laranja para a esquerda. Faça-os trocar de lado.",
+      "description": "Dois grupos de sapos se encontram em uma fila de pedras com uma só pedra livre. Ninguém volta para trás. Com passos e saltos todos podem trocar de lado, mas basta um descuido para todos ficarem presos.",
+      "howTo": [
+        "Toque em um sapo. Se puder, ele vai para a pedra livre.",
+        "Um sapo avança uma pedra ou salta sobre exatamente um sapo da outra cor.",
+        "Os verdes só vão para a direita e os laranja só para a esquerda."
+      ],
+      "facts": [
+        "São 3, 4 ou 6 sapos de cada lado. A solução sempre leva 15, 24 ou 48 movimentos, nem mais nem menos.",
+        "Uma seta amarela marca os sapos que podem se mover.",
+        "Há duas soluções: você pode começar com qualquer cor.",
+        "Uma dica faz a jogada certa e soma 20 segundos. Se estiverem presos, recomeça."
+      ],
+      "tips": [
+        "Evite deixar dois sapos da mesma cor juntos no meio.",
+        "Depois de cada passo vem uma série de saltos da outra cor. Repare nesse ritmo.",
+        "Treine com três sapos até sair sem pensar e depois aumente."
+      ],
+      "stuck": [
+        {
+          "q": "Nenhum sapo pode se mover. E agora?",
+          "a": "Eles se bloquearam. Desfaça jogadas até que verdes e laranja se alternem no meio."
+        },
+        {
+          "q": "Existe um padrão?",
+          "a": "Sim. Com três sapos as cores se movem por turnos 1, 2, 3, 3, 3, 2 e 1 vezes. Com mais sapos o padrão só fica mais longo."
+        }
+      ],
+      "shots": [
+        "Sapos verdes e laranja sobre pedras em um lago, com uma pedra livre."
+      ],
+      "aliases": [
+        "sapos saltadores",
+        "sapos e rãs",
+        "salto dos sapos"
+      ],
+      "seoDescription": "Os sapos verdes vão para a direita e os laranja para a esquerda. Faça-os trocar de lado. Uma seta amarela marca os sapos que podem se mover."
+    }
+  }
+}

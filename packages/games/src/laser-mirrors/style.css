@@ -1,0 +1,2 @@
+:root { --bg: #20243f; --panel: #393f69; --muted: #cbd0ee; }
+.sketch .turn { transition: transform 160ms; }
