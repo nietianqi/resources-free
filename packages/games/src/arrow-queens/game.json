@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 119,
+  "color": "#42305c",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Arrow Queens",
+      "seoTitle": "Arrow Queens: Free Territory Game Against the Computer",
+      "index": true,
+      "tagline": "Move a queen, shoot an arrow, burn a square. Whoever is walled in loses.",
+      "description": "The board gets smaller with every turn. Your four queens move like in chess, but after each move one of them shoots an arrow, and the square it hits is lost for good. Sooner or later somebody has no way out.",
+      "howTo": [
+        "Tap one of your queens, then the square it should go to.",
+        "Then tap the square the arrow should hit. Arrows fly like a queen moves.",
+        "Close off areas for yourself and shut the enemy queens in."
+      ],
+      "facts": [
+        "Each side has 4 queens on an 8 by 8 board.",
+        "Neither queens nor arrows may cross other queens or burnt squares.",
+        "Nothing is ever captured.",
+        "Whoever cannot move on their turn loses. A draw is impossible."
+      ],
+      "tips": [
+        "Mobility comes first. Never let a queen be trapped in the opening.",
+        "Shoot where the enemy queen wants to go, not where it stands.",
+        "Once an area is yours alone, leave it for later. Fight for the open part."
+      ],
+      "stuck": [
+        {
+          "q": "What do the numbers at the top show?",
+          "a": "How many free squares the queens of each side can reach in one move. A higher number means more freedom."
+        },
+        {
+          "q": "Can I shoot back to the square the queen came from?",
+          "a": "Yes. The queen has already left it, so the arrow may fly there and even past it."
+        }
+      ],
+      "shots": [
+        "White and black queens on a purple board with burnt squares."
+      ],
+      "aliases": [
+        "queens and arrows",
+        "territory game"
+      ],
+      "seoDescription": "Move a queen, shoot an arrow, burn a square. Whoever is walled in loses. Each side has 4 queens on an 8 by 8 board. Nothing is ever captured."
+    },
+    "zh": {
+      "title": "飞箭皇后",
+      "seoTitle": "飞箭皇后：免费在线与电脑玩领地棋",
+      "index": true,
+      "tagline": "走一步皇后，射一支箭，烧掉一格。被困住的一方输。",
+      "description": "棋盘每回合都在变小。四枚皇后走法和国际象棋一样，但走完要射一支箭，被射中的格子永远不能再用。迟早有一方会无路可走。",
+      "howTo": [
+        "点一枚自己的皇后，再点要去的格子。",
+        "然后点箭要射中的格子，箭的飞行方式和皇后一样。",
+        "为自己圈出地盘，把对方的皇后关起来。"
+      ],
+      "facts": [
+        "8×8 的棋盘，双方各 4 枚皇后。",
+        "皇后和箭都不能越过其他皇后或烧掉的格子。",
+        "全程没有吃子，棋子数量不变。",
+        "轮到自己却走不动就输，不可能和棋。"
+      ],
+      "tips": [
+        "灵活最重要，开局别让皇后被困。",
+        "箭要射对方想去的地方，而不是它现在的位置。",
+        "已经属于自己的地盘先别动，去争还开放的部分。"
+      ],
+      "stuck": [
+        {
+          "q": "上方的数字是什么？",
+          "a": "双方皇后一步能到达的空格数，数字越大越自由。"
+        },
+        {
+          "q": "可以射回皇后刚离开的格子吗？",
+          "a": "可以。皇后已经离开，箭可以射到那里，甚至越过去。"
+        }
+      ],
+      "shots": [
+        "紫色棋盘上有黑白皇后和烧掉的格子。"
+      ],
+      "aliases": [
+        "皇后射箭",
+        "领地棋"
+      ],
+      "seoDescription": "走一步皇后，射一支箭，烧掉一格。被困住的一方输。8×8 的棋盘，双方各 4 枚皇后。皇后和箭都不能越过其他皇后或烧掉的格子。全程没有吃子，棋子数量不变。轮到自己却走不动就输，不可能和棋。"
+    },
+    "ja": {
+      "title": "クイーンと矢",
+      "seoTitle": "クイーンと矢：陣取りの無料対戦ゲーム",
+      "index": true,
+      "tagline": "クイーンを動かし、矢を放ち、マスを焼く。閉じ込められたら負け。",
+      "description": "盤は毎回せまくなります。4つのクイーンはチェスと同じ動きですが、動いたあとに矢を放ち、当たったマスは二度と使えません。いつかは誰かの逃げ場がなくなります。",
+      "howTo": [
+        "自分のクイーンをタップし、行き先のマスを選びます。",
+        "続けて矢を当てるマスをタップします。矢はクイーンと同じように飛びます。",
+        "自分の陣地を囲い、相手のクイーンを閉じ込めましょう。"
+      ],
+      "facts": [
+        "8×8の盤で、クイーンは双方4つです。",
+        "クイーンも矢も、ほかのクイーンや焼けたマスを越えられません。",
+        "駒を取ることはありません。",
+        "自分の番で動けなければ負け。引き分けはありません。"
+      ],
+      "tips": [
+        "動きやすさが第一です。序盤でクイーンを閉じ込められないように。",
+        "矢は相手がいる場所ではなく、行きたい場所に放ちましょう。",
+        "自分だけの陣地は後回しに。まだ開いている場所を争いましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "上の数字は何ですか？",
+          "a": "それぞれのクイーンが1手で行ける空きマスの数です。大きいほど自由に動けます。"
+        },
+        {
+          "q": "元いたマスへ矢を放てますか？",
+          "a": "はい。クイーンはもう移動しているので、そのマスへも、その先へも飛ばせます。"
+        }
+      ],
+      "shots": [
+        "紫の盤に白と黒のクイーンと、焼けたマスがあります。"
+      ],
+      "aliases": [
+        "陣取りゲーム",
+        "クイーンゲーム"
+      ],
+      "seoDescription": "クイーンを動かし、矢を放ち、マスを焼く。閉じ込められたら負け。8×8の盤で、クイーンは双方4つです。クイーンも矢も、ほかのクイーンや焼けたマスを越えられません。駒を取ることはありません。"
+    },
+    "es": {
+      "title": "Reinas y flechas",
+      "seoTitle": "Reinas y flechas: juego de territorio gratis en línea",
+      "index": true,
+      "tagline": "Mueve una reina, dispara y quema una casilla. Pierde quien quede encerrado.",
+      "description": "El tablero se achica en cada turno. Tus cuatro reinas se mueven como en el ajedrez, pero después una dispara una flecha y la casilla alcanzada se pierde para siempre. Tarde o temprano alguien se queda sin salida.",
+      "howTo": [
+        "Toca una de tus reinas y luego la casilla de destino.",
+        "Después toca la casilla que debe alcanzar la flecha. Vuela como se mueve una reina.",
+        "Cierra zonas para ti y encierra a las reinas rivales."
+      ],
+      "facts": [
+        "Cada lado tiene 4 reinas en un tablero de 8 por 8.",
+        "Ni reinas ni flechas pueden pasar sobre otras reinas o casillas quemadas.",
+        "Nunca se captura nada.",
+        "Pierde quien no puede mover en su turno. El empate es imposible."
+      ],
+      "tips": [
+        "Lo primero es moverse bien. No dejes que atrapen una reina al principio.",
+        "Dispara adonde la reina rival quiere ir, no adonde está.",
+        "Cuando una zona ya es solo tuya, déjala para después. Lucha por la parte abierta."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué son los números de arriba?",
+          "a": "Cuántas casillas libres alcanzan en una jugada las reinas de cada lado. Más es más libertad."
+        },
+        {
+          "q": "¿Puedo disparar a la casilla de donde salió la reina?",
+          "a": "Sí. La reina ya se fue, así que la flecha puede llegar allí e incluso pasar de largo."
+        }
+      ],
+      "shots": [
+        "Reinas blancas y negras en un tablero morado con casillas quemadas."
+      ],
+      "aliases": [
+        "juego de territorio",
+        "reinas"
+      ],
+      "seoDescription": "Mueve una reina, dispara y quema una casilla. Pierde quien quede encerrado. Cada lado tiene 4 reinas en un tablero de 8 por 8. Nunca se captura nada."
+    },
+    "pt": {
+      "title": "Rainhas e flechas",
+      "seoTitle": "Rainhas e flechas: jogo de território grátis online",
+      "index": true,
+      "tagline": "Mova uma rainha, atire e queime uma casa. Perde quem ficar preso.",
+      "description": "O tabuleiro encolhe a cada turno. Suas quatro rainhas andam como no xadrez, mas depois uma delas atira uma flecha, e a casa atingida se perde para sempre. Cedo ou tarde alguém fica sem saída.",
+      "howTo": [
+        "Toque em uma das suas rainhas e depois na casa de destino.",
+        "Em seguida toque na casa que a flecha deve atingir. Ela voa como uma rainha anda.",
+        "Feche áreas para você e prenda as rainhas rivais."
+      ],
+      "facts": [
+        "Cada lado tem 4 rainhas em um tabuleiro de 8 por 8.",
+        "Rainhas e flechas não podem passar por outras rainhas nem por casas queimadas.",
+        "Nada é capturado.",
+        "Perde quem não puder andar na sua vez. Empate é impossível."
+      ],
+      "tips": [
+        "Mobilidade vem primeiro. Não deixe prenderem uma rainha na abertura.",
+        "Atire para onde a rainha rival quer ir, não onde ela está.",
+        "Quando uma área já é só sua, deixe para depois. Dispute a parte aberta."
+      ],
+      "stuck": [
+        {
+          "q": "O que são os números no topo?",
+          "a": "Quantas casas livres as rainhas de cada lado alcançam em uma jogada. Mais é mais liberdade."
+        },
+        {
+          "q": "Posso atirar na casa de onde a rainha saiu?",
+          "a": "Sim. A rainha já saiu, então a flecha pode ir até lá e até passar além."
+        }
+      ],
+      "shots": [
+        "Rainhas brancas e pretas em um tabuleiro roxo com casas queimadas."
+      ],
+      "aliases": [
+        "jogo de território",
+        "rainhas"
+      ],
+      "seoDescription": "Mova uma rainha, atire e queime uma casa. Perde quem ficar preso. Cada lado tem 4 rainhas em um tabuleiro de 8 por 8. Nada é capturado."
+    }
+  }
+}

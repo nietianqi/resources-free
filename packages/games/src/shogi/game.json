@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 98,
+  "color": "#3d3a2a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Shogi",
+      "seoTitle": "Shogi Online: Free Japanese Chess Against the Computer",
+      "index": true,
+      "tagline": "Japanese chess, where captured pieces come back on your side. Three levels, undo.",
+      "description": "Shogi looks like chess until the first capture: the piece you take joins your army and can be dropped back onto the board. Attacks never run dry, and hardly any game ends in a draw.",
+      "howTo": [
+        "Tap a piece, then a marked square. Yours point up and stand at the bottom.",
+        "Captured pieces wait below the board. Tap one, then an empty square, to drop it.",
+        "In the last three rows you may promote. Buttons ask you whether you want to."
+      ],
+      "facts": [
+        "Each side has 20 pieces on a 9 by 9 board.",
+        "Pawns, lances, knights and silvers can become golds, the bishop and rook gain king steps.",
+        "You may not have two unpromoted pawns in one column, or drop a pawn for checkmate.",
+        "After 400 moves without a winner the game is a draw."
+      ],
+      "tips": [
+        "Surround your king with golds and silvers before you attack.",
+        "A gold in hand is the best piece for the final blow. Save one.",
+        "Trade pieces when you are attacking, because every trade gives you something to drop."
+      ],
+      "stuck": [
+        {
+          "q": "How do I read the pieces?",
+          "a": "歩 pawn, 香 lance, 桂 knight, 銀 silver, 金 gold, 角 bishop, 飛 rook, 玉 king. Promoted pieces are shown in red."
+        },
+        {
+          "q": "Why is my king marked red?",
+          "a": "The king is in check. You have to move it, block the attack or take the attacker before anything else."
+        }
+      ],
+      "shots": [
+        "The starting rows of a shogi board with captured pieces above and below."
+      ],
+      "aliases": [
+        "japanese chess",
+        "shougi"
+      ],
+      "seoDescription": "Japanese chess, where captured pieces come back on your side. Three levels, undo. Each side has 20 pieces on a 9 by 9 board."
+    },
+    "zh": {
+      "title": "将棋",
+      "seoTitle": "将棋：免费在线与电脑下日本将棋",
+      "index": true,
+      "tagline": "吃掉的棋子可以变成自己的再打入。三档难度，可悔棋。",
+      "description": "将棋看起来像象棋，直到第一次吃子：被吃的棋子归你所有，之后可以重新放回棋盘。进攻不会枯竭，和棋也很少见。",
+      "howTo": [
+        "点一枚棋子，再点有标记的格子。你的棋子在下方，尖头朝上。",
+        "吃到的棋子放在棋盘下方，点它再点空格就能打入。",
+        "进入最后三行可以升变，会出现按钮让你选择。"
+      ],
+      "facts": [
+        "九乘九的棋盘，双方各 20 枚棋子。",
+        "步、香、桂、银可以升变成金的走法，角和飞升变后多了王的步法。",
+        "同一列不能有两枚未升变的步，也不能打步将死。",
+        "400 手仍未分胜负判和。"
+      ],
+      "tips": [
+        "进攻前先用金和银把王围好。",
+        "手里的金最适合最后一击，留一枚。",
+        "进攻时多换子，每次交换都会给你新的打入机会。"
+      ],
+      "stuck": [
+        {
+          "q": "棋子上的字怎么认？",
+          "a": "歩是步兵，香是香车，桂是桂马，銀、金是银将和金将，角是角行，飛是飞车，玉是王。红字表示已升变。"
+        },
+        {
+          "q": "为什么王变成红色了？",
+          "a": "说明正被将军，必须先移动王、挡住攻击或吃掉攻击的棋子，才能走别的。"
+        }
+      ],
+      "shots": [
+        "将棋盘上双方列阵，上下摆着吃到的棋子。"
+      ],
+      "aliases": [
+        "日本将棋",
+        "日本象棋"
+      ],
+      "seoDescription": "吃掉的棋子可以变成自己的再打入。三档难度，可悔棋。九乘九的棋盘，双方各 20 枚棋子。步、香、桂、银可以升变成金的走法，角和飞升变后多了王的步法。同一列不能有两枚未升变的步，也不能打步将死。400 手仍未分胜负判和。"
+    },
+    "ja": {
+      "title": "将棋",
+      "seoTitle": "将棋：無料でコンピューターと対局、強さ3段階",
+      "index": true,
+      "tagline": "登録なしですぐ指せる将棋。待ったもでき、先手・後手も選べます。",
+      "description": "ブラウザを開けばすぐに一局。強さは3段階で、覚えたての人から実戦の感覚を戻したい人まで楽しめます。待ったがあるので、読みを試しながら指せます。",
+      "howTo": [
+        "駒をタップし、印のついたマスを選びます。あなたの駒は下側です。",
+        "取った駒は盤の下に並びます。タップして空いたマスを選ぶと打てます。",
+        "敵陣の3段に入ると、成るかどうかをボタンで選べます。"
+      ],
+      "facts": [
+        "9×9の盤で、駒は双方20枚ずつです。",
+        "歩・香・桂・銀は成ると金の動き、角と飛は玉の動きが加わります。",
+        "二歩と打ち歩詰めは指せないようになっています。",
+        "400手で決着がつかなければ引き分けです。"
+      ],
+      "tips": [
+        "攻める前に、金と銀で玉を囲いましょう。",
+        "持ち駒の金はとどめに強い駒です。1枚は残しておきましょう。",
+        "攻めているときの駒交換は、打つ駒が増えるので有利になりやすいです。"
+      ],
+      "stuck": [
+        {
+          "q": "玉が赤くなりました。なぜですか？",
+          "a": "王手がかかっています。玉を逃がす、間に駒を入れる、相手の駒を取る、のどれかが必要です。"
+        },
+        {
+          "q": "後手で指せますか？",
+          "a": "盤の下の「あなたが先手」を「コンピューターが先手」に変えると、後手で新しい対局が始まります。"
+        }
+      ],
+      "shots": [
+        "将棋盤に両軍の駒が並び、上下に持ち駒があります。"
+      ],
+      "aliases": [
+        "しょうぎ",
+        "将棋 対局",
+        "本将棋"
+      ],
+      "seoDescription": "登録なしですぐ指せる将棋。待ったもでき、先手・後手も選べます。9×9の盤で、駒は双方20枚ずつです。歩・香・桂・銀は成ると金の動き、角と飛は玉の動きが加わります。二歩と打ち歩詰めは指せないようになっています。"
+    },
+    "es": {
+      "title": "Shogi",
+      "seoTitle": "Shogi en línea: ajedrez japonés gratis contra la computadora",
+      "index": true,
+      "tagline": "Ajedrez japonés: las piezas capturadas vuelven de tu lado. Tres niveles y deshacer.",
+      "description": "El shogi parece ajedrez hasta la primera captura: la pieza que tomas se une a tu ejército y puede volver al tablero. Los ataques no se agotan y casi ninguna partida acaba en empate.",
+      "howTo": [
+        "Toca una pieza y luego una casilla marcada. Las tuyas están abajo y apuntan hacia arriba.",
+        "Las capturadas esperan bajo el tablero. Toca una y luego una casilla vacía para colocarla.",
+        "En las tres últimas filas puedes promover. Unos botones te lo preguntan."
+      ],
+      "facts": [
+        "Cada bando tiene 20 piezas en un tablero de 9 por 9.",
+        "Peones, lanzas, caballos y platas pasan a mover como oros; alfil y torre ganan pasos de rey.",
+        "No puedes tener dos peones sin promover en una columna ni dar mate colocando un peón.",
+        "Tras 400 jugadas sin ganador, hay empate."
+      ],
+      "tips": [
+        "Rodea a tu rey con oros y platas antes de atacar.",
+        "Un oro en la mano es la mejor pieza para rematar. Guarda uno.",
+        "Cambia piezas cuando ataques: cada cambio te da algo que colocar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo leo las piezas?",
+          "a": "歩 peón, 香 lanza, 桂 caballo, 銀 plata, 金 oro, 角 alfil, 飛 torre, 玉 rey. Las promovidas aparecen en rojo."
+        },
+        {
+          "q": "¿Por qué mi rey está en rojo?",
+          "a": "Está en jaque. Antes de nada tienes que moverlo, tapar el ataque o capturar la pieza que ataca."
+        }
+      ],
+      "shots": [
+        "Filas iniciales de un tablero de shogi con piezas capturadas arriba y abajo."
+      ],
+      "aliases": [
+        "ajedrez japonés",
+        "shougi"
+      ],
+      "seoDescription": "Ajedrez japonés: las piezas capturadas vuelven de tu lado. Tres niveles y deshacer. Cada bando tiene 20 piezas en un tablero de 9 por 9."
+    },
+    "pt": {
+      "title": "Shogi",
+      "seoTitle": "Shogi online: xadrez japonês grátis contra o computador",
+      "index": true,
+      "tagline": "Xadrez japonês: as peças capturadas voltam do seu lado. Três níveis e desfazer.",
+      "description": "O shogi parece xadrez até a primeira captura: a peça que você toma entra no seu exército e pode voltar ao tabuleiro. Os ataques nunca secam e quase nenhuma partida termina empatada.",
+      "howTo": [
+        "Toque em uma peça e depois em uma casa marcada. As suas ficam embaixo e apontam para cima.",
+        "As capturadas esperam abaixo do tabuleiro. Toque em uma e depois em uma casa vazia para colocá-la.",
+        "Nas três últimas fileiras você pode promover. Botões perguntam se você quer."
+      ],
+      "facts": [
+        "Cada lado tem 20 peças em um tabuleiro de 9 por 9.",
+        "Peões, lanças, cavalos e pratas passam a andar como ouros; bispo e torre ganham passos de rei.",
+        "Não pode haver dois peões não promovidos na mesma coluna nem mate colocando um peão.",
+        "Após 400 jogadas sem vencedor, há empate."
+      ],
+      "tips": [
+        "Cerque seu rei com ouros e pratas antes de atacar.",
+        "Um ouro na mão é a melhor peça para o golpe final. Guarde um.",
+        "Troque peças quando estiver atacando: cada troca dá algo para colocar."
+      ],
+      "stuck": [
+        {
+          "q": "Como leio as peças?",
+          "a": "歩 peão, 香 lança, 桂 cavalo, 銀 prata, 金 ouro, 角 bispo, 飛 torre, 玉 rei. As promovidas aparecem em vermelho."
+        },
+        {
+          "q": "Por que meu rei está vermelho?",
+          "a": "Ele está em xeque. Antes de tudo, mova o rei, bloqueie o ataque ou capture a peça que ataca."
+        }
+      ],
+      "shots": [
+        "Fileiras iniciais de um tabuleiro de shogi com peças capturadas acima e abaixo."
+      ],
+      "aliases": [
+        "xadrez japonês",
+        "shougi"
+      ],
+      "seoDescription": "Xadrez japonês: as peças capturadas voltam do seu lado. Três níveis e desfazer. Cada lado tem 20 peças em um tabuleiro de 9 por 9."
+    }
+  }
+}

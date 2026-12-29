@@ -1,0 +1,2 @@
+:root { --bg: #42305c; --panel: #604783; --muted: #dccdf0; --sq: #ece3f7; --sq2: #b9a3d6; --a: #fff; --a2: #9c8cb0; --b: #221433; --b2: #000; }
+.duel i { font-size: calc(var(--u) * 0.6); } .duel .burnt { background: #2e2140; } .duel .burnt i { width: 58%; height: 58%; background: radial-gradient(circle, #ff9a3c 0 22%, #c2451b 40%, #0000 72%); }

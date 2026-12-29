@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 117,
+  "color": "#5b3d1c",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Surakarta",
+      "seoTitle": "Surakarta: Free Indonesian Board Game vs Computer",
+      "index": true,
+      "tagline": "Race around the loops to capture. A board game from Java like no other.",
+      "description": "Moving is simple, capturing is spectacular: a piece leaves the board on one side, sweeps around a loop and strikes from a direction nobody expected.",
+      "howTo": [
+        "Tap a piece, then a free point next to it, also diagonally.",
+        "To capture, a piece runs along a colored line and through at least one loop.",
+        "The way to the enemy piece must be completely free."
+      ],
+      "facts": [
+        "Each side has 12 pieces on a board of 6 by 6 points.",
+        "Whoever takes all enemy pieces wins.",
+        "A piece can go around several loops, but a straight capture without a loop is not allowed.",
+        "After 60 moves without a capture, whoever has more pieces wins."
+      ],
+      "tips": [
+        "Follow both colored lines with your eyes before each move. The danger comes from outside.",
+        "The four corner points lie on no loop. Pieces there are safe but useless.",
+        "Clear a line only when your piece can use it first."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not take the piece next to me?",
+          "a": "Captures always need a loop. A neighbour can be taken only if a free track leads around a loop to it."
+        },
+        {
+          "q": "How do I see possible captures?",
+          "a": "Tap a piece: every place it can go lights up, captured pieces included."
+        }
+      ],
+      "shots": [
+        "A board with two colored rings and loops at the corners."
+      ],
+      "aliases": [
+        "indonesian board game",
+        "loop game",
+        "permainan"
+      ],
+      "seoDescription": "Race around the loops to capture. A board game from Java like no other. Each side has 12 pieces on a board of 6 by 6 points."
+    },
+    "zh": {
+      "title": "苏腊卡尔塔棋",
+      "seoTitle": "苏腊卡尔塔棋：免费在线玩印尼绕圈棋",
+      "index": true,
+      "tagline": "绕过弧线才能吃子，来自爪哇岛的独特棋类。",
+      "description": "走棋很简单，吃子却很精彩：棋子从一边冲出棋盘，绕过弧线，从意想不到的方向杀回来。",
+      "howTo": [
+        "点一枚棋子，再点相邻的空点，斜着也可以。",
+        "吃子时，棋子要沿彩色线走，并至少经过一段弧线。",
+        "到对方棋子之间的路必须完全畅通。"
+      ],
+      "facts": [
+        "棋盘有 6×6 个点，双方各 12 枚棋子。",
+        "吃光对方棋子就获胜。",
+        "可以连绕几段弧线，但不经过弧线的直线吃子不允许。",
+        "60 步没有吃子时，棋子多的一方获胜。"
+      ],
+      "tips": [
+        "每步之前先沿两条彩线看一圈，危险来自外面。",
+        "四个角上的点不在任何环线上，安全但没有用处。",
+        "只有自己能先用上时，才把线路让开。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么不能吃旁边的棋子？",
+          "a": "吃子必须经过弧线。相邻的棋子也要有一条绕过弧线的通路才能吃。"
+        },
+        {
+          "q": "怎样看出能吃哪些？",
+          "a": "点一枚棋子，它能去的地方都会亮起来，包括能吃的棋子。"
+        }
+      ],
+      "shots": [
+        "有两条彩色环线、四角带弧线的棋盘。"
+      ],
+      "aliases": [
+        "印尼棋",
+        "绕圈棋",
+        "苏腊棋"
+      ],
+      "seoDescription": "绕过弧线才能吃子，来自爪哇岛的独特棋类。棋盘有 6×6 个点，双方各 12 枚棋子。吃光对方棋子就获胜。可以连绕几段弧线，但不经过弧线的直线吃子不允许。60 步没有吃子时，棋子多的一方获胜。"
+    },
+    "ja": {
+      "title": "スラカルタ",
+      "seoTitle": "スラカルタ：インドネシアの盤ゲームを無料で対戦",
+      "index": true,
+      "tagline": "輪をぐるりと回って取る。ジャワ島生まれの個性的なゲーム。",
+      "description": "動きは簡単、取り方は豪快です。駒が盤の外へ飛び出し、輪を回って、思いがけない方向から襲いかかります。",
+      "howTo": [
+        "駒をタップし、隣の空いた点を選びます。斜めにも動けます。",
+        "取るときは色のついた線を進み、必ず輪を1つ以上通ります。",
+        "相手の駒までの道は、完全に空いていなければなりません。"
+      ],
+      "facts": [
+        "6×6の点の盤に、駒は双方12個です。",
+        "相手の駒をすべて取れば勝ちです。",
+        "輪はいくつ通ってもかまいませんが、輪を通らずに取ることはできません。",
+        "60手のあいだ取り合いがなければ、駒の多いほうが勝ちです。"
+      ],
+      "tips": [
+        "動かす前に2色の線を目でたどりましょう。危険は外から来ます。",
+        "四隅の点はどの輪にもつながりません。安全ですが働きません。",
+        "線を空けるのは、自分が先に使えるときだけにしましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "隣の駒を取れないのはなぜですか？",
+          "a": "取るには必ず輪を通ります。隣の駒でも、輪を回ってたどり着く道が空いているときだけ取れます。"
+        },
+        {
+          "q": "取れる駒はどう見分けますか？",
+          "a": "駒をタップすると、行ける場所がすべて光ります。取れる相手の駒も光ります。"
+        }
+      ],
+      "shots": [
+        "2色の輪と、四隅のループがある盤です。"
+      ],
+      "aliases": [
+        "インドネシアの将棋",
+        "ループゲーム"
+      ],
+      "seoDescription": "輪をぐるりと回って取る。ジャワ島生まれの個性的なゲーム。6×6の点の盤に、駒は双方12個です。相手の駒をすべて取れば勝ちです。輪はいくつ通ってもかまいませんが、輪を通らずに取ることはできません。"
+    },
+    "es": {
+      "title": "Surakarta",
+      "seoTitle": "Surakarta: juego de mesa de Indonesia, gratis en línea",
+      "index": true,
+      "tagline": "Captura dando la vuelta a los lazos. Un juego de Java sin igual.",
+      "description": "Mover es fácil, capturar es espectacular: una pieza sale del tablero por un lado, recorre un lazo y golpea desde donde nadie la esperaba.",
+      "howTo": [
+        "Toca una pieza y luego un punto libre vecino, también en diagonal.",
+        "Para capturar, la pieza corre por una línea de color y pasa por al menos un lazo.",
+        "El camino hasta la pieza rival debe estar completamente libre."
+      ],
+      "facts": [
+        "Cada lado tiene 12 piezas en un tablero de 6 por 6 puntos.",
+        "Gana quien captura todas las piezas rivales.",
+        "Se pueden recorrer varios lazos, pero no vale capturar en recto sin pasar por ninguno.",
+        "Tras 60 jugadas sin capturas gana quien tenga más piezas."
+      ],
+      "tips": [
+        "Recorre con la vista las dos líneas de color antes de mover. El peligro viene de fuera.",
+        "Los cuatro puntos de las esquinas no están en ningún lazo: seguros, pero inútiles.",
+        "Despeja una línea solo si tu pieza puede usarla primero."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo capturar la pieza de al lado?",
+          "a": "Toda captura necesita un lazo. A una vecina solo la alcanzas si un camino libre da la vuelta hasta ella."
+        },
+        {
+          "q": "¿Cómo veo las capturas posibles?",
+          "a": "Toca una pieza: se ilumina todo lugar adonde puede ir, incluidas las piezas que captura."
+        }
+      ],
+      "shots": [
+        "Un tablero con dos anillos de color y lazos en las esquinas."
+      ],
+      "aliases": [
+        "juego de indonesia",
+        "juego de lazos"
+      ],
+      "seoDescription": "Captura dando la vuelta a los lazos. Un juego de Java sin igual. Cada lado tiene 12 piezas en un tablero de 6 por 6 puntos."
+    },
+    "pt": {
+      "title": "Surakarta",
+      "seoTitle": "Surakarta: jogo de tabuleiro da Indonésia, grátis online",
+      "index": true,
+      "tagline": "Capture dando a volta nos laços. Um jogo de Java sem igual.",
+      "description": "Mover é simples, capturar é espetacular: a peça sai do tabuleiro por um lado, percorre um laço e ataca de onde ninguém esperava.",
+      "howTo": [
+        "Toque em uma peça e depois em um ponto livre vizinho, também na diagonal.",
+        "Para capturar, a peça corre por uma linha colorida e passa por pelo menos um laço.",
+        "O caminho até a peça rival precisa estar totalmente livre."
+      ],
+      "facts": [
+        "Cada lado tem 12 peças em um tabuleiro de 6 por 6 pontos.",
+        "Vence quem capturar todas as peças rivais.",
+        "Dá para percorrer vários laços, mas não vale capturar reto sem passar por nenhum.",
+        "Após 60 jogadas sem captura vence quem tiver mais peças."
+      ],
+      "tips": [
+        "Siga com os olhos as duas linhas coloridas antes de jogar. O perigo vem de fora.",
+        "Os quatro pontos dos cantos não estão em nenhum laço: seguros, mas inúteis.",
+        "Abra uma linha só quando a sua peça puder usá-la primeiro."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso capturar a peça ao lado?",
+          "a": "Toda captura precisa de um laço. Uma vizinha só pode ser tomada se um caminho livre der a volta até ela."
+        },
+        {
+          "q": "Como vejo as capturas possíveis?",
+          "a": "Toque em uma peça: todo lugar aonde ela pode ir se ilumina, inclusive as peças que captura."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro com dois anéis coloridos e laços nos cantos."
+      ],
+      "aliases": [
+        "jogo da indonésia",
+        "jogo de laços"
+      ],
+      "seoDescription": "Capture dando a volta nos laços. Um jogo de Java sem igual. Cada lado tem 12 peças em um tabuleiro de 6 por 6 pontos."
+    }
+  }
+}

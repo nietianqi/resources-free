@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 101,
+  "color": "#3c2f28",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "International Draughts",
+      "seoTitle": "International Draughts 10x10: Play Free Online",
+      "index": true,
+      "tagline": "Draughts on 100 squares with flying kings and long captures.",
+      "description": "This is the draughts of world championships. The board is bigger than in checkers, men capture backwards too, and a king sweeps across the whole diagonal.",
+      "howTo": [
+        "Tap a ringed man, then the square it should go to.",
+        "Jump over an enemy piece next to you if the square behind it is free. In longer captures tap each landing square, or just the last one.",
+        "A man that ends its move on the far row becomes a king and flies along open diagonals."
+      ],
+      "facts": [
+        "Each side starts with 20 men on a 10 by 10 board.",
+        "Captures are compulsory, and you have to choose the one that takes the most pieces.",
+        "Men move only forward but may capture backwards.",
+        "After 50 king moves in a row without a capture or a man moving, the game is a draw."
+      ],
+      "tips": [
+        "Count before you move: because captures are forced, a sacrifice can open the way for three.",
+        "Keep your back row filled for as long as you can.",
+        "Hold the middle. Men on the edge have only one way to go."
+      ],
+      "stuck": [
+        {
+          "q": "Why can only this piece move?",
+          "a": "There is a capture, and the longest one must be played. Only pieces that can start it are ringed."
+        },
+        {
+          "q": "How is this different from checkers?",
+          "a": "The board has 100 squares, men capture backwards, kings fly over any distance and the longest capture is compulsory."
+        }
+      ],
+      "shots": [
+        "A large board with light and dark men facing each other."
+      ],
+      "aliases": [
+        "polish draughts",
+        "10x10 checkers",
+        "continental draughts"
+      ],
+      "seoDescription": "Draughts on 100 squares with flying kings and long captures. Each side starts with 20 men on a 10 by 10 board. Men move only forward but may capture backwards."
+    },
+    "zh": {
+      "title": "国际跳棋",
+      "seoTitle": "国际跳棋 100 格：免费在线与电脑对战",
+      "index": true,
+      "tagline": "一百格的大棋盘，王可以远距离飞行，一次能吃好几子。",
+      "description": "世界锦标赛使用的就是这种跳棋。棋盘比西洋跳棋更大，兵也能向后吃，王可以沿整条斜线移动。",
+      "howTo": [
+        "点一枚有圈的棋子，再点要去的格子。",
+        "相邻的对方棋子后面有空格，就可以跳过去吃掉。连跳时逐格点，或直接点最后一格。",
+        "兵停在对方底线就升为王，可以沿斜线远距离移动。"
+      ],
+      "facts": [
+        "10×10 的棋盘，双方各 20 枚棋子。",
+        "能吃必须吃，而且要选吃得最多的走法。",
+        "兵只能向前走，但可以向后吃。",
+        "连续 50 步只有王在动且没有吃子，判和。"
+      ],
+      "tips": [
+        "先算再走：因为必须吃子，弃一子可能换来三子。",
+        "底线尽量守久一点。",
+        "占住中间，边上的棋子只有一个方向。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么只能动这一枚？",
+          "a": "因为有子可吃，而且必须选择吃得最多的走法，只有能开始这步的棋子才有圈。"
+        },
+        {
+          "q": "和西洋跳棋有什么不同？",
+          "a": "棋盘有 100 格，兵能向后吃，王可以飞越任意距离，并且必须选择吃子最多的走法。"
+        }
+      ],
+      "shots": [
+        "大棋盘上浅色和深色棋子相对而立。"
+      ],
+      "aliases": [
+        "百格跳棋",
+        "波兰跳棋"
+      ],
+      "seoDescription": "一百格的大棋盘，王可以远距离飞行，一次能吃好几子。10×10 的棋盘，双方各 20 枚棋子。能吃必须吃，而且要选吃得最多的走法。兵只能向前走，但可以向后吃。连续 50 步只有王在动且没有吃子，判和。"
+    },
+    "ja": {
+      "title": "国際ドラフツ",
+      "seoTitle": "国際ドラフツ（10×10）：無料でコンピューターと対戦",
+      "index": true,
+      "tagline": "100マスの盤と遠くまで飛ぶキング。まとめて取る爽快なドラフツ。",
+      "description": "世界選手権で使われるルールのドラフツです。チェッカーより盤が広く、普通の駒も後ろ向きに取れ、キングは斜めの線をどこまでも進みます。",
+      "howTo": [
+        "輪のついた駒をタップし、行き先のマスを選びます。",
+        "隣の相手の駒の先が空いていれば飛び越えて取れます。連続のときは順にタップするか、最後のマスを選びます。",
+        "いちばん奥の段で止まった駒はキングになり、斜めに遠くまで動けます。"
+      ],
+      "facts": [
+        "10×10の盤に、駒は双方20個です。",
+        "取れるときは必ず取り、いちばん多く取れる手を選ばなければなりません。",
+        "普通の駒は前にしか進めませんが、後ろにも取れます。",
+        "取り合いも普通の駒の動きもないまま50手続くと引き分けです。"
+      ],
+      "tips": [
+        "取る手は強制です。1個捨てて3個取る手を探しましょう。",
+        "自分の最下段はできるだけ長く守りましょう。",
+        "中央を保ちましょう。端の駒は進む道が1つしかありません。"
+      ],
+      "stuck": [
+        {
+          "q": "この駒しか動かせないのはなぜですか？",
+          "a": "取れる手があり、いちばん多く取れる手が強制だからです。始められる駒だけに輪がつきます。"
+        },
+        {
+          "q": "チェッカーとの違いは何ですか？",
+          "a": "盤が100マスで、普通の駒も後ろに取れます。キングは距離に関係なく動け、最も多く取る手が強制です。"
+        }
+      ],
+      "shots": [
+        "広い盤の上で明るい駒と暗い駒が向かい合っています。"
+      ],
+      "aliases": [
+        "インターナショナルドラフツ",
+        "10×10チェッカー"
+      ],
+      "seoDescription": "100マスの盤と遠くまで飛ぶキング。まとめて取る爽快なドラフツ。10×10の盤に、駒は双方20個です。取れるときは必ず取り、いちばん多く取れる手を選ばなければなりません。普通の駒は前にしか進めませんが、後ろにも取れます。"
+    },
+    "es": {
+      "title": "Damas internacionales",
+      "seoTitle": "Damas internacionales 10x10: juega gratis en línea",
+      "index": true,
+      "tagline": "Damas en 100 casillas, con damas voladoras y capturas largas.",
+      "description": "Son las damas de los campeonatos mundiales. El tablero es mayor, los peones también capturan hacia atrás y la dama recorre toda la diagonal.",
+      "howTo": [
+        "Toca un peón con aro y luego la casilla de destino.",
+        "Salta sobre una pieza rival vecina si detrás hay una casilla libre. En capturas largas toca cada casilla o solo la última.",
+        "El peón que termina en la última fila se convierte en dama y vuela por las diagonales abiertas."
+      ],
+      "facts": [
+        "Cada lado empieza con 20 peones en un tablero de 10 por 10.",
+        "Capturar es obligatorio, y hay que elegir la captura que toma más piezas.",
+        "Los peones solo avanzan, pero pueden capturar hacia atrás.",
+        "Tras 50 jugadas de dama seguidas sin capturas ni avances de peón, hay empate."
+      ],
+      "tips": [
+        "Cuenta antes de mover: como capturar es obligatorio, un sacrificio puede abrir una triple.",
+        "Mantén ocupada tu última fila todo lo que puedas.",
+        "Domina el centro. Las piezas del borde solo tienen una salida."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué solo puedo mover esta pieza?",
+          "a": "Hay una captura y se debe jugar la más larga. Solo tienen aro las piezas que pueden iniciarla."
+        },
+        {
+          "q": "¿En qué se diferencia de las damas comunes?",
+          "a": "El tablero tiene 100 casillas, los peones capturan hacia atrás, las damas vuelan cualquier distancia y la captura mayor es obligatoria."
+        }
+      ],
+      "shots": [
+        "Un tablero grande con peones claros y oscuros enfrentados."
+      ],
+      "aliases": [
+        "damas polacas",
+        "damas 10x10"
+      ],
+      "seoDescription": "Damas en 100 casillas, con damas voladoras y capturas largas. Cada lado empieza con 20 peones en un tablero de 10 por 10."
+    },
+    "pt": {
+      "title": "Damas internacionais",
+      "seoTitle": "Damas internacionais 10x10: jogue grátis online",
+      "index": true,
+      "tagline": "Damas em 100 casas, com damas voadoras e capturas longas.",
+      "description": "São as damas dos campeonatos mundiais. O tabuleiro é maior, as pedras também capturam para trás e a dama percorre a diagonal inteira.",
+      "howTo": [
+        "Toque em uma pedra com anel e depois na casa de destino.",
+        "Pule sobre uma peça rival vizinha se houver casa livre atrás. Em capturas longas toque em cada casa ou só na última.",
+        "A pedra que termina na última fileira vira dama e voa pelas diagonais abertas."
+      ],
+      "facts": [
+        "Cada lado começa com 20 pedras em um tabuleiro de 10 por 10.",
+        "Capturar é obrigatório, e é preciso escolher a captura que toma mais peças.",
+        "As pedras só avançam, mas podem capturar para trás.",
+        "Após 50 jogadas de dama seguidas sem captura nem avanço de pedra, há empate."
+      ],
+      "tips": [
+        "Conte antes de jogar: como capturar é obrigatório, um sacrifício pode abrir uma tripla.",
+        "Mantenha sua última fileira ocupada o máximo que puder.",
+        "Segure o centro. As peças da borda só têm uma saída."
+      ],
+      "stuck": [
+        {
+          "q": "Por que só posso mover esta peça?",
+          "a": "Há uma captura e a mais longa precisa ser jogada. Só têm anel as peças que podem iniciá-la."
+        },
+        {
+          "q": "Qual a diferença para as damas comuns?",
+          "a": "O tabuleiro tem 100 casas, as pedras capturam para trás, as damas voam qualquer distância e a maior captura é obrigatória."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro grande com pedras claras e escuras frente a frente."
+      ],
+      "aliases": [
+        "damas polonesas",
+        "damas 10x10"
+      ],
+      "seoDescription": "Damas em 100 casas, com damas voadoras e capturas longas. Cada lado começa com 20 pedras em um tabuleiro de 10 por 10."
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 104,
+  "color": "#27384a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Hex",
+      "seoTitle": "Hex Board Game: Play Free Online Against the Computer",
+      "index": true,
+      "tagline": "Join your two edges with one unbroken chain. A draw is impossible.",
+      "description": "Hex has one rule and no luck. You join top and bottom, the computer joins left and right, and one of you must succeed. The filled board always contains exactly one winning chain.",
+      "howTo": [
+        "Tap any free hexagon to place a yellow stone.",
+        "Join the yellow edges at the top and bottom with a chain of touching stones.",
+        "Stop the computer from joining the blue edges on the left and right."
+      ],
+      "facts": [
+        "The board has 8 by 8 hexagons.",
+        "Stones are never moved or taken off.",
+        "There are no draws: when one side is cut off, the other is joined.",
+        "Your stones count as linked when they share an edge."
+      ],
+      "tips": [
+        "Two stones with two free hexagons between them are as good as joined. If one is blocked, take the other.",
+        "Block from a distance. A stone right in front of the chain only slows it down.",
+        "The middle is the strongest first move."
+      ],
+      "stuck": [
+        {
+          "q": "Why is a draw impossible?",
+          "a": "Whatever cuts yellow off from one edge to the other is itself a blue chain across the board, and the other way round."
+        },
+        {
+          "q": "Going first feels too easy. What can I do?",
+          "a": "Let the computer start in the menu below the board, or raise the level. Going second is clearly harder."
+        }
+      ],
+      "shots": [
+        "A slanted board of hexagons with yellow and blue stones."
+      ],
+      "aliases": [
+        "hex",
+        "hexagon game",
+        "connection game"
+      ],
+      "seoDescription": "Join your two edges with one unbroken chain. A draw is impossible. The board has 8 by 8 hexagons. Stones are never moved or taken off."
+    },
+    "zh": {
+      "title": "六贯棋",
+      "seoTitle": "六贯棋（Hex）：免费在线与电脑对战",
+      "index": true,
+      "tagline": "用一条不断的链连接自己的两边，绝不会和棋。",
+      "description": "六贯棋只有一条规则，没有运气成分。你连接上下，电脑连接左右，两者必有一个成功，而且只有一个。",
+      "howTo": [
+        "点任意空的六边形，放下黄色棋子。",
+        "用相连的棋子把上下两条黄边连起来。",
+        "同时阻止电脑连通左右两条蓝边。"
+      ],
+      "facts": [
+        "棋盘是 8×8 的六边形。",
+        "棋子放下后不移动，也不会被拿走。",
+        "不存在和棋：一方被切断，另一方必然连通。",
+        "两枚棋子共用一条边就算相连。"
+      ],
+      "tips": [
+        "两枚棋子之间有两个空格，就等于已经连上：一个被堵就下另一个。",
+        "拦截要留距离，贴着堵只能拖慢对方。",
+        "第一手下在中间最强。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么不会和棋？",
+          "a": "能把黄色上下切断的，本身就是一条横贯棋盘的蓝色链，反过来也一样。"
+        },
+        {
+          "q": "先走太容易了，怎么办？",
+          "a": "在棋盘下方选择“电脑先走”，或者提高难度。后走明显更难。"
+        }
+      ],
+      "shots": [
+        "倾斜的六边形棋盘，上面有黄棋和蓝棋。"
+      ],
+      "aliases": [
+        "Hex棋",
+        "海克斯棋",
+        "六角连线"
+      ],
+      "seoDescription": "用一条不断的链连接自己的两边，绝不会和棋。棋盘是 8×8 的六边形。棋子放下后不移动，也不会被拿走。不存在和棋：一方被切断，另一方必然连通。两枚棋子共用一条边就算相连。"
+    },
+    "ja": {
+      "title": "ヘックス",
+      "seoTitle": "ヘックス：無料でコンピューターと対戦する連結ゲーム",
+      "index": true,
+      "tagline": "自分の2辺を1本の鎖でつなげば勝ち。引き分けはありません。",
+      "description": "ルールは1つだけで、運の要素はありません。あなたは上下を、コンピューターは左右をつなぎます。必ずどちらか一方だけが成功します。",
+      "howTo": [
+        "空いている六角形をタップして黄色の石を置きます。",
+        "触れ合う石の鎖で、上と下の黄色い辺をつなぎます。",
+        "同時に、左右の青い辺をつながせないようにします。"
+      ],
+      "facts": [
+        "盤は8×8の六角形です。",
+        "置いた石は動かず、取られることもありません。",
+        "片方が断たれればもう片方がつながるので、引き分けはありません。",
+        "辺を共有する石どうしがつながります。"
+      ],
+      "tips": [
+        "空きが2つ間にある2つの石は、もうつながったも同然です。片方をふさがれたら、もう片方に置きます。",
+        "止めるときは少し離れて。目の前に置いても遅らせるだけです。",
+        "最初の1手は中央がいちばん強力です。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜ引き分けがないのですか？",
+          "a": "黄色を上下に断ち切るものは、盤を横切る青い鎖そのものだからです。逆も同じです。"
+        },
+        {
+          "q": "先手だと簡単すぎます。",
+          "a": "盤の下で「コンピューターが先手」を選ぶか、強さを上げてください。後手は明らかに難しくなります。"
+        }
+      ],
+      "shots": [
+        "斜めに並んだ六角形の盤に、黄色と青の石があります。"
+      ],
+      "aliases": [
+        "Hex",
+        "六角形ゲーム"
+      ],
+      "seoDescription": "自分の2辺を1本の鎖でつなげば勝ち。引き分けはありません。盤は8×8の六角形です。置いた石は動かず、取られることもありません。片方が断たれればもう片方がつながるので、引き分けはありません。"
+    },
+    "es": {
+      "title": "Hex",
+      "seoTitle": "Hex: juego de conexión gratis contra la computadora",
+      "index": true,
+      "tagline": "Une tus dos bordes con una cadena sin cortes. El empate es imposible.",
+      "description": "Hex tiene una regla y nada de suerte. Tú unes arriba y abajo, la computadora izquierda y derecha, y uno de los dos siempre lo consigue. Nunca los dos.",
+      "howTo": [
+        "Toca un hexágono libre para poner una piedra amarilla.",
+        "Une los bordes amarillos de arriba y abajo con piedras que se toquen.",
+        "Impide que la computadora una los bordes azules de los lados."
+      ],
+      "facts": [
+        "El tablero tiene 8 por 8 hexágonos.",
+        "Las piedras no se mueven ni se retiran.",
+        "No hay empates: si un lado queda cortado, el otro está unido.",
+        "Dos piedras están unidas cuando comparten un lado."
+      ],
+      "tips": [
+        "Dos piedras con dos hexágonos libres entre ellas ya están casi unidas: si tapan uno, juega el otro.",
+        "Bloquea a distancia. Una piedra pegada a la cadena solo la frena.",
+        "El centro es la primera jugada más fuerte."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puede haber empate?",
+          "a": "Lo que corta a las amarillas de un borde a otro es, en sí, una cadena azul que cruza el tablero, y al revés."
+        },
+        {
+          "q": "Empezar es demasiado fácil. ¿Qué hago?",
+          "a": "Deja que empiece la computadora en el menú bajo el tablero o sube el nivel. Jugar segundo es claramente más difícil."
+        }
+      ],
+      "shots": [
+        "Un tablero inclinado de hexágonos con piedras amarillas y azules."
+      ],
+      "aliases": [
+        "hex",
+        "juego de hexágonos"
+      ],
+      "seoDescription": "Une tus dos bordes con una cadena sin cortes. El empate es imposible. El tablero tiene 8 por 8 hexágonos. Las piedras no se mueven ni se retiran."
+    },
+    "pt": {
+      "title": "Hex",
+      "seoTitle": "Hex: jogo de conexão grátis contra o computador",
+      "index": true,
+      "tagline": "Una suas duas bordas com uma corrente sem cortes. Empate é impossível.",
+      "description": "O Hex tem uma regra e nenhuma sorte. Você une cima e baixo, o computador une esquerda e direita, e um dos dois sempre consegue. Nunca os dois.",
+      "howTo": [
+        "Toque em um hexágono livre para pôr uma pedra amarela.",
+        "Una as bordas amarelas de cima e de baixo com pedras que se toquem.",
+        "Impeça o computador de unir as bordas azuis dos lados."
+      ],
+      "facts": [
+        "O tabuleiro tem 8 por 8 hexágonos.",
+        "As pedras não se movem nem são retiradas.",
+        "Não há empates: se um lado é cortado, o outro está unido.",
+        "Duas pedras estão unidas quando dividem um lado."
+      ],
+      "tips": [
+        "Duas pedras com dois hexágonos livres entre elas já estão quase unidas: se tamparem um, jogue o outro.",
+        "Bloqueie à distância. Uma pedra colada à corrente só a atrasa.",
+        "O centro é a primeira jogada mais forte."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não pode haver empate?",
+          "a": "O que corta as amarelas de uma borda à outra é, em si, uma corrente azul que cruza o tabuleiro, e vice-versa."
+        },
+        {
+          "q": "Começar é fácil demais. O que faço?",
+          "a": "Deixe o computador começar no menu abaixo do tabuleiro ou aumente o nível. Jogar em segundo é bem mais difícil."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro inclinado de hexágonos com pedras amarelas e azuis."
+      ],
+      "aliases": [
+        "hex",
+        "jogo de hexágonos"
+      ],
+      "seoDescription": "Una suas duas bordas com uma corrente sem cortes. Empate é impossível. O tabuleiro tem 8 por 8 hexágonos. As pedras não se movem nem são retiradas."
+    }
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 116,
+  "color": "#2f3a4f",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Lines of Action",
+      "seoTitle": "Lines of Action: Free Connection Game vs Computer",
+      "index": true,
+      "tagline": "Bring all your scattered pieces together into one group.",
+      "description": "Most board games are about taking apart what the other side has built. Here you gather. And how far a piece may go depends on how crowded its line is, so every move changes the options of all the others.",
+      "howTo": [
+        "Tap a piece, then one of the marked squares.",
+        "A piece moves exactly as many squares as there are pieces on that whole line, of both colors.",
+        "Jump over your own pieces if you like, but not over the enemy's. Landing on one captures it."
+      ],
+      "facts": [
+        "Each side has 12 pieces on two opposite edges of the 8 by 8 board.",
+        "Pieces touching at a corner count as connected too.",
+        "If one move joins both sides, the side that moved wins.",
+        "After 200 moves without a winner the game is a draw."
+      ],
+      "tips": [
+        "Head for the middle. From there every piece can be joined.",
+        "Think twice before capturing. Fewer enemy pieces are easier to bring together.",
+        "Use your pieces as a wall: the enemy cannot jump over them."
+      ],
+      "stuck": [
+        {
+          "q": "What do the numbers at the top show?",
+          "a": "Into how many separate groups the pieces of each side are split. Whoever reaches one wins."
+        },
+        {
+          "q": "Why does my piece go three squares and not one?",
+          "a": "Because three pieces stand on that row, column or diagonal, itself included. The count may differ in every direction."
+        }
+      ],
+      "shots": [
+        "Light and dark pieces along the edges of a checked board."
+      ],
+      "aliases": [
+        "loa",
+        "connection game",
+        "group game"
+      ],
+      "seoDescription": "Bring all your scattered pieces together into one group. Each side has 12 pieces on two opposite edges of the 8 by 8 board."
+    },
+    "zh": {
+      "title": "行动线",
+      "seoTitle": "行动线（Lines of Action）：免费在线连接棋",
+      "index": true,
+      "tagline": "把分散在四周的棋子聚成一块就获胜。",
+      "description": "多数棋都在拆对方的东西，这款却是要聚拢。棋子能走多远，取决于那条线上有多少棋子，所以每一步都会改变其他棋子的走法。",
+      "howTo": [
+        "点一枚棋子，再点有标记的格子。",
+        "棋子走的格数，必须正好等于那整条线上双方棋子的总数。",
+        "可以跳过自己的棋子，不能跳过对方的；落在对方棋子上就吃掉它。"
+      ],
+      "facts": [
+        "8×8 的棋盘，双方各 12 枚棋子，分列相对的两边。",
+        "斜角相邻也算相连。",
+        "一步同时让双方都连成一块时，走棋的一方获胜。",
+        "200 步未分胜负判和。"
+      ],
+      "tips": [
+        "往中间集中，从那里最容易连起来。",
+        "吃子前多想想，对方棋子越少越容易聚拢。",
+        "把棋子当墙用，对方跳不过去。"
+      ],
+      "stuck": [
+        {
+          "q": "上方的数字是什么？",
+          "a": "双方的棋子各分成几块。先变成 1 的一方获胜。"
+        },
+        {
+          "q": "为什么我的棋子要走三格？",
+          "a": "因为那一行、一列或斜线上共有三枚棋子（包括它自己）。每个方向的数目可能不同。"
+        }
+      ],
+      "shots": [
+        "格子棋盘的四边排着浅色和深色棋子。"
+      ],
+      "aliases": [
+        "LOA棋",
+        "集结棋"
+      ],
+      "seoDescription": "把分散在四周的棋子聚成一块就获胜。8×8 的棋盘，双方各 12 枚棋子，分列相对的两边。斜角相邻也算相连。一步同时让双方都连成一块时，走棋的一方获胜。200 步未分胜负判和。"
+    },
+    "ja": {
+      "title": "ラインズ・オブ・アクション",
+      "seoTitle": "ラインズ・オブ・アクション：駒を集める無料対戦ゲーム",
+      "index": true,
+      "tagline": "ばらばらの駒を1つのかたまりにまとめたら勝ち。",
+      "description": "多くの盤ゲームは相手を崩しますが、これは集めるゲームです。進める距離はその列の混み具合で決まるので、1手ごとにほかの駒の行き先も変わります。",
+      "howTo": [
+        "駒をタップし、印のついたマスを選びます。",
+        "その列全体にある両者の駒の数と、ちょうど同じマス数だけ進みます。",
+        "自分の駒は飛び越えられますが、相手の駒は越えられません。相手の駒に止まると取れます。"
+      ],
+      "facts": [
+        "8×8の盤の向かい合う2辺に、駒が双方12個ずつ並びます。",
+        "角どうしで触れていてもつながりとみなします。",
+        "1手で両方がまとまったときは、動かした側の勝ちです。",
+        "200手で決まらなければ引き分けです。"
+      ],
+      "tips": [
+        "中央へ向かいましょう。そこからならどの駒ともつながれます。",
+        "取る前によく考えて。数が減った相手はまとまりやすくなります。",
+        "自分の駒を壁に使いましょう。相手は飛び越えられません。"
+      ],
+      "stuck": [
+        {
+          "q": "上の数字は何ですか？",
+          "a": "それぞれの駒がいくつのかたまりに分かれているかです。先に1になったほうが勝ちです。"
+        },
+        {
+          "q": "なぜ1マスではなく3マス進むのですか？",
+          "a": "その横・縦・斜めの列に、自分を含めて駒が3個あるからです。方向ごとに数が違うことがあります。"
+        }
+      ],
+      "shots": [
+        "格子の盤の四辺に、明るい駒と暗い駒が並んでいます。"
+      ],
+      "aliases": [
+        "LOA",
+        "連結ゲーム"
+      ],
+      "seoDescription": "ばらばらの駒を1つのかたまりにまとめたら勝ち。8×8の盤の向かい合う2辺に、駒が双方12個ずつ並びます。角どうしで触れていてもつながりとみなします。1手で両方がまとまったときは、動かした側の勝ちです。"
+    },
+    "es": {
+      "title": "Líneas de acción",
+      "seoTitle": "Líneas de acción: juego de conexión gratis en línea",
+      "index": true,
+      "tagline": "Reúne todas tus piezas dispersas en un solo grupo.",
+      "description": "Casi todos los juegos de tablero consisten en deshacer lo del rival. Aquí se trata de juntar. Y lo lejos que va una pieza depende de cuántas haya en su línea, así que cada jugada cambia las demás.",
+      "howTo": [
+        "Toca una pieza y luego una de las casillas marcadas.",
+        "Una pieza avanza exactamente tantas casillas como piezas haya en toda esa línea, de ambos colores.",
+        "Puedes saltar sobre tus piezas, no sobre las rivales. Si caes en una rival, la capturas."
+      ],
+      "facts": [
+        "Cada lado tiene 12 piezas en dos bordes opuestos del tablero de 8 por 8.",
+        "Las piezas que se tocan en una esquina también están conectadas.",
+        "Si una jugada une a los dos lados, gana quien movió.",
+        "Tras 200 jugadas sin ganador hay empate."
+      ],
+      "tips": [
+        "Ve hacia el centro. Desde allí todas las piezas se pueden unir.",
+        "Piensa antes de capturar: con menos piezas, al rival le cuesta menos juntarse.",
+        "Usa tus piezas como muro. El rival no puede saltarlas."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué son los números de arriba?",
+          "a": "En cuántos grupos separados están las piezas de cada lado. Gana quien llega a uno."
+        },
+        {
+          "q": "¿Por qué mi pieza va tres casillas y no una?",
+          "a": "Porque en esa fila, columna o diagonal hay tres piezas, contándola a ella. El número puede variar en cada dirección."
+        }
+      ],
+      "shots": [
+        "Piezas claras y oscuras a lo largo de los bordes de un tablero."
+      ],
+      "aliases": [
+        "lines of action",
+        "loa",
+        "juego de conexión"
+      ],
+      "seoDescription": "Reúne todas tus piezas dispersas en un solo grupo. Cada lado tiene 12 piezas en dos bordes opuestos del tablero de 8 por 8."
+    },
+    "pt": {
+      "title": "Linhas de ação",
+      "seoTitle": "Linhas de ação: jogo de conexão grátis online",
+      "index": true,
+      "tagline": "Reúna todas as suas peças espalhadas em um só grupo.",
+      "description": "Quase todo jogo de tabuleiro é sobre desmontar o que o rival fez. Aqui você junta. E a distância de uma peça depende de quantas há na linha dela, então cada jogada muda todas as outras.",
+      "howTo": [
+        "Toque em uma peça e depois em uma das casas marcadas.",
+        "A peça anda exatamente tantas casas quantas peças há na linha inteira, das duas cores.",
+        "Você pode pular sobre as suas peças, não sobre as rivais. Cair em uma rival a captura."
+      ],
+      "facts": [
+        "Cada lado tem 12 peças em duas bordas opostas do tabuleiro de 8 por 8.",
+        "Peças que se tocam no canto também contam como ligadas.",
+        "Se uma jogada une os dois lados, vence quem jogou.",
+        "Após 200 jogadas sem vencedor há empate."
+      ],
+      "tips": [
+        "Vá para o centro. De lá todas as peças podem se unir.",
+        "Pense antes de capturar: com menos peças, o rival se junta mais fácil.",
+        "Use suas peças como muro. O rival não pode pular sobre elas."
+      ],
+      "stuck": [
+        {
+          "q": "O que são os números no topo?",
+          "a": "Em quantos grupos separados estão as peças de cada lado. Vence quem chegar a um."
+        },
+        {
+          "q": "Por que minha peça anda três casas e não uma?",
+          "a": "Porque há três peças naquela fileira, coluna ou diagonal, contando ela mesma. O número pode mudar em cada direção."
+        }
+      ],
+      "shots": [
+        "Peças claras e escuras ao longo das bordas de um tabuleiro."
+      ],
+      "aliases": [
+        "lines of action",
+        "loa",
+        "jogo de conexão"
+      ],
+      "seoDescription": "Reúna todas as suas peças espalhadas em um só grupo. Cada lado tem 12 peças em duas bordas opostas do tabuleiro de 8 por 8."
+    }
+  }
+}

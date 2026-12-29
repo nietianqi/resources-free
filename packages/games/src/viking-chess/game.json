@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 113,
+  "color": "#2b3d46",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Viking Chess",
+      "seoTitle": "Viking Chess: Free Tafl Board Game (Brandubh, 7x7)",
+      "index": true,
+      "tagline": "Bring the king to a corner, or stop him with twice as many warriors.",
+      "description": "Long before chess reached the north, people there played tafl. A king sits in the middle with a few defenders, attackers wait on all sides. One wants out, the other must not let him.",
+      "howTo": [
+        "Tap a piece and then any free square in a straight line, as far as the way is clear.",
+        "Catch an enemy piece by closing it in between two of yours in a line.",
+        "The king wins by reaching a corner. The attackers win by catching the king."
+      ],
+      "facts": [
+        "On the 7 by 7 board, 8 attackers face 4 defenders and the king.",
+        "Only the king may stop in a corner or on the throne in the middle.",
+        "On the throne the king is caught only when all four sides are closed.",
+        "Corners and the empty throne help to catch pieces, for both sides."
+      ],
+      "tips": [
+        "As the attackers, guard the corners first, then tighten the ring.",
+        "As the king, open two ways at once. Only one of them can be closed.",
+        "You may move between two enemy pieces safely. Only the enemy's own move catches."
+      ],
+      "stuck": [
+        {
+          "q": "How do I play the king?",
+          "a": "Choose \"Play the king\" in the menu below the board. The attackers always move first."
+        },
+        {
+          "q": "Is this the original Viking game?",
+          "a": "No complete rules have survived. This version follows Brandubh, the small Irish form of tafl, in a common modern reading."
+        }
+      ],
+      "shots": [
+        "A 7x7 board with a golden king in the middle and dark attackers around."
+      ],
+      "aliases": [
+        "tafl",
+        "hnefatafl",
+        "brandubh"
+      ],
+      "seoDescription": "Bring the king to a corner, or stop him with twice as many warriors. On the 7 by 7 board, 8 attackers face 4 defenders and the king."
+    },
+    "zh": {
+      "title": "维京棋",
+      "seoTitle": "维京棋：免费在线玩北欧塔夫棋（7×7）",
+      "index": true,
+      "tagline": "带国王逃到角落，或者用两倍的兵力拦住他。",
+      "description": "国际象棋传到北欧之前，那里的人下的是塔夫棋。国王带着几名守卫坐在中央，进攻方从四面包围。一方要突围，另一方绝不能放行。",
+      "howTo": [
+        "点一枚棋子，再点直线上任意能到达的空格。",
+        "用两枚自己的棋子在一条线上夹住对方，就能吃掉它。",
+        "国王到达任一角落就赢；进攻方抓住国王就赢。"
+      ],
+      "facts": [
+        "7×7 的棋盘上，8 名进攻者对 4 名守卫和国王。",
+        "只有国王能停在角落和中央的王座上。",
+        "国王在王座上时，必须四面都被堵住才算被抓。",
+        "角落和空着的王座对双方都有夹击作用。"
+      ],
+      "tips": [
+        "执进攻方时先守住角落，再慢慢收紧包围。",
+        "执国王时同时打开两条路，对方只能堵一条。",
+        "自己走进两枚敌子之间是安全的，只有对方主动夹才算。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样执国王？",
+          "a": "在棋盘下方选择“执国王”。总是进攻方先走。"
+        },
+        {
+          "q": "这是维京人当年的原版吗？",
+          "a": "完整的规则没有流传下来。这里采用爱尔兰小型塔夫棋 Brandubh 的常见现代规则。"
+        }
+      ],
+      "shots": [
+        "7×7 棋盘，金色国王在中央，四周是深色进攻者。"
+      ],
+      "aliases": [
+        "塔夫棋",
+        "北欧棋",
+        "海盗棋"
+      ],
+      "seoDescription": "带国王逃到角落，或者用两倍的兵力拦住他。7×7 的棋盘上，8 名进攻者对 4 名守卫和国王。只有国王能停在角落和中央的王座上。国王在王座上时，必须四面都被堵住才算被抓。角落和空着的王座对双方都有夹击作用。"
+    },
+    "ja": {
+      "title": "バイキングチェス",
+      "seoTitle": "バイキングチェス：北欧の盤ゲーム「タフル」を無料で",
+      "index": true,
+      "tagline": "王を角へ逃がすか、2倍の兵で食い止めるか。",
+      "description": "チェスが伝わる前、北欧では「タフル」が遊ばれていました。中央に王と数人の守り手、四方には攻撃側。片方は脱出を、もう片方は阻止を目指します。",
+      "howTo": [
+        "駒をタップし、まっすぐ進める空きマスを選びます。何マスでも進めます。",
+        "自分の駒2つで一直線にはさむと、相手の駒を取れます。",
+        "王が角に着けば王の側の勝ち、王を捕まえれば攻撃側の勝ちです。"
+      ],
+      "facts": [
+        "7×7の盤で、攻撃側8個と、守り手4個と王が戦います。",
+        "角と中央の玉座に止まれるのは王だけです。",
+        "玉座にいる王は、四方をすべてふさがないと捕まりません。",
+        "角と空いた玉座は、どちらの側でもはさむ相手として働きます。"
+      ],
+      "tips": [
+        "攻撃側はまず角を守り、それから輪を縮めましょう。",
+        "王の側は道を2つ同時に開きましょう。ふさげるのは1つだけです。",
+        "敵の2つの駒の間に自分から入るのは安全です。"
+      ],
+      "stuck": [
+        {
+          "q": "王の側で遊ぶには？",
+          "a": "盤の下のメニューで「王の側」を選びます。先に動くのはいつも攻撃側です。"
+        },
+        {
+          "q": "これは当時のままのルールですか？",
+          "a": "完全なルールは残っていません。アイルランドの小さなタフル「ブランダブ」の、現在よく使われるルールに沿っています。"
+        }
+      ],
+      "shots": [
+        "7×7の盤。中央に金色の王、まわりに黒い攻撃側がいます。"
+      ],
+      "aliases": [
+        "タフル",
+        "ネファタフル",
+        "ヴァイキングチェス"
+      ],
+      "seoDescription": "王を角へ逃がすか、2倍の兵で食い止めるか。7×7の盤で、攻撃側8個と、守り手4個と王が戦います。角と中央の玉座に止まれるのは王だけです。玉座にいる王は、四方をすべてふさがないと捕まりません。"
+    },
+    "es": {
+      "title": "Ajedrez vikingo",
+      "seoTitle": "Ajedrez vikingo: juego de mesa tafl gratis (Brandubh 7x7)",
+      "index": true,
+      "tagline": "Lleva al rey a una esquina o detenlo con el doble de guerreros.",
+      "description": "Mucho antes de que el ajedrez llegara al norte, allí se jugaba al tafl. El rey está en el centro con unos pocos defensores y los atacantes lo rodean. Uno quiere salir, el otro no puede permitirlo.",
+      "howTo": [
+        "Toca una pieza y luego cualquier casilla libre en línea recta, hasta donde el camino esté despejado.",
+        "Captura una pieza rival encerrándola entre dos tuyas en línea.",
+        "El rey gana si llega a una esquina. Los atacantes ganan si lo capturan."
+      ],
+      "facts": [
+        "En el tablero de 7 por 7 hay 8 atacantes contra 4 defensores y el rey.",
+        "Solo el rey puede parar en las esquinas o en el trono del centro.",
+        "En el trono, el rey solo cae si se cierran los cuatro lados.",
+        "Las esquinas y el trono vacío ayudan a capturar, a ambos bandos."
+      ],
+      "tips": [
+        "Con los atacantes, vigila primero las esquinas y luego cierra el cerco.",
+        "Con el rey, abre dos caminos a la vez. Solo se puede tapar uno.",
+        "Puedes meterte entre dos piezas rivales sin peligro. Solo captura la jugada del rival."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo juego con el rey?",
+          "a": "Elige \"Juega con el rey\" en el menú bajo el tablero. Los atacantes siempre mueven primero."
+        },
+        {
+          "q": "¿Es el juego vikingo original?",
+          "a": "No se conservan reglas completas. Esta versión sigue el Brandubh, la forma irlandesa pequeña del tafl, en una lectura moderna habitual."
+        }
+      ],
+      "shots": [
+        "Un tablero de 7x7 con un rey dorado en el centro y atacantes oscuros alrededor."
+      ],
+      "aliases": [
+        "tafl",
+        "hnefatafl",
+        "brandubh"
+      ],
+      "seoDescription": "Lleva al rey a una esquina o detenlo con el doble de guerreros. En el tablero de 7 por 7 hay 8 atacantes contra 4 defensores y el rey."
+    },
+    "pt": {
+      "title": "Xadrez viking",
+      "seoTitle": "Xadrez viking: jogo de tabuleiro tafl grátis (Brandubh 7x7)",
+      "index": true,
+      "tagline": "Leve o rei a um canto ou detenha-o com o dobro de guerreiros.",
+      "description": "Muito antes de o xadrez chegar ao norte, lá se jogava tafl. O rei fica no centro com poucos defensores e os atacantes esperam de todos os lados. Um quer sair, o outro não pode deixar.",
+      "howTo": [
+        "Toque em uma peça e depois em qualquer casa livre em linha reta, até onde o caminho estiver aberto.",
+        "Capture uma peça rival fechando-a entre duas suas em linha.",
+        "O rei vence ao chegar a um canto. Os atacantes vencem ao capturá-lo."
+      ],
+      "facts": [
+        "No tabuleiro de 7 por 7, 8 atacantes enfrentam 4 defensores e o rei.",
+        "Só o rei pode parar nos cantos ou no trono do centro.",
+        "No trono, o rei só cai quando os quatro lados estão fechados.",
+        "Os cantos e o trono vazio ajudam a capturar, para os dois lados."
+      ],
+      "tips": [
+        "Com os atacantes, guarde primeiro os cantos e depois aperte o cerco.",
+        "Com o rei, abra dois caminhos ao mesmo tempo. Só dá para fechar um.",
+        "Você pode entrar entre duas peças rivais sem perigo. Só a jogada do rival captura."
+      ],
+      "stuck": [
+        {
+          "q": "Como jogo com o rei?",
+          "a": "Escolha \"Jogar com o rei\" no menu abaixo do tabuleiro. Os atacantes sempre começam."
+        },
+        {
+          "q": "É o jogo viking original?",
+          "a": "Nenhuma regra completa sobreviveu. Esta versão segue o Brandubh, a pequena forma irlandesa do tafl, em uma leitura moderna comum."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro 7x7 com um rei dourado no centro e atacantes escuros em volta."
+      ],
+      "aliases": [
+        "tafl",
+        "hnefatafl",
+        "brandubh"
+      ],
+      "seoDescription": "Leve o rei a um canto ou detenha-o com o dobro de guerreiros. No tabuleiro de 7 por 7, 8 atacantes enfrentam 4 defensores e o rei."
+    }
+  }
+}

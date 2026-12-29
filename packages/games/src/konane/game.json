@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 118,
+  "color": "#3a2a1f",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Konane",
+      "seoTitle": "Konane: Hawaiian Checkers Free Online vs Computer",
+      "index": true,
+      "tagline": "Every move is a jump. Whoever cannot jump any more loses.",
+      "description": "Konane comes from Hawaii, where boards were carved into flat lava rock. It starts with a completely full board. Two pieces are taken off, and from then on everybody only jumps until one side is stuck.",
+      "howTo": [
+        "Begin by tapping one of your pieces in the middle to take it off.",
+        "Then jump over an enemy piece into the free square behind it, straight, never diagonally.",
+        "Continue in the same direction if you like, but you may stop after any jump."
+      ],
+      "facts": [
+        "The 8 by 8 board starts with all 64 squares filled.",
+        "You must jump on every turn.",
+        "A single turn never changes direction.",
+        "Whoever cannot jump on their turn loses. There are no draws."
+      ],
+      "tips": [
+        "The number of pieces does not matter. Count jumps you still have, not pieces.",
+        "Save jumps that the computer cannot spoil for the end.",
+        "A short jump is often better than a long one, because it opens less for the other side."
+      ],
+      "stuck": [
+        {
+          "q": "Why did I lose although I had more pieces?",
+          "a": "Only the last jump counts. If none of your pieces has an enemy next to it with a free square behind, the game is over."
+        },
+        {
+          "q": "Can I jump around a corner?",
+          "a": "No. All jumps of a turn go in the same straight line. You can use another direction next time."
+        }
+      ],
+      "shots": [
+        "A full board of black and white pieces with a few gaps in the middle."
+      ],
+      "aliases": [
+        "hawaiian checkers",
+        "lava checkers"
+      ],
+      "seoDescription": "Every move is a jump. Whoever cannot jump any more loses. The 8 by 8 board starts with all 64 squares filled. You must jump on every turn."
+    },
+    "zh": {
+      "title": "夏威夷跳棋",
+      "seoTitle": "夏威夷跳棋（Konane）：免费在线与电脑对战",
+      "index": true,
+      "tagline": "每一步都是跳吃，谁先没得跳谁输。",
+      "description": "这种棋来自夏威夷，棋盘直接刻在平坦的熔岩石上。开局时棋盘全满，先各拿走一枚，之后双方只能跳，直到一方无路可走。",
+      "howTo": [
+        "开局先点中间自己的一枚棋子，把它拿走。",
+        "然后跳过相邻的对方棋子，落到后面的空格，只能直跳不能斜跳。",
+        "可以沿同一方向继续跳，也可以随时停下。"
+      ],
+      "facts": [
+        "8×8 的棋盘，开局 64 格全部放满。",
+        "每回合都必须跳。",
+        "一回合内不能改变方向。",
+        "轮到自己却无法跳就输，没有和棋。"
+      ],
+      "tips": [
+        "棋子多少不重要，要数的是还剩几次跳的机会。",
+        "对方破坏不了的跳法，留到最后再用。",
+        "短跳往往比长跳好，因为给对方留下的机会更少。"
+      ],
+      "stuck": [
+        {
+          "q": "我的棋子更多，为什么输了？",
+          "a": "只看最后一跳。如果你的棋子旁边没有“对方棋子加空格”的组合，就算输了。"
+        },
+        {
+          "q": "可以拐弯跳吗？",
+          "a": "不可以。一回合内的跳跃都在同一条直线上，下回合可以换方向。"
+        }
+      ],
+      "shots": [
+        "几乎摆满的黑白棋盘，中间有几个空格。"
+      ],
+      "aliases": [
+        "科纳内棋",
+        "火山石棋"
+      ],
+      "seoDescription": "每一步都是跳吃，谁先没得跳谁输。8×8 的棋盘，开局 64 格全部放满。每回合都必须跳。一回合内不能改变方向。轮到自己却无法跳就输，没有和棋。"
+    },
+    "ja": {
+      "title": "コナネ",
+      "seoTitle": "コナネ：ハワイのチェッカーを無料で対戦",
+      "index": true,
+      "tagline": "すべての手がジャンプ。飛べなくなったほうの負け。",
+      "description": "ハワイ生まれのゲームで、平らな溶岩に盤が刻まれていました。盤がすべて埋まった状態から始まり、2個を取り除いたあとは、どちらかが動けなくなるまで飛び続けます。",
+      "howTo": [
+        "最初に、中央にある自分の駒を1つタップして取り除きます。",
+        "次からは相手の駒を縦か横に飛び越え、その先の空きマスへ進みます。斜めはできません。",
+        "同じ方向なら続けて飛べますが、どこで止まってもかまいません。"
+      ],
+      "facts": [
+        "8×8の盤の64マスがすべて埋まって始まります。",
+        "毎回かならず飛ばなければなりません。",
+        "1回の番の中で向きは変えられません。",
+        "自分の番で飛べなければ負け。引き分けはありません。"
+      ],
+      "tips": [
+        "駒の数は関係ありません。残っているジャンプの数を数えましょう。",
+        "相手に邪魔されないジャンプは最後まで取っておきましょう。",
+        "短く止まるほうがよいことも多いです。相手に道を与えにくくなります。"
+      ],
+      "stuck": [
+        {
+          "q": "駒が多いのに負けました。なぜですか？",
+          "a": "大事なのは最後のジャンプだけです。隣に相手の駒があり、その先が空いている自分の駒がなければ負けです。"
+        },
+        {
+          "q": "曲がって飛べますか？",
+          "a": "できません。1回の番のジャンプはすべて同じ直線上です。次の番なら別の方向に飛べます。"
+        }
+      ],
+      "shots": [
+        "白と黒の駒で埋まった盤。中央に少しすき間があります。"
+      ],
+      "aliases": [
+        "ハワイアンチェッカー",
+        "コナーネ"
+      ],
+      "seoDescription": "すべての手がジャンプ。飛べなくなったほうの負け。8×8の盤の64マスがすべて埋まって始まります。毎回かならず飛ばなければなりません。1回の番の中で向きは変えられません。自分の番で飛べなければ負け。引き分けはありません。"
+    },
+    "es": {
+      "title": "Konane",
+      "seoTitle": "Konane: damas hawaianas gratis contra la computadora",
+      "index": true,
+      "tagline": "Cada jugada es un salto. Pierde quien ya no puede saltar.",
+      "description": "El konane viene de Hawái, donde los tableros se tallaban en roca de lava. Empieza con el tablero lleno. Se quitan dos piezas y desde ahí todos solo saltan hasta que uno se queda sin jugada.",
+      "howTo": [
+        "Empieza tocando una de tus piezas del centro para quitarla.",
+        "Luego salta sobre una pieza rival a la casilla libre de detrás, en recto, nunca en diagonal.",
+        "Puedes seguir en la misma dirección o parar después de cualquier salto."
+      ],
+      "facts": [
+        "El tablero de 8 por 8 empieza con las 64 casillas llenas.",
+        "Hay que saltar en cada turno.",
+        "Un turno nunca cambia de dirección.",
+        "Pierde quien no puede saltar en su turno. No hay empates."
+      ],
+      "tips": [
+        "No importa cuántas piezas tienes: cuenta los saltos que te quedan.",
+        "Guarda para el final los saltos que la computadora no puede estropear.",
+        "Un salto corto suele ser mejor que uno largo: abre menos al rival."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué perdí si tenía más piezas?",
+          "a": "Solo cuenta el último salto. Si ninguna pieza tuya tiene al lado una rival con casilla libre detrás, se acabó."
+        },
+        {
+          "q": "¿Puedo saltar doblando la esquina?",
+          "a": "No. Todos los saltos de un turno van en la misma recta. En el siguiente puedes usar otra dirección."
+        }
+      ],
+      "shots": [
+        "Un tablero lleno de piezas negras y blancas con huecos en el centro."
+      ],
+      "aliases": [
+        "damas hawaianas",
+        "konane hawái"
+      ],
+      "seoDescription": "Cada jugada es un salto. Pierde quien ya no puede saltar. El tablero de 8 por 8 empieza con las 64 casillas llenas. Hay que saltar en cada turno."
+    },
+    "pt": {
+      "title": "Konane",
+      "seoTitle": "Konane: damas havaianas grátis contra o computador",
+      "index": true,
+      "tagline": "Toda jogada é um salto. Perde quem não puder mais pular.",
+      "description": "O konane vem do Havaí, onde os tabuleiros eram talhados em rocha de lava. Começa com o tabuleiro cheio. Duas peças saem e daí em diante todos só pulam até alguém ficar sem jogada.",
+      "howTo": [
+        "Comece tocando em uma das suas peças do centro para retirá-la.",
+        "Depois pule sobre uma peça rival para a casa livre atrás dela, reto, nunca na diagonal.",
+        "Você pode continuar na mesma direção ou parar depois de qualquer salto."
+      ],
+      "facts": [
+        "O tabuleiro de 8 por 8 começa com as 64 casas cheias.",
+        "É preciso pular em todo turno.",
+        "Um turno nunca muda de direção.",
+        "Perde quem não puder pular na sua vez. Não há empates."
+      ],
+      "tips": [
+        "O número de peças não importa: conte os saltos que ainda restam.",
+        "Guarde para o fim os saltos que o computador não pode estragar.",
+        "Um salto curto costuma ser melhor que um longo: abre menos para o rival."
+      ],
+      "stuck": [
+        {
+          "q": "Por que perdi se tinha mais peças?",
+          "a": "Só conta o último salto. Se nenhuma peça sua tem ao lado uma rival com casa livre atrás, acabou."
+        },
+        {
+          "q": "Posso pular fazendo curva?",
+          "a": "Não. Todos os saltos de um turno seguem a mesma reta. No próximo você pode usar outra direção."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro cheio de peças pretas e brancas com espaços no centro."
+      ],
+      "aliases": [
+        "damas havaianas",
+        "konane havaí"
+      ],
+      "seoDescription": "Toda jogada é um salto. Perde quem não puder mais pular. O tabuleiro de 8 por 8 começa com as 64 casas cheias. É preciso pular em todo turno."
+    }
+  }
+}

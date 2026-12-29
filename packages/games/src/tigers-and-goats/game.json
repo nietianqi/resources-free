@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 110,
+  "color": "#5a2f18",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Tigers and Goats",
+      "seoTitle": "Tigers and Goats: Play Bagh Chal Free Online",
+      "index": true,
+      "tagline": "Four tigers hunt, twenty goats close the net. A board game from Nepal.",
+      "description": "Two sides with completely different aims share one small board. The tigers jump over goats to eat them, the goats fill up the board until no tiger can move. In Nepal the game is called Bagh Chal, \"moving tigers\".",
+      "howTo": [
+        "Playing the goats, first place all 20 on free points, one per turn.",
+        "After that move a goat along a line to the next free point.",
+        "Tigers move the same way, or jump over a goat to the free point behind it."
+      ],
+      "facts": [
+        "The tigers win when they have eaten 5 goats.",
+        "The goats win when none of the 4 tigers can move.",
+        "Tigers have to jump in a straight line along the drawn paths.",
+        "After 80 moves without a new goat or a capture the game is a draw."
+      ],
+      "tips": [
+        "As the goats, fill the edge first. A goat with its back to the edge cannot be jumped.",
+        "Never leave a free point behind a goat that stands next to a tiger.",
+        "As the tigers, stay near the middle. In a corner you are quickly shut in."
+      ],
+      "stuck": [
+        {
+          "q": "How do I play the tigers?",
+          "a": "Choose them in the menu below the board. A new game starts and the computer places the first goat."
+        },
+        {
+          "q": "Which side is easier?",
+          "a": "For beginners usually the tigers, because one careless goat is enough. Without mistakes the goats can hold them."
+        }
+      ],
+      "shots": [
+        "Tigers in the corners and goats on a board with diagonal lines."
+      ],
+      "aliases": [
+        "bagh chal",
+        "baghchal",
+        "tiger and goat"
+      ],
+      "seoDescription": "Four tigers hunt, twenty goats close the net. A board game from Nepal. The tigers win when they have eaten 5 goats."
+    },
+    "zh": {
+      "title": "虎羊棋",
+      "seoTitle": "虎羊棋：免费在线玩尼泊尔棋 Bagh Chal",
+      "index": true,
+      "tagline": "四只老虎捕猎，二十只山羊围堵，双方目标完全不同。",
+      "description": "同一个小棋盘，两边的目标却完全不一样：老虎跳过山羊把它吃掉，山羊则要占满空点，让老虎动弹不得。在尼泊尔它叫 Bagh Chal，意思是“老虎走”。",
+      "howTo": [
+        "执山羊时，先把 20 只羊逐一放到空点上。",
+        "放完后，沿线把一只羊移到相邻的空点。",
+        "老虎走法相同，也可以跳过一只羊，落到它后面的空点。"
+      ],
+      "facts": [
+        "老虎吃掉 5 只羊就获胜。",
+        "4 只老虎都走不动时，山羊获胜。",
+        "老虎必须沿着画出的线直线跳。",
+        "80 步没有放羊也没有吃羊，判和。"
+      ],
+      "tips": [
+        "执羊时先占边缘，背靠边线的羊跳不过去。",
+        "老虎旁边的羊，身后不要留空点。",
+        "执虎时留在中间，进了角落很快会被堵死。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样执老虎？",
+          "a": "在棋盘下方的菜单里选择“执老虎”，会重新开一局，由电脑先放羊。"
+        },
+        {
+          "q": "哪一方更容易？",
+          "a": "对新手来说通常是老虎，因为羊只要一次疏忽就会被吃。双方都不出错时，羊是守得住的。"
+        }
+      ],
+      "shots": [
+        "带斜线的棋盘，老虎在四角，山羊散布其中。"
+      ],
+      "aliases": [
+        "老虎吃羊",
+        "虎吃羊棋",
+        "尼泊尔棋"
+      ],
+      "seoDescription": "四只老虎捕猎，二十只山羊围堵，双方目标完全不同。老虎吃掉 5 只羊就获胜。4 只老虎都走不动时，山羊获胜。老虎必须沿着画出的线直线跳。80 步没有放羊也没有吃羊，判和。"
+    },
+    "ja": {
+      "title": "トラとヤギ",
+      "seoTitle": "トラとヤギ：ネパールのバグチャルを無料で対戦",
+      "index": true,
+      "tagline": "4頭のトラが狩り、20頭のヤギが包囲する。目的の違う2人対戦。",
+      "description": "同じ小さな盤で、両者の目的がまったく違います。トラはヤギを飛び越えて食べ、ヤギは空点を埋めてトラを動けなくします。ネパールでは「バグチャル（トラの動き）」と呼ばれます。",
+      "howTo": [
+        "ヤギ側では、まず20頭を1頭ずつ空いた点に置きます。",
+        "置き終わったら、線に沿って隣の空点へ動かします。",
+        "トラも同じように動くか、ヤギを飛び越えて裏の空点へ進みます。"
+      ],
+      "facts": [
+        "トラはヤギを5頭食べると勝ちです。",
+        "4頭のトラがすべて動けなくなるとヤギの勝ちです。",
+        "トラは線に沿ってまっすぐ飛ばなければなりません。",
+        "ヤギを置かず、食べられもしない手が80手続くと引き分けです。"
+      ],
+      "tips": [
+        "ヤギ側は端から埋めましょう。端を背にしたヤギは飛び越えられません。",
+        "トラの隣にいるヤギの後ろに、空点を残さないこと。",
+        "トラ側は中央にいましょう。角ではすぐに閉じ込められます。"
+      ],
+      "stuck": [
+        {
+          "q": "トラ側で遊ぶには？",
+          "a": "盤の下のメニューで「トラ側」を選びます。新しい対局が始まり、コンピューターが先にヤギを置きます。"
+        },
+        {
+          "q": "どちらが簡単ですか？",
+          "a": "はじめのうちはたいていトラです。ヤギは1回の不注意で食べられてしまいます。間違えなければヤギも守りきれます。"
+        }
+      ],
+      "shots": [
+        "斜めの線がある盤。角にトラ、まわりにヤギがいます。"
+      ],
+      "aliases": [
+        "バグチャル",
+        "バーグチャール",
+        "虎と山羊"
+      ],
+      "seoDescription": "4頭のトラが狩り、20頭のヤギが包囲する。目的の違う2人対戦。トラはヤギを5頭食べると勝ちです。4頭のトラがすべて動けなくなるとヤギの勝ちです。トラは線に沿ってまっすぐ飛ばなければなりません。"
+    },
+    "es": {
+      "title": "Tigres y cabras",
+      "seoTitle": "Tigres y cabras: juega gratis al Bagh Chal de Nepal",
+      "index": true,
+      "tagline": "Cuatro tigres cazan y veinte cabras cierran la red. Un juego de Nepal.",
+      "description": "Dos bandos con metas opuestas comparten un tablero pequeño. Los tigres saltan sobre las cabras para comerlas; las cabras llenan el tablero hasta que ningún tigre pueda moverse. En Nepal se llama Bagh Chal.",
+      "howTo": [
+        "Con las cabras, coloca primero las 20 en puntos libres, una por turno.",
+        "Después mueve una cabra por una línea hasta el punto libre de al lado.",
+        "Los tigres se mueven igual o saltan sobre una cabra al punto libre de detrás."
+      ],
+      "facts": [
+        "Los tigres ganan al comer 5 cabras.",
+        "Las cabras ganan cuando ninguno de los 4 tigres puede moverse.",
+        "Los tigres saltan en línea recta por los caminos dibujados.",
+        "Tras 80 jugadas sin nuevas cabras ni capturas hay empate."
+      ],
+      "tips": [
+        "Con las cabras, llena primero el borde: con el borde a la espalda no se pueden saltar.",
+        "Nunca dejes un punto libre detrás de una cabra que esté junto a un tigre.",
+        "Con los tigres, quédate cerca del centro. En una esquina te encierran pronto."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo juego con los tigres?",
+          "a": "Elígelos en el menú bajo el tablero. Empieza una partida nueva y la computadora coloca la primera cabra."
+        },
+        {
+          "q": "¿Qué bando es más fácil?",
+          "a": "Para principiantes suelen ser los tigres, porque basta una cabra descuidada. Sin errores, las cabras pueden aguantar."
+        }
+      ],
+      "shots": [
+        "Tigres en las esquinas y cabras sobre un tablero con diagonales."
+      ],
+      "aliases": [
+        "bagh chal",
+        "tigres",
+        "cabras"
+      ],
+      "seoDescription": "Cuatro tigres cazan y veinte cabras cierran la red. Un juego de Nepal. Los tigres ganan al comer 5 cabras."
+    },
+    "pt": {
+      "title": "Tigres e cabras",
+      "seoTitle": "Tigres e cabras: jogue grátis o Bagh Chal do Nepal",
+      "index": true,
+      "tagline": "Quatro tigres caçam e vinte cabras fecham o cerco. Um jogo do Nepal.",
+      "description": "Dois lados com metas opostas dividem um tabuleiro pequeno. Os tigres pulam sobre as cabras para comê-las; as cabras enchem o tabuleiro até nenhum tigre poder andar. No Nepal ele se chama Bagh Chal.",
+      "howTo": [
+        "Com as cabras, coloque primeiro as 20 em pontos livres, uma por turno.",
+        "Depois mova uma cabra por uma linha até o ponto livre ao lado.",
+        "Os tigres andam igual ou pulam sobre uma cabra para o ponto livre atrás dela."
+      ],
+      "facts": [
+        "Os tigres vencem ao comer 5 cabras.",
+        "As cabras vencem quando nenhum dos 4 tigres pode andar.",
+        "Os tigres pulam em linha reta pelos caminhos desenhados.",
+        "Após 80 jogadas sem novas cabras nem capturas há empate."
+      ],
+      "tips": [
+        "Com as cabras, encha primeiro a borda: de costas para a borda elas não podem ser puladas.",
+        "Nunca deixe um ponto livre atrás de uma cabra ao lado de um tigre.",
+        "Com os tigres, fique perto do centro. Em um canto você logo fica preso."
+      ],
+      "stuck": [
+        {
+          "q": "Como jogo com os tigres?",
+          "a": "Escolha-os no menu abaixo do tabuleiro. Uma nova partida começa e o computador coloca a primeira cabra."
+        },
+        {
+          "q": "Qual lado é mais fácil?",
+          "a": "Para iniciantes costumam ser os tigres, porque basta uma cabra descuidada. Sem erros, as cabras conseguem resistir."
+        }
+      ],
+      "shots": [
+        "Tigres nos cantos e cabras em um tabuleiro com diagonais."
+      ],
+      "aliases": [
+        "bagh chal",
+        "tigres",
+        "cabras"
+      ],
+      "seoDescription": "Quatro tigres caçam e vinte cabras fecham o cerco. Um jogo do Nepal. Os tigres vencem ao comer 5 cabras."
+    }
+  }
+}

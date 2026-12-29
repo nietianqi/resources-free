@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 102,
+  "color": "#6b2230",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Turkish Draughts",
+      "seoTitle": "Turkish Draughts (Dama): Play Free Online vs Computer",
+      "index": true,
+      "tagline": "Draughts that move straight ahead and sideways, never diagonally. Fast and sharp.",
+      "description": "In dama every square of the board is used and nothing moves diagonally. Pieces vanish the moment they are jumped, which opens the way for the next jump. Chains of four or five are nothing special.",
+      "howTo": [
+        "Tap a ringed man, then a square ahead of it or beside it.",
+        "Jump over an enemy piece in front or to the side if the square behind it is free.",
+        "Reach the far row to get a king that moves any distance in straight lines."
+      ],
+      "facts": [
+        "Each side has 16 men, set up on the second and third row.",
+        "Men never move or capture backwards.",
+        "Captures are compulsory, and the one that takes the most pieces has to be played.",
+        "Jumped pieces leave the board at once, so a king can cross the same line again."
+      ],
+      "tips": [
+        "Keep your men in pairs side by side. A gap behind a man is an invitation.",
+        "A first king is often decisive. Give up two men if it gets you one.",
+        "Look at columns, not diagonals. That takes a few games to get used to."
+      ],
+      "stuck": [
+        {
+          "q": "My man stands on the far row. Why is it no king?",
+          "a": "It becomes a king when its move ends there. If a longer capture leads further, it goes on as a man first."
+        },
+        {
+          "q": "Why do I have to take this way?",
+          "a": "When there are several captures, the one with the most pieces is compulsory. Shorter ones are not offered."
+        }
+      ],
+      "shots": [
+        "Two rows of white and dark men on a plain board."
+      ],
+      "aliases": [
+        "dama",
+        "turkish checkers"
+      ],
+      "seoDescription": "Draughts that move straight ahead and sideways, never diagonally. Fast and sharp. Each side has 16 men, set up on the second and third row."
+    },
+    "zh": {
+      "title": "土耳其跳棋",
+      "seoTitle": "土耳其跳棋（Dama）：免费在线与电脑对战",
+      "index": true,
+      "tagline": "只走直线不走斜线的跳棋，节奏快，连吃多。",
+      "description": "这种跳棋用到棋盘的每一格，没有任何斜走。被跳过的棋子立刻消失，又为下一跳让出路来，一次连吃四五枚很常见。",
+      "howTo": [
+        "点一枚有圈的棋子，再点它前方或旁边的格子。",
+        "前方或侧面的对方棋子后面有空格，就能跳过去吃掉。",
+        "到达对方底线升为王，可以沿直线走任意距离。"
+      ],
+      "facts": [
+        "双方各 16 枚棋子，摆在第二行和第三行。",
+        "兵不能后退，也不能向后吃。",
+        "能吃必须吃，而且要选吃得最多的走法。",
+        "被跳过的棋子马上离开棋盘，王可以再次经过同一条线。"
+      ],
+      "tips": [
+        "棋子两两并排走，身后有空格就容易被吃。",
+        "第一个王往往决定胜负，用两枚兵去换也值得。",
+        "多看直线，别看斜线，几局就习惯了。"
+      ],
+      "stuck": [
+        {
+          "q": "棋子到了底线，为什么没有变成王？",
+          "a": "要在那里结束这一步才会升王。如果还能继续连吃，会先以兵的身份继续。"
+        },
+        {
+          "q": "为什么必须这样吃？",
+          "a": "有多种吃法时，规则要求选吃得最多的那种，较短的吃法不会显示出来。"
+        }
+      ],
+      "shots": [
+        "纯色棋盘上白棋和深色棋子各两行。"
+      ],
+      "aliases": [
+        "土耳其跳棋",
+        "Dama"
+      ],
+      "seoDescription": "只走直线不走斜线的跳棋，节奏快，连吃多。双方各 16 枚棋子，摆在第二行和第三行。兵不能后退，也不能向后吃。能吃必须吃，而且要选吃得最多的走法。被跳过的棋子马上离开棋盘，王可以再次经过同一条线。"
+    },
+    "ja": {
+      "title": "トルコ式ドラフツ",
+      "seoTitle": "トルコ式ドラフツ（ダマ）：無料でコンピューターと対戦",
+      "index": true,
+      "tagline": "斜めには動かない、前と横だけのドラフツ。テンポよく連続で取れます。",
+      "description": "盤のすべてのマスを使い、斜めの動きはありません。飛び越えた駒はすぐに消えるので、次の道が開きます。4個、5個と続けて取ることも珍しくありません。",
+      "howTo": [
+        "輪のついた駒をタップし、前か横のマスを選びます。",
+        "前か横にいる相手の駒の先が空いていれば、飛び越えて取れます。",
+        "いちばん奥の段に着くとキングになり、縦横に好きなだけ進めます。"
+      ],
+      "facts": [
+        "駒は双方16個で、2段目と3段目に並びます。",
+        "普通の駒は後ろに動けず、後ろ向きに取ることもできません。",
+        "取れるときは必ず取り、最も多く取れる手を選びます。",
+        "取った駒はその場で消えるので、キングは同じ線をもう一度通れます。"
+      ],
+      "tips": [
+        "駒は横に2つ並べて進めましょう。後ろが空いていると狙われます。",
+        "最初のキングが勝負を決めがちです。2個捨てても作る価値があります。",
+        "斜めではなく縦と横を見ましょう。数局で慣れます。"
+      ],
+      "stuck": [
+        {
+          "q": "奥の段に着いたのにキングになりません。",
+          "a": "そこで手番が終わったときにキングになります。まだ続けて取れる場合は、普通の駒のまま先へ進みます。"
+        },
+        {
+          "q": "なぜこの取り方しかできないのですか？",
+          "a": "取り方がいくつかあるときは、最も多く取れるものだけが許されます。短い取り方は表示されません。"
+        }
+      ],
+      "shots": [
+        "無地の盤に白と濃い色の駒が2段ずつ並んでいます。"
+      ],
+      "aliases": [
+        "ダマ",
+        "トルコのチェッカー"
+      ],
+      "seoDescription": "斜めには動かない、前と横だけのドラフツ。テンポよく連続で取れます。駒は双方16個で、2段目と3段目に並びます。普通の駒は後ろに動けず、後ろ向きに取ることもできません。取れるときは必ず取り、最も多く取れる手を選びます。"
+    },
+    "es": {
+      "title": "Damas turcas",
+      "seoTitle": "Damas turcas (dama): juega gratis contra la computadora",
+      "index": true,
+      "tagline": "Damas que avanzan de frente y de lado, nunca en diagonal. Rápidas y agudas.",
+      "description": "En la dama turca se usan todas las casillas y nada se mueve en diagonal. Las piezas desaparecen en cuanto las saltas y dejan libre el siguiente salto. Cadenas de cuatro o cinco son normales.",
+      "howTo": [
+        "Toca un peón con aro y luego una casilla delante o al lado.",
+        "Salta sobre una pieza rival de frente o de lado si detrás hay una casilla libre.",
+        "Llega a la última fila y tendrás una dama que recorre cualquier distancia en línea recta."
+      ],
+      "facts": [
+        "Cada lado tiene 16 peones, en la segunda y la tercera fila.",
+        "Los peones nunca retroceden ni capturan hacia atrás.",
+        "Capturar es obligatorio, y se juega la captura que toma más piezas.",
+        "Las piezas saltadas salen al instante, así que la dama puede volver a cruzar la misma línea."
+      ],
+      "tips": [
+        "Lleva los peones en parejas. Un hueco detrás es una invitación.",
+        "La primera dama suele decidir. Entrega dos peones si con eso la consigues.",
+        "Mira columnas, no diagonales. Te acostumbras en unas partidas."
+      ],
+      "stuck": [
+        {
+          "q": "Mi peón está en la última fila. ¿Por qué no es dama?",
+          "a": "Se corona cuando su jugada termina allí. Si puede seguir capturando, primero continúa como peón."
+        },
+        {
+          "q": "¿Por qué tengo que capturar así?",
+          "a": "Si hay varias capturas, es obligatoria la que toma más piezas. Las más cortas no se ofrecen."
+        }
+      ],
+      "shots": [
+        "Dos filas de peones blancos y oscuros en un tablero liso."
+      ],
+      "aliases": [
+        "dama turca",
+        "damas ortogonales"
+      ],
+      "seoDescription": "Damas que avanzan de frente y de lado, nunca en diagonal. Rápidas y agudas. Cada lado tiene 16 peones, en la segunda y la tercera fila."
+    },
+    "pt": {
+      "title": "Damas turcas",
+      "seoTitle": "Damas turcas (dama): jogue grátis contra o computador",
+      "index": true,
+      "tagline": "Damas que andam para a frente e para os lados, nunca na diagonal.",
+      "description": "Na dama turca todas as casas são usadas e nada anda na diagonal. As peças somem assim que são puladas e abrem caminho para o próximo salto. Sequências de quatro ou cinco são comuns.",
+      "howTo": [
+        "Toque em uma pedra com anel e depois em uma casa à frente ou ao lado.",
+        "Pule sobre uma peça rival à frente ou ao lado se houver casa livre atrás dela.",
+        "Chegue à última fileira e ganhe uma dama que anda qualquer distância em linha reta."
+      ],
+      "facts": [
+        "Cada lado tem 16 pedras, na segunda e na terceira fileira.",
+        "As pedras nunca recuam nem capturam para trás.",
+        "Capturar é obrigatório, e vale a captura que toma mais peças.",
+        "As peças puladas saem na hora, então a dama pode cruzar de novo a mesma linha."
+      ],
+      "tips": [
+        "Ande com as pedras em pares. Um espaço atrás é um convite.",
+        "A primeira dama costuma decidir. Entregue duas pedras se isso render uma.",
+        "Olhe as colunas, não as diagonais. Em poucas partidas você se acostuma."
+      ],
+      "stuck": [
+        {
+          "q": "Minha pedra está na última fileira. Por que não virou dama?",
+          "a": "Ela vira dama quando a jogada termina ali. Se ainda puder capturar, continua primeiro como pedra."
+        },
+        {
+          "q": "Por que preciso capturar deste jeito?",
+          "a": "Quando há várias capturas, é obrigatória a que toma mais peças. As mais curtas não aparecem."
+        }
+      ],
+      "shots": [
+        "Duas fileiras de pedras brancas e escuras em um tabuleiro liso."
+      ],
+      "aliases": [
+        "dama turca",
+        "damas ortogonais"
+      ],
+      "seoDescription": "Damas que andam para a frente e para os lados, nunca na diagonal. Cada lado tem 16 pedras, na segunda e na terceira fileira."
+    }
+  }
+}

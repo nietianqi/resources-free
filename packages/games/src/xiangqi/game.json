@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 97,
+  "color": "#5a2d20",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Chinese Chess",
+      "seoTitle": "Chinese Chess: Play Xiangqi Online Free vs Computer",
+      "index": true,
+      "tagline": "Generals, chariots and cannons across a river. Xiangqi with three levels and undo.",
+      "description": "Xiangqi is one of the most played board games in the world. Pieces stand on the crossings, cannons fire over other pieces, and the generals never leave their palace. Corner the enemy general to win.",
+      "howTo": [
+        "Tap one of your red pieces, then one of the marked crossings.",
+        "The cannon moves like the chariot but needs exactly one piece in between to capture.",
+        "Checkmate wins. A side without any legal move loses too."
+      ],
+      "facts": [
+        "The general and advisors stay inside the palace, and elephants never cross the river.",
+        "A soldier moves only forward until it has crossed the river, then also sideways.",
+        "The two generals may never face each other on an open file.",
+        "After 100 moves in a row without a capture the game is a draw."
+      ],
+      "tips": [
+        "Bring your chariots into the open early. They are worth about two horses.",
+        "A horse is blocked by a piece directly beside it. Use that to stop attacks.",
+        "Keep both advisors as long as the enemy still has cannons."
+      ],
+      "stuck": [
+        {
+          "q": "What do the characters mean?",
+          "a": "Red from the corner inwards: 车 chariot, 马 horse, 相 elephant, 仕 advisor, 帅 general. In front stand 炮 cannon and 兵 soldier."
+        },
+        {
+          "q": "Why can my horse not jump there?",
+          "a": "The horse goes one step straight, then one diagonally. If a piece stands on the first step, that way is closed."
+        }
+      ],
+      "shots": [
+        "Red and black pieces on a wooden board with the river in the middle."
+      ],
+      "aliases": [
+        "xiangqi",
+        "chinese chess",
+        "elephant chess"
+      ],
+      "seoDescription": "Generals, chariots and cannons across a river. Xiangqi with three levels and undo. The two generals may never face each other on an open file."
+    },
+    "zh": {
+      "title": "中国象棋",
+      "seoTitle": "中国象棋：免费在线与电脑对弈，三档难度",
+      "index": true,
+      "tagline": "楚河汉界，车马炮齐上阵。可悔棋，可选谁先走。",
+      "description": "经典的中国象棋，打开网页就能下。三档难度从新手到有经验的棋友都合适，走错了可以悔棋，也可以让电脑先走。",
+      "howTo": [
+        "点一枚红色棋子，再点有标记的位置。",
+        "炮平时走法和车一样，吃子时中间必须正好隔一枚棋子。",
+        "将死对方就赢；无棋可走（困毙）也算输。"
+      ],
+      "facts": [
+        "将帅和士不出九宫，象不过河。",
+        "兵卒过河前只能向前，过河后可以左右走。",
+        "将帅不能在同一直线上照面。",
+        "连续 100 步没有吃子判和。"
+      ],
+      "tips": [
+        "早点出车，一个车大约抵两个马。",
+        "注意蹩马腿，也可以用它来挡住对方的马。",
+        "对方还有炮时，尽量保住双士。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么我的马跳不过去？",
+          "a": "马走“日”字，如果前进方向紧挨着有棋子，就是蹩马腿，这一边不能跳。"
+        },
+        {
+          "q": "能让电脑先走吗？",
+          "a": "可以，在棋盘下方把“你先走”改成“电脑先走”，会马上重新开一局。"
+        }
+      ],
+      "shots": [
+        "木色棋盘上红黑两方隔河对峙。"
+      ],
+      "aliases": [
+        "象棋",
+        "中国象棋人机对战",
+        "下象棋"
+      ],
+      "seoDescription": "楚河汉界，车马炮齐上阵。可悔棋，可选谁先走。将帅和士不出九宫，象不过河。兵卒过河前只能向前，过河后可以左右走。将帅不能在同一直线上照面。连续 100 步没有吃子判和。"
+    },
+    "ja": {
+      "title": "シャンチー（中国象棋）",
+      "seoTitle": "シャンチー（中国象棋）：無料でコンピューターと対戦",
+      "index": true,
+      "tagline": "川をはさんで車・馬・砲が戦う中国の将棋。3段階の強さで遊べます。",
+      "description": "シャンチーは世界でも特に多く遊ばれている盤上ゲームの一つです。駒は交点に置き、砲は駒を飛び越えて攻撃し、将は宮から出られません。相手の将を追い詰めれば勝ちです。",
+      "howTo": [
+        "赤い駒をタップし、印のついた交点を選びます。",
+        "砲は車と同じ動きですが、取るときは間にちょうど1枚の駒が必要です。",
+        "詰ませれば勝ち。動かせる手がない側も負けです。"
+      ],
+      "facts": [
+        "将と士は宮の中だけ、象は川を渡れません。",
+        "兵は川を渡るまで前だけ、渡ったあとは横にも進めます。",
+        "両軍の将は、間に駒のない縦の列で向き合えません。",
+        "駒を取らない手が100手続くと引き分けです。"
+      ],
+      "tips": [
+        "車は早めに使いましょう。価値は馬のおよそ2枚分です。",
+        "馬はすぐ隣に駒があると進めません。守りにも使えます。",
+        "相手に砲が残っているうちは、士を2枚とも残すのがおすすめです。"
+      ],
+      "stuck": [
+        {
+          "q": "漢字の意味を教えてください。",
+          "a": "端から順に、车は車、马は馬、相は象、仕は士、帅は将です。前にあるのが炮（砲）と兵です。"
+        },
+        {
+          "q": "馬が動けないのはなぜですか？",
+          "a": "馬はまっすぐ1つ、次に斜めへ1つ進みます。最初の1つに駒があると、その方向には進めません。"
+        }
+      ],
+      "shots": [
+        "木の盤の上で赤と黒の駒が川をはさんで向かい合っています。"
+      ],
+      "aliases": [
+        "中国将棋",
+        "象棋",
+        "シャンチー"
+      ],
+      "seoDescription": "川をはさんで車・馬・砲が戦う中国の将棋。3段階の強さで遊べます。将と士は宮の中だけ、象は川を渡れません。兵は川を渡るまで前だけ、渡ったあとは横にも進めます。両軍の将は、間に駒のない縦の列で向き合えません。"
+    },
+    "es": {
+      "title": "Ajedrez chino",
+      "seoTitle": "Ajedrez chino (xiangqi): juega gratis contra la computadora",
+      "index": true,
+      "tagline": "Generales, carros y cañones a ambos lados de un río. Tres niveles y deshacer.",
+      "description": "El xiangqi es uno de los juegos de tablero más jugados del mundo. Las piezas van en los cruces, los cañones disparan por encima de otras y los generales no salen de su palacio. Acorrala al general rival.",
+      "howTo": [
+        "Toca una de tus piezas rojas y luego uno de los cruces marcados.",
+        "El cañón se mueve como el carro, pero para capturar necesita exactamente una pieza en medio.",
+        "Ganas con jaque mate. También pierde quien no tiene jugada legal."
+      ],
+      "facts": [
+        "El general y los consejeros no salen del palacio, y los elefantes no cruzan el río.",
+        "El soldado solo avanza hasta cruzar el río; después también va a los lados.",
+        "Los dos generales nunca pueden mirarse en una columna abierta.",
+        "Tras 100 jugadas seguidas sin capturas, hay empate."
+      ],
+      "tips": [
+        "Saca pronto los carros. Valen más o menos dos caballos.",
+        "Una pieza pegada al caballo le cierra el paso. Úsalo para frenar ataques.",
+        "Conserva los dos consejeros mientras el rival tenga cañones."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué significan los caracteres?",
+          "a": "Rojas, de la esquina hacia dentro: 车 carro, 马 caballo, 相 elefante, 仕 consejero, 帅 general. Delante están 炮 cañón y 兵 soldado."
+        },
+        {
+          "q": "¿Por qué mi caballo no puede saltar ahí?",
+          "a": "El caballo da un paso recto y luego uno en diagonal. Si hay una pieza en el primer paso, ese camino está cerrado."
+        }
+      ],
+      "shots": [
+        "Piezas rojas y negras en un tablero de madera con el río en medio."
+      ],
+      "aliases": [
+        "xiangqi",
+        "ajedrez chino",
+        "ajedrez oriental"
+      ],
+      "seoDescription": "Generales, carros y cañones a ambos lados de un río. Tres niveles y deshacer. El soldado solo avanza hasta cruzar el río; después también va a los lados."
+    },
+    "pt": {
+      "title": "Xadrez chinês",
+      "seoTitle": "Xadrez chinês (xiangqi): jogue grátis contra o computador",
+      "index": true,
+      "tagline": "Generais, carros e canhões dos dois lados de um rio. Três níveis e desfazer.",
+      "description": "O xiangqi é um dos jogos de tabuleiro mais jogados do mundo. As peças ficam nos cruzamentos, os canhões atiram por cima de outras e os generais não saem do palácio. Encurrale o general inimigo.",
+      "howTo": [
+        "Toque em uma das suas peças vermelhas e depois em um cruzamento marcado.",
+        "O canhão anda como o carro, mas para capturar precisa de exatamente uma peça no meio.",
+        "Xeque-mate vence. Quem fica sem jogada legal também perde."
+      ],
+      "facts": [
+        "O general e os conselheiros não saem do palácio, e os elefantes não cruzam o rio.",
+        "O soldado só avança até cruzar o rio; depois anda também para os lados.",
+        "Os dois generais nunca podem ficar frente a frente em uma coluna aberta.",
+        "Após 100 jogadas seguidas sem captura, há empate."
+      ],
+      "tips": [
+        "Tire os carros cedo. Eles valem cerca de dois cavalos.",
+        "Uma peça colada ao cavalo fecha o caminho dele. Use isso para parar ataques.",
+        "Mantenha os dois conselheiros enquanto o rival tiver canhões."
+      ],
+      "stuck": [
+        {
+          "q": "O que significam os caracteres?",
+          "a": "Vermelhas, do canto para dentro: 车 carro, 马 cavalo, 相 elefante, 仕 conselheiro, 帅 general. À frente ficam 炮 canhão e 兵 soldado."
+        },
+        {
+          "q": "Por que meu cavalo não pode pular ali?",
+          "a": "O cavalo dá um passo reto e depois um na diagonal. Se houver uma peça no primeiro passo, esse caminho está fechado."
+        }
+      ],
+      "shots": [
+        "Peças vermelhas e pretas em um tabuleiro de madeira com o rio no meio."
+      ],
+      "aliases": [
+        "xiangqi",
+        "xadrez chinês",
+        "xadrez oriental"
+      ],
+      "seoDescription": "Generais, carros e canhões dos dois lados de um rio. Três níveis e desfazer. O general e os conselheiros não saem do palácio, e os elefantes não cruzam o rio."
+    }
+  }
+}

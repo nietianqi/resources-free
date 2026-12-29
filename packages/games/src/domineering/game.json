@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 121,
+  "color": "#2c3f5e",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Domineering",
+      "seoTitle": "Domineering: Free Domino Placing Game vs Computer",
+      "index": true,
+      "tagline": "You place dominoes upright, the computer lays them flat. Who runs out of room first?",
+      "description": "Both sides put dominoes on the same board, but each in its own direction. So every place is worth something different to you and to the computer. That makes this simple game surprisingly deep.",
+      "howTo": [
+        "Tap a square. Your domino covers it and the square below.",
+        "The computer places its dominoes lying down, over two squares side by side.",
+        "Whoever finds no place for another domino loses."
+      ],
+      "facts": [
+        "The board has 8 by 8 squares.",
+        "Dominoes never move and never overlap.",
+        "In the menu you can also take the lying dominoes. The computer then goes first.",
+        "Someone always runs out first, so there are no draws."
+      ],
+      "tips": [
+        "Make places only you can use: a free column one square wide belongs to you.",
+        "Do not use up your safe places early. They are your reserve.",
+        "Place next to the edge with one column of space between, not directly on it."
+      ],
+      "stuck": [
+        {
+          "q": "What do the numbers at the top show?",
+          "a": "How many places each side still has right now. Places can overlap, so the number falls by more than one per move."
+        },
+        {
+          "q": "Why does nothing happen when I tap?",
+          "a": "Your domino needs that square and the one below it. If the lower one is taken or off the board, it does not fit."
+        }
+      ],
+      "shots": [
+        "Orange upright and green lying dominoes on a blue board."
+      ],
+      "aliases": [
+        "domino placing game",
+        "crosscram",
+        "stop gate"
+      ],
+      "seoDescription": "You place dominoes upright, the computer lays them flat. Who runs out of room first? The board has 8 by 8 squares. Dominoes never move and never overlap."
+    },
+    "zh": {
+      "title": "占位骨牌",
+      "seoTitle": "占位骨牌：免费在线与电脑玩骨牌占位棋",
+      "index": true,
+      "tagline": "你竖着放，电脑横着放，谁先没地方放谁输。",
+      "description": "双方在同一个棋盘上放骨牌，但方向不同，所以同一个位置对两边的价值也不一样。规则简单，却出奇地有深度。",
+      "howTo": [
+        "点一个格子，骨牌会盖住它和下面一格。",
+        "电脑横着放，盖住左右相邻的两格。",
+        "轮到自己却放不下骨牌的一方输。"
+      ],
+      "facts": [
+        "棋盘是 8×8。",
+        "骨牌放下后不移动，也不能重叠。",
+        "菜单里可以改成横放，由电脑先走。",
+        "总有一方先放不下，所以没有和棋。"
+      ],
+      "tips": [
+        "制造只有你能用的位置：一格宽的竖向空列就属于你。",
+        "安全的位置不要早早用掉，那是你的储备。",
+        "靠边放时留出一列空位，不要直接贴边。"
+      ],
+      "stuck": [
+        {
+          "q": "上方的数字是什么？",
+          "a": "双方目前还能放的位置数。位置会互相重叠，所以每步减少的往往不止一个。"
+        },
+        {
+          "q": "点了为什么没反应？",
+          "a": "骨牌需要这一格和下面一格。如果下面被占或超出棋盘，就放不下。"
+        }
+      ],
+      "shots": [
+        "蓝色棋盘上有橙色竖牌和绿色横牌。"
+      ],
+      "aliases": [
+        "多米诺占位",
+        "横竖骨牌"
+      ],
+      "seoDescription": "你竖着放，电脑横着放，谁先没地方放谁输。棋盘是 8×8。骨牌放下后不移动，也不能重叠。菜单里可以改成横放，由电脑先走。总有一方先放不下，所以没有和棋。"
+    },
+    "ja": {
+      "title": "ドミニアリング",
+      "seoTitle": "ドミニアリング：ドミノを置く無料対戦ゲーム",
+      "index": true,
+      "tagline": "あなたは縦、相手は横。先に置けなくなったほうの負け。",
+      "description": "同じ盤にドミノを置きますが、向きがそれぞれ決まっています。同じ場所でも、あなたと相手とでは価値が違います。簡単なのに驚くほど奥が深いゲームです。",
+      "howTo": [
+        "マスをタップすると、そのマスと下のマスにドミノを置きます。",
+        "コンピューターは横向きに、左右に並ぶ2マスへ置きます。",
+        "自分の番で置く場所がなければ負けです。"
+      ],
+      "facts": [
+        "盤は8×8です。",
+        "ドミノは動かず、重ねられません。",
+        "メニューで横置きも選べます。その場合はコンピューターが先手です。",
+        "必ずどちらかが先に置けなくなるので、引き分けはありません。"
+      ],
+      "tips": [
+        "自分だけが使える場所を作りましょう。幅1マスの縦の空きはあなたのものです。",
+        "安全な場所を早く使いきらないこと。それが貯金になります。",
+        "端に置くときは、ぴったりではなく1列空けて置きましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "上の数字は何ですか？",
+          "a": "今それぞれが置ける場所の数です。場所は重なり合うので、1手で2つ以上減ることもあります。"
+        },
+        {
+          "q": "タップしても置けません。",
+          "a": "そのマスと、すぐ下のマスが必要です。下がふさがっているか盤の外だと置けません。"
+        }
+      ],
+      "shots": [
+        "青い盤に、オレンジの縦と緑の横のドミノがあります。"
+      ],
+      "aliases": [
+        "ドミノ陣取り",
+        "縦横ドミノ"
+      ],
+      "seoDescription": "あなたは縦、相手は横。先に置けなくなったほうの負け。盤は8×8です。ドミノは動かず、重ねられません。メニューで横置きも選べます。その場合はコンピューターが先手です。"
+    },
+    "es": {
+      "title": "Domineering",
+      "seoTitle": "Domineering: juego de colocar fichas gratis en línea",
+      "index": true,
+      "tagline": "Tú pones fichas en vertical, la computadora en horizontal. ¿Quién se queda sin sitio?",
+      "description": "Los dos ponen fichas de dominó en el mismo tablero, pero cada uno en su dirección. Así, cada lugar vale distinto para ti y para la computadora. Por eso un juego tan simple resulta tan profundo.",
+      "howTo": [
+        "Toca una casilla. Tu ficha la cubre junto con la de abajo.",
+        "La computadora pone sus fichas acostadas, sobre dos casillas contiguas.",
+        "Pierde quien ya no encuentra sitio para otra ficha."
+      ],
+      "facts": [
+        "El tablero tiene 8 por 8 casillas.",
+        "Las fichas no se mueven ni se superponen.",
+        "En el menú también puedes elegir las horizontales. Entonces empieza la computadora.",
+        "Alguien siempre se queda antes sin sitio, así que no hay empates."
+      ],
+      "tips": [
+        "Crea lugares que solo tú puedas usar: una columna libre de una casilla de ancho es tuya.",
+        "No gastes pronto tus lugares seguros. Son tu reserva.",
+        "Junto al borde, deja una columna de espacio en lugar de pegarte a él."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué son los números de arriba?",
+          "a": "Cuántos lugares tiene cada lado ahora mismo. Se superponen, así que pueden bajar más de uno por jugada."
+        },
+        {
+          "q": "¿Por qué no pasa nada cuando toco?",
+          "a": "Tu ficha necesita esa casilla y la de abajo. Si la de abajo está ocupada o fuera del tablero, no cabe."
+        }
+      ],
+      "shots": [
+        "Fichas naranjas verticales y verdes horizontales en un tablero azul."
+      ],
+      "aliases": [
+        "fichas de dominó",
+        "juego de colocación"
+      ],
+      "seoDescription": "Tú pones fichas en vertical, la computadora en horizontal. ¿Quién se queda sin sitio? El tablero tiene 8 por 8 casillas."
+    },
+    "pt": {
+      "title": "Domineering",
+      "seoTitle": "Domineering: jogo de encaixar dominós grátis online",
+      "index": true,
+      "tagline": "Você põe dominós em pé, o computador deitados. Quem fica sem espaço primeiro?",
+      "description": "Os dois põem dominós no mesmo tabuleiro, mas cada um na sua direção. Assim, cada lugar vale algo diferente para você e para o computador. Por isso um jogo tão simples é tão profundo.",
+      "howTo": [
+        "Toque em uma casa. Seu dominó cobre essa casa e a de baixo.",
+        "O computador põe os dele deitados, sobre duas casas lado a lado.",
+        "Perde quem não achar lugar para mais um dominó."
+      ],
+      "facts": [
+        "O tabuleiro tem 8 por 8 casas.",
+        "Os dominós não se movem nem se sobrepõem.",
+        "No menu você também pode ficar com os deitados. Então o computador começa.",
+        "Alguém sempre fica sem espaço antes, então não há empates."
+      ],
+      "tips": [
+        "Crie lugares que só você possa usar: uma coluna livre de uma casa de largura é sua.",
+        "Não gaste cedo seus lugares seguros. Eles são sua reserva.",
+        "Perto da borda, deixe uma coluna de espaço em vez de colar nela."
+      ],
+      "stuck": [
+        {
+          "q": "O que são os números no topo?",
+          "a": "Quantos lugares cada lado ainda tem agora. Eles se sobrepõem, então podem cair mais de um por jogada."
+        },
+        {
+          "q": "Por que nada acontece quando toco?",
+          "a": "Seu dominó precisa dessa casa e da de baixo. Se a de baixo estiver ocupada ou fora do tabuleiro, ele não cabe."
+        }
+      ],
+      "shots": [
+        "Dominós laranja em pé e verdes deitados em um tabuleiro azul."
+      ],
+      "aliases": [
+        "jogo de dominós",
+        "jogo de encaixe"
+      ],
+      "seoDescription": "Você põe dominós em pé, o computador deitados. Quem fica sem espaço primeiro? O tabuleiro tem 8 por 8 casas. Os dominós não se movem nem se sobrepõem."
+    }
+  }
+}

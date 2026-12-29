@@ -1,0 +1,3 @@
+:root { --bg: #5a3324; --panel: #7d4b37; --muted: #f0d5c8; }
+.duel .stick i, .duel .stick.next:not(.s1, .s2) i { width: 18%; height: 80%; border-radius: 40px; background: linear-gradient(#d8362a 0 17%, #f3d9a4 17%); box-shadow: 2px 3px 4px #0006; opacity: 1; } .duel .gone i { visibility: hidden; }
+@media (hover: hover) { .duel .stick.full:hover i { transform: translateY(-6%); } } .duel .last::after { display: none; }

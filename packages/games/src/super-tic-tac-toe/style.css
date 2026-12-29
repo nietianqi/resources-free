@@ -1,0 +1,3 @@
+:root { --bg: #263a4a; --panel: #3b566c; --muted: #cbdcea; --sq: #dfe8ef; }
+.duel .s1 i, .duel .s2 i { background: none; box-shadow: none; width: 100%; height: 100%; font-size: calc(var(--u) * 0.72); } .duel .s1 i { color: #d6452b; } .duel .s2 i { color: #1f74c9; } .duel .sq { background: #aebfcc; } .duel .open { background: #fdf6d8; } .duel .next:not(.s1, .s2) i { opacity: 0; } .duel .d1 { background: #f3b1a3; } .duel .d2 { background: #a9cdf0; } .duel .d3 { background: #8d9aa5; } .duel .done i { opacity: 0.55; }
+@media (hover: hover) { .duel .next:not(.s1, .s2):hover i { opacity: 0.8; } }

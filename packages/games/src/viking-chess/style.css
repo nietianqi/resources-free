@@ -1,0 +1,2 @@
+:root { --bg: #2b3d46; --panel: #435a66; --muted: #cfdfe7; --sq: #d9cdb2; --a: #2a2f36; --a2: #000; --b: #f7f1e1; --b2: #a99f86; }
+.duel .sq { box-shadow: inset 0 0 0 1px #7d6d4b; } .duel .s1 i { color: #fff; } .duel .camp { background: #b7a06c; } .duel .camp:not(.s1, .s2)::before { content: '✕'; position: absolute; color: #7a6536; font-size: calc(var(--u) * 0.5); } .duel .king i { background: #ffce3a; color: #6b4300; font-size: calc(var(--u) * 0.56); }

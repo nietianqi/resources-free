@@ -1,0 +1,2 @@
+:root { --bg: #5a2f18; --panel: #7e4a2b; --muted: #f3d8c4; --line: #f0cf95; --a: #f6f0e4; --b: #f08a24; --b2: #96480a; }
+.duel .art { background: #74401f; border-radius: 12px; } .duel i { font-size: calc(var(--u) * 0.5); }

@@ -1,0 +1,3 @@
+:root { --bg: #28503f; --panel: #3c6d58; --muted: #c9e6d9; --sq: #e2b867; --line: #4b3310; --a: #26282c; --a2: #000; --b: #fbfbf8; --b2: #a8a59a; --hint: #d8481f; }
+.duel .point i { width: 90%; height: 90%; } .duel .s1 i { background: radial-gradient(circle at 35% 30%, #6d727a, #17181b 60%); } .duel .s2 i { background: radial-gradient(circle at 35% 30%, #fff, #dcd9cf 75%); } .duel .next:not(.s1, .s2) i { opacity: 0; } .duel .last::after { inset: 34%; border-radius: 50%; border: 0; background: #e8552b; }
+@media (hover: hover) { .duel .next:not(.s1, .s2):hover i { opacity: 0.8; width: 40%; height: 40%; } }

@@ -1,0 +1,2 @@
+:root { --bg: #6b2230; --panel: #8f3646; --muted: #f3cfd5; --sq: #e9c98d; --a: #fbf4e2; --b: #24303f; --b2: #0b1118; }
+.duel .sq { box-shadow: inset 0 0 0 1px #8a6227; } .duel .king i { color: #ffcf4a; font-size: calc(var(--u) * 0.6); } .duel .s1.king i { color: #a5650c; }

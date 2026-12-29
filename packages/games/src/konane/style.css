@@ -1,0 +1,2 @@
+:root { --bg: #3a2a1f; --panel: #59422f; --muted: #ead6c0; --sq: #a9764a; --sq2: #96653c; --a: #fdfbf4; --a2: #b3aea0; --b: #1c1a1a; --b2: #000; }
+.duel .sq { border-radius: 12%; box-shadow: inset 0 0 calc(var(--u) * 0.12) #0007; } .duel i { border-radius: 46% 54% 52% 48%; }

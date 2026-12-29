@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 115,
+  "color": "#234a52",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Breakthrough",
+      "seoTitle": "Breakthrough: Free Pawn Race Board Game vs Computer",
+      "index": true,
+      "tagline": "Two walls of pawns. One of yours has to reach the other side.",
+      "description": "All pieces are the same and the rules fit into two sentences, yet every game ends in a race that is decided by a single step. A draw is impossible.",
+      "howTo": [
+        "Tap a piece, then a marked square one step ahead.",
+        "Move straight or diagonally forward to a free square.",
+        "Capture only diagonally forward. A piece straight ahead blocks you."
+      ],
+      "facts": [
+        "Each side starts with 16 pieces in two rows.",
+        "The first piece to reach the far row wins the game.",
+        "You never have to capture.",
+        "Pieces never go back, so no game can go on forever."
+      ],
+      "tips": [
+        "Move pieces in pairs, one behind the other diagonally. A guarded piece can be taken back.",
+        "Leave a few pieces in your last row as a safety net.",
+        "Count the steps. If your runner needs fewer than the other one, run."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not capture the piece in front of me?",
+          "a": "Captures only work diagonally. Straight ahead you can go only to a free square."
+        },
+        {
+          "q": "Can the game end in a draw?",
+          "a": "No. Every move goes forward, so in the end somebody gets through or takes the last piece."
+        }
+      ],
+      "shots": [
+        "White and red pieces on a board, some already in the middle."
+      ],
+      "aliases": [
+        "breakthrough game",
+        "pawn game",
+        "pawn race"
+      ],
+      "seoDescription": "Two walls of pawns. One of yours has to reach the other side. Each side starts with 16 pieces in two rows. The first piece to reach the far row wins the game."
+    },
+    "zh": {
+      "title": "突破棋",
+      "seoTitle": "突破棋：免费在线与电脑玩小兵赛跑棋",
+      "index": true,
+      "tagline": "两堵兵墙对峙，只要一枚冲到对面就赢。",
+      "description": "所有棋子都一样，规则两句话就能说完，但每局最后都会变成差一步的赛跑，而且不可能和棋。",
+      "howTo": [
+        "点一枚棋子，再点前方一步有标记的格子。",
+        "可以直走或斜走一步到空格。",
+        "只能斜着向前吃子，正前方的棋子会挡住你。"
+      ],
+      "facts": [
+        "双方各 16 枚棋子，排成两行。",
+        "最先到达对方底线的一方获胜。",
+        "可以吃子时也不强制吃。",
+        "棋子不能后退，所以一局不会没完没了。"
+      ],
+      "tips": [
+        "棋子斜着前后成对前进，有保护的棋子被吃后可以吃回来。",
+        "底线留几枚棋子作为最后的防线。",
+        "数一数步数，如果你先到，就直接冲。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么吃不到正前方的棋子？",
+          "a": "吃子只能斜着向前。正前方的格子必须是空的才能走过去。"
+        },
+        {
+          "q": "会出现和棋吗？",
+          "a": "不会。每一步都向前，最后总有一方冲过去或吃光对方。"
+        }
+      ],
+      "shots": [
+        "棋盘上白棋和红棋，有几枚已到中间。"
+      ],
+      "aliases": [
+        "冲线棋",
+        "小兵突破"
+      ],
+      "seoDescription": "两堵兵墙对峙，只要一枚冲到对面就赢。双方各 16 枚棋子，排成两行。最先到达对方底线的一方获胜。可以吃子时也不强制吃。棋子不能后退，所以一局不会没完没了。"
+    },
+    "ja": {
+      "title": "ブレイクスルー",
+      "seoTitle": "ブレイクスルー：無料で遊べる駒の突破ゲーム",
+      "index": true,
+      "tagline": "2段の壁どうしがぶつかる。1個でも向こう側に着けば勝ち。",
+      "description": "駒はすべて同じで、ルールは二言で説明できます。それでも最後はいつも1歩差の競争になります。引き分けはありません。",
+      "howTo": [
+        "駒をタップし、1歩先の印のついたマスを選びます。",
+        "空いたマスへ、まっすぐ前か斜め前に進みます。",
+        "取れるのは斜め前だけ。真正面の駒には止められます。"
+      ],
+      "facts": [
+        "駒は双方16個で、2段に並びます。",
+        "先にいちばん奥の段へ着いたほうが勝ちです。",
+        "取れるときも、取らなくてかまいません。",
+        "駒は戻れないので、対局が終わらないことはありません。"
+      ],
+      "tips": [
+        "斜めに前後2個ずつで進みましょう。守られた駒は取り返せます。",
+        "最下段に何個か残して守りにしましょう。",
+        "歩数を数え、自分が先に着くなら走りましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "正面の駒を取れないのはなぜですか？",
+          "a": "取れるのは斜め前だけです。正面へは空いたマスにしか進めません。"
+        },
+        {
+          "q": "引き分けはありますか？",
+          "a": "ありません。どの手も前へ進むので、最後には誰かが突破するか、最後の駒を取ります。"
+        }
+      ],
+      "shots": [
+        "白と赤の駒が並ぶ盤。何個かはもう中央にいます。"
+      ],
+      "aliases": [
+        "突破ゲーム",
+        "ポーンレース"
+      ],
+      "seoDescription": "2段の壁どうしがぶつかる。1個でも向こう側に着けば勝ち。駒は双方16個で、2段に並びます。先にいちばん奥の段へ着いたほうが勝ちです。取れるときも、取らなくてかまいません。"
+    },
+    "es": {
+      "title": "Ruptura",
+      "seoTitle": "Ruptura: carrera de peones gratis contra la computadora",
+      "index": true,
+      "tagline": "Dos muros de peones. Uno de los tuyos debe llegar al otro lado.",
+      "description": "Todas las piezas son iguales y las reglas caben en dos frases, pero cada partida acaba en una carrera que se decide por un paso. El empate es imposible.",
+      "howTo": [
+        "Toca una pieza y luego una casilla marcada un paso adelante.",
+        "Avanza recto o en diagonal a una casilla libre.",
+        "Captura solo en diagonal hacia delante. Una pieza de frente te bloquea."
+      ],
+      "facts": [
+        "Cada lado empieza con 16 piezas en dos filas.",
+        "Gana la primera pieza que llega a la última fila.",
+        "Capturar nunca es obligatorio.",
+        "Las piezas no retroceden, así que ninguna partida es eterna."
+      ],
+      "tips": [
+        "Avanza en parejas en diagonal: una pieza protegida se puede recuperar.",
+        "Deja algunas piezas en tu última fila como red de seguridad.",
+        "Cuenta los pasos. Si tu corredor llega antes, corre."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo capturar la pieza de enfrente?",
+          "a": "Solo se captura en diagonal. De frente solo puedes ir a una casilla libre."
+        },
+        {
+          "q": "¿Puede haber empate?",
+          "a": "No. Cada jugada va hacia delante, así que al final alguien pasa o captura la última pieza."
+        }
+      ],
+      "shots": [
+        "Piezas blancas y rojas en un tablero, algunas ya en el centro."
+      ],
+      "aliases": [
+        "breakthrough",
+        "carrera de peones"
+      ],
+      "seoDescription": "Dos muros de peones. Uno de los tuyos debe llegar al otro lado. Cada lado empieza con 16 piezas en dos filas. Gana la primera pieza que llega a la última fila."
+    },
+    "pt": {
+      "title": "Ruptura",
+      "seoTitle": "Ruptura: corrida de peões grátis contra o computador",
+      "index": true,
+      "tagline": "Dois muros de peões. Um dos seus precisa chegar ao outro lado.",
+      "description": "Todas as peças são iguais e as regras cabem em duas frases, mas toda partida termina em uma corrida decidida por um passo. Empate é impossível.",
+      "howTo": [
+        "Toque em uma peça e depois em uma casa marcada um passo à frente.",
+        "Ande reto ou na diagonal para a frente até uma casa livre.",
+        "Capture só na diagonal para a frente. Uma peça bem à frente bloqueia você."
+      ],
+      "facts": [
+        "Cada lado começa com 16 peças em duas fileiras.",
+        "Vence a primeira peça a chegar à última fileira.",
+        "Capturar nunca é obrigatório.",
+        "As peças não recuam, então nenhuma partida é eterna."
+      ],
+      "tips": [
+        "Avance em pares na diagonal: uma peça protegida pode ser vingada.",
+        "Deixe algumas peças na sua última fileira como rede de segurança.",
+        "Conte os passos. Se o seu corredor chega antes, corra."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso capturar a peça à minha frente?",
+          "a": "Só se captura na diagonal. Reto você só anda para uma casa livre."
+        },
+        {
+          "q": "Pode haver empate?",
+          "a": "Não. Toda jogada vai para a frente, então no fim alguém passa ou captura a última peça."
+        }
+      ],
+      "shots": [
+        "Peças brancas e vermelhas em um tabuleiro, algumas já no meio."
+      ],
+      "aliases": [
+        "breakthrough",
+        "corrida de peões"
+      ],
+      "seoDescription": "Dois muros de peões. Um dos seus precisa chegar ao outro lado. Cada lado começa com 16 peças em duas fileiras. Vence a primeira peça a chegar à última fileira."
+    }
+  }
+}

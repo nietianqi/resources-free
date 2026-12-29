@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 111,
+  "color": "#2f5a34",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Fox and Geese",
+      "seoTitle": "Fox and Geese: Play the Old Board Game Free Online",
+      "index": true,
+      "tagline": "Fifteen geese against one hungry fox on a cross-shaped board.",
+      "description": "Alone the geese are helpless, side by side they are a wall. Drive the fox into a corner until it cannot move, or change sides and eat your way through the flock.",
+      "howTo": [
+        "As the geese, tap a goose and then a free point next to it.",
+        "Geese walk forward and sideways along the lines, never back.",
+        "The fox walks in every direction and jumps over a goose to eat it, several in a row if it can."
+      ],
+      "facts": [
+        "There are 15 geese and one fox on 33 points.",
+        "The geese win when the fox cannot move any more.",
+        "The fox wins when fewer than 6 geese are left.",
+        "After 80 moves without a capture the game is a draw."
+      ],
+      "tips": [
+        "Move the geese as one line. A goose with nobody behind it gets eaten.",
+        "Do not hurry. Geese cannot go back, so every step is final.",
+        "As the fox, wait in the open until a gap appears."
+      ],
+      "stuck": [
+        {
+          "q": "Can I play the fox?",
+          "a": "Yes. Pick \"Play the fox\" in the menu below the board and a new game starts from the other side."
+        },
+        {
+          "q": "Why does the game end in a draw so often?",
+          "a": "A careful fox avoids the wall and careful geese leave no gap. After 80 quiet moves nobody has won. Close the net faster to avoid it."
+        }
+      ],
+      "shots": [
+        "A cross-shaped board with white geese below and a fox."
+      ],
+      "aliases": [
+        "fox and hounds",
+        "fox game",
+        "geese"
+      ],
+      "seoDescription": "Fifteen geese against one hungry fox on a cross-shaped board. There are 15 geese and one fox on 33 points. The geese win when the fox cannot move any more."
+    },
+    "zh": {
+      "title": "狐狸与鹅",
+      "seoTitle": "狐狸与鹅：免费在线玩欧洲古老棋",
+      "index": true,
+      "tagline": "十五只鹅对一只饿狐狸，十字形棋盘上的较量。",
+      "description": "单独一只鹅毫无办法，并排就成了一堵墙。把狐狸逼到走不动，或者换到另一边，一路吃过去。",
+      "howTo": [
+        "执鹅时，点一只鹅，再点旁边的空点。",
+        "鹅沿线向前或左右走，不能后退。",
+        "狐狸可以朝任何方向走，也能跳过鹅把它吃掉，还能连跳。"
+      ],
+      "facts": [
+        "33 个点上有 15 只鹅和一只狐狸。",
+        "狐狸再也走不动时，鹅获胜。",
+        "剩下的鹅不足 6 只时，狐狸获胜。",
+        "80 步没有吃子判和。"
+      ],
+      "tips": [
+        "让鹅排成一线前进，身后没人的鹅会被吃掉。",
+        "别着急，鹅不能回头，每一步都无法收回。",
+        "执狐狸时先在空旷处等待，直到出现缺口。"
+      ],
+      "stuck": [
+        {
+          "q": "可以当狐狸吗？",
+          "a": "可以。在棋盘下方选择“执狐狸”，会从另一方重新开一局。"
+        },
+        {
+          "q": "为什么经常是和棋？",
+          "a": "谨慎的狐狸会避开鹅墙，谨慎的鹅也不留缺口，80 步没有吃子就判和。想避免就要更快收网。"
+        }
+      ],
+      "shots": [
+        "十字形棋盘，下方是白鹅，中间是狐狸。"
+      ],
+      "aliases": [
+        "狐狸和鹅",
+        "狐狸抓鹅"
+      ],
+      "seoDescription": "十五只鹅对一只饿狐狸，十字形棋盘上的较量。33 个点上有 15 只鹅和一只狐狸。狐狸再也走不动时，鹅获胜。剩下的鹅不足 6 只时，狐狸获胜。80 步没有吃子判和。"
+    },
+    "ja": {
+      "title": "キツネとガチョウ",
+      "seoTitle": "キツネとガチョウ：ヨーロッパの古い盤ゲームを無料で",
+      "index": true,
+      "tagline": "15羽のガチョウと、腹ぺこのキツネ1匹。十字の盤で対決。",
+      "description": "ガチョウは1羽では無力ですが、並べば壁になります。キツネを動けなくなるまで追い込むか、立場を変えて群れを食べ進みましょう。",
+      "howTo": [
+        "ガチョウ側では、ガチョウをタップし、隣の空いた点を選びます。",
+        "ガチョウは線に沿って前と横へ進み、後ろには戻れません。",
+        "キツネはどの方向にも動け、ガチョウを飛び越えて食べます。続けて飛ぶこともできます。"
+      ],
+      "facts": [
+        "33の点に、ガチョウ15羽とキツネ1匹がいます。",
+        "キツネが動けなくなればガチョウの勝ちです。",
+        "ガチョウが6羽より少なくなるとキツネの勝ちです。",
+        "80手のあいだ食べられなければ引き分けです。"
+      ],
+      "tips": [
+        "1列にそろえて進みましょう。後ろに仲間がいないガチョウは食べられます。",
+        "あわてないこと。ガチョウは戻れないので、1歩ごとが決定です。",
+        "キツネ側は広い場所で、すき間ができるのを待ちましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "キツネ側で遊べますか？",
+          "a": "はい。盤の下のメニューで「キツネ側」を選ぶと、反対の立場で新しい対局が始まります。"
+        },
+        {
+          "q": "引き分けが多いのはなぜですか？",
+          "a": "慎重なキツネは壁を避け、慎重なガチョウはすき間を作りません。80手静かに続くと引き分けです。早めに網を閉じましょう。"
+        }
+      ],
+      "shots": [
+        "十字の盤。下に白いガチョウ、中ほどにキツネがいます。"
+      ],
+      "aliases": [
+        "フォックス・アンド・ギース",
+        "狐とガチョウ"
+      ],
+      "seoDescription": "15羽のガチョウと、腹ぺこのキツネ1匹。十字の盤で対決。33の点に、ガチョウ15羽とキツネ1匹がいます。キツネが動けなくなればガチョウの勝ちです。ガチョウが6羽より少なくなるとキツネの勝ちです。"
+    },
+    "es": {
+      "title": "El zorro y los gansos",
+      "seoTitle": "El zorro y los gansos: juego de mesa antiguo, gratis",
+      "index": true,
+      "tagline": "Quince gansos contra un zorro hambriento en un tablero en cruz.",
+      "description": "Solos, los gansos no pueden nada; juntos forman un muro. Encierra al zorro hasta que no pueda moverse, o cambia de bando y cómete la bandada.",
+      "howTo": [
+        "Con los gansos, toca uno y luego un punto libre de al lado.",
+        "Los gansos avanzan o van de lado por las líneas, nunca hacia atrás.",
+        "El zorro va en cualquier dirección y salta sobre los gansos para comerlos, varios seguidos si puede."
+      ],
+      "facts": [
+        "Hay 15 gansos y un zorro en 33 puntos.",
+        "Los gansos ganan cuando el zorro ya no puede moverse.",
+        "El zorro gana cuando quedan menos de 6 gansos.",
+        "Tras 80 jugadas sin capturas hay empate."
+      ],
+      "tips": [
+        "Mueve los gansos en una sola línea. El que no tiene a nadie detrás acaba comido.",
+        "Sin prisa: los gansos no retroceden y cada paso es definitivo.",
+        "Con el zorro, espera en campo abierto hasta que aparezca un hueco."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo jugar con el zorro?",
+          "a": "Sí. Elige \"Juega con el zorro\" en el menú bajo el tablero y empieza una partida desde el otro lado."
+        },
+        {
+          "q": "¿Por qué hay tantos empates?",
+          "a": "Un zorro prudente evita el muro y unos gansos prudentes no dejan huecos. Tras 80 jugadas tranquilas nadie gana. Cierra antes la red."
+        }
+      ],
+      "shots": [
+        "Un tablero en cruz con gansos blancos abajo y un zorro."
+      ],
+      "aliases": [
+        "zorro y gansos",
+        "la zorra y las ocas"
+      ],
+      "seoDescription": "Quince gansos contra un zorro hambriento en un tablero en cruz. Hay 15 gansos y un zorro en 33 puntos. Los gansos ganan cuando el zorro ya no puede moverse."
+    },
+    "pt": {
+      "title": "A raposa e os gansos",
+      "seoTitle": "A raposa e os gansos: jogo de tabuleiro antigo, grátis",
+      "index": true,
+      "tagline": "Quinze gansos contra uma raposa faminta em um tabuleiro em cruz.",
+      "description": "Sozinhos os gansos não podem nada; lado a lado são um muro. Encurrale a raposa até ela não poder andar, ou troque de lado e devore o bando.",
+      "howTo": [
+        "Com os gansos, toque em um deles e depois em um ponto livre ao lado.",
+        "Os gansos andam para a frente e para os lados pelas linhas, nunca para trás.",
+        "A raposa anda em qualquer direção e pula sobre os gansos para comê-los, vários seguidos se puder."
+      ],
+      "facts": [
+        "São 15 gansos e uma raposa em 33 pontos.",
+        "Os gansos vencem quando a raposa não pode mais andar.",
+        "A raposa vence quando restam menos de 6 gansos.",
+        "Após 80 jogadas sem captura há empate."
+      ],
+      "tips": [
+        "Mova os gansos como uma linha só. Quem não tem ninguém atrás acaba comido.",
+        "Sem pressa: os gansos não voltam, e cada passo é definitivo.",
+        "Com a raposa, espere em campo aberto até surgir uma brecha."
+      ],
+      "stuck": [
+        {
+          "q": "Posso jogar com a raposa?",
+          "a": "Sim. Escolha \"Jogar com a raposa\" no menu abaixo do tabuleiro e uma partida começa do outro lado."
+        },
+        {
+          "q": "Por que há tantos empates?",
+          "a": "Uma raposa cuidadosa evita o muro e gansos cuidadosos não deixam brechas. Após 80 jogadas calmas ninguém vence. Feche o cerco mais rápido."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro em cruz com gansos brancos embaixo e uma raposa."
+      ],
+      "aliases": [
+        "raposa e gansos",
+        "jogo da raposa"
+      ],
+      "seoDescription": "Quinze gansos contra uma raposa faminta em um tabuleiro em cruz. São 15 gansos e uma raposa em 33 pontos. Os gansos vencem quando a raposa não pode mais andar."
+    }
+  }
+}

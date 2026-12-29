@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 107,
+  "color": "#55371f",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Oware",
+      "seoTitle": "Oware: Free Mancala Board Game Against the Computer",
+      "index": true,
+      "tagline": "Sow your seeds around the board and harvest twos and threes. A West African classic.",
+      "description": "Oware belongs to the mancala family, but it plays quite differently from the version with a store at each end. Here you capture in the pits of the other side, and you may never let your opponent starve.",
+      "howTo": [
+        "Tap one of the six pits in your lower row to sow its seeds one by one, counterclockwise.",
+        "If the last seed makes a pit on the other side two or three, you take those seeds.",
+        "Pits before it with two or three are taken as well, as long as they follow without a gap."
+      ],
+      "facts": [
+        "There are 48 seeds in 12 pits, four in each at the start.",
+        "Whoever has more than 24 seeds wins.",
+        "If the other side is empty, you have to play a move that gives it seeds.",
+        "A move that would take every seed on the other side captures nothing."
+      ],
+      "tips": [
+        "Pits with one or two seeds are weak. Fill them up or empty them before the computer reaches them.",
+        "Save a pit with many seeds for a long trip around the board.",
+        "Count to the last pit before each move. The final seed is the only one that matters."
+      ],
+      "stuck": [
+        {
+          "q": "Why did I capture nothing?",
+          "a": "The last seed has to land on the computer's side and make exactly two or three. Captures that would leave nothing behind do not count."
+        },
+        {
+          "q": "Is this the same as Mancala on this site?",
+          "a": "No. There you collect in stores and get extra turns. In oware there are no extra turns, and captures work by twos and threes."
+        }
+      ],
+      "shots": [
+        "A wooden board with two rows of six pits and two stores."
+      ],
+      "aliases": [
+        "awale",
+        "awari",
+        "mancala"
+      ],
+      "seoDescription": "Sow your seeds around the board and harvest twos and threes. A West African classic. There are 48 seeds in 12 pits, four in each at the start."
+    },
+    "zh": {
+      "title": "奥瓦雷棋",
+      "seoTitle": "奥瓦雷棋：免费在线玩西非播棋",
+      "index": true,
+      "tagline": "沿棋盘撒种子，凑成二或三就能收获。",
+      "description": "奥瓦雷是播棋家族的一员，但和两端有大仓的玩法差别很大：你在对方的坑里收获，而且不能让对方断粮。",
+      "howTo": [
+        "点下方一排六个坑中的一个，种子会逆时针逐个撒出去。",
+        "最后一颗让对方的坑变成两颗或三颗，就把它们收走。",
+        "前面紧挨着的坑如果也是两颗或三颗，会一起收走。"
+      ],
+      "facts": [
+        "12 个坑共 48 颗种子，开局每坑四颗。",
+        "先超过 24 颗的一方获胜。",
+        "对方没有种子时，你必须走能给他种子的一步。",
+        "会把对方种子全部拿光的一步不能收获。"
+      ],
+      "tips": [
+        "只有一两颗的坑很危险，要补满或清空。",
+        "留一个种子多的坑，用来绕棋盘一大圈。",
+        "每次先数到最后一个坑，最后一颗决定一切。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么没有收获？",
+          "a": "最后一颗必须落在电脑一侧，并且正好凑成两颗或三颗。会让对方一颗不剩的收获也不算。"
+        },
+        {
+          "q": "它和本站的播棋一样吗？",
+          "a": "不一样。那款有大仓和额外回合；奥瓦雷没有额外回合，靠凑成二或三来收获。"
+        }
+      ],
+      "shots": [
+        "木制棋盘，两排各六个坑和两个仓。"
+      ],
+      "aliases": [
+        "西非播棋",
+        "非洲棋",
+        "Awale"
+      ],
+      "seoDescription": "沿棋盘撒种子，凑成二或三就能收获。12 个坑共 48 颗种子，开局每坑四颗。先超过 24 颗的一方获胜。对方没有种子时，你必须走能给他种子的一步。会把对方种子全部拿光的一步不能收获。"
+    },
+    "ja": {
+      "title": "オワリ（アワレ）",
+      "seoTitle": "オワリ：西アフリカのマンカラを無料で対戦",
+      "index": true,
+      "tagline": "種をまいて、2個か3個になった穴を収穫する西アフリカの名作。",
+      "description": "マンカラの仲間ですが、両端にゴールがある遊び方とはかなり違います。相手側の穴で収穫し、相手を種切れにさせてはいけません。",
+      "howTo": [
+        "下の段の6つの穴から1つをタップすると、種が反時計回りに1個ずつまかれます。",
+        "最後の種で相手側の穴が2個か3個になれば、それを取れます。",
+        "その手前の穴も続けて2個か3個なら、まとめて取れます。"
+      ],
+      "facts": [
+        "12の穴に48個の種。最初は4個ずつです。",
+        "24個より多く集めたほうの勝ちです。",
+        "相手側が空のときは、種を渡せる手を選ばなければなりません。",
+        "相手の種をすべて取ってしまう手では、何も取れません。"
+      ],
+      "tips": [
+        "1個か2個の穴は狙われます。増やすか空にしておきましょう。",
+        "種の多い穴を1つ残し、盤を大きく回す手に使いましょう。",
+        "動かす前に最後の穴まで数えましょう。決め手は最後の1個です。"
+      ],
+      "stuck": [
+        {
+          "q": "何も取れなかったのはなぜですか？",
+          "a": "最後の種が相手側に落ち、ちょうど2個か3個になる必要があります。相手の種が残らなくなる取り方も無効です。"
+        },
+        {
+          "q": "このサイトのマンカラと同じですか？",
+          "a": "違います。あちらはゴールと追加の番があります。オワリに追加の番はなく、2個か3個で収穫します。"
+        }
+      ],
+      "shots": [
+        "6つの穴が2段並ぶ木の盤と、2つのゴールです。"
+      ],
+      "aliases": [
+        "アワレ",
+        "マンカラ",
+        "アワリ"
+      ],
+      "seoDescription": "種をまいて、2個か3個になった穴を収穫する西アフリカの名作。12の穴に48個の種。最初は4個ずつです。24個より多く集めたほうの勝ちです。相手側が空のときは、種を渡せる手を選ばなければなりません。"
+    },
+    "es": {
+      "title": "Oware",
+      "seoTitle": "Oware: mancala africano gratis contra la computadora",
+      "index": true,
+      "tagline": "Siembra tus semillas y cosecha de a dos y de a tres. Un clásico de África occidental.",
+      "description": "El oware es de la familia del mancala, pero se juega muy distinto a la versión con almacenes en los extremos. Aquí capturas en los hoyos rivales y nunca puedes dejar al otro sin semillas.",
+      "howTo": [
+        "Toca uno de los seis hoyos de tu fila de abajo para sembrar sus semillas en sentido antihorario.",
+        "Si la última deja dos o tres semillas en un hoyo rival, te las llevas.",
+        "También te llevas los hoyos anteriores con dos o tres, si van seguidos."
+      ],
+      "facts": [
+        "Hay 48 semillas en 12 hoyos, cuatro en cada uno al empezar.",
+        "Gana quien reúne más de 24 semillas.",
+        "Si el otro lado está vacío, debes jugar un movimiento que le dé semillas.",
+        "Una jugada que se llevaría todas las semillas rivales no captura nada."
+      ],
+      "tips": [
+        "Los hoyos con una o dos semillas son débiles. Llénalos o vacíalos a tiempo.",
+        "Guarda un hoyo con muchas semillas para dar una vuelta larga.",
+        "Cuenta hasta el último hoyo antes de jugar. Solo importa la última semilla."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no capturé nada?",
+          "a": "La última semilla debe caer en el lado rival y formar justo dos o tres. Tampoco valen capturas que lo dejen sin nada."
+        },
+        {
+          "q": "¿Es igual que el Mancala de este sitio?",
+          "a": "No. Allí hay almacenes y turnos extra. En el oware no hay turnos extra y se captura de a dos y de a tres."
+        }
+      ],
+      "shots": [
+        "Un tablero de madera con dos filas de seis hoyos y dos almacenes."
+      ],
+      "aliases": [
+        "awale",
+        "awari",
+        "mancala"
+      ],
+      "seoDescription": "Siembra tus semillas y cosecha de a dos y de a tres. Un clásico de África occidental. Hay 48 semillas en 12 hoyos, cuatro en cada uno al empezar."
+    },
+    "pt": {
+      "title": "Oware",
+      "seoTitle": "Oware: mancala africano grátis contra o computador",
+      "index": true,
+      "tagline": "Semeie e colha de dois em dois e de três em três. Um clássico da África Ocidental.",
+      "description": "O oware é da família do mancala, mas é bem diferente da versão com depósitos nas pontas. Aqui você captura nas covas do rival e nunca pode deixá-lo sem sementes.",
+      "howTo": [
+        "Toque em uma das seis covas da sua fileira de baixo para semear no sentido anti-horário.",
+        "Se a última deixar duas ou três sementes em uma cova rival, você as leva.",
+        "Leva também as covas anteriores com duas ou três, se forem seguidas."
+      ],
+      "facts": [
+        "São 48 sementes em 12 covas, quatro em cada uma no início.",
+        "Vence quem juntar mais de 24 sementes.",
+        "Se o outro lado estiver vazio, você precisa jogar algo que lhe dê sementes.",
+        "Uma jogada que levaria todas as sementes rivais não captura nada."
+      ],
+      "tips": [
+        "Covas com uma ou duas sementes são fracas. Encha ou esvazie a tempo.",
+        "Guarde uma cova cheia para dar uma volta longa.",
+        "Conte até a última cova antes de jogar. Só a última semente importa."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não capturei nada?",
+          "a": "A última semente precisa cair no lado do computador e formar exatamente duas ou três. Capturas que não deixariam nada também não valem."
+        },
+        {
+          "q": "É igual ao Mancala deste site?",
+          "a": "Não. Lá há depósitos e turnos extras. No oware não há turnos extras e a captura é de dois em dois ou três em três."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro de madeira com duas fileiras de seis covas e dois depósitos."
+      ],
+      "aliases": [
+        "awale",
+        "awari",
+        "mancala"
+      ],
+      "seoDescription": "Semeie e colha de dois em dois e de três em três. Um clássico da África Ocidental. São 48 sementes em 12 covas, quatro em cada uma no início."
+    }
+  }
+}

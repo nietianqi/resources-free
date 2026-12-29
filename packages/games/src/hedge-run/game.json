@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 125,
+  "color": "#37501f",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Hedge Run",
+      "seoTitle": "Hedge Run: Free Maze Race Board Game vs Computer",
+      "index": true,
+      "tagline": "Reach the other side first and plant hedges in the computer's way.",
+      "description": "Every turn is the same question: walk, or plant? A hedge can cost the other side five steps, but you stand still in the meantime, and it may end up in your own way.",
+      "howTo": [
+        "Tap a square next to your white piece to walk one step.",
+        "Or tap a gap between the squares to plant a hedge two squares long.",
+        "Whoever reaches the far row first wins."
+      ],
+      "facts": [
+        "The garden has 7 by 7 squares. Each side has 7 hedges.",
+        "Hedges stay where they are and may not cross.",
+        "There must always be a way to the goal for both sides. A hedge that closes the last one is refused.",
+        "If the two pieces meet face to face, you may jump over the other one."
+      ],
+      "tips": [
+        "Do not plant everything early. The last hedges are the strongest.",
+        "Plant when the computer has a shorter way than you, walk when you are ahead.",
+        "Long walls with one opening at the far end cost the most steps."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not plant a hedge here?",
+          "a": "It would touch a hedge in the same line, cross another one or close the last way to a goal. The numbers at the top show how many hedges are left."
+        },
+        {
+          "q": "Can I walk diagonally?",
+          "a": "Only when the other piece is right in front of you and a hedge or the edge blocks the square behind it. Then you go around it."
+        }
+      ],
+      "shots": [
+        "Two pieces on a garden board with green hedges between the squares."
+      ],
+      "aliases": [
+        "wall game",
+        "maze race",
+        "blockade"
+      ],
+      "seoDescription": "Reach the other side first and plant hedges in the computer's way. The garden has 7 by 7 squares. Each side has 7 hedges."
+    },
+    "zh": {
+      "title": "树篱赛跑",
+      "seoTitle": "树篱赛跑：免费在线玩筑墙竞速棋",
+      "index": true,
+      "tagline": "抢先跑到对面，同时用树篱挡住电脑的路。",
+      "description": "每回合都是同一个问题：走一步，还是种树篱？一段树篱可能让对方多走五步，但你自己也停在原地，它还可能挡住你。",
+      "howTo": [
+        "点白色棋子旁边的格子，走一步。",
+        "或者点格子之间的缝隙，种一段两格长的树篱。",
+        "先到达对面一行的获胜。"
+      ],
+      "facts": [
+        "花园是 7×7，双方各有 7 段树篱。",
+        "树篱种下后不能移动，也不能交叉。",
+        "双方都必须始终有路可走，堵死最后一条路的树篱不能种。",
+        "两枚棋子面对面时，可以跳过对方。"
+      ],
+      "tips": [
+        "别早早用完，最后几段树篱最有威力。",
+        "对方的路比你短就种，你领先就走。",
+        "只在远端留一个口的长墙，能让对方多走最多的路。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么这里不能种？",
+          "a": "它会和同一条线上的树篱重叠、和别的交叉，或者堵死最后的路。上方数字是剩余的树篱数。"
+        },
+        {
+          "q": "可以斜着走吗？",
+          "a": "只有对方棋子正好在你面前，而它身后被树篱或边界挡住时，才能绕过去。"
+        }
+      ],
+      "shots": [
+        "花园棋盘上有两枚棋子，格子之间是绿色树篱。"
+      ],
+      "aliases": [
+        "筑墙棋",
+        "围墙棋",
+        "步步为营"
+      ],
+      "seoDescription": "抢先跑到对面，同时用树篱挡住电脑的路。花园是 7×7，双方各有 7 段树篱。树篱种下后不能移动，也不能交叉。双方都必须始终有路可走，堵死最后一条路的树篱不能种。两枚棋子面对面时，可以跳过对方。"
+    },
+    "ja": {
+      "title": "生け垣レース",
+      "seoTitle": "生け垣レース：壁を作って競う無料ボードゲーム",
+      "index": true,
+      "tagline": "先に向こう側へ。相手の道には生け垣を植えよう。",
+      "description": "毎回の問いは同じです。進むか、植えるか。生け垣1つで相手を5歩遠回りさせられますが、その間あなたは進めず、自分のじゃまになることもあります。",
+      "howTo": [
+        "白い駒の隣のマスをタップして1歩進みます。",
+        "またはマスの間のすき間をタップし、2マス分の生け垣を植えます。",
+        "先に向こう側の列へ着いたほうが勝ちです。"
+      ],
+      "facts": [
+        "庭は7×7マス、生け垣は双方7つです。",
+        "植えた生け垣は動かせず、交差もできません。",
+        "どちらにも必ず道が残っていなければなりません。最後の道をふさぐ生け垣は植えられません。",
+        "駒が向かい合ったら、相手を飛び越えられます。"
+      ],
+      "tips": [
+        "早く使いきらないこと。最後の生け垣がいちばん効きます。",
+        "相手の道のほうが短ければ植え、先行しているなら進みましょう。",
+        "遠い端だけが開いた長い壁が、最も遠回りをさせます。"
+      ],
+      "stuck": [
+        {
+          "q": "ここに植えられないのはなぜですか？",
+          "a": "同じ列の生け垣と重なるか、別の生け垣と交差するか、最後の道をふさぐためです。上の数字は残りの生け垣の数です。"
+        },
+        {
+          "q": "斜めに進めますか？",
+          "a": "相手がすぐ前にいて、その後ろが生け垣か端でふさがっているときだけ、横に回り込めます。"
+        }
+      ],
+      "shots": [
+        "庭の盤に2つの駒。マスの間に緑の生け垣があります。"
+      ],
+      "aliases": [
+        "壁ゲーム",
+        "迷路レース"
+      ],
+      "seoDescription": "先に向こう側へ。相手の道には生け垣を植えよう。庭は7×7マス、生け垣は双方7つです。植えた生け垣は動かせず、交差もできません。どちらにも必ず道が残っていなければなりません。最後の道をふさぐ生け垣は植えられません。"
+    },
+    "es": {
+      "title": "Carrera de setos",
+      "seoTitle": "Carrera de setos: juego de muros gratis en línea",
+      "index": true,
+      "tagline": "Llega primero al otro lado y planta setos en el camino rival.",
+      "description": "Cada turno es la misma pregunta: ¿caminar o plantar? Un seto puede costarle cinco pasos al rival, pero tú te quedas quieto y quizá luego te estorbe a ti.",
+      "howTo": [
+        "Toca una casilla junto a tu pieza blanca para dar un paso.",
+        "O toca un hueco entre casillas para plantar un seto de dos casillas.",
+        "Gana quien llega primero a la fila opuesta."
+      ],
+      "facts": [
+        "El jardín tiene 7 por 7 casillas. Cada lado tiene 7 setos.",
+        "Los setos no se mueven ni pueden cruzarse.",
+        "Siempre debe quedar un camino para ambos. No se admite un seto que cierre el último.",
+        "Si las dos piezas quedan cara a cara, puedes saltar sobre la otra."
+      ],
+      "tips": [
+        "No plantes todo pronto. Los últimos setos son los más fuertes.",
+        "Planta si el rival tiene un camino más corto; camina si vas por delante.",
+        "Los muros largos con la abertura en el extremo lejano cuestan más pasos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo plantar aquí?",
+          "a": "Tocaría un seto en la misma línea, cruzaría otro o cerraría el último camino. Los números de arriba son los setos que quedan."
+        },
+        {
+          "q": "¿Puedo andar en diagonal?",
+          "a": "Solo si la otra pieza está justo delante y un seto o el borde bloquea la casilla de detrás. Entonces la rodeas."
+        }
+      ],
+      "shots": [
+        "Dos piezas en un jardín con setos verdes entre las casillas."
+      ],
+      "aliases": [
+        "juego de muros",
+        "carrera de laberinto"
+      ],
+      "seoDescription": "Llega primero al otro lado y planta setos en el camino rival. El jardín tiene 7 por 7 casillas. Cada lado tiene 7 setos."
+    },
+    "pt": {
+      "title": "Corrida das cercas",
+      "seoTitle": "Corrida das cercas: jogo de muros grátis online",
+      "index": true,
+      "tagline": "Chegue primeiro ao outro lado e plante cercas no caminho do rival.",
+      "description": "Todo turno é a mesma pergunta: andar ou plantar? Uma cerca viva pode custar cinco passos ao rival, mas você fica parado e talvez ela atrapalhe você depois.",
+      "howTo": [
+        "Toque em uma casa ao lado da sua peça branca para dar um passo.",
+        "Ou toque em um vão entre as casas para plantar uma cerca de duas casas.",
+        "Vence quem chegar primeiro à fileira oposta."
+      ],
+      "facts": [
+        "O jardim tem 7 por 7 casas. Cada lado tem 7 cercas.",
+        "As cercas não se movem nem podem se cruzar.",
+        "Sempre precisa haver caminho para os dois. Uma cerca que feche o último é recusada.",
+        "Se as duas peças ficarem frente a frente, você pode pular sobre a outra."
+      ],
+      "tips": [
+        "Não plante tudo cedo. As últimas cercas são as mais fortes.",
+        "Plante se o rival tiver um caminho mais curto; ande se estiver na frente.",
+        "Muros longos com a abertura na ponta distante custam mais passos."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso plantar aqui?",
+          "a": "Ela tocaria outra cerca na mesma linha, cruzaria uma ou fecharia o último caminho. Os números no topo são as cercas que restam."
+        },
+        {
+          "q": "Posso andar na diagonal?",
+          "a": "Só quando a outra peça está bem à sua frente e uma cerca ou a borda bloqueia a casa atrás dela. Então você a contorna."
+        }
+      ],
+      "shots": [
+        "Duas peças em um jardim com cercas verdes entre as casas."
+      ],
+      "aliases": [
+        "jogo de muros",
+        "corrida de labirinto"
+      ],
+      "seoDescription": "Chegue primeiro ao outro lado e plante cercas no caminho do rival. O jardim tem 7 por 7 casas. Cada lado tem 7 cercas."
+    }
+  }
+}

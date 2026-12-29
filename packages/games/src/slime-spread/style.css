@@ -1,0 +1,2 @@
+:root { --bg: #1b4a3a; --panel: #2c6a54; --muted: #bfe6d6; --sq: #d9efe2; --sq2: #bfe0cd; --a: #7ed321; --a2: #4a8a08; --b: #b14ae0; --b2: #641b88; }
+.duel .s1 i, .duel .s2 i { border-radius: 52% 48% 46% 54% / 58% 56% 44% 42%; } .duel .s1 i::after, .duel .s2 i::after { content: '• •'; color: #112; font-size: calc(var(--u) * 0.34); letter-spacing: -0.04em; } .duel .stone i { width: 86%; height: 86%; border-radius: 22%; background: linear-gradient(#8d9a94, #62706a); }

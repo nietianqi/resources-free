@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 120,
+  "color": "#164d63",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Clobber",
+      "seoTitle": "Clobber: Quick Free Strategy Board Game Online",
+      "index": true,
+      "tagline": "Hit the piece next to you, or lose. The last one to strike wins.",
+      "description": "The board starts completely full and every move takes one piece away. There is just one kind of move, so you can start at once. Winning is a different matter.",
+      "howTo": [
+        "Tap one of your yellow pieces with a red one next to it.",
+        "Then tap that red piece. Yours takes its place.",
+        "Keep going until one side has nothing left to hit."
+      ],
+      "facts": [
+        "The board has 6 by 5 squares, all filled at the start.",
+        "Pieces strike up, down, left and right, never diagonally.",
+        "Every move is a capture. You cannot simply step aside.",
+        "Whoever makes the last move wins, so there are no draws."
+      ],
+      "tips": [
+        "Break the board into small islands and count who moves last in each.",
+        "A piece with no enemy beside it is out of the game. Do not waste moves around it.",
+        "Keep single hits in reserve for the end."
+      ],
+      "stuck": [
+        {
+          "q": "What decides the game?",
+          "a": "Not the number of pieces, but who still has a move. Near the end every single hit counts like a spare turn."
+        },
+        {
+          "q": "Does the computer play perfectly?",
+          "a": "On hard it looks ahead further the emptier the board gets, and makes very few mistakes at the end. On easy it only sees the next move."
+        }
+      ],
+      "shots": [
+        "A board full of yellow and red pieces side by side."
+      ],
+      "aliases": [
+        "clobber game",
+        "capture game"
+      ],
+      "seoDescription": "Hit the piece next to you, or lose. The last one to strike wins. The board has 6 by 5 squares, all filled at the start."
+    },
+    "zh": {
+      "title": "碰碰棋",
+      "seoTitle": "碰碰棋（Clobber）：免费在线快节奏策略棋",
+      "index": true,
+      "tagline": "打掉旁边的棋子，谁走最后一步谁赢。",
+      "description": "开局棋盘全满，每一步都会少一枚棋子。走法只有一种，马上就能上手，但要赢就是另一回事了。",
+      "howTo": [
+        "点一枚旁边有红棋的黄棋。",
+        "再点那枚红棋，你的棋子就会占据它的位置。",
+        "一直走到有一方没有可打的棋子为止。"
+      ],
+      "facts": [
+        "棋盘是 6×5，开局全部放满。",
+        "只能上下左右打，不能斜着打。",
+        "每一步都是吃子，不能只移动。",
+        "走最后一步的一方获胜，没有和棋。"
+      ],
+      "tips": [
+        "把棋盘切成小块，数一数每块谁走最后一步。",
+        "旁边没有敌子的棋子已经出局，别在它周围浪费步数。",
+        "留几个单独的打击机会到最后用。"
+      ],
+      "stuck": [
+        {
+          "q": "胜负由什么决定？",
+          "a": "不是棋子多少，而是谁还有步可走。接近终局时，每个单独的打击都相当于多一个回合。"
+        },
+        {
+          "q": "电脑下得完美吗？",
+          "a": "困难难度下，棋盘越空它看得越远，终局很少出错。简单难度只看眼前一步。"
+        }
+      ],
+      "shots": [
+        "棋盘上黄棋和红棋相邻摆满。"
+      ],
+      "aliases": [
+        "打击棋",
+        "Clobber棋"
+      ],
+      "seoDescription": "打掉旁边的棋子，谁走最后一步谁赢。棋盘是 6×5，开局全部放满。只能上下左右打，不能斜着打。每一步都是吃子，不能只移动。走最后一步的一方获胜，没有和棋。"
+    },
+    "ja": {
+      "title": "クロバー",
+      "seoTitle": "クロバー：すぐ遊べる無料の戦略ゲーム",
+      "index": true,
+      "tagline": "隣の駒をたたく。最後にたたいたほうの勝ち。",
+      "description": "盤は最初すべて埋まっていて、1手ごとに駒が1つ減ります。動きは1種類だけなので、すぐに始められます。勝つのはまた別の話です。",
+      "howTo": [
+        "隣に赤い駒がある、自分の黄色い駒をタップします。",
+        "次にその赤い駒をタップすると、その場所に入れ替わります。",
+        "どちらかがたたけなくなるまで続けます。"
+      ],
+      "facts": [
+        "盤は6×5で、最初はすべて埋まっています。",
+        "たたけるのは上下左右だけで、斜めはできません。",
+        "どの手も必ず取る手です。ただ動くことはできません。",
+        "最後に動いたほうの勝ちなので、引き分けはありません。"
+      ],
+      "tips": [
+        "盤を小さな島に分け、それぞれで誰が最後に動くか数えましょう。",
+        "隣に敵のいない駒はもう使えません。そのまわりで手をむだにしないこと。",
+        "1回だけたたける場所は最後まで取っておきましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "何で勝負が決まりますか？",
+          "a": "駒の数ではなく、まだ動けるかどうかです。終盤では、1回たたける場所が予備の1手になります。"
+        },
+        {
+          "q": "コンピューターは完璧ですか？",
+          "a": "「むずかしい」では盤が空くほど先まで読み、終盤の間違いはわずかです。「かんたん」は次の1手しか見ません。"
+        }
+      ],
+      "shots": [
+        "黄色と赤の駒が隣り合って並ぶ盤です。"
+      ],
+      "aliases": [
+        "クラバー",
+        "たたき合いゲーム"
+      ],
+      "seoDescription": "隣の駒をたたく。最後にたたいたほうの勝ち。盤は6×5で、最初はすべて埋まっています。たたけるのは上下左右だけで、斜めはできません。どの手も必ず取る手です。ただ動くことはできません。"
+    },
+    "es": {
+      "title": "Clobber",
+      "seoTitle": "Clobber: juego de estrategia rápido y gratis en línea",
+      "index": true,
+      "tagline": "Golpea la pieza de al lado. Gana quien da el último golpe.",
+      "description": "El tablero empieza lleno y cada jugada quita una pieza. Solo hay un tipo de jugada, así que puedes empezar ya. Ganar es otra historia.",
+      "howTo": [
+        "Toca una de tus piezas amarillas que tenga una roja al lado.",
+        "Luego toca esa roja. La tuya ocupa su lugar.",
+        "Sigue hasta que un lado no tenga nada que golpear."
+      ],
+      "facts": [
+        "El tablero tiene 6 por 5 casillas, todas llenas al empezar.",
+        "Se golpea arriba, abajo, a izquierda y derecha, nunca en diagonal.",
+        "Cada jugada es una captura. No puedes moverte sin más.",
+        "Gana quien hace la última jugada, así que no hay empates."
+      ],
+      "tips": [
+        "Divide el tablero en islas y cuenta quién mueve último en cada una.",
+        "Una pieza sin rivales al lado está fuera. No gastes jugadas a su alrededor.",
+        "Guarda golpes sueltos para el final."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué decide la partida?",
+          "a": "No el número de piezas, sino quién aún puede mover. Al final, cada golpe suelto vale como un turno de reserva."
+        },
+        {
+          "q": "¿La computadora juega perfecto?",
+          "a": "En difícil mira más lejos cuanto más vacío está el tablero y casi no falla al final. En fácil solo ve la jugada siguiente."
+        }
+      ],
+      "shots": [
+        "Un tablero lleno de piezas amarillas y rojas lado a lado."
+      ],
+      "aliases": [
+        "juego clobber",
+        "juego de capturas"
+      ],
+      "seoDescription": "Golpea la pieza de al lado. Gana quien da el último golpe. El tablero tiene 6 por 5 casillas, todas llenas al empezar."
+    },
+    "pt": {
+      "title": "Clobber",
+      "seoTitle": "Clobber: jogo de estratégia rápido e grátis online",
+      "index": true,
+      "tagline": "Acerte a peça ao lado. Vence quem der o último golpe.",
+      "description": "O tabuleiro começa cheio e cada jogada tira uma peça. Só existe um tipo de jogada, então dá para começar já. Vencer é outra história.",
+      "howTo": [
+        "Toque em uma das suas peças amarelas que tenha uma vermelha ao lado.",
+        "Depois toque nessa vermelha. A sua ocupa o lugar dela.",
+        "Continue até um lado não ter mais o que acertar."
+      ],
+      "facts": [
+        "O tabuleiro tem 6 por 5 casas, todas cheias no início.",
+        "Os golpes vão para cima, para baixo e para os lados, nunca na diagonal.",
+        "Toda jogada é uma captura. Não dá para só andar.",
+        "Vence quem fizer a última jogada, então não há empates."
+      ],
+      "tips": [
+        "Divida o tabuleiro em ilhas e conte quem joga por último em cada uma.",
+        "Uma peça sem rivais ao lado está fora. Não gaste jogadas em volta dela.",
+        "Guarde golpes isolados para o fim."
+      ],
+      "stuck": [
+        {
+          "q": "O que decide a partida?",
+          "a": "Não é o número de peças, e sim quem ainda pode jogar. No fim, cada golpe isolado vale como um turno de reserva."
+        },
+        {
+          "q": "O computador joga perfeito?",
+          "a": "No difícil ele enxerga mais longe quanto mais vazio o tabuleiro, e quase não erra no fim. No fácil só vê a próxima jogada."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro cheio de peças amarelas e vermelhas lado a lado."
+      ],
+      "aliases": [
+        "jogo clobber",
+        "jogo de capturas"
+      ],
+      "seoDescription": "Acerte a peça ao lado. Vence quem der o último golpe. O tabuleiro tem 6 por 5 casas, todas cheias no início. Toda jogada é uma captura. Não dá para só andar."
+    }
+  }
+}

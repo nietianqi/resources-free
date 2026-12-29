@@ -1,0 +1,12 @@
+:root { --bg: #3d4a3a; --panel: #5a6b55; --muted: #dbe5d3; --a: #fff6e0; --a2: #c9b27e; --b: #c23a34; --b2: #7a1a17; --sq: #ecd9b0; --sq2: #c79f68; --line: #5b3c1d; --hint: #ffc933; }
+.duel { position: relative; } .duel .art, .duel svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.duel button { position: absolute; display: grid; place-items: center; min-width: 0; min-height: 0; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; cursor: default; }
+.duel .sq { background: var(--sq); box-shadow: inset 0 0 0 0.5px #0003; } .duel .sq.alt { background: var(--sq2); }
+.duel i { display: grid; place-items: center; width: 76%; height: 76%; border-radius: 50%; font-style: normal; font-weight: 700; line-height: 1; font-size: calc(var(--u) * 0.46); }
+.duel .s1 i { background: var(--a); color: #3a2a12; box-shadow: inset 0 0 0 calc(var(--u) * 0.05) #0000001c, 0 calc(var(--u) * 0.05) 0 var(--a2), 0 calc(var(--u) * 0.08) 4px #0006; }
+.duel .s2 i { background: var(--b); color: #fff; box-shadow: inset 0 0 0 calc(var(--u) * 0.05) #ffffff26, 0 calc(var(--u) * 0.05) 0 var(--b2), 0 calc(var(--u) * 0.08) 4px #0006; }
+.duel .can, .duel .next { cursor: pointer; } .duel .can i { outline: calc(var(--u) * 0.045) solid var(--hint); outline-offset: calc(var(--u) * 0.01); }
+.duel .next:not(.s1, .s2) i { width: 26%; height: 26%; background: var(--hint); opacity: 0.85; } .duel .next.s1 i, .duel .next.s2 i { outline: calc(var(--u) * 0.08) solid var(--hint); }
+.duel .held i { transform: translateY(-5%) scale(1.07); outline: calc(var(--u) * 0.08) solid var(--hint); } .duel .last::after { content: ''; position: absolute; inset: 6%; border: calc(var(--u) * 0.045) solid #ffffffa8; border-radius: 16%; pointer-events: none; }
+.duel button:focus-visible { outline: 3px solid #fff; outline-offset: -3px; z-index: 2; } .duel-choice { display: contents; } .gp-tools select option { color: #111; background: #fff; }
+@media (hover: hover) { .duel .next:not(.s1, .s2):hover i { opacity: 1; transform: scale(1.25); } }

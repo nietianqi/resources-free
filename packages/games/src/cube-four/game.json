@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 106,
+  "color": "#2a2f52",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Cube Four",
+      "seoTitle": "Cube Four: Free 3D Tic-Tac-Toe on a 4x4x4 Cube",
+      "index": true,
+      "tagline": "Four in a row through a cube, straight, diagonal or from floor to floor.",
+      "description": "Imagine four boards stacked into a cube. A line can run along one floor, climb straight up or cut through all four floors at an angle. The hard part is seeing it coming.",
+      "howTo": [
+        "Tap any free cell on one of the four floors.",
+        "Floor 1 is the lowest, floor 4 the highest. Think of them as lying on top of each other.",
+        "Get four in a line before the computer does."
+      ],
+      "facts": [
+        "The cube has 64 cells and 76 possible lines of four.",
+        "The same cell on all four floors is a line.",
+        "So is a staircase: one step further on each floor.",
+        "Eight corner cells and eight cells in the centre belong to seven lines each, all others to four."
+      ],
+      "tips": [
+        "Take the centre and the corners first. They count in the most lines.",
+        "Check the vertical lines on every turn. They are easy to miss.",
+        "Build two lines that need the same last cell elsewhere. The computer can only block one threat."
+      ],
+      "stuck": [
+        {
+          "q": "How do I see lines between the floors?",
+          "a": "Compare the same corner on every floor. If the marked cells stay in place or move by the same step each time, it is a line."
+        },
+        {
+          "q": "Can the game end in a draw?",
+          "a": "Yes, when all 64 cells are full and nobody has a line. It is rare, because there are so many lines."
+        }
+      ],
+      "shots": [
+        "Four numbered 4x4 boards that together form a cube."
+      ],
+      "aliases": [
+        "3d tic tac toe",
+        "4x4x4 tic tac toe"
+      ],
+      "seoDescription": "Four in a row through a cube, straight, diagonal or from floor to floor. The cube has 64 cells and 76 possible lines of four."
+    },
+    "zh": {
+      "title": "立体四子棋",
+      "seoTitle": "立体四子棋：免费在线玩 4×4×4 三维井字棋",
+      "index": true,
+      "tagline": "在立方体里连成四子，可以平着、竖着，也可以斜穿四层。",
+      "description": "把四个棋盘想象成叠在一起的立方体。连线可以在同一层，可以直上直下，也可以斜着穿过四层。难就难在能不能提前看出来。",
+      "howTo": [
+        "在四层中的任意空格点一下落子。",
+        "第 1 层在最下面，第 4 层在最上面，想象它们叠在一起。",
+        "抢在电脑之前连成四子。"
+      ],
+      "facts": [
+        "立方体有 64 格，共 76 条可能的四子连线。",
+        "四层的同一个位置就是一条线。",
+        "每层移动一格的“楼梯”也是一条线。",
+        "8 个角和中心的 8 格各属于 7 条线，其余格子只有 4 条。"
+      ],
+      "tips": [
+        "先占中心和角，它们参与的连线最多。",
+        "每回合都检查一下竖直方向，最容易漏看。",
+        "同时制造两个威胁，电脑只能堵住一个。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样看出跨层的连线？",
+          "a": "比较每一层的同一个角。棋子位置不变，或者每层移动同样的一步，就是一条线。"
+        },
+        {
+          "q": "会出现和棋吗？",
+          "a": "会，64 格全满又没人连成四子就是和棋。不过连线很多，这种情况很少见。"
+        }
+      ],
+      "shots": [
+        "四个编号的 4×4 棋盘合起来就是一个立方体。"
+      ],
+      "aliases": [
+        "三维井字棋",
+        "3D四子棋"
+      ],
+      "seoDescription": "在立方体里连成四子，可以平着、竖着，也可以斜穿四层。立方体有 64 格，共 76 条可能的四子连线。四层的同一个位置就是一条线。每层移动一格的“楼梯”也是一条线。"
+    },
+    "ja": {
+      "title": "立体四目並べ",
+      "seoTitle": "立体四目並べ：4×4×4の無料3D四目並べ",
+      "index": true,
+      "tagline": "立方体の中で4つ並べましょう。横、縦、そして階をまたぐ斜めも。",
+      "description": "4枚の盤を積み重ねた立方体を思い浮かべてください。列は1つの階の中でも、真上にも、4つの階を斜めに貫いてもかまいません。難しいのは気づくことです。",
+      "howTo": [
+        "4つの階のどこでも、空いたマスをタップします。",
+        "1がいちばん下、4がいちばん上の階です。重なっていると考えましょう。",
+        "コンピューターより先に4つ並べます。"
+      ],
+      "facts": [
+        "64マスの中に、4つ並ぶ列は76本あります。",
+        "4つの階の同じ場所は1本の列です。",
+        "階ごとに1つずつずれる「階段」も列になります。",
+        "8つの角と中心の8マスはそれぞれ7本、ほかのマスは4本の列に入ります。"
+      ],
+      "tips": [
+        "まず中心と角を取りましょう。かかわる列がいちばん多い場所です。",
+        "毎回、縦の列を確かめましょう。見落としやすいところです。",
+        "同時に2つのねらいを作れば、相手は片方しか防げません。"
+      ],
+      "stuck": [
+        {
+          "q": "階をまたぐ列はどう見つけますか？",
+          "a": "各階の同じ角を見比べます。石が同じ場所のままか、階ごとに同じだけずれていれば列です。"
+        },
+        {
+          "q": "引き分けはありますか？",
+          "a": "64マスが全部埋まって誰も並ばなければ引き分けです。列が多いので、めったに起こりません。"
+        }
+      ],
+      "shots": [
+        "番号のついた4枚の4×4の盤が、合わせて立方体になります。"
+      ],
+      "aliases": [
+        "3D四目並べ",
+        "立体三目並べ"
+      ],
+      "seoDescription": "立方体の中で4つ並べましょう。横、縦、そして階をまたぐ斜めも。64マスの中に、4つ並ぶ列は76本あります。4つの階の同じ場所は1本の列です。階ごとに1つずつずれる「階段」も列になります。"
+    },
+    "es": {
+      "title": "Cubo cuatro",
+      "seoTitle": "Cubo cuatro: tres en raya 3D gratis en un cubo de 4x4x4",
+      "index": true,
+      "tagline": "Cuatro en línea dentro de un cubo: rectas, diagonales o de piso a piso.",
+      "description": "Imagina cuatro tableros apilados. Una línea puede ir por un piso, subir recta o atravesar los cuatro pisos en diagonal. Lo difícil es verla venir.",
+      "howTo": [
+        "Toca una casilla libre en cualquiera de los cuatro pisos.",
+        "El piso 1 es el más bajo y el 4 el más alto. Imagínalos uno sobre otro.",
+        "Consigue cuatro en línea antes que la computadora."
+      ],
+      "facts": [
+        "El cubo tiene 64 casillas y 76 líneas posibles.",
+        "La misma casilla en los cuatro pisos es una línea.",
+        "También lo es una escalera: un paso más en cada piso.",
+        "Las 8 esquinas y las 8 casillas del centro están en siete líneas cada una; las demás, en cuatro."
+      ],
+      "tips": [
+        "Toma primero el centro y las esquinas: cuentan en más líneas.",
+        "Revisa las verticales en cada turno. Se escapan con facilidad.",
+        "Crea dos amenazas a la vez: solo se puede tapar una."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo veo líneas entre pisos?",
+          "a": "Compara la misma esquina en cada piso. Si las fichas no cambian de lugar o avanzan siempre igual, es una línea."
+        },
+        {
+          "q": "¿Puede haber empate?",
+          "a": "Sí, si se llenan las 64 casillas sin ninguna línea. Es raro, porque hay muchas líneas."
+        }
+      ],
+      "shots": [
+        "Cuatro tableros numerados de 4x4 que juntos forman un cubo."
+      ],
+      "aliases": [
+        "tres en raya 3d",
+        "cuatro en línea 3d"
+      ],
+      "seoDescription": "Cuatro en línea dentro de un cubo: rectas, diagonales o de piso a piso. El cubo tiene 64 casillas y 76 líneas posibles."
+    },
+    "pt": {
+      "title": "Cubo quatro",
+      "seoTitle": "Cubo quatro: jogo da velha 3D grátis em um cubo 4x4x4",
+      "index": true,
+      "tagline": "Quatro em linha dentro de um cubo: retas, diagonais ou de andar em andar.",
+      "description": "Imagine quatro tabuleiros empilhados. Uma linha pode correr em um andar, subir reta ou atravessar os quatro andares na diagonal. O difícil é perceber a tempo.",
+      "howTo": [
+        "Toque em uma casa livre em qualquer um dos quatro andares.",
+        "O andar 1 é o mais baixo e o 4 o mais alto. Imagine um sobre o outro.",
+        "Faça quatro em linha antes do computador."
+      ],
+      "facts": [
+        "O cubo tem 64 casas e 76 linhas possíveis.",
+        "A mesma casa nos quatro andares é uma linha.",
+        "Uma escada também: um passo a mais em cada andar.",
+        "Os 8 cantos e as 8 casas do centro estão em sete linhas cada; as demais, em quatro."
+      ],
+      "tips": [
+        "Pegue primeiro o centro e os cantos: eles contam em mais linhas.",
+        "Confira as verticais em todo turno. É fácil deixar passar.",
+        "Crie duas ameaças ao mesmo tempo: só dá para tampar uma."
+      ],
+      "stuck": [
+        {
+          "q": "Como vejo linhas entre andares?",
+          "a": "Compare o mesmo canto em cada andar. Se as peças ficam no lugar ou avançam sempre igual, é uma linha."
+        },
+        {
+          "q": "Pode haver empate?",
+          "a": "Sim, se as 64 casas encherem sem nenhuma linha. É raro, porque há muitas linhas."
+        }
+      ],
+      "shots": [
+        "Quatro tabuleiros numerados de 4x4 que juntos formam um cubo."
+      ],
+      "aliases": [
+        "jogo da velha 3d",
+        "quatro em linha 3d"
+      ],
+      "seoDescription": "Quatro em linha dentro de um cubo: retas, diagonais ou de andar em andar. O cubo tem 64 casas e 76 linhas possíveis."
+    }
+  }
+}

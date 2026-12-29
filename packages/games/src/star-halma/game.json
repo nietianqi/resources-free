@@ -1,0 +1,232 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 103,
+  "color": "#1f4b43",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Star Halma",
+      "seoTitle": "Star Halma: Chinese Checkers Online Free vs Computer",
+      "index": true,
+      "tagline": "Hop across the star and be first to fill the opposite corner.",
+      "description": "Known in many countries as Chinese checkers. Nothing is ever captured. Instead you build ladders of pieces and leap across half the board in one turn, while the computer uses the same ladders in the other direction.",
+      "howTo": [
+        "Tap one of your yellow pieces, then a marked hole.",
+        "Go one step in any direction, or hop over a neighbour into the hole behind it.",
+        "Hops can be linked. All holes you can reach in one turn are marked at once."
+      ],
+      "facts": [
+        "Each side moves 10 pieces across a star with 121 holes.",
+        "You can hop over your own pieces and over the computer's.",
+        "Whoever fills the opposite corner first wins.",
+        "A piece that has reached the far corner may move inside it but not leave it again."
+      ],
+      "tips": [
+        "Build a line with gaps of one hole early on. It carries every later piece.",
+        "Move your last pieces before they are left alone. Stragglers lose games.",
+        "Hop from the back to the front, not the other way round."
+      ],
+      "stuck": [
+        {
+          "q": "What if an enemy piece stays in my target corner?",
+          "a": "Your corner counts as full when every hole in it is taken and at least one of the pieces is yours. Nobody can block you by staying."
+        },
+        {
+          "q": "What do the numbers at the top mean?",
+          "a": "They show how many pieces each side already has in the far corner. At ten the game is over."
+        }
+      ],
+      "shots": [
+        "A six-pointed star with yellow pieces below and blue pieces above."
+      ],
+      "aliases": [
+        "chinese checkers",
+        "halma",
+        "star checkers"
+      ],
+      "seoDescription": "Hop across the star and be first to fill the opposite corner. Each side moves 10 pieces across a star with 121 holes."
+    },
+    "zh": {
+      "title": "中国跳棋",
+      "seoTitle": "中国跳棋：免费在线与电脑玩星形跳棋",
+      "index": true,
+      "tagline": "借棋子搭桥连跳，先占满对面的角就赢。",
+      "description": "就是大家熟悉的六角星跳棋。没有吃子，靠棋子搭桥，一步能跳过半个棋盘，而电脑也会利用同一座桥往回跳。",
+      "howTo": [
+        "点一枚黄色棋子，再点有标记的孔。",
+        "可以向任意方向走一步，或跳过相邻的棋子落到后面的空孔。",
+        "可以连续跳，一回合能到达的孔会同时标出来。"
+      ],
+      "facts": [
+        "星形棋盘有 121 个孔，双方各 10 枚棋子。",
+        "自己的和电脑的棋子都可以跳过。",
+        "先占满对面角的一方获胜。",
+        "已进入目标角的棋子可以在里面移动，但不能再出来。"
+      ],
+      "tips": [
+        "早点搭一条隔一孔一子的桥，后面的棋子都能用。",
+        "别让最后几枚掉队，落单的棋子最容易输棋。",
+        "从后面往前跳，不要反过来。"
+      ],
+      "stuck": [
+        {
+          "q": "对方的棋子赖在我的目标角里怎么办？",
+          "a": "只要那个角的孔全部被占满，而且至少有一枚是你的，就算你完成，赖着不走也挡不住你。"
+        },
+        {
+          "q": "上方的数字是什么？",
+          "a": "双方已经进入目标角的棋子数，到 10 就结束。"
+        }
+      ],
+      "shots": [
+        "六角星棋盘，下方是黄棋，上方是蓝棋。"
+      ],
+      "aliases": [
+        "跳棋",
+        "六角跳棋",
+        "波子跳棋"
+      ],
+      "seoDescription": "借棋子搭桥连跳，先占满对面的角就赢。星形棋盘有 121 个孔，双方各 10 枚棋子。自己的和电脑的棋子都可以跳过。先占满对面角的一方获胜。已进入目标角的棋子可以在里面移动，但不能再出来。"
+    },
+    "ja": {
+      "title": "ダイヤモンドゲーム（2人用）",
+      "seoTitle": "ダイヤモンドゲーム：無料でコンピューターと対戦",
+      "index": true,
+      "tagline": "星の盤を飛び越えて進み、向かいの角を先に埋めましょう。",
+      "description": "中国ではおなじみの星形の跳び駒です。駒は取られません。駒ではしごを作れば、1手で盤の半分を渡れます。ただしコンピューターも同じはしごを逆向きに使ってきます。",
+      "howTo": [
+        "黄色い駒をタップし、印のついた穴を選びます。",
+        "どの方向へも1歩、または隣の駒を飛び越えてその先の穴へ進めます。",
+        "続けて飛べます。1回の番で行ける穴はすべて表示されます。"
+      ],
+      "facts": [
+        "121個の穴がある星形の盤で、駒は双方10個です。",
+        "自分の駒も相手の駒も飛び越えられます。",
+        "向かいの角を先に埋めたほうの勝ちです。",
+        "角に着いた駒はその中で動けますが、外には出られません。"
+      ],
+      "tips": [
+        "早めに1つおきの列を作りましょう。あとの駒がみな使えます。",
+        "最後の数個を置き去りにしないこと。遅れた駒が負けのもとです。",
+        "後ろから前へ飛びましょう。逆は損です。"
+      ],
+      "stuck": [
+        {
+          "q": "相手の駒が私の目標の角に残っていたら？",
+          "a": "角の穴がすべて埋まり、その中に自分の駒が1個でもあれば完成です。居座りでは防げません。"
+        },
+        {
+          "q": "上の数字は何ですか？",
+          "a": "それぞれが向かいの角に入れた駒の数です。10個で終わりです。"
+        }
+      ],
+      "shots": [
+        "六角の星の盤。下に黄色、上に青の駒があります。"
+      ],
+      "aliases": [
+        "チャイニーズチェッカー",
+        "ハルマ",
+        "跳び駒"
+      ],
+      "seoDescription": "星の盤を飛び越えて進み、向かいの角を先に埋めましょう。121個の穴がある星形の盤で、駒は双方10個です。自分の駒も相手の駒も飛び越えられます。向かいの角を先に埋めたほうの勝ちです。"
+    },
+    "es": {
+      "title": "Damas chinas",
+      "seoTitle": "Damas chinas: juega gratis en línea contra la computadora",
+      "index": true,
+      "tagline": "Cruza la estrella a saltos y llena primero la punta opuesta.",
+      "description": "Aquí nunca se captura nada. Construyes escaleras de fichas y cruzas medio tablero en un turno, mientras la computadora usa las mismas escaleras en sentido contrario.",
+      "howTo": [
+        "Toca una de tus fichas amarillas y luego un hueco marcado.",
+        "Da un paso en cualquier dirección o salta sobre una ficha vecina al hueco de detrás.",
+        "Los saltos se encadenan. Se marcan todos los huecos que alcanzas en un turno."
+      ],
+      "facts": [
+        "Cada lado mueve 10 fichas por una estrella de 121 huecos.",
+        "Puedes saltar sobre tus fichas y sobre las de la computadora.",
+        "Gana quien llena primero la punta opuesta.",
+        "Una ficha que ya llegó puede moverse dentro de la punta, pero no salir."
+      ],
+      "tips": [
+        "Forma pronto una línea con huecos alternos. Sirve a todas las fichas siguientes.",
+        "No dejes atrás las últimas fichas: las rezagadas pierden partidas.",
+        "Salta de atrás hacia delante, no al revés."
+      ],
+      "stuck": [
+        {
+          "q": "¿Y si una ficha rival se queda en mi punta?",
+          "a": "La punta cuenta como llena cuando todos sus huecos están ocupados y al menos una ficha es tuya. Nadie puede bloquearte quedándose."
+        },
+        {
+          "q": "¿Qué significan los números de arriba?",
+          "a": "Cuántas fichas tiene ya cada lado en la punta opuesta. Con diez termina la partida."
+        }
+      ],
+      "shots": [
+        "Una estrella de seis puntas con fichas amarillas abajo y azules arriba."
+      ],
+      "aliases": [
+        "halma",
+        "estrella china"
+      ],
+      "seoDescription": "Cruza la estrella a saltos y llena primero la punta opuesta. Cada lado mueve 10 fichas por una estrella de 121 huecos."
+    },
+    "pt": {
+      "title": "Damas chinesas",
+      "seoTitle": "Damas chinesas: jogue grátis online contra o computador",
+      "index": true,
+      "tagline": "Atravesse a estrela aos saltos e encha primeiro a ponta oposta.",
+      "description": "Aqui nada é capturado. Você monta escadas de peças e cruza meio tabuleiro em um turno, enquanto o computador usa as mesmas escadas no sentido contrário.",
+      "howTo": [
+        "Toque em uma das suas peças amarelas e depois em um buraco marcado.",
+        "Dê um passo em qualquer direção ou pule sobre uma peça vizinha para o buraco atrás dela.",
+        "Os saltos podem ser encadeados. Todos os buracos alcançáveis no turno são marcados."
+      ],
+      "facts": [
+        "Cada lado move 10 peças por uma estrela com 121 buracos.",
+        "Você pode pular sobre as suas peças e as do computador.",
+        "Vence quem encher primeiro a ponta oposta.",
+        "Uma peça que já chegou pode andar dentro da ponta, mas não sair."
+      ],
+      "tips": [
+        "Forme cedo uma linha com espaços alternados. Ela serve a todas as peças seguintes.",
+        "Não deixe as últimas peças para trás: atrasadas perdem partidas.",
+        "Pule de trás para a frente, não o contrário."
+      ],
+      "stuck": [
+        {
+          "q": "E se uma peça rival ficar na minha ponta?",
+          "a": "A ponta conta como cheia quando todos os buracos estão ocupados e ao menos uma peça é sua. Ninguém bloqueia você ficando ali."
+        },
+        {
+          "q": "O que são os números no topo?",
+          "a": "Quantas peças cada lado já tem na ponta oposta. Com dez a partida termina."
+        }
+      ],
+      "shots": [
+        "Uma estrela de seis pontas com peças amarelas embaixo e azuis em cima."
+      ],
+      "aliases": [
+        "halma",
+        "estrela chinesa"
+      ],
+      "seoDescription": "Atravesse a estrela aos saltos e encha primeiro a ponta oposta. Cada lado move 10 peças por uma estrela com 121 buracos."
+    }
+  }
+}

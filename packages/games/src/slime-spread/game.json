@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 122,
+  "color": "#1b4a3a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Slime Spread",
+      "seoTitle": "Slime Spread: Free Infection Board Game vs Computer",
+      "index": true,
+      "tagline": "Split, hop and turn purple slimes green until the board is yours.",
+      "description": "Slimes are contagious. Every one that lands next to others turns them to its own color, and a lead of ten can be gone in a single hop. Keep it safe until the last square is full.",
+      "howTo": [
+        "Tap one of your green slimes to see where it can go.",
+        "Go to a neighbouring square and the slime doubles. Two squares away it hops and leaves a gap.",
+        "All purple slimes next to the landing square turn green."
+      ],
+      "facts": [
+        "The board has 7 by 7 squares with four stones in the middle.",
+        "Each side starts with two slimes in opposite corners.",
+        "The game ends when nobody can move or one side is gone. More slimes win.",
+        "A side without a move has to skip."
+      ],
+      "tips": [
+        "Double whenever you can. A hop does not add a slime.",
+        "Avoid holes in your own area. The computer lands there and turns everything around it.",
+        "Late in the game, hop only if you turn at least two."
+      ],
+      "stuck": [
+        {
+          "q": "When should I hop?",
+          "a": "When many enemy slimes surround a free square. The new ones have to make up for the gap you leave behind."
+        },
+        {
+          "q": "Why did the lead change so suddenly?",
+          "a": "One landing turns up to eight neighbours at once. That is a swing of up to sixteen."
+        }
+      ],
+      "shots": [
+        "Green and purple slimes with little eyes on a green board."
+      ],
+      "aliases": [
+        "infection game",
+        "virus game",
+        "slime game"
+      ],
+      "seoDescription": "Split, hop and turn purple slimes green until the board is yours. The board has 7 by 7 squares with four stones in the middle."
+    },
+    "zh": {
+      "title": "史莱姆扩散",
+      "seoTitle": "史莱姆扩散：免费在线玩感染类棋盘游戏",
+      "index": true,
+      "tagline": "分裂、跳跃，把紫色史莱姆都变成绿色。",
+      "description": "史莱姆会传染：落在谁旁边，谁就变成自己的颜色。领先十个也可能一跳就没了，要撑到最后一格填满。",
+      "howTo": [
+        "点一只绿色史莱姆，会显示它能去的地方。",
+        "去相邻的格子会分裂成两只；跳到两格外则会留下空位。",
+        "落点周围的紫色史莱姆全部变绿。"
+      ],
+      "facts": [
+        "棋盘是 7×7，中间有四块石头。",
+        "双方开局各有两只，位于对角。",
+        "双方都走不动或一方消失时结束，数量多的获胜。",
+        "没有步可走的一方要跳过。"
+      ],
+      "tips": [
+        "能分裂就分裂，跳跃不会增加数量。",
+        "自己的地盘里别留空洞，电脑落进来会把周围全部变色。",
+        "后期跳跃至少要能变两只才划算。"
+      ],
+      "stuck": [
+        {
+          "q": "什么时候该跳？",
+          "a": "当一个空格周围有很多对方史莱姆时。变过来的数量要抵得过你留下的空位。"
+        },
+        {
+          "q": "为什么领先一下就没了？",
+          "a": "一次落点最多能改变周围八只，差距最多会变化十六。"
+        }
+      ],
+      "shots": [
+        "绿色棋盘上有带眼睛的绿色和紫色史莱姆。"
+      ],
+      "aliases": [
+        "细菌大战",
+        "病毒感染棋",
+        "同化棋"
+      ],
+      "seoDescription": "分裂、跳跃，把紫色史莱姆都变成绿色。棋盘是 7×7，中间有四块石头。双方开局各有两只，位于对角。双方都走不动或一方消失时结束，数量多的获胜。没有步可走的一方要跳过。"
+    },
+    "ja": {
+      "title": "スライム増殖",
+      "seoTitle": "スライム増殖：色を塗り替える無料の陣取りゲーム",
+      "index": true,
+      "tagline": "分裂して、跳んで、紫のスライムを緑に変えよう。",
+      "description": "スライムはうつります。着地した場所の隣にいる相手は、みんな自分の色に変わります。10匹の差も1回のジャンプで消えるので、最後のマスまで油断できません。",
+      "howTo": [
+        "緑のスライムをタップすると、行ける場所が表示されます。",
+        "隣のマスなら分裂して2匹に。2マス先へは跳び、元の場所は空きます。",
+        "着地した場所のまわりにいる紫のスライムがすべて緑になります。"
+      ],
+      "facts": [
+        "盤は7×7で、中央に4つの石があります。",
+        "最初は向かい合う角に2匹ずついます。",
+        "どちらも動けないか、片方がいなくなると終わり。多いほうの勝ちです。",
+        "動けない側は番を飛ばします。"
+      ],
+      "tips": [
+        "できるだけ分裂しましょう。ジャンプでは数が増えません。",
+        "自分の陣地に穴を残さないこと。相手が着地するとまわりが塗り替えられます。",
+        "終盤のジャンプは、2匹以上変えられるときだけにしましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "いつジャンプすべきですか？",
+          "a": "空きマスのまわりに相手がたくさんいるときです。変えた数が、後ろに残す穴の損を上回る必要があります。"
+        },
+        {
+          "q": "急に逆転されたのはなぜですか？",
+          "a": "1回の着地で最大8匹が変わります。差にすると最大16も動きます。"
+        }
+      ],
+      "shots": [
+        "緑の盤に、目のついた緑と紫のスライムがいます。"
+      ],
+      "aliases": [
+        "感染ゲーム",
+        "細菌ゲーム",
+        "同化ゲーム"
+      ],
+      "seoDescription": "分裂して、跳んで、紫のスライムを緑に変えよう。盤は7×7で、中央に4つの石があります。最初は向かい合う角に2匹ずついます。どちらも動けないか、片方がいなくなると終わり。多いほうの勝ちです。動けない側は番を飛ばします。"
+    },
+    "es": {
+      "title": "Babosas invasoras",
+      "seoTitle": "Babosas invasoras: juego de infección gratis en línea",
+      "index": true,
+      "tagline": "Divídete, salta y vuelve verdes a las babosas moradas.",
+      "description": "Las babosas se contagian. Cada una que aterriza junto a otras las cambia a su color, y una ventaja de diez puede perderse en un salto. Aguanta hasta que se llene la última casilla.",
+      "howTo": [
+        "Toca una de tus babosas verdes para ver adónde puede ir.",
+        "A una casilla vecina, se duplica. A dos casillas, salta y deja un hueco.",
+        "Todas las moradas junto a la casilla de llegada se vuelven verdes."
+      ],
+      "facts": [
+        "El tablero tiene 7 por 7 casillas con cuatro piedras en el centro.",
+        "Cada lado empieza con dos babosas en esquinas opuestas.",
+        "Termina cuando nadie puede mover o un lado desaparece. Gana quien tenga más.",
+        "Quien no puede mover pierde el turno."
+      ],
+      "tips": [
+        "Duplica siempre que puedas. Saltar no suma babosas.",
+        "Evita huecos en tu zona: la computadora cae ahí y cambia todo alrededor.",
+        "Al final, salta solo si cambias al menos dos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuándo conviene saltar?",
+          "a": "Cuando muchas rivales rodean una casilla libre. Las que ganas deben compensar el hueco que dejas."
+        },
+        {
+          "q": "¿Por qué cambió tan de golpe la ventaja?",
+          "a": "Un aterrizaje cambia hasta ocho vecinas a la vez. Eso mueve la diferencia hasta en dieciséis."
+        }
+      ],
+      "shots": [
+        "Babosas verdes y moradas con ojitos en un tablero verde."
+      ],
+      "aliases": [
+        "juego de infección",
+        "juego de virus",
+        "slime"
+      ],
+      "seoDescription": "Divídete, salta y vuelve verdes a las babosas moradas. El tablero tiene 7 por 7 casillas con cuatro piedras en el centro. Quien no puede mover pierde el turno."
+    },
+    "pt": {
+      "title": "Slimes invasores",
+      "seoTitle": "Slimes invasores: jogo de infecção grátis online",
+      "index": true,
+      "tagline": "Divida, pule e deixe verdes os slimes roxos até dominar o tabuleiro.",
+      "description": "Slimes são contagiosos. Cada um que cai ao lado de outros os muda para a sua cor, e uma vantagem de dez pode sumir em um pulo. Segure-a até a última casa encher.",
+      "howTo": [
+        "Toque em um dos seus slimes verdes para ver aonde ele pode ir.",
+        "Para uma casa vizinha, ele se duplica. Duas casas adiante, ele pula e deixa um vazio.",
+        "Todos os roxos ao lado da casa de chegada ficam verdes."
+      ],
+      "facts": [
+        "O tabuleiro tem 7 por 7 casas com quatro pedras no centro.",
+        "Cada lado começa com dois slimes em cantos opostos.",
+        "Termina quando ninguém pode andar ou um lado some. Vence quem tiver mais.",
+        "Quem não puder andar perde a vez."
+      ],
+      "tips": [
+        "Duplique sempre que puder. Pular não soma slimes.",
+        "Evite buracos na sua área: o computador cai ali e muda tudo em volta.",
+        "No fim, só pule se mudar pelo menos dois."
+      ],
+      "stuck": [
+        {
+          "q": "Quando devo pular?",
+          "a": "Quando muitos rivais cercam uma casa livre. Os que você ganha precisam compensar o vazio que deixa."
+        },
+        {
+          "q": "Por que a vantagem mudou tão de repente?",
+          "a": "Uma chegada muda até oito vizinhos de uma vez. Isso mexe na diferença em até dezesseis."
+        }
+      ],
+      "shots": [
+        "Slimes verdes e roxos com olhinhos em um tabuleiro verde."
+      ],
+      "aliases": [
+        "jogo de infecção",
+        "jogo de vírus",
+        "slime"
+      ],
+      "seoDescription": "Divida, pule e deixe verdes os slimes roxos até dominar o tabuleiro. O tabuleiro tem 7 por 7 casas com quatro pedras no centro."
+    }
+  }
+}

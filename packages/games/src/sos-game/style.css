@@ -1,0 +1,2 @@
+:root { --bg: #1f4d57; --panel: #316a76; --muted: #c4e4ea; --sq: #e4f1f3; --sq2: #cde3e7; --a: #f3a712; --b: #d2456b; }
+.duel .letter i, .duel .letter.s1 i, .duel .letter.s2 i { width: 100%; height: 100%; background: none; box-shadow: none; color: #21343a; font-size: calc(var(--u) * 0.64); opacity: 1; } .duel .letter.s1 { background: #ffd98a; } .duel .letter.s2 { background: #f5b3c5; } .duel .next:not(.letter) i { opacity: 0.3; } .duel .held i { opacity: 1; }

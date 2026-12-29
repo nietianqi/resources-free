@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 96,
+  "color": "#4b3a22",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Go 9x9",
+      "seoTitle": "Go 9x9: Play Go Online Free Against the Computer",
+      "index": true,
+      "tagline": "The old game of Go on the small board. Surround more than the computer does.",
+      "description": "Go has hardly any rules and endless depth. Black and white place stones in turn, and at the end the side that controls more of the board wins. The 9x9 board keeps every game short, so it is the best place to learn.",
+      "howTo": [
+        "Tap a crossing to place a stone. Stones never move afterwards.",
+        "A group with no free crossing next to it is captured and comes off the board.",
+        "When there is nothing left to gain, press Pass. Two passes in a row end the game."
+      ],
+      "facts": [
+        "Stones and surrounded crossings both count, one point each.",
+        "White receives 6.5 extra points because black moves first, so a game can never be a draw.",
+        "You may not take back a single stone at once if that would repeat the last position.",
+        "On the hard level the computer plays out up to 6,000 trial games before each move."
+      ],
+      "tips": [
+        "Start near the middle of a side, not on the edge. Edge stones have few free crossings.",
+        "Two separate holes inside a group make it safe for good.",
+        "Take dead stones off the board before you pass. The count treats every stone on the board as alive."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not play on this crossing?",
+          "a": "Either your stone would have no free crossing left, or it would take back a single stone straight away. Play somewhere else first."
+        },
+        {
+          "q": "The computer passed. What now?",
+          "a": "If all borders are closed and no dead stones are left, pass as well and the points are counted. Otherwise simply play on."
+        }
+      ],
+      "shots": [
+        "A 9x9 board with black and white groups and the Pass button below."
+      ],
+      "aliases": [
+        "baduk",
+        "weiqi",
+        "go game"
+      ],
+      "seoDescription": "The old game of Go on the small board. Surround more than the computer does. Stones and surrounded crossings both count, one point each."
+    },
+    "zh": {
+      "title": "九路围棋",
+      "seoTitle": "九路围棋：免费在线与电脑下围棋",
+      "index": true,
+      "tagline": "小棋盘上的围棋，看谁围得更多。",
+      "description": "围棋规则很少，变化却无穷。黑白双方轮流落子，最后占地多的一方获胜。九路棋盘一局很快，最适合入门。",
+      "howTo": [
+        "点交叉点落子，棋子落下后不再移动。",
+        "一块棋周围没有气，就会被提走。",
+        "没有可争的地方时点“停一手”，双方连续停手就结束。"
+      ],
+      "facts": [
+        "采用数子法：棋子和围住的空点各算一分。",
+        "黑棋先行，所以白棋贴 6.5 分，不会出现和棋。",
+        "打劫时不能立刻提回，要先在别处下一手。",
+        "困难难度下，电脑每步最多模拟 6,000 盘棋。"
+      ],
+      "tips": [
+        "开局先占靠近中央的位置，边上的棋气少，容易被吃。",
+        "一块棋里有两个分开的眼，就永远活了。",
+        "停手前先把死子提掉，数子时盘上的棋子都按活棋算。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么这里不能下？",
+          "a": "要么落子后没有气，要么是刚被打劫不能马上提回，请先下在别处。"
+        },
+        {
+          "q": "电脑停手了，我该怎么办？",
+          "a": "如果边界都已封好、死子也提完了，你也停一手就会数子；否则可以继续下。"
+        }
+      ],
+      "shots": [
+        "九路棋盘上黑白交错，下方有“停一手”按钮。"
+      ],
+      "aliases": [
+        "9路围棋",
+        "小棋盘围棋",
+        "围棋入门"
+      ],
+      "seoDescription": "小棋盘上的围棋，看谁围得更多。采用数子法：棋子和围住的空点各算一分。黑棋先行，所以白棋贴 6.5 分，不会出现和棋。打劫时不能立刻提回，要先在别处下一手。困难难度下，电脑每步最多模拟 6,000 盘棋。"
+    },
+    "ja": {
+      "title": "9路盤囲碁",
+      "seoTitle": "9路盤囲碁：無料でコンピューターと対局",
+      "index": true,
+      "tagline": "小さな盤で気軽に囲碁。相手より多く囲めば勝ちです。",
+      "description": "囲碁はルールが少なく、奥は限りなく深いゲームです。黒と白が交互に石を置き、最後に広く占めたほうが勝ち。9路盤なら短時間で終わるので、入門にぴったりです。",
+      "howTo": [
+        "交点をタップして石を置きます。置いた石は動きません。",
+        "まわりに空点がなくなった石は取られます。",
+        "もう打つところがなければ「パス」。続けて2回パスすると終局です。"
+      ],
+      "facts": [
+        "石と囲んだ空点をどちらも1点と数えます。",
+        "黒が先に打つので白に6.5点のコミがあり、引き分けはありません。",
+        "コウはすぐに取り返せません。",
+        "「むずかしい」では1手ごとに最大6,000局を試し打ちして考えます。"
+      ],
+      "tips": [
+        "序盤は辺の端ではなく中央寄りに。端の石は取られやすくなります。",
+        "離れた目が2つあれば、その石は生きています。",
+        "パスの前に死に石を取り上げましょう。盤上の石はすべて生きていると数えます。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜここに打てないのですか？",
+          "a": "打つと空点がなくなるか、コウをすぐ取り返す形になっています。先に別の場所へ打ってください。"
+        },
+        {
+          "q": "コンピューターがパスしました。どうすればいいですか？",
+          "a": "境界が閉じていて死に石も残っていなければ、あなたもパスすると集計されます。まだなら続けて打てます。"
+        }
+      ],
+      "shots": [
+        "9路盤に黒と白の石が並び、下に「パス」ボタンがあります。"
+      ],
+      "aliases": [
+        "囲碁",
+        "九路盤",
+        "碁"
+      ],
+      "seoDescription": "小さな盤で気軽に囲碁。相手より多く囲めば勝ちです。石と囲んだ空点をどちらも1点と数えます。黒が先に打つので白に6.5点のコミがあり、引き分けはありません。コウはすぐに取り返せません。"
+    },
+    "es": {
+      "title": "Go 9x9",
+      "seoTitle": "Go 9x9: juega gratis en línea contra la computadora",
+      "index": true,
+      "tagline": "El antiguo juego del Go en tablero pequeño. Rodea más que tu rival.",
+      "description": "El Go casi no tiene reglas y su profundidad no acaba nunca. Negras y blancas colocan piedras por turnos y gana quien controla más tablero. En 9x9 las partidas son cortas, ideales para aprender.",
+      "howTo": [
+        "Toca un cruce para poner una piedra. Después ya no se mueve.",
+        "Un grupo sin cruces libres a su lado queda capturado y sale del tablero.",
+        "Cuando no quede nada que ganar, pulsa Pasar. Dos pases seguidos terminan la partida."
+      ],
+      "facts": [
+        "Cuentan un punto tanto las piedras como los cruces rodeados.",
+        "Las blancas reciben 6,5 puntos porque empiezan las negras, así que no hay empates.",
+        "No puedes recapturar enseguida una sola piedra si se repite la posición anterior.",
+        "En difícil, la computadora simula hasta 6.000 partidas antes de cada jugada."
+      ],
+      "tips": [
+        "Empieza cerca del centro. Las piedras del borde tienen pocas salidas.",
+        "Dos huecos separados dentro de un grupo lo dejan a salvo para siempre.",
+        "Captura las piedras muertas antes de pasar. Al contar, toda piedra del tablero se considera viva."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo jugar en este cruce?",
+          "a": "Tu piedra se quedaría sin cruces libres o recapturaría al instante una sola piedra. Juega antes en otro sitio."
+        },
+        {
+          "q": "La computadora ha pasado. ¿Y ahora?",
+          "a": "Si las fronteras están cerradas y no quedan piedras muertas, pasa tú también y se cuentan los puntos. Si no, sigue jugando."
+        }
+      ],
+      "shots": [
+        "Tablero de 9x9 con grupos negros y blancos y el botón Pasar debajo."
+      ],
+      "aliases": [
+        "baduk",
+        "weiqi",
+        "juego go"
+      ],
+      "seoDescription": "El antiguo juego del Go en tablero pequeño. Rodea más que tu rival. Cuentan un punto tanto las piedras como los cruces rodeados."
+    },
+    "pt": {
+      "title": "Go 9x9",
+      "seoTitle": "Go 9x9: jogue grátis online contra o computador",
+      "index": true,
+      "tagline": "O antigo jogo de Go no tabuleiro pequeno. Cerque mais que o rival.",
+      "description": "O Go quase não tem regras e nunca se esgota. Pretas e brancas colocam pedras em turnos e vence quem controla mais do tabuleiro. No 9x9 as partidas são curtas, ótimas para aprender.",
+      "howTo": [
+        "Toque em um cruzamento para pôr uma pedra. Depois ela não se move.",
+        "Um grupo sem cruzamentos livres ao lado é capturado e sai do tabuleiro.",
+        "Quando não houver mais o que ganhar, toque em Passar. Dois passes seguidos encerram a partida."
+      ],
+      "facts": [
+        "Pedras e cruzamentos cercados valem um ponto cada.",
+        "As brancas recebem 6,5 pontos porque as pretas começam, então não há empate.",
+        "Não dá para recapturar logo uma única pedra se isso repetir a posição anterior.",
+        "No difícil, o computador simula até 6.000 partidas antes de cada jogada."
+      ],
+      "tips": [
+        "Comece perto do centro. Pedras na borda têm poucas saídas.",
+        "Dois espaços separados dentro de um grupo o deixam seguro para sempre.",
+        "Capture as pedras mortas antes de passar. Na contagem, toda pedra no tabuleiro é considerada viva."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso jogar neste cruzamento?",
+          "a": "Sua pedra ficaria sem saída ou recapturaria na hora uma única pedra. Jogue antes em outro lugar."
+        },
+        {
+          "q": "O computador passou. E agora?",
+          "a": "Se as fronteiras estão fechadas e não restam pedras mortas, passe também e os pontos são contados. Senão, continue jogando."
+        }
+      ],
+      "shots": [
+        "Tabuleiro 9x9 com grupos pretos e brancos e o botão Passar embaixo."
+      ],
+      "aliases": [
+        "baduk",
+        "weiqi",
+        "jogo go"
+      ],
+      "seoDescription": "O antigo jogo de Go no tabuleiro pequeno. Cerque mais que o rival. Pedras e cruzamentos cercados valem um ponto cada."
+    }
+  }
+}

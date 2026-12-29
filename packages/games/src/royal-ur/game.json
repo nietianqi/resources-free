@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "dice"
+  ],
+  "added": "2026-12-29",
+  "rank": 114,
+  "color": "#1f3b5c",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Royal Game of Ur",
+      "seoTitle": "Royal Game of Ur: Play the Ancient Race Game Free",
+      "index": true,
+      "tagline": "A race over 4,500 years old. Seven pieces, four pyramid dice and lucky flowers.",
+      "description": "Boards for this game were found in royal graves at Ur, in what is now Iraq. Bring your seven pieces along the path, land on flowers for another throw and send enemy pieces back to the start.",
+      "howTo": [
+        "The four dice fall by themselves. White tips up are the steps you may go.",
+        "Tap one of the ringed pieces. If only one place is possible, it goes there at once.",
+        "Land on an enemy piece in the middle row to send it back to the start."
+      ],
+      "facts": [
+        "Each side has 7 pieces and a path of 14 squares.",
+        "The four dice give 0 to 4 steps, 2 is the most common throw.",
+        "Flowers give you another throw. The one in the middle row is also safe.",
+        "To leave the board, a piece needs the exact number of steps."
+      ],
+      "tips": [
+        "Hold the middle flower as long as you can. Nobody can hit you there.",
+        "Keep several pieces on the board, so that no throw is wasted.",
+        "Do not stop one to four squares in front of an enemy piece in the middle row."
+      ],
+      "stuck": [
+        {
+          "q": "Why was my turn skipped?",
+          "a": "The throw was 0, or none of your pieces could go that far. The turn then passes to the other side by itself."
+        },
+        {
+          "q": "Are these the original rules?",
+          "a": "They follow the common modern version, based on a clay tablet from Babylon. The exact rules of the oldest boards are not known."
+        }
+      ],
+      "shots": [
+        "The board of Ur with flowers, white and dark pieces and four pyramid dice."
+      ],
+      "aliases": [
+        "ur game",
+        "royal game",
+        "ancient board game"
+      ],
+      "seoDescription": "A race over 4,500 years old. Seven pieces, four pyramid dice and lucky flowers. Each side has 7 pieces and a path of 14 squares."
+    },
+    "zh": {
+      "title": "乌尔王族棋",
+      "seoTitle": "乌尔王族棋：免费在线玩四千年前的竞速棋",
+      "index": true,
+      "tagline": "四千五百多年前的赛跑棋，七枚棋子、四颗锥形骰子和幸运花。",
+      "description": "这种棋盘出土于今天伊拉克境内的乌尔王墓。带着七枚棋子跑完全程，踩到花可以再掷一次，还能把对方的棋子打回起点。",
+      "howTo": [
+        "四颗骰子会自动掷出，白尖朝上的数量就是可走的步数。",
+        "点一枚有圈的棋子，如果只有一个去处就会直接走。",
+        "在中间一行落到对方棋子上，就把它打回起点。"
+      ],
+      "facts": [
+        "双方各 7 枚棋子，路线长 14 格。",
+        "四颗骰子可掷出 0 到 4 步，2 最常见。",
+        "踩到花可以再掷一次，中间一行的花还是安全格。",
+        "走出棋盘必须步数刚好。"
+      ],
+      "tips": [
+        "尽量守住中间的花，在那里谁也打不到你。",
+        "场上多放几枚棋子，每次掷骰都有用处。",
+        "在中间一行，不要停在对方棋子前方一到四格。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么跳过了我的回合？",
+          "a": "掷出了 0，或者没有棋子能走这么多步，这时会自动轮到对方。"
+        },
+        {
+          "q": "这是原版规则吗？",
+          "a": "采用的是常见的现代规则，依据是巴比伦的一块泥板。最古老棋盘的确切规则已经无人知晓。"
+        }
+      ],
+      "shots": [
+        "乌尔棋盘，有花格、黑白棋子和四颗锥形骰子。"
+      ],
+      "aliases": [
+        "乌尔棋",
+        "苏美尔棋",
+        "二十格棋"
+      ],
+      "seoDescription": "四千五百多年前的赛跑棋，七枚棋子、四颗锥形骰子和幸运花。双方各 7 枚棋子，路线长 14 格。四颗骰子可掷出 0 到 4 步，2 最常见。踩到花可以再掷一次，中间一行的花还是安全格。走出棋盘必须步数刚好。"
+    },
+    "ja": {
+      "title": "ウル王朝のゲーム",
+      "seoTitle": "ウル王朝のゲーム：世界最古級のすごろくを無料で",
+      "index": true,
+      "tagline": "4500年以上前のレース。駒7個、三角のサイコロ4つと幸運の花。",
+      "description": "今のイラクにあるウルの王墓から見つかった盤のゲームです。7個の駒をゴールへ運び、花に止まればもう1回。相手の駒は振り出しに戻しましょう。",
+      "howTo": [
+        "4つのサイコロは自動で振られます。白い先が上を向いた数だけ進めます。",
+        "輪のついた駒をタップします。行き先が1つならすぐに進みます。",
+        "中央の列で相手の駒に止まると、振り出しに戻せます。"
+      ],
+      "facts": [
+        "駒は双方7個、道のりは14マスです。",
+        "出る目は0から4で、いちばん多いのは2です。",
+        "花に止まるともう1回振れます。中央の列の花は安全地帯でもあります。",
+        "盤から出るには、ちょうどの目が必要です。"
+      ],
+      "tips": [
+        "中央の花はできるだけ長く守りましょう。そこなら取られません。",
+        "盤に何個か出しておくと、どの目もむだになりません。",
+        "中央の列では、相手の駒の1から4マス前に止まらないように。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜ番が飛ばされたのですか？",
+          "a": "目が0だったか、その数だけ進める駒がなかったためです。自動で相手の番になります。"
+        },
+        {
+          "q": "当時のままのルールですか？",
+          "a": "バビロンの粘土板をもとにした、今よく使われるルールです。最も古い盤の正確な遊び方は分かっていません。"
+        }
+      ],
+      "shots": [
+        "花のマスがあるウルの盤と、白と黒の駒、4つの三角のサイコロ。"
+      ],
+      "aliases": [
+        "ウルのゲーム",
+        "古代すごろく",
+        "20マスゲーム"
+      ],
+      "seoDescription": "4500年以上前のレース。駒7個、三角のサイコロ4つと幸運の花。駒は双方7個、道のりは14マスです。出る目は0から4で、いちばん多いのは2です。花に止まるともう1回振れます。中央の列の花は安全地帯でもあります。"
+    },
+    "es": {
+      "title": "Juego real de Ur",
+      "seoTitle": "Juego real de Ur: la carrera más antigua, gratis en línea",
+      "index": true,
+      "tagline": "Una carrera de más de 4500 años: siete fichas, cuatro dados y flores de la suerte.",
+      "description": "Tableros de este juego aparecieron en las tumbas reales de Ur, en el actual Irak. Lleva tus siete fichas por el camino, cae en las flores para tirar otra vez y manda al inicio las fichas rivales.",
+      "howTo": [
+        "Los cuatro dados caen solos. Las puntas blancas hacia arriba son los pasos que puedes dar.",
+        "Toca una ficha con aro. Si solo hay un destino, va directamente.",
+        "Cae sobre una ficha rival en la fila central para mandarla al inicio."
+      ],
+      "facts": [
+        "Cada lado tiene 7 fichas y un camino de 14 casillas.",
+        "Los cuatro dados dan de 0 a 4 pasos; lo más común es 2.",
+        "Las flores dan otra tirada. La de la fila central también es segura.",
+        "Para salir del tablero hace falta el número exacto."
+      ],
+      "tips": [
+        "Conserva la flor central todo lo que puedas. Allí nadie te alcanza.",
+        "Ten varias fichas en el tablero para no perder ninguna tirada.",
+        "En la fila central, no pares de una a cuatro casillas delante de una ficha rival."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué se saltó mi turno?",
+          "a": "Salió 0 o ninguna ficha podía avanzar tanto. El turno pasa solo al otro lado."
+        },
+        {
+          "q": "¿Son las reglas originales?",
+          "a": "Siguen la versión moderna habitual, basada en una tablilla de Babilonia. No se conocen las reglas exactas de los tableros más antiguos."
+        }
+      ],
+      "shots": [
+        "El tablero de Ur con flores, fichas blancas y oscuras y cuatro dados piramidales."
+      ],
+      "aliases": [
+        "ur",
+        "juego de ur",
+        "juego antiguo"
+      ],
+      "seoDescription": "Una carrera de más de 4500 años: siete fichas, cuatro dados y flores de la suerte. Cada lado tiene 7 fichas y un camino de 14 casillas."
+    },
+    "pt": {
+      "title": "Jogo real de Ur",
+      "seoTitle": "Jogo real de Ur: a corrida mais antiga, grátis online",
+      "index": true,
+      "tagline": "Uma corrida de mais de 4.500 anos: sete peças, quatro dados e flores da sorte.",
+      "description": "Tabuleiros deste jogo foram achados nas tumbas reais de Ur, no atual Iraque. Leve suas sete peças pelo caminho, caia nas flores para jogar os dados de novo e mande ao início as peças rivais.",
+      "howTo": [
+        "Os quatro dados caem sozinhos. As pontas brancas para cima são os passos que você pode dar.",
+        "Toque em uma peça com anel. Se só houver um destino, ela vai direto.",
+        "Caia sobre uma peça rival na fileira do meio para mandá-la ao início."
+      ],
+      "facts": [
+        "Cada lado tem 7 peças e um caminho de 14 casas.",
+        "Os quatro dados dão de 0 a 4 passos; o mais comum é 2.",
+        "As flores dão outra jogada. A da fileira do meio também é segura.",
+        "Para sair do tabuleiro é preciso o número exato."
+      ],
+      "tips": [
+        "Segure a flor do meio o máximo que puder. Ali ninguém alcança você.",
+        "Tenha várias peças no tabuleiro para não perder nenhuma jogada.",
+        "Na fileira do meio, não pare de uma a quatro casas à frente de uma peça rival."
+      ],
+      "stuck": [
+        {
+          "q": "Por que minha vez foi pulada?",
+          "a": "Saiu 0 ou nenhuma peça podia andar tanto. A vez passa sozinha para o outro lado."
+        },
+        {
+          "q": "São as regras originais?",
+          "a": "Seguem a versão moderna comum, baseada em uma tabuleta da Babilônia. As regras exatas dos tabuleiros mais antigos não são conhecidas."
+        }
+      ],
+      "shots": [
+        "O tabuleiro de Ur com flores, peças brancas e escuras e quatro dados em pirâmide."
+      ],
+      "aliases": [
+        "ur",
+        "jogo de ur",
+        "jogo antigo"
+      ],
+      "seoDescription": "Uma corrida de mais de 4.500 anos: sete peças, quatro dados e flores da sorte. Cada lado tem 7 peças e um caminho de 14 casas."
+    }
+  }
+}

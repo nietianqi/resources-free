@@ -1,0 +1,3 @@
+:root { --bg: #2c3f5e; --panel: #425b83; --muted: #cbd8ee; --sq: #dde5f1; --sq2: #c4d1e6; --a: #ff9f1c; --a2: #b56500; --b: #2a9d8f; --b2: #12594f; }
+.duel .s1 i, .duel .s2 i { box-shadow: none; } .duel .s1 i { width: 80%; } .duel .s2 i { height: 80%; } .duel .up i { height: 100%; align-self: end; height: 90%; border-radius: 26% 26% 0 0; } .duel .low i { height: 90%; align-self: start; border-radius: 0 0 26% 26%; } .duel .left i { width: 90%; justify-self: end; border-radius: 26% 0 0 26%; } .duel .right i { width: 90%; justify-self: start; border-radius: 0 26% 26% 0; }
+.duel .next:not(.s1, .s2) i { opacity: 0.4; } .duel .last::after { display: none; }

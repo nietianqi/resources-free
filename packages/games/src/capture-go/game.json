@@ -1,0 +1,232 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 109,
+  "color": "#28503f",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "First Capture Go",
+      "seoTitle": "First Capture Go: Learn Go Free, First to Capture Wins",
+      "index": true,
+      "tagline": "Capture one single stone and you win. The quickest way to learn Go.",
+      "description": "This short form of Go is used in many beginner lessons. You only need to know one thing: a stone without free neighbours is captured. Whoever does that first wins on the spot.",
+      "howTo": [
+        "Tap a crossing to place a black stone.",
+        "Fill every free crossing around a white stone or group to capture it.",
+        "Watch your own stones. Once they have only one free crossing left, you have to react."
+      ],
+      "facts": [
+        "The board has 9 by 9 crossings.",
+        "Four stones already lie crossed in the middle, so the fight begins at once.",
+        "Stones of one color that touch along a line share their free crossings.",
+        "There is no passing and no counting. The first capture ends the game."
+      ],
+      "tips": [
+        "Count the free crossings of your weakest group before every move.",
+        "Attack two groups at once. The computer can only save one.",
+        "Stay connected. A solid group is much harder to surround than single stones."
+      ],
+      "stuck": [
+        {
+          "q": "Why did the game end at once?",
+          "a": "A stone was captured. Its last free crossing was filled, and that decides this version of the game immediately."
+        },
+        {
+          "q": "What should I play after this?",
+          "a": "Go 9x9 on this site. It uses the same capturing rule, but there you win by surrounding more of the board."
+        }
+      ],
+      "shots": [
+        "Black and white stones crossed in the middle of a 9x9 board."
+      ],
+      "aliases": [
+        "atari go",
+        "capture go",
+        "go for beginners"
+      ],
+      "seoDescription": "Capture one single stone and you win. The quickest way to learn Go. The board has 9 by 9 crossings."
+    },
+    "zh": {
+      "title": "吃子围棋",
+      "seoTitle": "吃子围棋：免费围棋入门，先吃一子就赢",
+      "index": true,
+      "tagline": "只要先吃掉对方一枚棋子就获胜，学围棋最快的方法。",
+      "description": "许多围棋入门课都从这种玩法开始。你只需要知道一件事：没有气的棋子会被吃掉。谁先做到，谁当场获胜。",
+      "howTo": [
+        "点交叉点，放下黑棋。",
+        "把白棋周围的气全部堵住，就能吃掉它。",
+        "留意自己的棋子，只剩一口气时必须马上处理。"
+      ],
+      "facts": [
+        "棋盘是 9×9。",
+        "开局中间已经有四枚交叉的棋子，一开始就短兵相接。",
+        "同色棋子沿线相连，气是共用的。",
+        "不能停手，也不数子，第一次吃子就结束。"
+      ],
+      "tips": [
+        "每步之前，先数自己最弱的那块棋还有几口气。",
+        "同时攻击两块棋，电脑只能救一块。",
+        "保持连接，连成一块比单枚棋子难围得多。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么突然就结束了？",
+          "a": "因为有棋子被吃掉了。最后一口气被堵住时，这种玩法会当场分出胜负。"
+        },
+        {
+          "q": "学会之后该玩什么？",
+          "a": "可以玩本站的九路围棋，吃子规则一样，但要靠围更多的地来取胜。"
+        }
+      ],
+      "shots": [
+        "9×9 棋盘中央黑白棋子交叉相对。"
+      ],
+      "aliases": [
+        "吃子棋",
+        "围棋入门",
+        "先吃子为胜"
+      ],
+      "seoDescription": "只要先吃掉对方一枚棋子就获胜，学围棋最快的方法。棋盘是 9×9。开局中间已经有四枚交叉的棋子，一开始就短兵相接。同色棋子沿线相连，气是共用的。不能停手，也不数子，第一次吃子就结束。"
+    },
+    "ja": {
+      "title": "石取り囲碁",
+      "seoTitle": "石取り囲碁：先に1つ取れば勝ちの無料囲碁入門",
+      "index": true,
+      "tagline": "相手の石を先に1つ取るだけ。囲碁を覚えるいちばんの近道。",
+      "description": "囲碁の入門教室でもよく使われる短い遊び方です。覚えることは1つだけ。まわりに空点がなくなった石は取られます。先に取ったほうがその場で勝ちです。",
+      "howTo": [
+        "交点をタップして黒石を置きます。",
+        "白石のまわりの空点をすべてふさぐと取れます。",
+        "自分の石にも注意。空点が残り1つになったらすぐに手当てしましょう。"
+      ],
+      "facts": [
+        "盤は9×9です。",
+        "最初から中央に4つの石が交差していて、すぐに戦いが始まります。",
+        "線でつながった同じ色の石は、空点を共有します。",
+        "パスも計算もありません。最初に取った時点で終わりです。"
+      ],
+      "tips": [
+        "打つ前に、いちばん弱い自分の石の空点を数えましょう。",
+        "2か所を同時に攻めれば、相手は片方しか助けられません。",
+        "石をつなげておきましょう。固まった石は囲まれにくくなります。"
+      ],
+      "stuck": [
+        {
+          "q": "急に終わったのはなぜですか？",
+          "a": "石が取られたからです。最後の空点がふさがれた瞬間に、このルールでは勝負が決まります。"
+        },
+        {
+          "q": "次は何を遊べばいいですか？",
+          "a": "このサイトの「9路盤囲碁」がおすすめです。取り方は同じで、広く囲んだほうが勝ちになります。"
+        }
+      ],
+      "shots": [
+        "9×9の盤の中央で黒石と白石が交差しています。"
+      ],
+      "aliases": [
+        "アタリ碁",
+        "囲碁入門",
+        "石取りゲーム 囲碁"
+      ],
+      "seoDescription": "相手の石を先に1つ取るだけ。囲碁を覚えるいちばんの近道。盤は9×9です。最初から中央に4つの石が交差していて、すぐに戦いが始まります。線でつながった同じ色の石は、空点を共有します。"
+    },
+    "es": {
+      "title": "Go de primera captura",
+      "seoTitle": "Go de primera captura: aprende Go gratis, gana quien captura",
+      "index": true,
+      "tagline": "Captura una sola piedra y ganas. La forma más rápida de aprender Go.",
+      "description": "Esta versión corta se usa en muchas clases para principiantes. Solo hay que saber una cosa: una piedra sin cruces libres queda capturada. Quien lo logra primero gana al instante.",
+      "howTo": [
+        "Toca un cruce para poner una piedra negra.",
+        "Llena todos los cruces libres alrededor de una piedra o grupo blanco para capturarlo.",
+        "Vigila tus piedras. Si solo les queda un cruce libre, tienes que reaccionar."
+      ],
+      "facts": [
+        "El tablero tiene 9 por 9 cruces.",
+        "Hay cuatro piedras cruzadas en el centro, así que la lucha empieza enseguida.",
+        "Las piedras de un color unidas por una línea comparten sus cruces libres.",
+        "No se pasa ni se cuenta. La primera captura termina la partida."
+      ],
+      "tips": [
+        "Antes de jugar, cuenta los cruces libres de tu grupo más débil.",
+        "Ataca dos grupos a la vez. La computadora solo puede salvar uno.",
+        "Mantente conectado. Un grupo sólido es más difícil de rodear."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué terminó de golpe?",
+          "a": "Se capturó una piedra. Al llenarse su último cruce libre, esta versión se decide al instante."
+        },
+        {
+          "q": "¿Qué juego después?",
+          "a": "Go 9x9, en este mismo sitio. Se captura igual, pero ganas rodeando más tablero."
+        }
+      ],
+      "shots": [
+        "Piedras negras y blancas cruzadas en el centro de un tablero de 9x9."
+      ],
+      "aliases": [
+        "atari go",
+        "go para principiantes"
+      ],
+      "seoDescription": "Captura una sola piedra y ganas. La forma más rápida de aprender Go. El tablero tiene 9 por 9 cruces."
+    },
+    "pt": {
+      "title": "Go da primeira captura",
+      "seoTitle": "Go da primeira captura: aprenda Go grátis, quem captura vence",
+      "index": true,
+      "tagline": "Capture uma única pedra e você vence. O jeito mais rápido de aprender Go.",
+      "description": "Esta versão curta é usada em muitas aulas para iniciantes. Só é preciso saber uma coisa: pedra sem cruzamentos livres é capturada. Quem fizer isso primeiro vence na hora.",
+      "howTo": [
+        "Toque em um cruzamento para pôr uma pedra preta.",
+        "Preencha todos os cruzamentos livres em volta de uma pedra ou grupo branco para capturá-lo.",
+        "Cuide das suas pedras. Se restar só um cruzamento livre, é preciso reagir."
+      ],
+      "facts": [
+        "O tabuleiro tem 9 por 9 cruzamentos.",
+        "Quatro pedras já estão cruzadas no centro, então a luta começa logo.",
+        "Pedras da mesma cor ligadas por uma linha dividem os cruzamentos livres.",
+        "Não há passe nem contagem. A primeira captura encerra a partida."
+      ],
+      "tips": [
+        "Antes de jogar, conte os cruzamentos livres do seu grupo mais fraco.",
+        "Ataque dois grupos ao mesmo tempo. O computador só salva um.",
+        "Fique conectado. Um grupo sólido é bem mais difícil de cercar."
+      ],
+      "stuck": [
+        {
+          "q": "Por que acabou de repente?",
+          "a": "Uma pedra foi capturada. Quando o último cruzamento livre é preenchido, esta versão se decide na hora."
+        },
+        {
+          "q": "O que jogo depois?",
+          "a": "Go 9x9, neste mesmo site. A captura é igual, mas você vence cercando mais do tabuleiro."
+        }
+      ],
+      "shots": [
+        "Pedras pretas e brancas cruzadas no centro de um tabuleiro 9x9."
+      ],
+      "aliases": [
+        "atari go",
+        "go para iniciantes"
+      ],
+      "seoDescription": "Capture uma única pedra e você vence. O jeito mais rápido de aprender Go. O tabuleiro tem 9 por 9 cruzamentos."
+    }
+  }
+}

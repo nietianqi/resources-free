@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 123,
+  "color": "#4a2745",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Order and Chaos",
+      "seoTitle": "Order and Chaos: Free Five in a Row With a Twist",
+      "index": true,
+      "tagline": "Both sides use crosses and circles. One wants five in a row, the other wants none.",
+      "description": "Crosses belong to nobody here, and circles do not either. Order tries to line up five equal signs, Chaos mixes them up until no line is possible. A tic-tac-toe relative in which both sides think in opposite directions.",
+      "howTo": [
+        "Tap a free square, then choose cross or circle.",
+        "As Order, get five equal signs in a row, in any direction.",
+        "As Chaos, spoil every line until none can be completed."
+      ],
+      "facts": [
+        "The board has 6 by 6 squares.",
+        "Both sides may place both signs on every turn.",
+        "It does not matter who placed the signs of the line.",
+        "Order always moves first. The game ends early when no line is possible any more."
+      ],
+      "tips": [
+        "Chaos should not wait. Put the opposite sign next to three equal ones at once.",
+        "Order needs two threats at the same time, because one is easily blocked.",
+        "The middle squares lie on the most lines. Look there first."
+      ],
+      "stuck": [
+        {
+          "q": "Which side is easier?",
+          "a": "Order, in most games. If you win too easily, play Chaos in the menu below the board and raise the level."
+        },
+        {
+          "q": "Do six in a row count as well?",
+          "a": "Yes. As soon as five equal signs stand next to each other, Order has won."
+        }
+      ],
+      "shots": [
+        "Crosses and circles spread over a pink 6x6 board."
+      ],
+      "aliases": [
+        "five in a row",
+        "tic tac toe variant"
+      ],
+      "seoDescription": "Both sides use crosses and circles. One wants five in a row, the other wants none. The board has 6 by 6 squares. Both sides may place both signs on every turn."
+    },
+    "zh": {
+      "title": "秩序与混沌",
+      "seoTitle": "秩序与混沌：免费在线玩另类五子连线",
+      "index": true,
+      "tagline": "双方都能下叉和圈，一方要连五个，另一方要阻止。",
+      "description": "在这里叉不属于谁，圈也不属于谁。秩序方要把五个相同符号连成一线，混沌方则要打乱到连不成为止。它是井字棋的亲戚，但双方的思路正好相反。",
+      "howTo": [
+        "点一个空格，再选择叉或圈。",
+        "执秩序时，任意方向连成五个相同符号。",
+        "执混沌时，破坏每一条线，直到再也连不成。"
+      ],
+      "facts": [
+        "棋盘是 6×6。",
+        "双方每回合都可以任选叉或圈。",
+        "连线里的符号是谁放的并不重要。",
+        "总是秩序方先走。一旦不可能再连成，就提前结束。"
+      ],
+      "tips": [
+        "混沌方不要等，看到三个相同的就立刻放上相反的符号。",
+        "秩序方需要同时制造两个威胁，只有一个很容易被挡。",
+        "中间的格子经过的线最多，先看那里。"
+      ],
+      "stuck": [
+        {
+          "q": "哪一方更容易？",
+          "a": "多数时候是秩序方。如果赢得太轻松，可以在下方菜单改执混沌，并提高难度。"
+        },
+        {
+          "q": "连成六个也算吗？",
+          "a": "算。只要有五个相同符号相邻成线，秩序方就赢了。"
+        }
+      ],
+      "shots": [
+        "粉色 6×6 棋盘上散布着叉和圈。"
+      ],
+      "aliases": [
+        "五子连线变体",
+        "叉圈棋"
+      ],
+      "seoDescription": "双方都能下叉和圈，一方要连五个，另一方要阻止。棋盘是 6×6。双方每回合都可以任选叉或圈。连线里的符号是谁放的并不重要。总是秩序方先走。一旦不可能再连成，就提前结束。"
+    },
+    "ja": {
+      "title": "秩序と混沌",
+      "seoTitle": "秩序と混沌：ひとひねりした五目並べを無料で",
+      "index": true,
+      "tagline": "両者とも×と○を使える。片方は5つ並べ、片方は防ぐ。",
+      "description": "ここでは×も○も誰のものでもありません。「秩序」は同じ印を5つ並べ、「混沌」は並ばなくなるまでかき混ぜます。両者が正反対に考える、三目並べの親戚です。",
+      "howTo": [
+        "空いたマスをタップし、×か○を選びます。",
+        "秩序の側は、縦・横・斜めに同じ印を5つ並べます。",
+        "混沌の側は、どの列も完成しないようにじゃまします。"
+      ],
+      "facts": [
+        "盤は6×6です。",
+        "どちらの側も、毎回好きな印を置けます。",
+        "列の印を誰が置いたかは関係ありません。",
+        "いつも秩序が先手です。もう並ばないと決まった時点で終わります。"
+      ],
+      "tips": [
+        "混沌は待たないこと。3つ並んだらすぐに反対の印を置きましょう。",
+        "秩序は同時に2つのねらいを作りましょう。1つだけでは防がれます。",
+        "中央のマスが最も多くの列に入っています。まずそこを見ましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "どちらが簡単ですか？",
+          "a": "たいていは秩序です。簡単に勝てるようなら、下のメニューで混沌を選び、強さを上げてみてください。"
+        },
+        {
+          "q": "6つ並んだ場合も勝ちですか？",
+          "a": "はい。同じ印が5つ続いた時点で秩序の勝ちです。"
+        }
+      ],
+      "shots": [
+        "ピンクの6×6の盤に×と○が散らばっています。"
+      ],
+      "aliases": [
+        "五目並べ 変種",
+        "オーダー・アンド・カオス"
+      ],
+      "seoDescription": "両者とも×と○を使える。片方は5つ並べ、片方は防ぐ。盤は6×6です。どちらの側も、毎回好きな印を置けます。列の印を誰が置いたかは関係ありません。いつも秩序が先手です。もう並ばないと決まった時点で終わります。"
+    },
+    "es": {
+      "title": "Orden y caos",
+      "seoTitle": "Orden y caos: cinco en línea con un giro, gratis",
+      "index": true,
+      "tagline": "Los dos usan cruces y círculos. Uno quiere cinco en línea, el otro ninguno.",
+      "description": "Aquí las cruces no son de nadie, y los círculos tampoco. Orden intenta alinear cinco signos iguales y Caos los mezcla hasta que ninguna línea es posible. Un pariente del tres en raya con metas opuestas.",
+      "howTo": [
+        "Toca una casilla libre y elige cruz o círculo.",
+        "Con Orden, consigue cinco signos iguales en línea, en cualquier dirección.",
+        "Con Caos, estropea cada línea hasta que ninguna pueda completarse."
+      ],
+      "facts": [
+        "El tablero tiene 6 por 6 casillas.",
+        "Ambos lados pueden usar los dos signos en cada turno.",
+        "No importa quién puso los signos de la línea.",
+        "Orden siempre empieza. La partida acaba antes si ya no cabe ninguna línea."
+      ],
+      "tips": [
+        "Caos no debe esperar: pon el signo contrario junto a tres iguales enseguida.",
+        "Orden necesita dos amenazas a la vez, porque una se tapa fácil.",
+        "Las casillas centrales están en más líneas. Mira ahí primero."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué lado es más fácil?",
+          "a": "Orden, casi siempre. Si ganas sin esfuerzo, elige Caos en el menú de abajo y sube el nivel."
+        },
+        {
+          "q": "¿También vale seis en línea?",
+          "a": "Sí. En cuanto hay cinco signos iguales seguidos, Orden ha ganado."
+        }
+      ],
+      "shots": [
+        "Cruces y círculos repartidos por un tablero rosa de 6x6."
+      ],
+      "aliases": [
+        "cinco en línea",
+        "variante del tres en raya"
+      ],
+      "seoDescription": "Los dos usan cruces y círculos. Uno quiere cinco en línea, el otro ninguno. El tablero tiene 6 por 6 casillas. No importa quién puso los signos de la línea."
+    },
+    "pt": {
+      "title": "Ordem e caos",
+      "seoTitle": "Ordem e caos: cinco em linha com uma reviravolta, grátis",
+      "index": true,
+      "tagline": "Os dois usam X e O. Um quer cinco em linha, o outro nenhum.",
+      "description": "Aqui o X não é de ninguém, e o O também não. Ordem tenta alinhar cinco sinais iguais, Caos os mistura até nenhuma linha ser possível. Um parente do jogo da velha com metas opostas.",
+      "howTo": [
+        "Toque em uma casa livre e escolha X ou O.",
+        "Com Ordem, faça cinco sinais iguais em linha, em qualquer direção.",
+        "Com Caos, estrague cada linha até nenhuma poder ser completada."
+      ],
+      "facts": [
+        "O tabuleiro tem 6 por 6 casas.",
+        "Os dois lados podem usar os dois sinais em todo turno.",
+        "Não importa quem pôs os sinais da linha.",
+        "Ordem sempre começa. A partida acaba antes se nenhuma linha couber mais."
+      ],
+      "tips": [
+        "Caos não deve esperar: ponha o sinal contrário junto a três iguais logo.",
+        "Ordem precisa de duas ameaças ao mesmo tempo, porque uma é fácil de tampar.",
+        "As casas do centro estão em mais linhas. Olhe ali primeiro."
+      ],
+      "stuck": [
+        {
+          "q": "Qual lado é mais fácil?",
+          "a": "Ordem, quase sempre. Se vencer fácil demais, escolha Caos no menu abaixo e aumente o nível."
+        },
+        {
+          "q": "Seis em linha também vale?",
+          "a": "Sim. Assim que há cinco sinais iguais seguidos, Ordem venceu."
+        }
+      ],
+      "shots": [
+        "X e O espalhados por um tabuleiro rosa de 6x6."
+      ],
+      "aliases": [
+        "cinco em linha",
+        "variante do jogo da velha"
+      ],
+      "seoDescription": "Os dois usam X e O. Um quer cinco em linha, o outro nenhum. O tabuleiro tem 6 por 6 casas. Os dois lados podem usar os dois sinais em todo turno."
+    }
+  }
+}

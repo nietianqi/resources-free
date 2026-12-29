@@ -1,0 +1,232 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "dice"
+  ],
+  "added": "2026-12-29",
+  "rank": 99,
+  "color": "#274236",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Backgammon",
+      "seoTitle": "Backgammon: Play Free Online Against the Computer",
+      "index": true,
+      "tagline": "Two dice, fifteen checkers, one race home. Classic rules, three levels, no sign-up.",
+      "description": "Backgammon has been mixing luck and skill for centuries. Bring your fifteen checkers home, bear them off, and send lone enemy checkers back to the start on the way.",
+      "howTo": [
+        "The dice roll by themselves. Tap one of the ringed checkers, then a highlighted point.",
+        "Land on a single enemy checker to send it to the bar in the middle.",
+        "When all your checkers are in your home corner at the bottom right, you can bear them off to the tray."
+      ],
+      "facts": [
+        "You move from the top right around the board to the bottom right.",
+        "Doubles are played four times instead of twice.",
+        "A checker on the bar has to come back in before anything else can move.",
+        "You have to use both dice if you can, and the higher one if only one fits."
+      ],
+      "tips": [
+        "Leave as few single checkers as possible where the computer can reach them.",
+        "Two checkers on a point block it. Several blocks in a row are a wall.",
+        "If you are ahead in the race, avoid contact and run home."
+      ],
+      "stuck": [
+        {
+          "q": "What do the numbers at the top show?",
+          "a": "The steps each side still needs to bring everything off. The lower number is ahead in the race."
+        },
+        {
+          "q": "Why was my turn skipped?",
+          "a": "None of your checkers could use the dice, for example because every point they need is blocked. The turn then passes on by itself."
+        }
+      ],
+      "shots": [
+        "A board with 24 points, white and dark checkers and the dice on the right."
+      ],
+      "aliases": [
+        "backgammon",
+        "tavli",
+        "tables game"
+      ],
+      "seoDescription": "Two dice, fifteen checkers, one race home. Classic rules, three levels, no sign-up. You move from the top right around the board to the bottom right."
+    },
+    "zh": {
+      "title": "双陆棋",
+      "seoTitle": "双陆棋：免费在线与电脑对战西洋双陆棋",
+      "index": true,
+      "tagline": "两颗骰子，十五枚棋子，看谁先全部回家。",
+      "description": "双陆棋把运气和技巧结合了几百年。把十五枚棋子带回家并移出棋盘，路上还可以把对方落单的棋子打回起点。",
+      "howTo": [
+        "骰子会自动掷出。点有圈的棋子，再点高亮的位置。",
+        "落在对方单独一枚棋子上，就能把它打到中间的横条上。",
+        "所有棋子都进入右下角的内盘后，就可以把它们移出棋盘。"
+      ],
+      "facts": [
+        "你的棋子从右上角出发，绕一圈走到右下角。",
+        "掷出对子时可以走四次。",
+        "横条上的棋子必须先回到棋盘，才能走别的。",
+        "能走就必须用完两颗骰子；只能用一颗时要用点数大的。"
+      ],
+      "tips": [
+        "尽量少在对方够得着的地方留下单枚棋子。",
+        "两枚棋子占一个点就能封住它，连续几个就是一道墙。",
+        "如果赛跑领先，就避免接触，直接回家。"
+      ],
+      "stuck": [
+        {
+          "q": "上方的数字是什么？",
+          "a": "双方把棋子全部移出还需要走的总步数，数字小的一方领先。"
+        },
+        {
+          "q": "为什么跳过了我的回合？",
+          "a": "当前骰子没有任何棋子能走，例如需要的点都被封住，回合会自动交给对方。"
+        }
+      ],
+      "shots": [
+        "有 24 个尖角的棋盘，白棋和黑棋，右边是骰子。"
+      ],
+      "aliases": [
+        "西洋双陆",
+        "双陆",
+        "巴加门"
+      ],
+      "seoDescription": "两颗骰子，十五枚棋子，看谁先全部回家。你的棋子从右上角出发，绕一圈走到右下角。掷出对子时可以走四次。横条上的棋子必须先回到棋盘，才能走别的。能走就必须用完两颗骰子；只能用一颗时要用点数大的。"
+    },
+    "ja": {
+      "title": "バックギャモン",
+      "seoTitle": "バックギャモン：無料でコンピューターと対戦",
+      "index": true,
+      "tagline": "サイコロ2つと15個の駒で競うすごろく。3段階の強さ、登録不要。",
+      "description": "運と実力がちょうどよく混ざった、何百年も続くゲームです。15個の駒をゴールへ運んで盤から出しましょう。途中で1個だけの相手の駒に当てると、振り出しに戻せます。",
+      "howTo": [
+        "サイコロは自動で振られます。輪のついた駒をタップし、光った場所を選びます。",
+        "相手の駒が1個だけの場所に止まると、中央のバーに送れます。",
+        "すべての駒が右下のホームに入ったら、盤の外へ上がれます。"
+      ],
+      "facts": [
+        "あなたの駒は右上から回って右下へ進みます。",
+        "ゾロ目は4回動かせます。",
+        "バーの駒を盤に戻すまで、ほかの駒は動かせません。",
+        "できるかぎり両方の目を使います。片方しか使えないときは大きい目を使います。"
+      ],
+      "tips": [
+        "相手が届く場所に1個だけの駒を残さないようにしましょう。",
+        "同じ場所に2個置けば相手は止まれません。並べれば壁になります。",
+        "競争で先行しているなら、接触を避けて急ぎましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "上の数字は何ですか？",
+          "a": "すべての駒を上げるまでに必要な残りの歩数です。小さいほうが先行しています。"
+        },
+        {
+          "q": "なぜ番が飛ばされたのですか？",
+          "a": "その目で動かせる駒が1つもないときです。行き先がすべてふさがれていると、自動で相手の番になります。"
+        }
+      ],
+      "shots": [
+        "24個の三角の盤に白と黒の駒、右にサイコロがあります。"
+      ],
+      "aliases": [
+        "西洋すごろく",
+        "バックギャモン 対戦"
+      ],
+      "seoDescription": "サイコロ2つと15個の駒で競うすごろく。3段階の強さ、登録不要。あなたの駒は右上から回って右下へ進みます。ゾロ目は4回動かせます。バーの駒を盤に戻すまで、ほかの駒は動かせません。"
+    },
+    "es": {
+      "title": "Backgammon",
+      "seoTitle": "Backgammon: juega gratis en línea contra la computadora",
+      "index": true,
+      "tagline": "Dos dados, quince fichas y una carrera a casa. Reglas clásicas y tres niveles.",
+      "description": "El backgammon mezcla suerte y habilidad desde hace siglos. Lleva tus quince fichas a casa, sácalas del tablero y, por el camino, manda al inicio las fichas rivales que estén solas.",
+      "howTo": [
+        "Los dados se lanzan solos. Toca una ficha con aro y luego un punto resaltado.",
+        "Cae sobre una ficha rival sola para mandarla a la barra del centro.",
+        "Cuando todas tus fichas estén en casa, abajo a la derecha, puedes sacarlas a la bandeja."
+      ],
+      "facts": [
+        "Avanzas desde arriba a la derecha hasta abajo a la derecha.",
+        "Los dobles se juegan cuatro veces en lugar de dos.",
+        "Una ficha en la barra debe volver a entrar antes de mover otra.",
+        "Hay que usar los dos dados si es posible, y el mayor si solo cabe uno."
+      ],
+      "tips": [
+        "Deja pocas fichas solas donde la computadora pueda alcanzarlas.",
+        "Dos fichas en un punto lo bloquean. Varios bloqueos seguidos forman un muro.",
+        "Si vas por delante en la carrera, evita el contacto y corre a casa."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué son los números de arriba?",
+          "a": "Los pasos que le faltan a cada lado para sacar todo. El número menor va por delante."
+        },
+        {
+          "q": "¿Por qué se saltó mi turno?",
+          "a": "Ninguna ficha podía usar los dados, por ejemplo porque todos los puntos estaban bloqueados. El turno pasa solo."
+        }
+      ],
+      "shots": [
+        "Tablero de 24 puntos con fichas blancas y oscuras y los dados a la derecha."
+      ],
+      "aliases": [
+        "tablas reales",
+        "backgammon",
+        "chaquete"
+      ],
+      "seoDescription": "Dos dados, quince fichas y una carrera a casa. Reglas clásicas y tres niveles. Avanzas desde arriba a la derecha hasta abajo a la derecha."
+    },
+    "pt": {
+      "title": "Gamão",
+      "seoTitle": "Gamão: jogue grátis online contra o computador",
+      "index": true,
+      "tagline": "Dois dados, quinze peças e uma corrida para casa. Regras clássicas e três níveis.",
+      "description": "O gamão mistura sorte e habilidade há séculos. Leve suas quinze peças para casa, retire-as do tabuleiro e, no caminho, mande de volta ao início as peças rivais que estiverem sozinhas.",
+      "howTo": [
+        "Os dados rolam sozinhos. Toque em uma peça com anel e depois em uma casa destacada.",
+        "Caia sobre uma peça rival sozinha para mandá-la à barra do meio.",
+        "Quando todas as suas peças estiverem em casa, embaixo à direita, você pode retirá-las para a bandeja."
+      ],
+      "facts": [
+        "Você anda do canto superior direito até o canto inferior direito.",
+        "Dados iguais são jogados quatro vezes em vez de duas.",
+        "Uma peça na barra precisa voltar antes que outra possa andar.",
+        "É preciso usar os dois dados se possível, e o maior se só um couber."
+      ],
+      "tips": [
+        "Deixe poucas peças sozinhas onde o computador possa alcançá-las.",
+        "Duas peças em uma casa a bloqueiam. Vários bloqueios seguidos formam um muro.",
+        "Se estiver na frente na corrida, evite contato e corra para casa."
+      ],
+      "stuck": [
+        {
+          "q": "O que são os números no topo?",
+          "a": "Os passos que faltam a cada lado para retirar tudo. O número menor está na frente."
+        },
+        {
+          "q": "Por que minha vez foi pulada?",
+          "a": "Nenhuma peça podia usar os dados, por exemplo porque todas as casas estavam bloqueadas. A vez passa sozinha."
+        }
+      ],
+      "shots": [
+        "Tabuleiro com 24 casas, peças brancas e escuras e os dados à direita."
+      ],
+      "aliases": [
+        "gamão online",
+        "backgammon"
+      ],
+      "seoDescription": "Dois dados, quinze peças e uma corrida para casa. Regras clássicas e três níveis. Você anda do canto superior direito até o canto inferior direito."
+    }
+  }
+}

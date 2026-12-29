@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 112,
+  "color": "#3b4f2a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Hare and Hounds",
+      "seoTitle": "Hare and Hounds: Quick Free Strategy Board Game",
+      "index": true,
+      "tagline": "Three hounds, one hare, eleven points. A chase that takes a minute.",
+      "description": "One of the smallest strategy games there is, and still full of traps. The hounds may only go forward, the hare may go anywhere. One hasty step decides the chase.",
+      "howTo": [
+        "As the hounds, tap one and then a free point next to it. They never go back.",
+        "As the hare, walk in any direction along the lines and slip past the hounds.",
+        "Trap the hare so that it cannot move, or escape to the left behind all hounds."
+      ],
+      "facts": [
+        "The board has 11 points, 3 hounds and 1 hare.",
+        "The hounds always start.",
+        "If the hounds only move up and down 10 times in a row, the hare has escaped.",
+        "Without mistakes the hounds can always win."
+      ],
+      "tips": [
+        "Keep the hounds together. A gap in the middle is a door.",
+        "Take the center point with a hound at the right moment, not at once.",
+        "As the hare, make the hounds move when they would rather wait."
+      ],
+      "stuck": [
+        {
+          "q": "How do I win with the hare?",
+          "a": "On easy and medium the hounds make mistakes. Stay near the middle and wait for a gap. Perfect hounds, as on hard, cannot be beaten."
+        },
+        {
+          "q": "Why did the hare win although it was not past me?",
+          "a": "The hounds moved up and down ten times without going forward. That counts as a stalled hunt and the hare gets away."
+        }
+      ],
+      "shots": [
+        "A small board of eleven points with three dogs and a hare."
+      ],
+      "aliases": [
+        "hounds and hare",
+        "french military game",
+        "hare game"
+      ],
+      "seoDescription": "Three hounds, one hare, eleven points. A chase that takes a minute. The board has 11 points, 3 hounds and 1 hare. The hounds always start."
+    },
+    "zh": {
+      "title": "猎犬与野兔",
+      "seoTitle": "猎犬与野兔：免费在线一分钟小棋局",
+      "index": true,
+      "tagline": "三只猎犬、一只野兔、十一个点，一分钟一局的追逐。",
+      "description": "这是最小的策略棋之一，却处处是陷阱。猎犬只能前进，野兔想去哪就去哪，一步心急就决定胜负。",
+      "howTo": [
+        "执猎犬时，点一只再点相邻的空点，猎犬不能后退。",
+        "执野兔时，可以沿线向任意方向走，想办法溜过去。",
+        "把野兔堵到走不动，或者带野兔逃到所有猎犬左边。"
+      ],
+      "facts": [
+        "棋盘有 11 个点，3 只猎犬和 1 只野兔。",
+        "无论执哪一方，都是猎犬先走。",
+        "猎犬连续 10 次只上下移动，就算野兔逃脱。",
+        "不出错的话，猎犬总能获胜。"
+      ],
+      "tips": [
+        "猎犬要靠在一起，中间有缺口就等于开了门。",
+        "中心点要在合适的时机占，不要一开始就去。",
+        "执野兔时，逼猎犬在想等的时候不得不走。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样用野兔获胜？",
+          "a": "简单和中等难度下猎犬会出错。待在中间附近等缺口。困难难度的猎犬不会出错，是赢不了的。"
+        },
+        {
+          "q": "野兔还没过去，为什么就赢了？",
+          "a": "猎犬连续十次只上下移动而没有前进，算追捕停滞，野兔逃脱。"
+        }
+      ],
+      "shots": [
+        "十一个点的小棋盘，三只狗和一只兔子。"
+      ],
+      "aliases": [
+        "猎狗追兔",
+        "三狗一兔"
+      ],
+      "seoDescription": "三只猎犬、一只野兔、十一个点，一分钟一局的追逐。棋盘有 11 个点，3 只猎犬和 1 只野兔。无论执哪一方，都是猎犬先走。猎犬连续 10 次只上下移动，就算野兔逃脱。不出错的话，猎犬总能获胜。"
+    },
+    "ja": {
+      "title": "猟犬とウサギ",
+      "seoTitle": "猟犬とウサギ：1分で終わる無料の戦略ゲーム",
+      "index": true,
+      "tagline": "猟犬3匹、ウサギ1匹、点は11個。1分の追いかけっこ。",
+      "description": "最も小さな戦略ゲームの一つですが、わながいっぱいです。猟犬は前にしか進めず、ウサギは自由に動けます。あわてた1歩が勝負を決めます。",
+      "howTo": [
+        "猟犬側では、1匹をタップして隣の空いた点を選びます。後ろには戻れません。",
+        "ウサギ側では、線に沿って好きな方向へ動き、猟犬のわきを抜けます。",
+        "ウサギを動けなくするか、全部の猟犬より左へ逃げれば勝ちです。"
+      ],
+      "facts": [
+        "点は11個、猟犬3匹とウサギ1匹です。",
+        "いつも猟犬が先に動きます。",
+        "猟犬が10回続けて上下にしか動かないと、ウサギの逃げ切りです。",
+        "間違えなければ猟犬が必ず勝てます。"
+      ],
+      "tips": [
+        "猟犬は固まって進みましょう。真ん中のすき間は出口になります。",
+        "中央の点は、すぐにではなく、ちょうどよい時に取りましょう。",
+        "ウサギ側は、待ちたい猟犬を動かざるをえなくしましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "ウサギで勝つには？",
+          "a": "「かんたん」と「ふつう」では猟犬が間違えます。中央の近くですき間を待ちましょう。「むずかしい」の猟犬は間違えないので勝てません。"
+        },
+        {
+          "q": "まだ抜けていないのにウサギが勝ちました。",
+          "a": "猟犬が前に進まず、上下に10回続けて動いたためです。追跡が止まったとみなされ、ウサギが逃げ切ります。"
+        }
+      ],
+      "shots": [
+        "11個の点の小さな盤に、犬3匹とウサギがいます。"
+      ],
+      "aliases": [
+        "ヘア・アンド・ハウンズ",
+        "ウサギ狩り"
+      ],
+      "seoDescription": "猟犬3匹、ウサギ1匹、点は11個。1分の追いかけっこ。点は11個、猟犬3匹とウサギ1匹です。いつも猟犬が先に動きます。猟犬が10回続けて上下にしか動かないと、ウサギの逃げ切りです。間違えなければ猟犬が必ず勝てます。"
+    },
+    "es": {
+      "title": "La liebre y los perros",
+      "seoTitle": "La liebre y los perros: juego de estrategia rápido y gratis",
+      "index": true,
+      "tagline": "Tres perros, una liebre y once puntos. Una caza de un minuto.",
+      "description": "Es uno de los juegos de estrategia más pequeños y aun así está lleno de trampas. Los perros solo avanzan; la liebre va adonde quiere. Un paso apresurado decide la caza.",
+      "howTo": [
+        "Con los perros, toca uno y luego un punto libre de al lado. Nunca retroceden.",
+        "Con la liebre, ve en cualquier dirección por las líneas y escápate de los perros.",
+        "Encierra a la liebre o huye con ella a la izquierda de todos los perros."
+      ],
+      "facts": [
+        "El tablero tiene 11 puntos, 3 perros y 1 liebre.",
+        "Siempre empiezan los perros.",
+        "Si los perros solo suben y bajan 10 veces seguidas, la liebre escapa.",
+        "Sin errores, los perros siempre pueden ganar."
+      ],
+      "tips": [
+        "Mantén juntos a los perros. Un hueco en medio es una puerta.",
+        "Ocupa el punto central en el momento justo, no enseguida.",
+        "Con la liebre, obliga a los perros a mover cuando prefieren esperar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo gano con la liebre?",
+          "a": "En fácil y medio los perros se equivocan. Quédate cerca del centro y espera un hueco. En difícil los perros no fallan y no se les puede ganar."
+        },
+        {
+          "q": "¿Por qué ganó la liebre si no me había pasado?",
+          "a": "Los perros subieron y bajaron diez veces sin avanzar. La caza se considera parada y la liebre escapa."
+        }
+      ],
+      "shots": [
+        "Un tablero pequeño de once puntos con tres perros y una liebre."
+      ],
+      "aliases": [
+        "liebre y galgos",
+        "juego militar francés"
+      ],
+      "seoDescription": "Tres perros, una liebre y once puntos. Una caza de un minuto. El tablero tiene 11 puntos, 3 perros y 1 liebre. Siempre empiezan los perros."
+    },
+    "pt": {
+      "title": "A lebre e os cães",
+      "seoTitle": "A lebre e os cães: jogo de estratégia rápido e grátis",
+      "index": true,
+      "tagline": "Três cães, uma lebre e onze pontos. Uma caçada de um minuto.",
+      "description": "É um dos menores jogos de estratégia que existem e mesmo assim cheio de armadilhas. Os cães só avançam; a lebre vai para onde quiser. Um passo apressado decide a caçada.",
+      "howTo": [
+        "Com os cães, toque em um e depois em um ponto livre ao lado. Eles nunca recuam.",
+        "Com a lebre, ande em qualquer direção pelas linhas e escape dos cães.",
+        "Prenda a lebre, ou fuja com ela para a esquerda de todos os cães."
+      ],
+      "facts": [
+        "O tabuleiro tem 11 pontos, 3 cães e 1 lebre.",
+        "Os cães sempre começam.",
+        "Se os cães só subirem e descerem 10 vezes seguidas, a lebre escapa.",
+        "Sem erros, os cães sempre podem vencer."
+      ],
+      "tips": [
+        "Mantenha os cães juntos. Uma brecha no meio é uma porta.",
+        "Ocupe o ponto central na hora certa, não de imediato.",
+        "Com a lebre, faça os cães andarem quando preferem esperar."
+      ],
+      "stuck": [
+        {
+          "q": "Como venço com a lebre?",
+          "a": "No fácil e no médio os cães erram. Fique perto do centro e espere uma brecha. No difícil eles não erram e não podem ser vencidos."
+        },
+        {
+          "q": "Por que a lebre venceu sem ter passado por mim?",
+          "a": "Os cães subiram e desceram dez vezes sem avançar. A caçada é considerada parada e a lebre escapa."
+        }
+      ],
+      "shots": [
+        "Um tabuleiro pequeno de onze pontos com três cães e uma lebre."
+      ],
+      "aliases": [
+        "lebre e galgos",
+        "jogo militar francês"
+      ],
+      "seoDescription": "Três cães, uma lebre e onze pontos. Uma caçada de um minuto. O tabuleiro tem 11 pontos, 3 cães e 1 lebre. Os cães sempre começam."
+    }
+  }
+}

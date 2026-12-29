@@ -1,0 +1,4 @@
+:root { --bg: #27384a; --panel: #3c5470; --muted: #cddcec; --sq: #dfe6ee; --line: #8fa1b5; --a: #ffb52e; --a2: #b87608; --b: #2f7de0; --b2: #174a91; }
+.duel .spot:not(.s1, .s2).next i { opacity: 0.3; }
+.duel .spot:not(.s1, .s2) i { background: none; width: 90%; height: 90%; } .duel .last::after { display: none; } .duel .last i { outline: calc(var(--u) * 0.07) solid #fff; }
+@media (hover: hover) { .duel .spot:not(.s1, .s2).next:hover i { background: var(--hint); opacity: 0.8; transform: none; } }

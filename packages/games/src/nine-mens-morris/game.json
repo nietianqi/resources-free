@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 100,
+  "color": "#4a3423",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Nine Men's Morris",
+      "seoTitle": "Nine Men's Morris: Free Mill Game Against the Computer",
+      "index": true,
+      "tagline": "Three in a row makes a mill, and every mill takes an enemy piece.",
+      "description": "People scratched this board into stone long before printed games existed. Place nine pieces, slide them along the lines and close mills until the other side has only two left.",
+      "howTo": [
+        "First place your nine pieces one by one on free points.",
+        "Then slide a piece along a line to the next free point.",
+        "Three in a row is a mill. Tap an enemy piece to take it off."
+      ],
+      "facts": [
+        "Each side has 9 pieces for the 24 points on the board.",
+        "Pieces inside a mill are protected as long as others can be taken.",
+        "With only three pieces left you may jump to any free point.",
+        "A side with two pieces, or without a move, loses. After 60 moves without a capture it is a draw."
+      ],
+      "tips": [
+        "While placing, stay flexible: points on the middle lines have more neighbours.",
+        "Open a mill and close it again on the next move. That takes a piece every second turn.",
+        "Two mills that share a moving piece win almost every game."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not take this piece?",
+          "a": "It belongs to a mill. As long as the other side has a piece outside a mill, you have to take one of those."
+        },
+        {
+          "q": "How do I open and close a mill?",
+          "a": "Move one of the three pieces a step away, then back again. Each time the row is complete you take a piece."
+        }
+      ],
+      "shots": [
+        "Three nested squares with light and dark pieces on the points."
+      ],
+      "aliases": [
+        "mill game",
+        "merels",
+        "morris"
+      ],
+      "seoDescription": "Three in a row makes a mill, and every mill takes an enemy piece. Each side has 9 pieces for the 24 points on the board."
+    },
+    "zh": {
+      "title": "九子棋",
+      "seoTitle": "九子棋：免费在线与电脑玩直棋",
+      "index": true,
+      "tagline": "三子连成一线，就能吃掉对方一枚棋子。",
+      "description": "早在印刷游戏出现之前，人们就把这种棋盘刻在石头上。先放下九枚棋子，再沿线移动，连成三子，直到对方只剩两枚。",
+      "howTo": [
+        "先轮流把九枚棋子放在空点上。",
+        "放完后，沿着线把棋子移到相邻的空点。",
+        "三子连线后，点一枚对方的棋子把它拿走。"
+      ],
+      "facts": [
+        "棋盘有 24 个点，双方各 9 枚棋子。",
+        "已连成三子的棋子受保护，除非对方没有别的棋子。",
+        "只剩三枚棋子时，可以飞到任意空点。",
+        "只剩两枚或无路可走就输；60 步没有吃子判和。"
+      ],
+      "tips": [
+        "布子时留有余地，中线上的点相邻位置更多。",
+        "把连线打开再合上，每两步就能吃一子。",
+        "两条连线共用一枚活动棋子，几乎必胜。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么不能吃这枚棋子？",
+          "a": "它在一条三子连线里。只要对方还有不在连线中的棋子，就必须先吃那些。"
+        },
+        {
+          "q": "怎样反复吃子？",
+          "a": "把连线中的一枚移开一步，下一回合再移回来。每次重新连成三子都能吃一枚。"
+        }
+      ],
+      "shots": [
+        "三层方框的棋盘，深浅两色棋子在交点上。"
+      ],
+      "aliases": [
+        "直棋",
+        "磨坊棋",
+        "三子连线棋"
+      ],
+      "seoDescription": "三子连成一线，就能吃掉对方一枚棋子。棋盘有 24 个点，双方各 9 枚棋子。已连成三子的棋子受保护，除非对方没有别的棋子。只剩三枚棋子时，可以飞到任意空点。只剩两枚或无路可走就输；60 步没有吃子判和。"
+    },
+    "ja": {
+      "title": "ナイン・メンズ・モリス",
+      "seoTitle": "ナイン・メンズ・モリス：無料でコンピューターと対戦",
+      "index": true,
+      "tagline": "3つ並べて「ミル」を作り、相手の駒を取るヨーロッパの古い盤上ゲーム。",
+      "description": "印刷されたゲームが生まれるずっと前から、石に刻んで遊ばれてきました。9個の駒を置き、線に沿って動かし、相手が残り2個になるまでミルを作り続けます。",
+      "howTo": [
+        "まず9個の駒を空いた点に1つずつ置きます。",
+        "置き終わったら、線でつながった隣の点へ動かします。",
+        "3つ並ぶとミル。取りたい相手の駒をタップします。"
+      ],
+      "facts": [
+        "盤には24の点があり、駒は双方9個です。",
+        "ミルの中の駒は、ほかに取れる駒があるかぎり守られます。",
+        "残り3個になると、どの空いた点へも飛べます。",
+        "残り2個か、動けなくなると負け。60手取り合いがなければ引き分けです。"
+      ],
+      "tips": [
+        "置く段階では、隣の多い中央の線の点を押さえましょう。",
+        "ミルを開いて次の手で閉じれば、2手ごとに1個取れます。",
+        "1個の駒で2つのミルを行き来できれば、ほぼ勝ちです。"
+      ],
+      "stuck": [
+        {
+          "q": "この駒を取れないのはなぜですか？",
+          "a": "ミルに入っている駒です。ミルの外に相手の駒があるうちは、そちらから取らなければなりません。"
+        },
+        {
+          "q": "くり返し取るにはどうすればいいですか？",
+          "a": "ミルの1個を1つずらし、次の番で戻します。3つ並ぶたびに相手の駒を1個取れます。"
+        }
+      ],
+      "shots": [
+        "三重の四角の盤に、明るい駒と暗い駒が並んでいます。"
+      ],
+      "aliases": [
+        "ミル",
+        "モリス",
+        "九人のモリス"
+      ],
+      "seoDescription": "3つ並べて「ミル」を作り、相手の駒を取るヨーロッパの古い盤上ゲーム。盤には24の点があり、駒は双方9個です。ミルの中の駒は、ほかに取れる駒があるかぎり守られます。残り3個になると、どの空いた点へも飛べます。"
+    },
+    "es": {
+      "title": "Molino de nueve",
+      "seoTitle": "Molino de nueve: juego de mesa gratis contra la computadora",
+      "index": true,
+      "tagline": "Tres en línea forman un molino, y cada molino captura una ficha rival.",
+      "description": "La gente grababa este tablero en piedra mucho antes de que existieran los juegos impresos. Coloca nueve fichas, deslízalas por las líneas y forma molinos hasta que al rival le queden dos.",
+      "howTo": [
+        "Primero coloca tus nueve fichas, una por turno, en puntos libres.",
+        "Después desliza una ficha por una línea hasta el punto libre de al lado.",
+        "Tres en línea son un molino. Toca una ficha rival para quitarla."
+      ],
+      "facts": [
+        "Cada lado tiene 9 fichas para los 24 puntos del tablero.",
+        "Las fichas de un molino están protegidas mientras haya otras que capturar.",
+        "Con solo tres fichas puedes saltar a cualquier punto libre.",
+        "Pierde quien tenga dos fichas o no pueda mover. Tras 60 jugadas sin capturas hay empate."
+      ],
+      "tips": [
+        "Al colocar, busca las líneas centrales: sus puntos tienen más vecinos.",
+        "Abre un molino y ciérralo en la jugada siguiente: una captura cada dos turnos.",
+        "Dos molinos que comparten una ficha móvil ganan casi siempre."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo quitar esta ficha?",
+          "a": "Está en un molino. Mientras el rival tenga fichas fuera de un molino, debes elegir una de esas."
+        },
+        {
+          "q": "¿Cómo capturo una y otra vez?",
+          "a": "Mueve un paso una de las tres fichas y devuélvela en el turno siguiente. Cada vez que se completa la línea, capturas."
+        }
+      ],
+      "shots": [
+        "Tres cuadrados concéntricos con fichas claras y oscuras en los puntos."
+      ],
+      "aliases": [
+        "juego del molino",
+        "molino",
+        "morris"
+      ],
+      "seoDescription": "Tres en línea forman un molino, y cada molino captura una ficha rival. Cada lado tiene 9 fichas para los 24 puntos del tablero."
+    },
+    "pt": {
+      "title": "Trilha",
+      "seoTitle": "Trilha: jogo de tabuleiro grátis contra o computador",
+      "index": true,
+      "tagline": "Três em linha formam uma trilha, e cada trilha captura uma peça rival.",
+      "description": "As pessoas riscavam este tabuleiro na pedra muito antes dos jogos impressos. Coloque nove peças, deslize-as pelas linhas e forme trilhas até o rival ficar com duas.",
+      "howTo": [
+        "Primeiro coloque suas nove peças, uma por vez, em pontos livres.",
+        "Depois deslize uma peça por uma linha até o ponto livre ao lado.",
+        "Três em linha são uma trilha. Toque em uma peça rival para retirá-la."
+      ],
+      "facts": [
+        "Cada lado tem 9 peças para os 24 pontos do tabuleiro.",
+        "Peças em uma trilha ficam protegidas enquanto houver outras para capturar.",
+        "Com só três peças você pode pular para qualquer ponto livre.",
+        "Perde quem fica com duas peças ou sem jogada. Após 60 jogadas sem captura há empate."
+      ],
+      "tips": [
+        "Ao colocar, prefira as linhas do meio: seus pontos têm mais vizinhos.",
+        "Abra uma trilha e feche na jogada seguinte: uma captura a cada dois turnos.",
+        "Duas trilhas que dividem uma peça móvel vencem quase sempre."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso tirar esta peça?",
+          "a": "Ela está em uma trilha. Enquanto o rival tiver peças fora de trilhas, você precisa escolher uma dessas."
+        },
+        {
+          "q": "Como capturo várias vezes?",
+          "a": "Mova uma das três peças um passo e volte com ela no turno seguinte. Cada vez que a linha se completa, você captura."
+        }
+      ],
+      "shots": [
+        "Três quadrados, um dentro do outro, com peças claras e escuras nos pontos."
+      ],
+      "aliases": [
+        "moinho",
+        "jogo da trilha",
+        "morris"
+      ],
+      "seoDescription": "Três em linha formam uma trilha, e cada trilha captura uma peça rival. Cada lado tem 9 peças para os 24 pontos do tabuleiro."
+    }
+  }
+}

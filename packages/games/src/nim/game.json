@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 108,
+  "color": "#5a3324",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Nim",
+      "seoTitle": "Nim: The Matchstick Game, Free Against the Computer",
+      "index": true,
+      "tagline": "Take as many matches as you like from one row. Whoever takes the last one loses.",
+      "description": "Four rows of matches and one simple question: who has to take the last one? Nim takes a minute to play and an evening to figure out, because behind it lies a complete winning method.",
+      "howTo": [
+        "Tap a match to take it together with all matches to its right.",
+        "You can take one, several or a whole row, but only from one row.",
+        "Leave the very last match to the computer."
+      ],
+      "facts": [
+        "The rows hold 1, 3, 5 and 7 matches, 16 in total.",
+        "On easy the computer picks at random, on medium it plays perfectly once seven or fewer are left.",
+        "On hard it never makes a mistake.",
+        "From this start, whoever goes second can always win."
+      ],
+      "tips": [
+        "Leave two rows of the same length, two or more each. Then copy every move of the computer.",
+        "When only single matches are left, leave an odd number.",
+        "Rows of 1, 2 and 3 are a trap worth remembering: whoever has to move there loses."
+      ],
+      "stuck": [
+        {
+          "q": "I can never win on hard. Why?",
+          "a": "If you go first, the hard level answers everything correctly. Let the computer start in the menu below, then you can win with perfect play."
+        },
+        {
+          "q": "What is the secret?",
+          "a": "Split each row into 4s, 2s and 1s. If every size appears an even number of times after your move, you are winning."
+        }
+      ],
+      "shots": [
+        "Four rows of matches in the shape of a pyramid."
+      ],
+      "aliases": [
+        "matchstick game",
+        "marienbad",
+        "match game"
+      ],
+      "seoDescription": "Take as many matches as you like from one row. Whoever takes the last one loses. The rows hold 1, 3, 5 and 7 matches, 16 in total."
+    },
+    "zh": {
+      "title": "取火柴",
+      "seoTitle": "取火柴（Nim 游戏）：免费在线与电脑对战",
+      "index": true,
+      "tagline": "每次从一行里拿走任意根，谁拿最后一根谁输。",
+      "description": "四行火柴，只有一个问题：谁不得不拿最后一根？一局只要一分钟，想明白却可能要一晚上，因为它背后有一套完整的必胜方法。",
+      "howTo": [
+        "点一根火柴，会拿走它和它右边的所有火柴。",
+        "可以拿一根、几根或整行，但只能从一行里拿。",
+        "把最后一根留给电脑。"
+      ],
+      "facts": [
+        "四行分别有 1、3、5、7 根，共 16 根。",
+        "简单难度随便拿；中等难度在剩七根以内时不会出错。",
+        "困难难度从不出错。",
+        "从这个开局看，后走的一方总能赢。"
+      ],
+      "tips": [
+        "留下两行一样长且各有两根以上的火柴，然后照着电脑的走法做。",
+        "只剩单根的行时，留下奇数行。",
+        "1、2、3 是值得记住的陷阱，轮到谁走谁输。"
+      ],
+      "stuck": [
+        {
+          "q": "困难难度怎么都赢不了？",
+          "a": "如果你先走，困难难度每步都会正确应对。在下方改成“电脑先走”，只要不出错你就能赢。"
+        },
+        {
+          "q": "秘诀是什么？",
+          "a": "把每行拆成 4、2、1。走完后如果每种数都出现偶数次，你就处于必胜位置。"
+        }
+      ],
+      "shots": [
+        "四行火柴排成金字塔形状。"
+      ],
+      "aliases": [
+        "尼姆游戏",
+        "拿火柴",
+        "抽火柴"
+      ],
+      "seoDescription": "每次从一行里拿走任意根，谁拿最后一根谁输。四行分别有 1、3、5、7 根，共 16 根。简单难度随便拿；中等难度在剩七根以内时不会出错。困难难度从不出错。从这个开局看，后走的一方总能赢。"
+    },
+    "ja": {
+      "title": "ニム（マッチ棒取り）",
+      "seoTitle": "ニム：マッチ棒取りゲームを無料で対戦",
+      "index": true,
+      "tagline": "1つの列から好きなだけ取り、最後の1本を取ったら負け。",
+      "description": "4列のマッチ棒と、たった1つの問い。最後の1本を取らされるのはどちら？ 遊ぶのは1分、解き明かすには一晩。完全な必勝法が隠れています。",
+      "howTo": [
+        "マッチ棒をタップすると、それと右側のすべてを取ります。",
+        "1本でも、何本でも、列ごとでも取れますが、1つの列からだけです。",
+        "最後の1本を相手に残しましょう。"
+      ],
+      "facts": [
+        "列は1・3・5・7本で、合計16本です。",
+        "「かんたん」はでたらめに取り、「ふつう」は残り7本以下で間違えなくなります。",
+        "「むずかしい」は決して間違えません。",
+        "この並びでは、後手が必ず勝てます。"
+      ],
+      "tips": [
+        "2本以上で同じ長さの列を2つ残し、あとは相手のまねをしましょう。",
+        "1本の列だけになったら、奇数列を残します。",
+        "1・2・3の形を覚えましょう。その番の人が負けます。"
+      ],
+      "stuck": [
+        {
+          "q": "「むずかしい」で一度も勝てません。",
+          "a": "あなたが先手だと、正しく応じられて勝てません。下のメニューで「コンピューターが先手」にすれば、正確に指せば勝てます。"
+        },
+        {
+          "q": "必勝法を教えてください。",
+          "a": "各列を4・2・1に分けます。自分の手のあと、どの数も偶数回ずつ現れていれば勝ちの形です。"
+        }
+      ],
+      "shots": [
+        "4列のマッチ棒がピラミッドの形に並んでいます。"
+      ],
+      "aliases": [
+        "マッチ棒ゲーム",
+        "石取りゲーム"
+      ],
+      "seoDescription": "1つの列から好きなだけ取り、最後の1本を取ったら負け。列は1・3・5・7本で、合計16本です。「かんたん」はでたらめに取り、「ふつう」は残り7本以下で間違えなくなります。「むずかしい」は決して間違えません。"
+    },
+    "es": {
+      "title": "Nim",
+      "seoTitle": "Nim: el juego de los palillos, gratis contra la computadora",
+      "index": true,
+      "tagline": "Toma los palillos que quieras de una fila. Pierde quien se lleva el último.",
+      "description": "Cuatro filas de fósforos y una pregunta: ¿quién tendrá que llevarse el último? Se juega en un minuto y se descifra en una tarde, porque detrás hay un método ganador completo.",
+      "howTo": [
+        "Toca un fósforo para tomarlo junto con todos los de su derecha.",
+        "Puedes tomar uno, varios o la fila entera, pero solo de una fila.",
+        "Déjale el último fósforo a la computadora."
+      ],
+      "facts": [
+        "Las filas tienen 1, 3, 5 y 7 fósforos, 16 en total.",
+        "En fácil la computadora elige al azar; en medio juega perfecto con siete o menos.",
+        "En difícil nunca se equivoca.",
+        "Desde este inicio, quien juega segundo siempre puede ganar."
+      ],
+      "tips": [
+        "Deja dos filas iguales, de dos o más, y copia cada jugada de la computadora.",
+        "Cuando solo queden fósforos sueltos, deja un número impar.",
+        "Recuerda la trampa 1, 2, 3: pierde quien tenga que mover ahí."
+      ],
+      "stuck": [
+        {
+          "q": "Nunca gano en difícil. ¿Por qué?",
+          "a": "Si empiezas tú, el nivel difícil responde bien a todo. Haz que empiece la computadora en el menú de abajo y podrás ganar sin errores."
+        },
+        {
+          "q": "¿Cuál es el secreto?",
+          "a": "Divide cada fila en 4, 2 y 1. Si tras tu jugada cada tamaño aparece un número par de veces, vas ganando."
+        }
+      ],
+      "shots": [
+        "Cuatro filas de fósforos en forma de pirámide."
+      ],
+      "aliases": [
+        "juego de los fósforos",
+        "palillos",
+        "marienbad"
+      ],
+      "seoDescription": "Toma los palillos que quieras de una fila. Pierde quien se lleva el último. Las filas tienen 1, 3, 5 y 7 fósforos, 16 en total. En difícil nunca se equivoca."
+    },
+    "pt": {
+      "title": "Nim",
+      "seoTitle": "Nim: o jogo dos palitos, grátis contra o computador",
+      "index": true,
+      "tagline": "Pegue quantos palitos quiser de uma fileira. Quem pegar o último perde.",
+      "description": "Quatro fileiras de palitos e uma pergunta: quem terá de pegar o último? Joga-se em um minuto e decifra-se em uma noite, porque existe um método completo para vencer.",
+      "howTo": [
+        "Toque em um palito para pegá-lo junto com todos à direita.",
+        "Você pode pegar um, vários ou a fileira toda, mas só de uma fileira.",
+        "Deixe o último palito para o computador."
+      ],
+      "facts": [
+        "As fileiras têm 1, 3, 5 e 7 palitos, 16 no total.",
+        "No fácil o computador escolhe ao acaso; no médio joga perfeito com sete ou menos.",
+        "No difícil ele nunca erra.",
+        "A partir desta posição, quem joga em segundo sempre pode vencer."
+      ],
+      "tips": [
+        "Deixe duas fileiras iguais, de dois ou mais, e copie cada jogada do computador.",
+        "Quando só restarem palitos soltos, deixe um número ímpar.",
+        "Lembre da armadilha 1, 2, 3: quem tiver de jogar ali perde."
+      ],
+      "stuck": [
+        {
+          "q": "Nunca venço no difícil. Por quê?",
+          "a": "Se você começa, o nível difícil responde tudo certo. Faça o computador começar no menu abaixo e você pode vencer jogando sem erros."
+        },
+        {
+          "q": "Qual é o segredo?",
+          "a": "Divida cada fileira em 4, 2 e 1. Se depois da sua jogada cada tamanho aparecer um número par de vezes, você está vencendo."
+        }
+      ],
+      "shots": [
+        "Quatro fileiras de palitos em forma de pirâmide."
+      ],
+      "aliases": [
+        "jogo dos palitos",
+        "palitinhos",
+        "marienbad"
+      ],
+      "seoDescription": "Pegue quantos palitos quiser de uma fileira. Quem pegar o último perde. As fileiras têm 1, 3, 5 e 7 palitos, 16 no total. No difícil ele nunca erra."
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 124,
+  "color": "#1f4d57",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "SOS Game",
+      "seoTitle": "SOS Game: Play the Paper and Pencil Classic Free",
+      "index": true,
+      "tagline": "Write S or O, complete SOS and go again. The school break classic.",
+      "description": "Everything you needed in class was squared paper and a friend. Each turn you write one letter, and whoever completes the word SOS scores and writes again. One careless letter can hand over half the board.",
+      "howTo": [
+        "Tap a free square and choose S or O.",
+        "Complete S-O-S in any direction to score a point and get another turn.",
+        "When the board is full, the side with more points wins."
+      ],
+      "facts": [
+        "The board has 6 by 6 squares.",
+        "Both sides may write both letters.",
+        "One letter can complete several SOS at once, and each of them counts.",
+        "Points are colored in the color of the side that made them."
+      ],
+      "tips": [
+        "Never leave an S with a free square and another S two steps away. An O fills the gap.",
+        "Do not write S next to an O when the square on its other side is still free.",
+        "Towards the end, count the safe squares. Whoever has to open the board loses it."
+      ],
+      "stuck": [
+        {
+          "q": "Why is it still my turn?",
+          "a": "You completed an SOS. After every point you write again, until you make a move without one."
+        },
+        {
+          "q": "Does it count backwards and diagonally?",
+          "a": "Yes. SOS reads the same in both directions, and rows, columns and diagonals all count."
+        }
+      ],
+      "shots": [
+        "Letters S and O on a blue board, some of them colored."
+      ],
+      "aliases": [
+        "sos",
+        "paper game",
+        "pencil game"
+      ],
+      "seoDescription": "Write S or O, complete SOS and go again. The school break classic. The board has 6 by 6 squares. Both sides may write both letters."
+    },
+    "zh": {
+      "title": "SOS 游戏",
+      "seoTitle": "SOS 游戏：免费在线玩经典纸笔游戏",
+      "index": true,
+      "tagline": "写 S 或 O，拼成 SOS 就再来一次。课间经典。",
+      "description": "上学时只要一张方格纸和一个朋友。每回合写一个字母，拼出 SOS 就得分并继续写。一个字母没想好，就可能送出半个棋盘。",
+      "howTo": [
+        "点一个空格，选择 S 或 O。",
+        "在任意方向拼成 S-O-S 得一分，并再走一次。",
+        "棋盘填满后，分数高的一方获胜。"
+      ],
+      "facts": [
+        "棋盘是 6×6。",
+        "双方都可以写两种字母。",
+        "一个字母可以同时拼成几个 SOS，每个都算分。",
+        "得分的字母会染成得分一方的颜色。"
+      ],
+      "tips": [
+        "两个 S 中间隔一个空格最危险，别人补个 O 就得分。",
+        "O 的另一侧还空着时，不要在这一侧写 S。",
+        "接近结束时数一数安全格，被迫先打开局面的一方会吃亏。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么还是我的回合？",
+          "a": "因为你拼成了 SOS。每次得分后都继续写，直到有一次没得分。"
+        },
+        {
+          "q": "斜着和反着也算吗？",
+          "a": "算。SOS 正反都一样，横、竖、斜都有效。"
+        }
+      ],
+      "shots": [
+        "蓝色棋盘上写着 S 和 O，有些已经染色。"
+      ],
+      "aliases": [
+        "SOS棋",
+        "纸笔游戏",
+        "写字母游戏"
+      ],
+      "seoDescription": "写 S 或 O，拼成 SOS 就再来一次。课间经典。棋盘是 6×6。双方都可以写两种字母。一个字母可以同时拼成几个 SOS，每个都算分。得分的字母会染成得分一方的颜色。"
+    },
+    "ja": {
+      "title": "SOSゲーム",
+      "seoTitle": "SOSゲーム：紙と鉛筆の定番を無料で対戦",
+      "index": true,
+      "tagline": "SかOを書いて「SOS」を作ればもう1回。休み時間の定番。",
+      "description": "方眼紙と友だちがいれば遊べたゲームです。1回に1文字ずつ書き、SOSを完成させると得点してもう1回。うっかり書いた1文字で、盤の半分を渡してしまうこともあります。",
+      "howTo": [
+        "空いたマスをタップし、SかOを選びます。",
+        "どの方向でもS-O-Sを作れば1点。続けてもう1回書けます。",
+        "盤が埋まったとき、点の多いほうが勝ちです。"
+      ],
+      "facts": [
+        "盤は6×6です。",
+        "どちらの側も両方の文字を書けます。",
+        "1文字でいくつものSOSを作ることもでき、すべて得点になります。",
+        "得点した文字は、作った側の色になります。"
+      ],
+      "tips": [
+        "Sと空きマスとSの並びを残さないこと。Oを入れられます。",
+        "Oの反対側が空いているうちは、隣にSを書かないようにしましょう。",
+        "終盤は安全なマスを数えましょう。先に崩したほうが負けます。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜまだ自分の番なのですか？",
+          "a": "SOSを完成させたからです。得点するたびに続けて書けます。得点しなかったら相手の番です。"
+        },
+        {
+          "q": "斜めや逆向きでもいいですか？",
+          "a": "はい。SOSはどちらから読んでも同じで、横・縦・斜めのすべてが有効です。"
+        }
+      ],
+      "shots": [
+        "青い盤にSとOが書かれ、一部に色がついています。"
+      ],
+      "aliases": [
+        "SOS",
+        "紙とペンのゲーム"
+      ],
+      "seoDescription": "SかOを書いて「SOS」を作ればもう1回。休み時間の定番。盤は6×6です。どちらの側も両方の文字を書けます。1文字でいくつものSOSを作ることもでき、すべて得点になります。得点した文字は、作った側の色になります。"
+    },
+    "es": {
+      "title": "Juego SOS",
+      "seoTitle": "Juego SOS: el clásico de papel y lápiz, gratis en línea",
+      "index": true,
+      "tagline": "Escribe S u O, completa SOS y repite turno. El clásico del recreo.",
+      "description": "En clase bastaban una hoja cuadriculada y un amigo. Cada turno escribes una letra, y quien completa la palabra SOS suma y vuelve a escribir. Una letra descuidada puede regalar medio tablero.",
+      "howTo": [
+        "Toca una casilla libre y elige S u O.",
+        "Completa S-O-S en cualquier dirección para ganar un punto y otro turno.",
+        "Cuando el tablero se llena, gana quien tenga más puntos."
+      ],
+      "facts": [
+        "El tablero tiene 6 por 6 casillas.",
+        "Ambos lados pueden escribir las dos letras.",
+        "Una letra puede completar varios SOS a la vez y todos cuentan.",
+        "Las letras que puntúan toman el color de quien las completó."
+      ],
+      "tips": [
+        "Nunca dejes dos S con una casilla libre en medio: una O la completa.",
+        "No escribas S junto a una O si la casilla del otro lado sigue libre.",
+        "Hacia el final, cuenta las casillas seguras. Pierde quien tiene que abrir el tablero."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué sigue siendo mi turno?",
+          "a": "Completaste un SOS. Después de cada punto vuelves a escribir, hasta que una jugada no puntúe."
+        },
+        {
+          "q": "¿Vale al revés y en diagonal?",
+          "a": "Sí. SOS se lee igual en ambos sentidos, y valen filas, columnas y diagonales."
+        }
+      ],
+      "shots": [
+        "Letras S y O en un tablero azul, algunas coloreadas."
+      ],
+      "aliases": [
+        "sos",
+        "juego de papel y lápiz"
+      ],
+      "seoDescription": "Escribe S u O, completa SOS y repite turno. El clásico del recreo. El tablero tiene 6 por 6 casillas. Ambos lados pueden escribir las dos letras."
+    },
+    "pt": {
+      "title": "Jogo SOS",
+      "seoTitle": "Jogo SOS: o clássico de papel e lápis, grátis online",
+      "index": true,
+      "tagline": "Escreva S ou O, complete SOS e jogue de novo. O clássico do recreio.",
+      "description": "Na escola bastavam papel quadriculado e um amigo. A cada turno você escreve uma letra, e quem completa a palavra SOS pontua e escreve de novo. Uma letra descuidada pode entregar meio tabuleiro.",
+      "howTo": [
+        "Toque em uma casa livre e escolha S ou O.",
+        "Complete S-O-S em qualquer direção para ganhar um ponto e outro turno.",
+        "Quando o tabuleiro encher, vence quem tiver mais pontos."
+      ],
+      "facts": [
+        "O tabuleiro tem 6 por 6 casas.",
+        "Os dois lados podem escrever as duas letras.",
+        "Uma letra pode completar vários SOS de uma vez, e todos contam.",
+        "As letras que pontuam ganham a cor de quem as completou."
+      ],
+      "tips": [
+        "Nunca deixe dois S com uma casa livre no meio: um O completa.",
+        "Não escreva S ao lado de um O se a casa do outro lado ainda estiver livre.",
+        "Perto do fim, conte as casas seguras. Perde quem tiver de abrir o tabuleiro."
+      ],
+      "stuck": [
+        {
+          "q": "Por que ainda é minha vez?",
+          "a": "Você completou um SOS. Depois de cada ponto você escreve de novo, até uma jogada não pontuar."
+        },
+        {
+          "q": "Vale ao contrário e na diagonal?",
+          "a": "Sim. SOS se lê igual nos dois sentidos, e valem linhas, colunas e diagonais."
+        }
+      ],
+      "shots": [
+        "Letras S e O em um tabuleiro azul, algumas coloridas."
+      ],
+      "aliases": [
+        "sos",
+        "jogo de papel e lápis"
+      ],
+      "seoDescription": "Escreva S ou O, complete SOS e jogue de novo. O clássico do recreio. O tabuleiro tem 6 por 6 casas. Os dois lados podem escrever as duas letras."
+    }
+  }
+}

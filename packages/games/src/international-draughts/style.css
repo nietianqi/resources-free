@@ -1,0 +1,2 @@
+:root { --bg: #3c2f28; --panel: #5b483d; --muted: #e6d7cb; --sq: #f1dfbd; --sq2: #8c5a3a; --b: #2a211c; --b2: #000; }
+.duel .king i { color: #ffcf4a; font-size: calc(var(--u) * 0.6); } .duel .s1.king i { color: #a5650c; }

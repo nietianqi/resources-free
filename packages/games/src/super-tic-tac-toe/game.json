@@ -1,0 +1,232 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "board",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 105,
+  "color": "#263a4a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Super Tic-Tac-Toe",
+      "seoTitle": "Super Tic-Tac-Toe: Free Ultimate Noughts and Crosses",
+      "index": true,
+      "tagline": "Nine small boards in one big one. Your move decides where the computer plays next.",
+      "description": "Ordinary tic-tac-toe always ends in a draw between good players. This version does not. Each cell of the big board is a small game of its own, and your square sends the other side to the board with the same position.",
+      "howTo": [
+        "Tap a cell in a bright small board to place your cross.",
+        "The cell you choose decides which small board the computer has to use next.",
+        "Win three small boards in a row to win the game."
+      ],
+      "facts": [
+        "The big board holds 9 small boards with 81 cells in total.",
+        "A small board that is won or full is closed.",
+        "If you are sent to a closed board, you may choose any open one.",
+        "When every small board is closed and nobody has three in a row, it is a draw."
+      ],
+      "tips": [
+        "Before you take a small board, check where your move sends the computer.",
+        "The middle board belongs to four winning lines. It is worth fighting for.",
+        "Try not to send the computer to a closed board, because then it can play anywhere."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I only play in one small board?",
+          "a": "The last move decides it. If the computer played top left in its board, you have to play in the top left board."
+        },
+        {
+          "q": "Why can I suddenly play everywhere?",
+          "a": "You were sent to a board that is already closed. In that case all open boards are allowed and they light up."
+        }
+      ],
+      "shots": [
+        "Nine small grids with crosses and circles, one of them lit up."
+      ],
+      "aliases": [
+        "ultimate tic tac toe",
+        "meta tic tac toe",
+        "noughts and crosses"
+      ],
+      "seoDescription": "Nine small boards in one big one. Your move decides where the computer plays next. The big board holds 9 small boards with 81 cells in total."
+    },
+    "zh": {
+      "title": "超级井字棋",
+      "seoTitle": "超级井字棋：免费在线玩终极井字棋",
+      "index": true,
+      "tagline": "九个小棋盘组成一个大棋盘，你下在哪格，电脑就要去哪盘。",
+      "description": "普通井字棋双方都不犯错就是和棋，这个版本完全不同。大棋盘的每一格都是一局小棋，你落子的位置决定对方下一步必须去哪个小棋盘。",
+      "howTo": [
+        "在亮起的小棋盘里点一格，放下叉。",
+        "你选的格子位置，决定电脑下一步要去哪个小棋盘。",
+        "赢下三个连成一线的小棋盘就获胜。"
+      ],
+      "facts": [
+        "大棋盘包含 9 个小棋盘，共 81 格。",
+        "已分胜负或填满的小棋盘会关闭。",
+        "如果被指派到已关闭的棋盘，可以任选一个开放的。",
+        "全部关闭又没人连成三个，就是和棋。"
+      ],
+      "tips": [
+        "赢小棋盘之前，先看这一步会把电脑送到哪里。",
+        "中间的小棋盘在四条连线上，最值得争。",
+        "尽量别把电脑送到已关闭的棋盘，否则它想下哪里都行。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么只能在一个小棋盘里下？",
+          "a": "由上一步决定。电脑下在小棋盘的左上格，你就必须去左上角的小棋盘。"
+        },
+        {
+          "q": "为什么突然哪里都能下？",
+          "a": "因为你被指派到了一个已经关闭的棋盘，这时所有开放的棋盘都会亮起来供你选择。"
+        }
+      ],
+      "shots": [
+        "九个小棋盘里有叉和圈，其中一个亮着。"
+      ],
+      "aliases": [
+        "终极井字棋",
+        "九宫井字棋",
+        "大井字棋"
+      ],
+      "seoDescription": "九个小棋盘组成一个大棋盘，你下在哪格，电脑就要去哪盘。大棋盘包含 9 个小棋盘，共 81 格。已分胜负或填满的小棋盘会关闭。如果被指派到已关闭的棋盘，可以任选一个开放的。全部关闭又没人连成三个，就是和棋。"
+    },
+    "ja": {
+      "title": "スーパー三目並べ",
+      "seoTitle": "スーパー三目並べ：9つの盤で遊ぶ無料マルバツゲーム",
+      "index": true,
+      "tagline": "9つの小さな盤が1つに。あなたの手が、相手の次の盤を決めます。",
+      "description": "普通の三目並べは、うまい人どうしだと必ず引き分け。このゲームは違います。大きな盤の1マスが小さな三目並べになっていて、置いた位置と同じ場所の盤へ相手を送ります。",
+      "howTo": [
+        "明るい小さな盤の中をタップして×を置きます。",
+        "置いた位置で、相手が次に使う盤が決まります。",
+        "小さな盤を3つ並べて取れば勝ちです。"
+      ],
+      "facts": [
+        "9つの小さな盤に、全部で81マスあります。",
+        "勝負がついた盤や埋まった盤は閉じます。",
+        "閉じた盤に送られたときは、開いている盤を自由に選べます。",
+        "すべて閉じても3つ並ばなければ引き分けです。"
+      ],
+      "tips": [
+        "盤を取る前に、その手が相手をどこへ送るか確かめましょう。",
+        "中央の盤は4本の列にかかわるので、争う価値があります。",
+        "閉じた盤へ相手を送らないこと。どこにでも置けるようになってしまいます。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜ1つの盤にしか置けないのですか？",
+          "a": "直前の手で決まります。相手が盤の左上に置いたら、あなたは左上の盤に置かなければなりません。"
+        },
+        {
+          "q": "急にどこでも置けるようになりました。",
+          "a": "すでに閉じた盤へ送られたためです。この場合は開いている盤がすべて明るくなり、自由に選べます。"
+        }
+      ],
+      "shots": [
+        "×と○が入った9つの小さな盤。1つが明るくなっています。"
+      ],
+      "aliases": [
+        "アルティメット三目並べ",
+        "マルバツゲーム"
+      ],
+      "seoDescription": "9つの小さな盤が1つに。あなたの手が、相手の次の盤を決めます。9つの小さな盤に、全部で81マスあります。勝負がついた盤や埋まった盤は閉じます。閉じた盤に送られたときは、開いている盤を自由に選べます。"
+    },
+    "es": {
+      "title": "Súper tres en raya",
+      "seoTitle": "Súper tres en raya: nueve tableros en uno, gratis en línea",
+      "index": true,
+      "tagline": "Nueve tableros pequeños en uno grande. Tu jugada decide dónde juega el rival.",
+      "description": "El tres en raya normal siempre empata entre buenos jugadores. Este no. Cada casilla del tablero grande es una partida pequeña, y la casilla que eliges manda al rival al tablero de la misma posición.",
+      "howTo": [
+        "Toca una casilla de un tablero iluminado para poner tu cruz.",
+        "La casilla elegida decide en qué tablero pequeño debe jugar la computadora.",
+        "Gana tres tableros pequeños en línea para ganar la partida."
+      ],
+      "facts": [
+        "El tablero grande reúne 9 tableros pequeños con 81 casillas.",
+        "Un tablero ganado o lleno queda cerrado.",
+        "Si te mandan a un tablero cerrado, puedes elegir cualquiera abierto.",
+        "Si todos se cierran sin tres en línea, hay empate."
+      ],
+      "tips": [
+        "Antes de ganar un tablero, mira adónde manda tu jugada a la computadora.",
+        "El tablero central está en cuatro líneas ganadoras. Merece la pelea.",
+        "Evita mandar a la computadora a un tablero cerrado: podría jugar donde quiera."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué solo puedo jugar en un tablero?",
+          "a": "Lo decide la última jugada. Si la computadora jugó arriba a la izquierda, te toca el tablero de arriba a la izquierda."
+        },
+        {
+          "q": "¿Por qué de pronto puedo jugar en todas partes?",
+          "a": "Te mandaron a un tablero ya cerrado. Entonces se iluminan todos los abiertos y eliges el que quieras."
+        }
+      ],
+      "shots": [
+        "Nueve cuadrículas con cruces y círculos, una de ellas iluminada."
+      ],
+      "aliases": [
+        "ultimate tic tac toe",
+        "gato gigante",
+        "tres en raya"
+      ],
+      "seoDescription": "Nueve tableros pequeños en uno grande. Tu jugada decide dónde juega el rival. El tablero grande reúne 9 tableros pequeños con 81 casillas."
+    },
+    "pt": {
+      "title": "Super jogo da velha",
+      "seoTitle": "Super jogo da velha: nove tabuleiros em um, grátis online",
+      "index": true,
+      "tagline": "Nove tabuleiros pequenos em um grande. Sua jogada decide onde o rival joga.",
+      "description": "O jogo da velha comum sempre empata entre bons jogadores. Este não. Cada casa do tabuleiro grande é uma partida pequena, e a casa que você escolhe manda o rival para o tabuleiro da mesma posição.",
+      "howTo": [
+        "Toque em uma casa de um tabuleiro iluminado para pôr seu X.",
+        "A casa escolhida decide em qual tabuleiro pequeno o computador deve jogar.",
+        "Vença três tabuleiros pequenos em linha para ganhar."
+      ],
+      "facts": [
+        "O tabuleiro grande reúne 9 tabuleiros pequenos com 81 casas.",
+        "Um tabuleiro vencido ou cheio fica fechado.",
+        "Se for mandado a um tabuleiro fechado, escolha qualquer um aberto.",
+        "Se todos fecharem sem três em linha, há empate."
+      ],
+      "tips": [
+        "Antes de vencer um tabuleiro, veja para onde a jogada manda o computador.",
+        "O tabuleiro do meio está em quatro linhas vencedoras. Vale a briga.",
+        "Evite mandar o computador a um tabuleiro fechado: ele poderia jogar em qualquer lugar."
+      ],
+      "stuck": [
+        {
+          "q": "Por que só posso jogar em um tabuleiro?",
+          "a": "A última jogada decide. Se o computador jogou no canto superior esquerdo, você joga no tabuleiro do canto superior esquerdo."
+        },
+        {
+          "q": "Por que de repente posso jogar em todo lugar?",
+          "a": "Você foi mandado a um tabuleiro já fechado. Então todos os abertos se iluminam e você escolhe."
+        }
+      ],
+      "shots": [
+        "Nove grades com X e O, uma delas iluminada."
+      ],
+      "aliases": [
+        "ultimate tic tac toe",
+        "jogo da velha gigante"
+      ],
+      "seoDescription": "Nove tabuleiros pequenos em um grande. Sua jogada decide onde o rival joga. O tabuleiro grande reúne 9 tabuleiros pequenos com 81 casas."
+    }
+  }
+}
