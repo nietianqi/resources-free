@@ -56,7 +56,7 @@ for (const slug of slugs)
     expect(problems).toEqual([]);
   });
 
-for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/pt/category/logic/', '/es/collections/', '/pt/collections/save-and-resume/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/pt/daily/', '/zh/daily/', '/es/collections/two-players/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/collections/one-thumb/', '/es/collections/brain-training/', '/es/my-games/', '/ja/games/picture-logic/'])
+for (const path of ['/', '/zh/', '/ja/games/', '/es/top/', '/ja/new/', '/pt/category/logic/', '/es/collections/', '/pt/collections/save-and-resume/', '/my-games/', '/about/', '/zh/privacy/', '/ja/credits/', '/zh/games/sudoku/', '/ja/daily-sudoku/', '/pt/daily/', '/zh/daily/', '/es/collections/two-players/', '/games/gomoku/', '/es/games/color-pour/', '/pt/games/fifteen-puzzle/', '/ja/collections/one-thumb/', '/es/collections/brain-training/', '/es/my-games/', '/ja/games/picture-logic/'])
   test(`page ${path} loads without overflow`, async ({ page }, info) => {
     const problems = watch(page);
     await page.goto(path);
@@ -222,6 +222,17 @@ test('SEO output is consistent', async ({ page, request }) => {
     await response.dispose();
   }
   expect((await request.get('/og/gomoku.png')).headers()['content-type']).toContain('image/png');
+});
+
+test('new games are listed by date and long categories lead to collections', async ({ page }) => {
+  await page.goto('/zh/');
+  await page.locator('main a[href="/zh/new/"]').click();
+  await expect(page.locator('main ul > li')).toHaveCount(40);
+  const dates = await page.locator('main time').evaluateAll((all) => all.map((time) => time.getAttribute('datetime')!));
+  expect(dates).toEqual([...dates].sort().reverse());
+  await page.goto('/zh/category/logic/');
+  await page.locator('main nav a[href="/zh/collections/mental-math/"]').click();
+  await expect(page.locator('main h1')).toHaveText('口算和数学游戏');
 });
 
 test('the chart names ten games and a reason for each', async ({ page }) => {

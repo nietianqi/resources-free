@@ -67,7 +67,7 @@ export default function Browser({ lang, categories, t, children }: Props) {
     if (!cards || !search) return [];
     const list = (query.trim() ? search(query) : cards).filter((game) =>
       (!category || game.category === category) && (!input || game.input.includes(input)));
-    if (sort === 'new') return [...list].sort((a, b) => b.added.localeCompare(a.added) || a.rank - b.rank);
+    if (sort === 'new') return [...list].sort((a, b) => b.added.localeCompare(a.added) || b.rank - a.rank);
     if (sort === 'name') return [...list].sort((a, b) => a.title.localeCompare(b.title, lang));
     return list;
   }, [cards, search, query, category, input, sort, lang]);

@@ -15,6 +15,7 @@ export const GET: APIRoute = ({ site }) => {
     { page: '', available: langs, lastmod: latest(games) },
     ...paged(games, config.pageSize).map((p) => ({ page: p.number === 1 ? 'games/' : `games/page/${p.number}/`, available: langs, lastmod: latest(p.items) })),
     { page: 'top/', available: langs },
+    { page: 'new/', available: langs, lastmod: latest(games) },
     { page: 'daily/', available: langs },
     { page: 'daily-sudoku/', available: langs },
     { page: 'collections/', available: langs },

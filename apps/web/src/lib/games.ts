@@ -48,7 +48,18 @@ export const usedCategories: Category[] = CATEGORIES.filter((category) => inCate
 /** Search engines get a category page once it holds enough games to be worth a visit. */
 export const isSmall = (category: Category): boolean => inCategory(category).length < 4;
 
-export const newest = [...games].sort((a, b) => b.added.localeCompare(a.added) || a.rank - b.rank);
+/** Ranks grow with every batch, so they settle the order within one day. */
+export const newest = [...games].sort((a, b) => b.added.localeCompare(a.added) || b.rank - a.rank);
+
+/** The newest games with at most a few of one category, so that one large batch does not fill the row. */
+export function mixed(list: Game[], count: number, each: number): Game[] {
+  const used = new Map<Category, number>();
+  return list.filter(({ category }) => {
+    const n = (used.get(category) ?? 0) + 1;
+    used.set(category, n);
+    return n <= each;
+  }).slice(0, count);
+}
 
 export interface PageOf<T> { items: T[]; number: number; total: number }
 

@@ -5,7 +5,7 @@ import { allGames } from '@gp/games/catalog';
 import { langs, path, toLang } from '../i18n/config.ts';
 import { categoryText, fill, ui } from '../i18n/ui.ts';
 import type { Card } from './card.ts';
-import { changed, indexed, paged, textOf, toCard, translated, usedCategories } from './games.ts';
+import { changed, indexed, mixed, newest, paged, textOf, toCard, translated, usedCategories } from './games.ts';
 import { forPlayer, related } from './recommend.ts';
 import { createSearch } from './search.ts';
 
@@ -47,6 +47,15 @@ describe('catalog', () => {
         expect(text.guide?.kind, `${slug}/${lang}`).toBe(i18n.en.guide?.kind);
         expect(text.guide?.steps.map((step) => step.board), `${slug}/${lang}`).toEqual(i18n.en.guide?.steps.map((step) => step.board));
       }
+  });
+});
+
+describe('new games', () => {
+  it('puts the latest first and mixes the categories', () => {
+    expect(newest[0].added).toBe([...allGames].map((game) => game.added).sort().at(-1));
+    const row = mixed(newest, 10, 3);
+    expect(row).toHaveLength(10);
+    for (const { category } of row) expect(row.filter((game) => game.category === category).length).toBeLessThanOrEqual(3);
   });
 });
 

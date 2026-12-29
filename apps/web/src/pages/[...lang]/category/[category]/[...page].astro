@@ -6,6 +6,7 @@ import GameGrid from '../../../../components/GameGrid.astro';
 import Pagination from '../../../../components/Pagination.astro';
 import { site } from '../../../../config/site.ts';
 import { langParam, langs, path } from '../../../../i18n/config.ts';
+import { collection, collectionIds } from '../../../../i18n/collections.ts';
 import { categoryText, fill, ui } from '../../../../i18n/ui.ts';
 import Base from '../../../../layouts/Base.astro';
 import { inCategory, isSmall, paged, toCard, usedCategories } from '../../../../lib/games.ts';
@@ -21,6 +22,9 @@ const { lang, category, list } = Astro.props;
 const t = ui[lang];
 const { name, description } = categoryText[lang][category];
 const page = (n: number) => `category/${category}/${n === 1 ? '' : `${n}/`}`;
+const own = new Set(inCategory(category).map((game) => game.slug));
+// Collections cut a long category into smaller subjects.
+const topics = collectionIds.map((id) => collection(id, lang)).filter(({ games }) => games.filter(({ slug }) => own.has(slug)).length >= 3);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
@@ -32,6 +36,11 @@ const jsonLd = {
   <Breadcrumb t={t} items={[{ name: t.home, href: path(lang) }, { name, href: path(lang, page(1)) }]} />
   <h1 class="mt-3 text-3xl">{name}</h1>
   <p class="mb-6 mt-1 max-w-prose text-soft">{description}</p>
+  {list.number === 1 && topics.length > 0 && (
+    <nav class="mb-6 flex flex-wrap gap-2 text-sm" aria-label={t.topics}>
+      {topics.map(({ id, name: topic }) => <a class="btn-quiet" href={path(lang, `collections/${id}/`)}>{topic}</a>)}
+    </nav>
+  )}
   <GameGrid cards={list.items.map((g) => toCard(g, lang))} lang={lang} eager={6} />
   <Pagination number={list.number} total={list.total} href={(n) => path(lang, page(n))} t={t} />
   <AdSlot name="list" t={t} class="mt-16" />

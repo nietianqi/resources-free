@@ -1,0 +1,39 @@
+---
+import AdSlot from '../../components/AdSlot.astro';
+import { path, toLang } from '../../i18n/config.ts';
+import { categoryText, ui } from '../../i18n/ui.ts';
+import Base from '../../layouts/Base.astro';
+import { newest, textOf } from '../../lib/games.ts';
+import { langPaths } from '../../lib/routes.ts';
+export const getStaticPaths = langPaths;
+const lang = toLang(Astro.params.lang);
+const t = ui[lang];
+const list = newest.slice(0, 40);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  name: t.newTitle,
+  itemListElement: list.map((game, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(path(lang, `games/${game.slug}/`), Astro.site).href })),
+};
+---
+<Base lang={lang} title={t.newTitle} description={t.newDescription} page="new/" jsonLd={jsonLd}>
+  <h1 class="text-3xl">{t.newest}</h1>
+  <p class="mb-6 mt-1 max-w-prose text-soft">{t.newNote}</p>
+  <ul class="grid gap-4 md:grid-cols-2">
+    {list.map((game, i) => {
+      const text = textOf(game, lang);
+      return (
+        <li class="flex gap-4 rounded-xl border border-line bg-surface p-3">
+          <img class="aspect-[8/5] w-28 shrink-0 self-start rounded-lg object-cover sm:w-40" src={`/covers/${game.slug}.svg`} alt="" width="640" height="400" loading={i < 6 ? 'eager' : 'lazy'} />
+          <div class="min-w-0">
+            <h2 class="text-lg"><a class="hover:text-link hover:underline" href={path(lang, `games/${game.slug}/`)}>{text.title}</a></h2>
+            <p class="mt-1 text-sm">{text.tagline}</p>
+            <p class="mt-1 text-sm text-soft">{categoryText[lang][game.category].name} · <time datetime={game.added}>{game.added}</time></p>
+          </div>
+        </li>
+      );
+    })}
+  </ul>
+  <p class="mt-6"><a class="btn-quiet" href={path(lang, 'games/')}>{t.allGames}</a></p>
+  <AdSlot name="list" t={t} class="mt-16" />
+</Base>

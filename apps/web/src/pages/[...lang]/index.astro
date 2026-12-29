@@ -8,7 +8,7 @@ import { LANGS, path, toLang } from '../../i18n/config.ts';
 import { categoryText, fill, pick, ui } from '../../i18n/ui.ts';
 import PlayerRails from '../../islands/PlayerRails.tsx';
 import Base from '../../layouts/Base.astro';
-import { dailyHref, games, inCategory, newest, toCard, usedCategories } from '../../lib/games.ts';
+import { dailyHref, games, inCategory, mixed, newest, toCard, usedCategories } from '../../lib/games.ts';
 import { langPaths } from '../../lib/routes.ts';
 
 export const getStaticPaths = langPaths;
@@ -19,7 +19,7 @@ const [lead, ...rest] = featured.map((game) => toCard(game, lang));
 // "New" only says something once the site holds more than the first batch.
 const compact = games.length <= 15;
 const arrivals = !compact && new Set(games.map((g) => g.added)).size > 1
-  ? newest.filter((game) => !featured.includes(game)).slice(0, 5) : [];
+  ? mixed(newest.filter((game) => !featured.includes(game)), 10, 3) : [];
 const remaining = games.filter((game) => !featured.includes(game) && !arrivals.includes(game));
 const sections = usedCategories.map((id) => ({ id, items: remaining.filter((game) => game.category === id) }));
 const small = sections.filter(({ items }) => compact || items.length < 3).map(({ id }) => id);
@@ -93,7 +93,10 @@ const jsonLd = {
   </section>
   {arrivals.length > 0 && (
     <section class="mt-10">
-      <h2 class="mb-4 text-2xl">{t.newest}</h2>
+      <div class="mb-4 flex items-baseline justify-between gap-4">
+        <h2 class="text-2xl">{t.newest}</h2>
+        <a class="whitespace-nowrap text-link underline-offset-4 hover:underline" href={path(lang, 'new/')}>{t.seeAll}<span class="sr-only">: {t.newest}</span></a>
+      </div>
       <GameGrid cards={arrivals.map((g) => toCard(g, lang))} lang={lang} />
     </section>
   )}
