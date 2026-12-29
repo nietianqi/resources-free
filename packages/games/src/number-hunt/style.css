@@ -1,0 +1,5 @@
+:root { --bg: #1d4a52; --panel: #2f6b76; --muted: #bfe0e6; }
+.find { display: flex; align-items: center; gap: 14px; }
+.grid { display: grid; gap: 4px; padding: 6px; border-radius: 12px; background: #0003; } .grid.s4 { grid-template-columns: repeat(4, 82px); grid-auto-rows: 82px; } .grid.s5 { grid-template-columns: repeat(5, 65px); grid-auto-rows: 65px; } .grid.s6 { grid-template-columns: repeat(6, 53px); grid-auto-rows: 53px; }
+.num { border-radius: 8px; background: #f7fbf8; color: #15333a; font-weight: 800; } .s4 .num { font-size: 34px; } .s5 .num { font-size: 27px; } .s6 .num { font-size: 22px; }
+.k0 { color: #b3322f; } .k1 { color: #1c5fa8; } .k2 { color: #22733c; font-weight: 500; } .k3 { color: #7c3c9c; font-style: italic; } .k4 { color: #8a5310; } .num.gone { background: #cfe0de; color: #7f9b98; }

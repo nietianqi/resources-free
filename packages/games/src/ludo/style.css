@@ -1,0 +1,5 @@
+:root { --bg: #3b3564; --panel: #544c88; --muted: #d3cdf0; }
+.field { position: relative; width: 360px; height: 360px; }
+.piece { position: absolute; width: 28px; height: 28px; margin: -14px 0 0 -14px; background: none; transition: left 0.3s, top 0.3s; } .piece:disabled { opacity: 1; }
+.piece.can { animation: hop 0.7s infinite alternate; z-index: 2; } @keyframes hop { to { transform: scale(1.25); } }
+.die.red { box-shadow: 0 0 0 4px #e0414d; } .die.green { box-shadow: 0 0 0 4px #3fa35f; } .desk > .row { gap: 22px; }

@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "dice",
+    "luck",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 184,
+  "color": "#1f4b42",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Dice to 5000",
+      "seoTitle": "Dice to 5000: Free Six-Dice Game against the Computer",
+      "index": true,
+      "tagline": "Put scoring dice aside, roll the rest and stop before the luck does.",
+      "description": "Six dice are rolled, and only some of them count. Put at least one aside and decide: bank the points or roll the rest. A roll without any scoring dice costs the whole turn.",
+      "howTo": [
+        "Roll the six dice, then tap the ones that count.",
+        "Press Keep and roll on to throw the remaining dice, or Bank to write down the points.",
+        "Whoever reaches 5000 points first wins."
+      ],
+      "facts": [
+        "A one counts 100 and a five 50. Other numbers only count from three alike.",
+        "Three alike bring a hundred times their number, three ones bring 1000. Each further one doubles that.",
+        "A row from 1 to 6 or three pairs bring 1500 points.",
+        "If all six dice have counted, you may roll all six again."
+      ],
+      "tips": [
+        "Roll on with four or more dice. Few throws of that many bring nothing.",
+        "Stop with one or two dice left, unless there is little to lose.",
+        "You need not take every scoring die. A single five often costs more than it brings."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not press Bank?",
+          "a": "The dice you marked must all count. Take away those that bring nothing, such as a single two."
+        },
+        {
+          "q": "How likely is a roll with nothing in it?",
+          "a": "With one die it is two in three, with two dice 44 percent, with three 28 percent, with six only 2 percent."
+        }
+      ],
+      "shots": [
+        "Three equal dice are put aside, and the table below shows what they bring."
+      ],
+      "aliases": [
+        "six dice game",
+        "dice to 10000",
+        "push your luck dice"
+      ],
+      "seoDescription": "Put scoring dice aside, roll the rest and stop before the luck does. A one counts 100 and a five 50. Other numbers only count from three alike."
+    },
+    "zh": {
+      "title": "六骰五千分",
+      "seoTitle": "六骰五千分：免费在线与电脑对战的六颗骰子游戏",
+      "index": true,
+      "tagline": "留下能得分的骰子，再掷剩下的，见好就收。",
+      "description": "一次掷六颗骰子，只有一部分能得分。每次至少留下一颗，然后决定：存分，还是继续掷剩下的？如果掷出的骰子全都不得分，本轮就白忙了。",
+      "howTo": [
+        "掷出六颗骰子，点选能得分的几颗。",
+        "点“留下再掷”继续掷剩下的骰子，点“存分”把分数记下。",
+        "先到 5000 分的一方获胜。"
+      ],
+      "facts": [
+        "一点得 100，五点得 50。其他点数要三颗相同才得分。",
+        "三颗相同得点数的一百倍，三个一点得 1000。每多一颗再翻倍。",
+        "1 到 6 各一颗，或者三个对子，都得 1500 分。",
+        "六颗骰子都得过分之后，可以重新掷六颗。"
+      ],
+      "tips": [
+        "还剩四颗以上时可以大胆继续，很少会全不得分。",
+        "只剩一两颗时就存分，除非本来就没攒多少。",
+        "能得分的不必全留。单独一个五点，留下它常常得不偿失。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么点不了“存分”？",
+          "a": "选中的骰子必须颗颗都得分。把不得分的取消，例如单独一个两点。"
+        },
+        {
+          "q": "完全不得分的机会有多大？",
+          "a": "剩一颗时是三分之二，两颗 44%，三颗 28%，六颗只有 2%。"
+        }
+      ],
+      "shots": [
+        "三颗相同的骰子被留下，下方的表写着各种组合的分数。"
+      ],
+      "aliases": [
+        "六颗骰子",
+        "掷骰子攒分",
+        "骰子一万分"
+      ],
+      "seoDescription": "留下能得分的骰子，再掷剩下的，见好就收。一点得 100，五点得 50。其他点数要三颗相同才得分。三颗相同得点数的一百倍，三个一点得 1000。每多一颗再翻倍。1 到 6 各一颗，或者三个对子，都得 1500 分。"
+    },
+    "ja": {
+      "title": "5000点ダイス",
+      "seoTitle": "5000点ダイス：無料でコンピューターと6つのサイコロ勝負",
+      "index": true,
+      "tagline": "点になるサイコロを取り分けて残りを振る。やめどきが勝負です。",
+      "description": "6つのサイコロを振っても、点になるのは一部だけです。1つ以上を取り分けたら、点を貯めるか残りを振るかを決めます。点になる目が1つも出ないと、この番の点は消えます。",
+      "howTo": [
+        "6つ振って、点になるサイコロをタップします。",
+        "「残して振る」で残りを振り、「貯める」で点を書きとめます。",
+        "先に5000点に届いたほうが勝ちです。"
+      ],
+      "facts": [
+        "1は100点、5は50点。ほかの目は同じ目が3つそろって点になります。",
+        "同じ目3つは目の数の100倍、1が3つなら1000点。1つ増えるごとに倍になります。",
+        "1から6のそろい、またはペア3組は1500点です。",
+        "6つ全部が点になったら、また6つ振れます。"
+      ],
+      "tips": [
+        "4つ以上残っていれば続けて振りましょう。何も出ないことはめったにありません。",
+        "残りが1つか2つなら貯めます。失うものが少ないときは別です。",
+        "点になるサイコロを全部取る必要はありません。5を1つだけ取ると、かえって損なことがあります。"
+      ],
+      "stuck": [
+        {
+          "q": "「貯める」が押せないのはなぜですか？",
+          "a": "選んだサイコロが全部点にならないと押せません。1つだけの2など、点にならないものを外しましょう。"
+        },
+        {
+          "q": "点が出ない確率はどのくらいですか？",
+          "a": "1つなら3分の2、2つで44%、3つで28%、6つならわずか2%です。"
+        }
+      ],
+      "shots": [
+        "同じ目を3つ取り分け、下の表で何点になるかがわかります。"
+      ],
+      "aliases": [
+        "サイコロ6つ",
+        "サイコロ 1万点",
+        "ダイス 対戦"
+      ],
+      "seoDescription": "点になるサイコロを取り分けて残りを振る。やめどきが勝負です。1は100点、5は50点。ほかの目は同じ目が3つそろって点になります。同じ目3つは目の数の100倍、1が3つなら1000点。1つ増えるごとに倍になります。"
+    },
+    "es": {
+      "title": "Dados a 5000",
+      "seoTitle": "Dados a 5000: seis dados gratis contra la computadora",
+      "index": true,
+      "tagline": "Aparta los dados que valen, tira el resto y para a tiempo.",
+      "description": "Se tiran seis dados y solo algunos valen. Aparta al menos uno y decide: anotar los puntos o tirar los demás. Una tirada sin nada que valga cuesta el turno entero.",
+      "howTo": [
+        "Tira los seis dados y toca los que valen.",
+        "Pulsa Guardar y seguir para tirar los restantes, o Anotar para quedarte los puntos.",
+        "Gana quien llega primero a 5000 puntos."
+      ],
+      "facts": [
+        "Un uno vale 100 y un cinco 50. Los demás solo valen de a tres iguales.",
+        "Tres iguales valen cien veces su número; tres unos, 1000. Cada dado más lo duplica.",
+        "Una escalera del 1 al 6 o tres pares valen 1500 puntos.",
+        "Si los seis dados ya valieron, puedes tirar los seis de nuevo."
+      ],
+      "tips": [
+        "Sigue con cuatro dados o más. Pocas veces salen vacíos.",
+        "Anota si te quedan uno o dos, salvo que haya poco que perder.",
+        "No hace falta tomar todo lo que vale. Un cinco suelto suele costar más de lo que da."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo pulsar Anotar?",
+          "a": "Todos los dados marcados deben valer. Quita los que no dan nada, como un dos suelto."
+        },
+        {
+          "q": "¿Qué tan probable es una tirada sin nada?",
+          "a": "Con un dado, dos de cada tres veces; con dos, 44 por ciento; con tres, 28; con seis, solo 2."
+        }
+      ],
+      "shots": [
+        "Tres dados iguales apartados, y la tabla que dice cuánto valen."
+      ],
+      "aliases": [
+        "seis dados",
+        "dados a 10000",
+        "juego de dados contra la computadora"
+      ],
+      "seoDescription": "Aparta los dados que valen, tira el resto y para a tiempo. Un uno vale 100 y un cinco 50. Los demás solo valen de a tres iguales."
+    },
+    "pt": {
+      "title": "Dados até 5000",
+      "seoTitle": "Dados até 5000: seis dados grátis contra o computador",
+      "index": true,
+      "tagline": "Separe os dados que valem, role o resto e pare a tempo.",
+      "description": "Rolam-se seis dados e só alguns valem. Separe pelo menos um e decida: anotar os pontos ou rolar os outros. Uma rolagem sem nada que valha custa a vez inteira.",
+      "howTo": [
+        "Role os seis dados e toque nos que valem.",
+        "Clique em Guardar e rolar para lançar os restantes, ou em Anotar para ficar com os pontos.",
+        "Vence quem chegar primeiro a 5000 pontos."
+      ],
+      "facts": [
+        "Um 1 vale 100 e um 5 vale 50. Os outros só valem a partir de três iguais.",
+        "Três iguais valem cem vezes o número; três uns, 1000. Cada dado a mais dobra o valor.",
+        "Uma sequência de 1 a 6 ou três pares valem 1500 pontos.",
+        "Se os seis dados já valeram, você pode rolar os seis de novo."
+      ],
+      "tips": [
+        "Continue com quatro dados ou mais. Raramente saem vazios.",
+        "Anote se restarem um ou dois, a não ser que haja pouco a perder.",
+        "Não é preciso pegar tudo o que vale. Um 5 sozinho costuma custar mais do que rende."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não consigo clicar em Anotar?",
+          "a": "Todos os dados marcados precisam valer. Tire os que não rendem nada, como um 2 sozinho."
+        },
+        {
+          "q": "Qual é a chance de uma rolagem sem nada?",
+          "a": "Com um dado, duas em três; com dois, 44 por cento; com três, 28; com seis, só 2."
+        }
+      ],
+      "shots": [
+        "Três dados iguais separados, e a tabela com o valor de cada combinação."
+      ],
+      "aliases": [
+        "seis dados",
+        "dados até 10000",
+        "jogo de dados contra o computador"
+      ],
+      "seoDescription": "Separe os dados que valem, role o resto e pare a tempo. Um 1 vale 100 e um 5 vale 50. Os outros só valem a partir de três iguais."
+    }
+  }
+}

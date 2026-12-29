@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "reflex",
+    "timing",
+    "quick",
+    "one-button"
+  ],
+  "added": "2026-12-29",
+  "rank": 205,
+  "color": "#26282f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Reaction Lights",
+      "seoTitle": "Reaction Lights: Free Reaction Time Test in Five Starts",
+      "index": true,
+      "tagline": "Three red lights, then green. How many milliseconds do you need?",
+      "description": "The red lights go on one by one, as at the start of a race. Then you wait, and nobody knows for how long. When all turn green, press as fast as you can.",
+      "howTo": [
+        "Tap the field to switch on the red lights.",
+        "Wait until all lights turn green.",
+        "Tap the field, or press the space bar, at once."
+      ],
+      "facts": [
+        "Five starts make one game. The average stands at the end.",
+        "Each start brings 1000 points minus your time in milliseconds.",
+        "A start before green counts as a false start and brings nothing.",
+        "The wait after the start is between about two and five seconds."
+      ],
+      "tips": [
+        "Rest your finger on the button. Moving it there takes longer than pressing.",
+        "Look at one lamp, not at all three. They change at the same moment.",
+        "Do not guess. One false start costs more than five slow ones gain."
+      ],
+      "stuck": [
+        {
+          "q": "What is a normal time?",
+          "a": "Around 250 to 300 milliseconds on most devices. Below 200 is rare and often lucky."
+        },
+        {
+          "q": "Does my screen change the result?",
+          "a": "Yes. Screens, wireless mice and touch panels add some time, often 20 to 80 milliseconds. Compare only results from the same device."
+        }
+      ],
+      "shots": [
+        "Red lights are on. Now wait for the green, however long it takes."
+      ],
+      "aliases": [
+        "reaction time test",
+        "reflex test",
+        "reaction speed game"
+      ],
+      "seoDescription": "Three red lights, then green. How many milliseconds do you need? Five starts make one game. The average stands at the end."
+    },
+    "zh": {
+      "title": "反应灯",
+      "seoTitle": "反应灯：免费在线测试反应速度，五次起跑",
+      "index": true,
+      "tagline": "三盏红灯，然后变绿。你需要多少毫秒？",
+      "description": "红灯像赛车起跑时那样一盏盏亮起，接着是等待，谁也不知道要等多久。变绿的那一刻，用最快的速度按下去。",
+      "howTo": [
+        "点一下画面，红灯开始亮起。",
+        "等到所有灯都变成绿色。",
+        "立刻点画面，或按空格键。"
+      ],
+      "facts": [
+        "每局五次起跑，最后显示平均时间。",
+        "每次得分是 1000 减去你用的毫秒数。",
+        "变绿之前按下算抢跑，这一次没有分。",
+        "从点亮到变绿，大约要等两到五秒。"
+      ],
+      "tips": [
+        "手指先放在按键上，移过去比按下去更花时间。",
+        "只盯一盏灯，三盏是同时变的。",
+        "别去猜。一次抢跑的损失，比几次稍慢大得多。"
+      ],
+      "stuck": [
+        {
+          "q": "多少毫秒算正常？",
+          "a": "在多数设备上是 250 到 300 毫秒。低于 200 毫秒很少见，常常带点运气。"
+        },
+        {
+          "q": "屏幕会影响结果吗？",
+          "a": "会。屏幕、无线鼠标和触屏都会增加一些时间，常见是 20 到 80 毫秒，所以只和同一台设备的成绩比较。"
+        }
+      ],
+      "shots": [
+        "红灯亮着，不管多久，都要等到变绿。"
+      ],
+      "aliases": [
+        "反应速度测试",
+        "反应力",
+        "手速测试"
+      ],
+      "seoDescription": "三盏红灯，然后变绿。你需要多少毫秒？每局五次起跑，最后显示平均时间。每次得分是 1000 减去你用的毫秒数。变绿之前按下算抢跑，这一次没有分。从点亮到变绿，大约要等两到五秒。"
+    },
+    "ja": {
+      "title": "反応ランプ",
+      "seoTitle": "反応ランプ：無料で反応速度を測る5回のスタート",
+      "index": true,
+      "tagline": "赤が3つ、そして緑。あなたの反応は何ミリ秒？",
+      "description": "レースのスタートのように、赤いランプが1つずつつきます。そのあと、いつ変わるかはだれにもわかりません。緑になった瞬間、できるだけ速く押しましょう。",
+      "howTo": [
+        "画面をタップすると赤いランプがつき始めます。",
+        "全部が緑になるまで待ちます。",
+        "緑になったら、すぐにタップするかスペースキーを押します。"
+      ],
+      "facts": [
+        "1ゲームは5回。最後に平均が出ます。",
+        "1回の得点は、1000からかかったミリ秒を引いた数です。",
+        "緑になる前に押すとフライングで、0点です。",
+        "緑に変わるまでの時間は、およそ2秒から5秒です。"
+      ],
+      "tips": [
+        "指は最初からボタンの上に。動かす時間のほうが長くかかります。",
+        "3つを見ずに、1つだけを見ましょう。変わるのは同時です。",
+        "予想で押すのは損です。フライング1回の損は、少し遅いよりずっと大きいです。"
+      ],
+      "stuck": [
+        {
+          "q": "ふつうはどのくらいですか？",
+          "a": "多くの機器で250から300ミリ秒ほどです。200を切るのはめずらしく、運もあります。"
+        },
+        {
+          "q": "画面によって結果は変わりますか？",
+          "a": "変わります。画面や無線マウス、タッチパネルで20から80ミリ秒ほど加わることがあります。同じ機器の記録とくらべましょう。"
+        }
+      ],
+      "shots": [
+        "赤いランプがついています。緑になるまで待ちましょう。"
+      ],
+      "aliases": [
+        "反応速度 測定",
+        "反射神経 テスト",
+        "反応テスト"
+      ],
+      "seoDescription": "赤が3つ、そして緑。あなたの反応は何ミリ秒？1ゲームは5回。最後に平均が出ます。1回の得点は、1000からかかったミリ秒を引いた数です。緑になる前に押すとフライングで、0点です。"
+    },
+    "es": {
+      "title": "Luces de reacción",
+      "seoTitle": "Luces de reacción: mide tus reflejos gratis en cinco salidas",
+      "index": true,
+      "tagline": "Tres luces rojas y luego verde. ¿Cuántos milisegundos tardas?",
+      "description": "Las luces rojas se encienden una a una, como en la salida de una carrera. Después esperas, y nadie sabe cuánto. Cuando todas se ponen verdes, pulsa lo más rápido que puedas.",
+      "howTo": [
+        "Toca el campo para encender las luces rojas.",
+        "Espera a que todas se pongan verdes.",
+        "Toca el campo o pulsa la barra espaciadora enseguida."
+      ],
+      "facts": [
+        "Una partida son cinco salidas. Al final ves el promedio.",
+        "Cada salida da 1000 puntos menos tu tiempo en milisegundos.",
+        "Pulsar antes del verde es salida en falso y no da nada.",
+        "La espera hasta el verde dura entre unos dos y cinco segundos."
+      ],
+      "tips": [
+        "Deja el dedo sobre el botón. Llevarlo hasta ahí tarda más que pulsar.",
+        "Mira una sola luz. Las tres cambian al mismo tiempo.",
+        "No adivines. Una salida en falso cuesta más que varias lentas."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuál es un tiempo normal?",
+          "a": "Entre 250 y 300 milisegundos en la mayoría de los equipos. Menos de 200 es raro y suele tener suerte."
+        },
+        {
+          "q": "¿Influye mi pantalla?",
+          "a": "Sí. Pantallas, ratones inalámbricos y paneles táctiles agregan a menudo de 20 a 80 milisegundos. Compara solo resultados del mismo equipo."
+        }
+      ],
+      "shots": [
+        "Las luces rojas están encendidas. Toca esperar el verde."
+      ],
+      "aliases": [
+        "prueba de reflejos",
+        "tiempo de reacción",
+        "test de reacción"
+      ],
+      "seoDescription": "Tres luces rojas y luego verde. ¿Cuántos milisegundos tardas? Una partida son cinco salidas. Al final ves el promedio."
+    },
+    "pt": {
+      "title": "Luzes de reação",
+      "seoTitle": "Luzes de reação: meça seus reflexos grátis em cinco largadas",
+      "index": true,
+      "tagline": "Três luzes vermelhas e depois verde. Quantos milissegundos você leva?",
+      "description": "As luzes vermelhas se acendem uma a uma, como na largada de uma corrida. Depois você espera, e ninguém sabe quanto. Quando todas ficam verdes, aperte o mais rápido que puder.",
+      "howTo": [
+        "Toque no campo para acender as luzes vermelhas.",
+        "Espere todas ficarem verdes.",
+        "Toque no campo ou aperte a barra de espaço na hora."
+      ],
+      "facts": [
+        "Uma partida são cinco largadas. No fim você vê a média.",
+        "Cada largada dá 1000 pontos menos o seu tempo em milissegundos.",
+        "Apertar antes do verde é queimar a largada e não dá nada.",
+        "A espera até o verde dura entre uns dois e cinco segundos."
+      ],
+      "tips": [
+        "Deixe o dedo sobre o botão. Levá-lo até lá demora mais que apertar.",
+        "Olhe uma luz só. As três mudam ao mesmo tempo.",
+        "Não adivinhe. Uma largada queimada custa mais que várias lentas."
+      ],
+      "stuck": [
+        {
+          "q": "Qual é um tempo normal?",
+          "a": "Entre 250 e 300 milissegundos na maioria dos aparelhos. Menos de 200 é raro e costuma ter sorte."
+        },
+        {
+          "q": "Minha tela influencia?",
+          "a": "Sim. Telas, mouses sem fio e painéis de toque somam muitas vezes de 20 a 80 milissegundos. Compare só resultados do mesmo aparelho."
+        }
+      ],
+      "shots": [
+        "As luzes vermelhas estão acesas. Agora é esperar o verde."
+      ],
+      "aliases": [
+        "teste de reflexos",
+        "tempo de reação",
+        "teste de reação"
+      ],
+      "seoDescription": "Três luzes vermelhas e depois verde. Quantos milissegundos você leva? Uma partida são cinco largadas. No fim você vê a média."
+    }
+  }
+}

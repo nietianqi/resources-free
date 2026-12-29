@@ -1,0 +1,7 @@
+:root { --bg: #234a3c; --panel: #356a57; --muted: #c4ddd2; }
+.felt { display: grid; place-items: center; width: 352px; height: 232px; border-radius: 14px; background: #1a382e; box-shadow: inset 0 3px 9px #0007; overflow: hidden; }
+.chain { display: grid; gap: 4px; width: 313px; } .links { display: flex; align-items: center; justify-content: center; gap: 2px; height: 42px; } .links.west { justify-content: flex-start; } .links.east { justify-content: flex-end; } .links.full { justify-content: space-between; }
+.link { width: 43px; height: 21px; } .link.up { width: 21px; height: 43px; } .link.edge { filter: drop-shadow(0 0 3px #ffc933) drop-shadow(0 0 1px #ffc933); }
+.hand { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 5px; width: 352px; min-height: 76px; }
+.bone { width: 38px; height: 77px; background: none; border-radius: 7px; transition: transform 0.15s; } .bone:not(:disabled) { box-shadow: 0 0 0 2px #ffc933; } .bone:disabled { opacity: 0.55; } .bone.held { transform: translateY(-7px); }
+.hand:has(:nth-child(9)) .bone { width: 32px; height: 65px; } .hand.many .bone { width: 26px; height: 53px; }

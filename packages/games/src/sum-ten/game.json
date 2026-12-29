@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "math",
+    "quick",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 193,
+  "color": "#6b3f22",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Boxes of Ten",
+      "seoTitle": "Boxes of Ten: Free Number Game, Clear Oranges That Sum to 10",
+      "index": true,
+      "tagline": "Draw a box around oranges whose numbers add up to ten.",
+      "description": "A crate of 117 oranges, each with a number. Draw a rectangle around some of them. If they add up to ten, they are gone. The empty places make room for bigger rectangles.",
+      "howTo": [
+        "Press on one corner and draw to the opposite corner.",
+        "Or tap the first corner, then tap the opposite one.",
+        "When the numbers inside make ten, the oranges disappear."
+      ],
+      "facts": [
+        "You have two minutes for 13 rows with 9 oranges each.",
+        "Every orange that disappears brings one point.",
+        "Empty places inside the rectangle do not matter.",
+        "The sum of the whole crate can always be divided by ten."
+      ],
+      "tips": [
+        "Clear neighbours first: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.",
+        "Use up the nines early. They only go with a single 1.",
+        "Later look across the gaps. Two numbers far apart in one row are neighbours too."
+      ],
+      "stuck": [
+        {
+          "q": "Is there always something to clear?",
+          "a": "When no rectangle with ten is left, the game ends at once and your points count."
+        },
+        {
+          "q": "The frame turns green. What does that mean?",
+          "a": "The numbers inside make exactly ten. Lift your finger to clear them."
+        }
+      ],
+      "shots": [
+        "Half of the crate is cleared, and wide gaps invite larger boxes."
+      ],
+      "aliases": [
+        "make ten game",
+        "number boxes",
+        "fruit sum game"
+      ],
+      "seoDescription": "Draw a box around oranges whose numbers add up to ten. You have two minutes for 13 rows with 9 oranges each. Every orange that disappears brings one point."
+    },
+    "zh": {
+      "title": "圈十消橘子",
+      "seoTitle": "圈十消橘子：免费在线玩框选数字凑成十的消除游戏",
+      "index": true,
+      "tagline": "框住几个橘子，数字相加正好是十就能消掉。",
+      "description": "一箱 117 个橘子，每个上面都有数字。用矩形框住其中几个，加起来是十就会消失。空出来的地方，让你能框得更大。",
+      "howTo": [
+        "按住一个角，拖到对面的角。",
+        "也可以先点一个角，再点对面的角。",
+        "框里的数字之和是十，橘子就会消失。"
+      ],
+      "facts": [
+        "一共 13 行，每行 9 个，限时两分钟。",
+        "每消掉一个橘子得 1 分。",
+        "框里有空位也没关系，不影响结果。",
+        "整箱数字之和一定是十的倍数。"
+      ],
+      "tips": [
+        "先消相邻的：1 和 9、2 和 8、3 和 7、4 和 6、5 和 5。",
+        "9 要尽早用掉，它只能配一个 1。",
+        "后面多看空位两边，同一行隔得很远的两个数也算相邻。"
+      ],
+      "stuck": [
+        {
+          "q": "一定还有可以消的吗？",
+          "a": "找不到和为十的矩形时，游戏会立刻结束，并保留得分。"
+        },
+        {
+          "q": "框变成绿色是什么意思？",
+          "a": "说明框里的数字正好是十，松开手指就能消掉。"
+        }
+      ],
+      "shots": [
+        "箱子已经消掉一半，大片空位可以框得更大。"
+      ],
+      "aliases": [
+        "凑十",
+        "数字消除",
+        "框选消除"
+      ],
+      "seoDescription": "框住几个橘子，数字相加正好是十就能消掉。一共 13 行，每行 9 个，限时两分钟。每消掉一个橘子得 1 分。框里有空位也没关系，不影响结果。整箱数字之和一定是十的倍数。"
+    },
+    "ja": {
+      "title": "10を囲もう",
+      "seoTitle": "10を囲もう：無料で遊べるみかんの足し算パズル",
+      "index": true,
+      "tagline": "足して10になるみかんを四角で囲んで消していきます。",
+      "description": "箱の中に、数字のついたみかんが117個。四角で囲んだ数の合計が10になれば消えます。すきまができると、もっと大きく囲めるようになります。",
+      "howTo": [
+        "角を押さえ、向かいの角までなぞります。",
+        "角を1つタップし、次に向かいの角をタップしてもかまいません。",
+        "中の数の合計が10なら、みかんが消えます。"
+      ],
+      "facts": [
+        "横9個、縦13段のみかんを2分間で消していきます。",
+        "消えたみかん1個につき1点です。",
+        "四角の中に空いた場所があってもかまいません。",
+        "箱全体の合計は、必ず10で割り切れます。"
+      ],
+      "tips": [
+        "まずとなり同士から。1と9、2と8、3と7、4と6、5と5です。",
+        "9は早めに使いましょう。組めるのは1だけです。",
+        "後半はすきまの向こうを見ます。同じ列なら、離れた2つもとなり同士です。"
+      ],
+      "stuck": [
+        {
+          "q": "いつでも消せるところがありますか？",
+          "a": "10になる四角がなくなると、その場で終わり、点が決まります。"
+        },
+        {
+          "q": "枠が緑になるのはどういうときですか？",
+          "a": "中の合計がちょうど10のときです。指を離すと消えます。"
+        }
+      ],
+      "shots": [
+        "箱の半分が消え、大きく囲めるようになりました。"
+      ],
+      "aliases": [
+        "10を作る",
+        "足し算パズル",
+        "みかん 数字"
+      ],
+      "seoDescription": "足して10になるみかんを四角で囲んで消していきます。横9個、縦13段のみかんを2分間で消していきます。消えたみかん1個につき1点です。四角の中に空いた場所があってもかまいません。箱全体の合計は、必ず10で割り切れます。"
+    },
+    "es": {
+      "title": "Cajas de diez",
+      "seoTitle": "Cajas de diez: juego de números gratis, encierra y suma 10",
+      "index": true,
+      "tagline": "Encierra naranjas cuyos números sumen diez.",
+      "description": "Un cajón con 117 naranjas, cada una con su número. Dibuja un rectángulo sobre algunas: si suman diez, desaparecen. Los huecos dejan lugar para rectángulos más grandes.",
+      "howTo": [
+        "Presiona una esquina y arrastra hasta la opuesta.",
+        "O toca una esquina y después la opuesta.",
+        "Si los números de adentro suman diez, las naranjas desaparecen."
+      ],
+      "facts": [
+        "Son 13 filas de 9 naranjas y dos minutos.",
+        "Cada naranja que desaparece da un punto.",
+        "Los lugares vacíos dentro del rectángulo no importan.",
+        "La suma de todo el cajón siempre se puede dividir entre diez."
+      ],
+      "tips": [
+        "Empieza por vecinas: 1 y 9, 2 y 8, 3 y 7, 4 y 6, 5 y 5.",
+        "Gasta pronto los nueves. Solo van con un 1.",
+        "Más tarde mira a través de los huecos: dos números lejanos en una fila también son vecinos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Siempre queda algo por quitar?",
+          "a": "Cuando ya no hay ningún rectángulo de diez, el juego termina y tus puntos valen."
+        },
+        {
+          "q": "El marco se pone verde. ¿Qué significa?",
+          "a": "Los números de adentro suman justo diez. Levanta el dedo para quitarlos."
+        }
+      ],
+      "shots": [
+        "Medio cajón vacío, y los huecos permiten cajas más grandes."
+      ],
+      "aliases": [
+        "sumar diez",
+        "juego de sumas",
+        "naranjas con números"
+      ],
+      "seoDescription": "Encierra naranjas cuyos números sumen diez. Son 13 filas de 9 naranjas y dos minutos. Cada naranja que desaparece da un punto."
+    },
+    "pt": {
+      "title": "Caixas de dez",
+      "seoTitle": "Caixas de dez: jogo de números grátis, cerque e some 10",
+      "index": true,
+      "tagline": "Cerque laranjas cujos números somem dez.",
+      "description": "Um caixote com 117 laranjas, cada uma com seu número. Desenhe um retângulo sobre algumas: se somarem dez, elas somem. Os vazios abrem espaço para retângulos maiores.",
+      "howTo": [
+        "Pressione um canto e arraste até o oposto.",
+        "Ou toque em um canto e depois no oposto.",
+        "Se os números de dentro somarem dez, as laranjas desaparecem."
+      ],
+      "facts": [
+        "São 13 fileiras de 9 laranjas e dois minutos.",
+        "Cada laranja que desaparece dá um ponto.",
+        "Lugares vazios dentro do retângulo não importam.",
+        "A soma do caixote inteiro sempre pode ser dividida por dez."
+      ],
+      "tips": [
+        "Comece pelas vizinhas: 1 e 9, 2 e 8, 3 e 7, 4 e 6, 5 e 5.",
+        "Gaste logo os noves. Eles só combinam com um 1.",
+        "Depois olhe através dos vazios: dois números distantes na mesma fileira também são vizinhos."
+      ],
+      "stuck": [
+        {
+          "q": "Sempre resta algo para tirar?",
+          "a": "Quando não há mais retângulo de dez, o jogo termina e seus pontos valem."
+        },
+        {
+          "q": "A moldura ficou verde. O que significa?",
+          "a": "Os números de dentro somam exatamente dez. Solte o dedo para tirá-los."
+        }
+      ],
+      "shots": [
+        "Metade do caixote vazia, e os vãos permitem caixas maiores."
+      ],
+      "aliases": [
+        "somar dez",
+        "jogo de somas",
+        "laranjas com números"
+      ],
+      "seoDescription": "Cerque laranjas cujos números somem dez. São 13 fileiras de 9 laranjas e dois minutos. Cada laranja que desaparece dá um ponto."
+    }
+  }
+}

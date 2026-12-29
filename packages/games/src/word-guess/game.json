@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "words",
+  "tags": [
+    "words",
+    "vocabulary",
+    "brain",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 188,
+  "color": "#2f4f6b",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Petal Words",
+      "seoTitle": "Petal Words: Free Online Letter Guessing Game with a Flower",
+      "index": true,
+      "tagline": "Guess the hidden word letter by letter before the flower loses its petals.",
+      "description": "A word hides behind empty lines, and only the theme is known. Each right letter appears in every place where it belongs. Each wrong one costs the flower a petal.",
+      "howTo": [
+        "Read the theme above the lines.",
+        "Choose a letter on the screen or type it.",
+        "Fill all lines, then go on to the next word."
+      ],
+      "facts": [
+        "The flower has seven petals and gets new ones for every word.",
+        "When the last petal falls the game ends and the word is shown.",
+        "The score is the number of words you found in a row.",
+        "Words come from themes such as animals, fruit, kitchen, music and space."
+      ],
+      "tips": [
+        "Begin with the vowels. Almost every word has two of them.",
+        "After that try R, S, T, L and N, the most common consonants.",
+        "Use the theme. In a short animal word a single letter can say enough."
+      ],
+      "stuck": [
+        {
+          "q": "Does a letter count once if it is in the word twice?",
+          "a": "One tap fills all its places. You never have to choose a letter again."
+        },
+        {
+          "q": "Do words repeat?",
+          "a": "Not before you have seen all words of your language. After that the list starts again."
+        }
+      ],
+      "shots": [
+        "A half-open word under a flower that has lost some petals."
+      ],
+      "aliases": [
+        "guess the word",
+        "letter guessing",
+        "word with missing letters"
+      ],
+      "seoDescription": "Guess the hidden word letter by letter before the flower loses its petals. The flower has seven petals and gets new ones for every word."
+    },
+    "zh": {
+      "title": "花瓣猜词",
+      "seoTitle": "花瓣猜词：免费在线玩看主题、选汉字猜词语的游戏",
+      "index": true,
+      "tagline": "看主题选汉字，在花瓣掉光之前猜出词语。",
+      "description": "词语藏在空格后面，只告诉你主题。选对的字会出现在它的位置上，选错一个，花就掉一片花瓣。一朵花有七片花瓣。",
+      "howTo": [
+        "先看空格上方的主题。",
+        "从下面的字里选一个你觉得有的。",
+        "空格全部填满后，进入下一个词。"
+      ],
+      "facts": [
+        "每个词都会换一朵有七片花瓣的新花。",
+        "最后一片花瓣掉下时游戏结束，并显示答案。",
+        "得分是你连续猜出的词语数量。",
+        "主题有水果、动物、成语、城市、美食和自然。"
+      ],
+      "tips": [
+        "先在字里找能组成常见词的两个字，再动手点。",
+        "主题和空格数一起看：四格的多半是成语或菜名。",
+        "遇到成语时，先找最有特点的那个字，例如“龙”或“蛇”。"
+      ],
+      "stuck": [
+        {
+          "q": "同一个字出现两次要点两次吗？",
+          "a": "不用。点一次，它所在的位置会全部显示出来。"
+        },
+        {
+          "q": "词语会重复吗？",
+          "a": "一轮之内不会。所有词语都出现过以后，才会从头再来。"
+        }
+      ],
+      "shots": [
+        "空格里已经出现几个字，花也掉了几片花瓣。"
+      ],
+      "aliases": [
+        "猜词",
+        "看主题猜词语",
+        "填字猜词"
+      ],
+      "seoDescription": "看主题选汉字，在花瓣掉光之前猜出词语。每个词都会换一朵有七片花瓣的新花。最后一片花瓣掉下时游戏结束，并显示答案。得分是你连续猜出的词语数量。主题有水果、动物、成语、城市、美食和自然。"
+    },
+    "ja": {
+      "title": "花びらことば当て",
+      "seoTitle": "花びらことば当て：無料で遊べる文字当てクイズ",
+      "index": true,
+      "tagline": "テーマをヒントに、花びらがなくなる前にことばを当てます。",
+      "description": "かくれたことばのヒントはテーマだけです。正しい文字を選ぶと、入る場所すべてに出てきます。まちがえるたびに、花びらが1枚ずつ散っていきます。",
+      "howTo": [
+        "空らんの上のテーマを見ます。",
+        "下の文字から、入りそうなものを選びます。",
+        "全部うまったら、次のことばへ進みます。"
+      ],
+      "facts": [
+        "花びらは7枚。ことばが変わるたびに新しい花になります。",
+        "最後の1枚が散ると終わりで、答えが出ます。",
+        "スコアは続けて当てたことばの数です。",
+        "テーマは動物、くだもの、食べ物、都市、自然、楽器です。"
+      ],
+      "tips": [
+        "まずテーマに合うことばをいくつか思い浮かべ、字数で絞りましょう。",
+        "「ん」「い」「う」はいろいろなことばに出てきます。",
+        "小さい「ゃ」「ゅ」「ょ」や「ー」があるかどうかも大きな手がかりです。"
+      ],
+      "stuck": [
+        {
+          "q": "同じ文字が2回あるときは2回選びますか？",
+          "a": "いいえ。1回選べば、入る場所すべてに出てきます。"
+        },
+        {
+          "q": "同じことばはまた出ますか？",
+          "a": "すべてのことばが出るまでは重なりません。そのあと最初から始まります。"
+        }
+      ],
+      "shots": [
+        "半分ほど開いたことばと、花びらの減った花。"
+      ],
+      "aliases": [
+        "文字当て",
+        "ことば当てクイズ",
+        "ひらがな クイズ"
+      ],
+      "seoDescription": "テーマをヒントに、花びらがなくなる前にことばを当てます。花びらは7枚。ことばが変わるたびに新しい花になります。最後の1枚が散ると終わりで、答えが出ます。スコアは続けて当てたことばの数です。"
+    },
+    "es": {
+      "title": "Palabra y pétalos",
+      "seoTitle": "Palabra y pétalos: adivina la palabra letra por letra, gratis",
+      "index": true,
+      "tagline": "Descubre la palabra letra por letra antes de que caigan los pétalos.",
+      "description": "La palabra se esconde tras líneas vacías y solo conoces el tema. Cada letra correcta aparece en todos sus lugares. Cada error le quita un pétalo a la flor.",
+      "howTo": [
+        "Lee el tema que está sobre las líneas.",
+        "Elige una letra en la pantalla o escríbela.",
+        "Llena todas las líneas y pasa a la siguiente palabra."
+      ],
+      "facts": [
+        "La flor tiene siete pétalos y se renueva con cada palabra.",
+        "Cuando cae el último pétalo termina el juego y se muestra la palabra.",
+        "Los puntos son las palabras que encontraste seguidas.",
+        "Hay temas como animales, frutas, cocina y música. Las palabras van sin tilde."
+      ],
+      "tips": [
+        "Empieza por las vocales. Casi toda palabra tiene al menos dos.",
+        "Después prueba S, R, N, L y T, las consonantes más frecuentes.",
+        "Aprovecha el tema: en un animal de pocas letras, una sola ya dice mucho."
+      ],
+      "stuck": [
+        {
+          "q": "Si una letra está dos veces, ¿la elijo dos veces?",
+          "a": "No. Un toque llena todos sus lugares y no hace falta repetirla."
+        },
+        {
+          "q": "¿Se repiten las palabras?",
+          "a": "No hasta que hayas visto todas las de tu idioma. Después la lista vuelve a empezar."
+        }
+      ],
+      "shots": [
+        "Una palabra a medio abrir y una flor que ya perdió pétalos."
+      ],
+      "aliases": [
+        "adivinar la palabra",
+        "letras escondidas",
+        "palabra con letras que faltan"
+      ],
+      "seoDescription": "Descubre la palabra letra por letra antes de que caigan los pétalos. La flor tiene siete pétalos y se renueva con cada palabra."
+    },
+    "pt": {
+      "title": "Palavra e pétalas",
+      "seoTitle": "Palavra e pétalas: adivinhe a palavra letra por letra, grátis",
+      "index": true,
+      "tagline": "Descubra a palavra letra por letra antes que as pétalas caiam.",
+      "description": "A palavra se esconde atrás de linhas vazias e você só conhece o tema. Cada letra certa aparece em todos os seus lugares. Cada erro tira uma pétala da flor.",
+      "howTo": [
+        "Leia o tema acima das linhas.",
+        "Escolha uma letra na tela ou digite-a.",
+        "Preencha todas as linhas e siga para a próxima palavra."
+      ],
+      "facts": [
+        "A flor tem sete pétalas e se renova a cada palavra.",
+        "Quando cai a última pétala, o jogo acaba e a palavra aparece.",
+        "Os pontos são as palavras que você achou em seguida.",
+        "Há temas como animais, frutas, cozinha e música. As palavras vão sem acento."
+      ],
+      "tips": [
+        "Comece pelas vogais. Quase toda palavra tem pelo menos duas.",
+        "Depois tente S, R, N, L e T, as consoantes mais comuns.",
+        "Use o tema: em um animal de poucas letras, uma só já diz muito."
+      ],
+      "stuck": [
+        {
+          "q": "Se uma letra aparece duas vezes, escolho duas vezes?",
+          "a": "Não. Um toque preenche todos os lugares dela, e não é preciso repetir."
+        },
+        {
+          "q": "As palavras se repetem?",
+          "a": "Não até você ter visto todas do seu idioma. Depois a lista recomeça."
+        }
+      ],
+      "shots": [
+        "Uma palavra meio aberta e uma flor que já perdeu pétalas."
+      ],
+      "aliases": [
+        "adivinhar a palavra",
+        "letras escondidas",
+        "palavra com letras faltando"
+      ],
+      "seoDescription": "Descubra a palavra letra por letra antes que as pétalas caiam. A flor tem sete pétalas e se renova a cada palavra."
+    }
+  }
+}

@@ -1,0 +1,5 @@
+:root { --bg: #5a3d1c; --panel: #7b5830; --muted: #eed9bd; }
+.pyramid { display: grid; gap: 5px; } .course { display: flex; justify-content: center; gap: 5px; }
+.brick { display: grid; place-items: center; width: 80px; height: 58px; border-radius: 7px; background: #c9763f; font-size: 23px; font-weight: 800; box-shadow: inset 0 -4px 0 #0003; } .r5 .brick { width: 66px; height: 52px; } .r6 .brick { width: 56px; height: 46px; font-size: 20px; }
+.brick.open { background: #fff3dc; color: #5a2f10; } .brick.held { outline: 4px solid #ffc933; } .brick.wrong { color: #c22f2f; background: #ffd7d0; }
+.key.wide { grid-column: span 2; }

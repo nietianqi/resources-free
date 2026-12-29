@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "math",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 196,
+  "color": "#5a3d1c",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Number Pyramid",
+      "seoTitle": "Number Pyramid: Free Math Puzzle, Fill In the Missing Bricks",
+      "index": true,
+      "tagline": "Each brick is the sum of the two below it. Find the missing ones.",
+      "description": "A wall of bricks, each resting on two others, and each showing their sum. Some bricks are blank. You add upwards, subtract downwards, and now and then you need a small equation.",
+      "howTo": [
+        "Tap a blank brick.",
+        "Enter its number with the pad or the keyboard.",
+        "Fill every brick correctly to finish the wall."
+      ],
+      "facts": [
+        "The wall has four rows on easy, five on medium and six on hard.",
+        "There is exactly one solution, so you never have to guess.",
+        "On medium and hard only as many bricks are given as are needed.",
+        "A brick turns red when it does not fit its neighbours."
+      ],
+      "tips": [
+        "Two neighbours known? Add them for the brick above.",
+        "The brick above and one below known? Subtract to get the other.",
+        "If a middle brick in the lowest row is missing, it counts twice for the one two rows up."
+      ],
+      "stuck": [
+        {
+          "q": "No sum and no difference is possible. What now?",
+          "a": "Take a gap of three bricks in a row with a known top. The top is left plus right plus twice the middle."
+        },
+        {
+          "q": "The brick is red although I am still typing.",
+          "a": "The colour follows what is there at the moment. It goes away when the number is complete and right."
+        }
+      ],
+      "shots": [
+        "Half of the wall is known. The rest follows by adding and subtracting."
+      ],
+      "aliases": [
+        "math pyramid",
+        "addition pyramid",
+        "number wall"
+      ],
+      "seoDescription": "Each brick is the sum of the two below it. Find the missing ones. The wall has four rows on easy, five on medium and six on hard."
+    },
+    "zh": {
+      "title": "数字金字塔",
+      "seoTitle": "数字金字塔：免费在线玩加减推理填砖块游戏",
+      "index": true,
+      "tagline": "每块砖等于下面两块之和，把空着的砖填好。",
+      "description": "一面砖墙，每块砖压在两块砖上，写着它们的和。有些砖是空的。往上用加法，往下用减法，偶尔还要列一个小方程。",
+      "howTo": [
+        "点一块空砖。",
+        "用数字键盘填上数字。",
+        "全部填对，这面墙就完成了。"
+      ],
+      "facts": [
+        "简单难度四层，普通五层，困难六层。",
+        "答案只有一个，不需要猜。",
+        "普通和困难难度只给出刚好够用的砖。",
+        "和周围的砖对不上时，砖会变红。"
+      ],
+      "tips": [
+        "相邻两块已知，相加就是上面那块。",
+        "上面一块和下面一块已知，相减就是另一块。",
+        "最底层中间那块，往上两层时会被算两次。"
+      ],
+      "stuck": [
+        {
+          "q": "既不能加也不能减，怎么办？",
+          "a": "看同一层连着的三块和它们顶上两层的那块：顶上等于左边加右边，再加两倍的中间。"
+        },
+        {
+          "q": "还没输完，砖就红了？",
+          "a": "颜色按当前的数字判断，输完整并且正确之后就会恢复。"
+        }
+      ],
+      "shots": [
+        "墙已经知道一半，其余靠加减就能推出来。"
+      ],
+      "aliases": [
+        "加法金字塔",
+        "数字墙",
+        "数字塔"
+      ],
+      "seoDescription": "每块砖等于下面两块之和，把空着的砖填好。简单难度四层，普通五层，困难六层。答案只有一个，不需要猜。普通和困难难度只给出刚好够用的砖。和周围的砖对不上时，砖会变红。"
+    },
+    "ja": {
+      "title": "数のピラミッド",
+      "seoTitle": "数のピラミッド：無料で遊べる足し算と引き算のパズル",
+      "index": true,
+      "tagline": "どの石も、下の2つを足した数。空いた石をうめましょう。",
+      "description": "石が2つの石の上にのり、その合計が書かれています。いくつかの石は空いています。上へは足し算、下へは引き算。ときには小さな方程式も必要です。",
+      "howTo": [
+        "空いた石をタップします。",
+        "数字キーで数を入れます。",
+        "すべて正しく入れば完成です。"
+      ],
+      "facts": [
+        "「かんたん」は4段、「ふつう」は5段、「むずかしい」は6段です。",
+        "答えは1つだけなので、当てずっぽうはいりません。",
+        "「ふつう」と「むずかしい」では、必要な数だけが書かれています。",
+        "まわりの石と合わないと赤くなります。"
+      ],
+      "tips": [
+        "となり合う2つがわかれば、足して上の石が出ます。",
+        "上の石と下の片方がわかれば、引いてもう片方が出ます。",
+        "一番下の段の真ん中の石は、2段上の石に2回足されます。"
+      ],
+      "stuck": [
+        {
+          "q": "足し算も引き算もできないときは？",
+          "a": "ならんだ3つの石と2段上の石を見ます。上の石は、左と右と、真ん中2つ分の合計です。"
+        },
+        {
+          "q": "入力の途中で赤くなります。",
+          "a": "今入っている数で判定しているからです。正しい数を入れ終わると消えます。"
+        }
+      ],
+      "shots": [
+        "半分わかれば、あとは足し算と引き算で決まります。"
+      ],
+      "aliases": [
+        "計算ピラミッド",
+        "足し算ピラミッド",
+        "数の石垣"
+      ],
+      "seoDescription": "どの石も、下の2つを足した数。空いた石をうめましょう。「かんたん」は4段、「ふつう」は5段、「むずかしい」は6段です。答えは1つだけなので、当てずっぽうはいりません。まわりの石と合わないと赤くなります。"
+    },
+    "es": {
+      "title": "Pirámide de números",
+      "seoTitle": "Pirámide de números: suma, resta y completa los ladrillos",
+      "index": true,
+      "tagline": "Cada ladrillo es la suma de los dos de abajo. Halla los que faltan.",
+      "description": "Un muro donde cada ladrillo descansa sobre otros dos y muestra su suma. Algunos están vacíos. Hacia arriba se suma, hacia abajo se resta, y a veces hace falta una pequeña ecuación.",
+      "howTo": [
+        "Toca un ladrillo vacío.",
+        "Escribe su número con el teclado de la pantalla o el tuyo.",
+        "Completa bien todos los ladrillos para terminar el muro."
+      ],
+      "facts": [
+        "El muro tiene cuatro filas en fácil, cinco en medio y seis en difícil.",
+        "Hay una sola solución, así que nunca hay que adivinar.",
+        "En medio y difícil solo se dan los ladrillos necesarios.",
+        "Un ladrillo se pone rojo cuando no encaja con sus vecinos."
+      ],
+      "tips": [
+        "¿Conoces dos vecinos? Súmalos para el de arriba.",
+        "¿Conoces el de arriba y uno de abajo? Resta para hallar el otro.",
+        "El ladrillo central de la fila de abajo cuenta doble dos filas más arriba."
+      ],
+      "stuck": [
+        {
+          "q": "No puedo sumar ni restar. ¿Y ahora?",
+          "a": "Mira tres ladrillos seguidos y el que está dos filas arriba: vale izquierda más derecha más dos veces el del medio."
+        },
+        {
+          "q": "El ladrillo se pone rojo mientras escribo.",
+          "a": "El color juzga lo que hay en ese momento. Se quita cuando el número está completo y es correcto."
+        }
+      ],
+      "shots": [
+        "Medio muro conocido: el resto sale sumando y restando."
+      ],
+      "aliases": [
+        "pirámide de sumas",
+        "muro de números",
+        "pirámide matemática"
+      ],
+      "seoDescription": "Cada ladrillo es la suma de los dos de abajo. Halla los que faltan. El muro tiene cuatro filas en fácil, cinco en medio y seis en difícil."
+    },
+    "pt": {
+      "title": "Pirâmide de números",
+      "seoTitle": "Pirâmide de números: some, subtraia e complete os tijolos",
+      "index": true,
+      "tagline": "Cada tijolo é a soma dos dois de baixo. Ache os que faltam.",
+      "description": "Um muro em que cada tijolo se apoia em outros dois e mostra a soma deles. Alguns estão vazios. Para cima se soma, para baixo se subtrai, e às vezes é preciso uma pequena equação.",
+      "howTo": [
+        "Toque em um tijolo vazio.",
+        "Digite o número no teclado da tela ou no seu.",
+        "Preencha todos os tijolos certos para terminar o muro."
+      ],
+      "facts": [
+        "O muro tem quatro fileiras no fácil, cinco no médio e seis no difícil.",
+        "Há uma só solução, então nunca é preciso chutar.",
+        "No médio e no difícil só aparecem os tijolos necessários.",
+        "Um tijolo fica vermelho quando não combina com os vizinhos."
+      ],
+      "tips": [
+        "Conhece dois vizinhos? Some-os para achar o de cima.",
+        "Conhece o de cima e um de baixo? Subtraia para achar o outro.",
+        "O tijolo do meio na fileira de baixo conta em dobro duas fileiras acima."
+      ],
+      "stuck": [
+        {
+          "q": "Não dá para somar nem subtrair. E agora?",
+          "a": "Olhe três tijolos seguidos e o que está duas fileiras acima: ele vale esquerda mais direita mais duas vezes o do meio."
+        },
+        {
+          "q": "O tijolo fica vermelho enquanto digito.",
+          "a": "A cor julga o que está ali no momento. Ela some quando o número está completo e certo."
+        }
+      ],
+      "shots": [
+        "Meio muro conhecido: o resto sai somando e subtraindo."
+      ],
+      "aliases": [
+        "pirâmide de somas",
+        "muro de números",
+        "pirâmide matemática"
+      ],
+      "seoDescription": "Cada tijolo é a soma dos dois de baixo. Ache os que faltam. O muro tem quatro fileiras no fácil, cinco no médio e seis no difícil."
+    }
+  }
+}

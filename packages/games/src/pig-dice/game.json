@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "dice",
+    "luck",
+    "versus-computer",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 182,
+  "color": "#5b2f46",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Race to 100",
+      "seoTitle": "Race to 100: Free Dice Game of Risk against the Computer",
+      "index": true,
+      "tagline": "Roll on or keep your points? A one takes everything of this turn.",
+      "description": "One die, one question: roll again or stop? Every number adds to your turn, but a one wipes it out. The first to reach 100 points wins against the computer.",
+      "howTo": [
+        "Press Roll, or the space bar, to throw the die.",
+        "Each number from 2 to 6 is added to the points of this turn.",
+        "Press Keep to add them to your score. Then the computer plays."
+      ],
+      "facts": [
+        "A one ends the turn at once, and its points are lost.",
+        "Points you have kept are safe for the rest of the game.",
+        "On easy the computer stops at 11 points, on medium at 20.",
+        "On hard it looks at the score and takes more risk when it is behind."
+      ],
+      "tips": [
+        "Stopping at 20 points or more is a strong simple rule.",
+        "If the computer is close to 100, stop being careful. Keeping few points no longer helps.",
+        "Well ahead, keep smaller amounts and let the computer take the risk."
+      ],
+      "stuck": [
+        {
+          "q": "Why 20 and not more?",
+          "a": "With 20 points in the turn, the loss by a one weighs as much as the average gain of one more roll."
+        },
+        {
+          "q": "Does the die remember what came before?",
+          "a": "No. A one comes with a chance of one in six on every roll, no matter how long it has not been seen."
+        }
+      ],
+      "shots": [
+        "The turn stands at 12 points: keep them or roll again?"
+      ],
+      "aliases": [
+        "dice race",
+        "push your luck dice",
+        "roll or hold"
+      ],
+      "seoDescription": "Roll on or keep your points? A one takes everything of this turn. A one ends the turn at once, and its points are lost."
+    },
+    "zh": {
+      "title": "骰子冲百分",
+      "seoTitle": "骰子冲百分：免费在线与电脑比胆量的掷骰子游戏",
+      "index": true,
+      "tagline": "继续掷还是收下分数？掷出一点，本轮全没了。",
+      "description": "一颗骰子，一个问题：再掷一次，还是停手？每次点数都加进本轮，可掷出一点就全部清零。先到 100 分的一方获胜。",
+      "howTo": [
+        "点“掷骰子”或按空格键。",
+        "掷出 2 到 6，点数加进本轮分数。",
+        "点“收下”，本轮分数存进总分，然后轮到电脑。"
+      ],
+      "facts": [
+        "掷出一点，本轮立即结束，本轮分数作废。",
+        "已经收下的分数不会再丢。",
+        "简单难度的电脑攒到 11 分就停，普通难度是 20 分。",
+        "困难难度的电脑会看比分，落后时更敢冒险。"
+      ],
+      "tips": [
+        "本轮攒到 20 分左右就收，是简单又有效的办法。",
+        "电脑快到 100 分时别再保守，收几分已经没有用了。",
+        "领先很多时，少量多次地收，让电脑去冒险。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么是 20 分？",
+          "a": "本轮有 20 分时，掷出一点的损失，正好和再掷一次的平均收益相当。"
+        },
+        {
+          "q": "很久没出一点，是不是快出了？",
+          "a": "不是。每次掷出一点的机会都是六分之一，和前面掷了什么无关。"
+        }
+      ],
+      "shots": [
+        "本轮已有 12 分：收下，还是再掷一次？"
+      ],
+      "aliases": [
+        "骰子抢分",
+        "骰子冒险",
+        "骰子对战"
+      ],
+      "seoDescription": "继续掷还是收下分数？掷出一点，本轮全没了。掷出一点，本轮立即结束，本轮分数作废。已经收下的分数不会再丢。简单难度的电脑攒到 11 分就停，普通难度是 20 分。困难难度的电脑会看比分，落后时更敢冒险。"
+    },
+    "ja": {
+      "title": "100点ダイス",
+      "seoTitle": "100点ダイス：無料でコンピューターと度胸をくらべるサイコロゲーム",
+      "index": true,
+      "tagline": "もう一度振る？ここで確定？1が出たら、この番の点は消えます。",
+      "description": "サイコロは1つ、問いも1つ。もう一度振るか、やめるか。出た目はこの番の点に加わりますが、1が出ると全部なくなります。先に100点に届いたほうが勝ちです。",
+      "howTo": [
+        "「振る」かスペースキーでサイコロを振ります。",
+        "2から6が出ると、この番の点に加わります。",
+        "「確定」を押すと合計に入り、コンピューターの番になります。"
+      ],
+      "facts": [
+        "1が出るとその場で番が終わり、この番の点はなくなります。",
+        "確定した点はもう減りません。",
+        "「かんたん」のコンピューターは11点、「ふつう」は20点で止まります。",
+        "「むずかしい」は点差を見て、負けているほど大胆になります。"
+      ],
+      "tips": [
+        "20点くらいで確定する。これだけでもかなり強い作戦です。",
+        "相手が100点に近いときは思い切って振り続けましょう。少しだけ確定しても間に合いません。",
+        "大きく勝っているときは少しずつ確定し、相手に無理をさせます。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜ20点なのですか？",
+          "a": "この番の点が20点のとき、1で失う点と、もう1回振って増える点の平均が同じになるからです。"
+        },
+        {
+          "q": "しばらく1が出ていないと、次は危ないですか？",
+          "a": "いいえ。1が出る確率は毎回6分の1で、それまでの目とは関係ありません。"
+        }
+      ],
+      "shots": [
+        "この番は12点。確定するか、もう一度振るか。"
+      ],
+      "aliases": [
+        "サイコロ 対戦",
+        "度胸ゲーム",
+        "サイコロ レース"
+      ],
+      "seoDescription": "もう一度振る？ここで確定？1が出たら、この番の点は消えます。1が出るとその場で番が終わり、この番の点はなくなります。確定した点はもう減りません。「かんたん」のコンピューターは11点、「ふつう」は20点で止まります。"
+    },
+    "es": {
+      "title": "Carrera a 100",
+      "seoTitle": "Carrera a 100: dados y riesgo contra la computadora, gratis",
+      "index": true,
+      "tagline": "¿Tiras otra vez o guardas? Un uno se lleva todo el turno.",
+      "description": "Un dado y una sola pregunta: ¿sigues o paras? Cada número suma a tu turno, pero un uno lo borra todo. Gana quien llegue primero a 100 puntos.",
+      "howTo": [
+        "Pulsa Tirar o la barra espaciadora para lanzar el dado.",
+        "Cada número del 2 al 6 se suma a los puntos del turno.",
+        "Pulsa Guardar para pasarlos a tu total. Después juega la computadora."
+      ],
+      "facts": [
+        "Un uno termina el turno al instante y sus puntos se pierden.",
+        "Los puntos guardados ya no se pierden.",
+        "En fácil la computadora para con 11 puntos; en medio, con 20.",
+        "En difícil mira el marcador y arriesga más cuando va perdiendo."
+      ],
+      "tips": [
+        "Parar con unos 20 puntos es una regla simple y fuerte.",
+        "Si la computadora está cerca de 100, deja la prudencia. Guardar poco ya no sirve.",
+        "Con mucha ventaja, guarda de a poco y deja que ella arriesgue."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué 20 y no más?",
+          "a": "Con 20 puntos en el turno, lo que quita un uno pesa igual que lo que da en promedio otra tirada."
+        },
+        {
+          "q": "Si hace rato que no sale un uno, ¿está por salir?",
+          "a": "No. En cada tirada la probabilidad es una de seis, sin importar lo que salió antes."
+        }
+      ],
+      "shots": [
+        "El turno va en 12 puntos: ¿guardar o tirar otra vez?"
+      ],
+      "aliases": [
+        "dados contra la computadora",
+        "juego de riesgo con dados",
+        "llegar a 100"
+      ],
+      "seoDescription": "¿Tiras otra vez o guardas? Un uno se lleva todo el turno. Un uno termina el turno al instante y sus puntos se pierden. Los puntos guardados ya no se pierden."
+    },
+    "pt": {
+      "title": "Corrida até 100",
+      "seoTitle": "Corrida até 100: dados e risco contra o computador, grátis",
+      "index": true,
+      "tagline": "Rolar de novo ou guardar? Um 1 leva tudo desta vez.",
+      "description": "Um dado e uma só pergunta: continua ou para? Cada número soma na sua vez, mas um 1 apaga tudo. Vence quem chegar primeiro a 100 pontos.",
+      "howTo": [
+        "Clique em Rolar ou use a barra de espaço para lançar o dado.",
+        "Cada número de 2 a 6 entra nos pontos da vez.",
+        "Clique em Guardar para somá-los ao total. Depois joga o computador."
+      ],
+      "facts": [
+        "Um 1 encerra a vez na hora e os pontos dela se perdem.",
+        "Pontos guardados não se perdem mais.",
+        "No fácil o computador para com 11 pontos; no médio, com 20.",
+        "No difícil ele olha o placar e arrisca mais quando está atrás."
+      ],
+      "tips": [
+        "Parar com uns 20 pontos é uma regra simples e forte.",
+        "Se o computador está perto de 100, esqueça a cautela. Guardar pouco já não adianta.",
+        "Com boa vantagem, guarde aos poucos e deixe que ele arrisque."
+      ],
+      "stuck": [
+        {
+          "q": "Por que 20 e não mais?",
+          "a": "Com 20 pontos na vez, o que um 1 tira pesa o mesmo que outra rolagem dá em média."
+        },
+        {
+          "q": "Se faz tempo que não sai 1, ele está para sair?",
+          "a": "Não. Em cada rolagem a chance é de uma em seis, não importa o que saiu antes."
+        }
+      ],
+      "shots": [
+        "A vez está em 12 pontos: guardar ou rolar de novo?"
+      ],
+      "aliases": [
+        "dados contra o computador",
+        "jogo de risco com dados",
+        "chegar a 100"
+      ],
+      "seoDescription": "Rolar de novo ou guardar? Um 1 leva tudo desta vez. Um 1 encerra a vez na hora e os pontos dela se perdem. Pontos guardados não se perdem mais."
+    }
+  }
+}

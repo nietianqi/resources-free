@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "attention",
+    "quick",
+    "casual",
+    "endless"
+  ],
+  "added": "2026-12-29",
+  "rank": 201,
+  "color": "#3a3a44",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Odd Shade Out",
+      "seoTitle": "Odd Shade Out: Free Color Vision Game, Spot the Different Tile",
+      "index": true,
+      "tagline": "One tile has a slightly different shade. Tap it before time runs out.",
+      "description": "A field of equal tiles, except for one that is a little lighter or darker. At first you see it at once. With every hit the field grows and the difference shrinks.",
+      "howTo": [
+        "Look over the whole field.",
+        "Tap the tile with the other shade.",
+        "Be quick: each field gives you 15 seconds."
+      ],
+      "facts": [
+        "You start with four tiles and end with 49.",
+        "A wrong tile or a finished clock costs one of three hearts.",
+        "The odd tile can be lighter or darker than the others.",
+        "Every field has a new color, and only the brightness differs."
+      ],
+      "tips": [
+        "Do not search tile by tile. Look at the middle and wait for something to stand out.",
+        "Turn up the brightness of your screen if the late fields look all the same.",
+        "Blink or look away for a moment. A rested eye sees small differences better."
+      ],
+      "stuck": [
+        {
+          "q": "I cannot see any difference. Is there one?",
+          "a": "Always. On late fields it is only a few percent of brightness. Tilting a phone or laptop screen a little can help."
+        },
+        {
+          "q": "Can I play with weak color vision?",
+          "a": "Often yes, because the tiles differ in brightness and not in color. Some colors may still be harder than others."
+        }
+      ],
+      "shots": [
+        "49 tiles, and exactly one of them is not like the others."
+      ],
+      "aliases": [
+        "odd color out",
+        "spot the difference color",
+        "color vision test game"
+      ],
+      "seoDescription": "One tile has a slightly different shade. Tap it before time runs out. You start with four tiles and end with 49."
+    },
+    "zh": {
+      "title": "找不同色块",
+      "seoTitle": "找不同色块：免费在线玩考眼力的颜色游戏",
+      "index": true,
+      "tagline": "有一块颜色略深或略浅，限时把它找出来。",
+      "description": "一整片颜色相同的方块，只有一块稍亮或稍暗。刚开始一眼就能看见，每找到一次，方块就更多，差别也更小。",
+      "howTo": [
+        "把整片方块看一遍。",
+        "点颜色不一样的那一块。",
+        "动作要快，每一片只有 15 秒。"
+      ],
+      "facts": [
+        "从 4 块开始，最多到 49 块。",
+        "点错或时间用完，三颗心就少一颗。",
+        "不同的那块可能更亮，也可能更暗。",
+        "每一片都换一种颜色，差别只在明暗。"
+      ],
+      "tips": [
+        "别一块一块找，盯住中间，等它自己跳出来。",
+        "后面看着都一样时，把屏幕调亮一些。",
+        "眨眨眼，或者看一下远处，眼睛休息后更容易分辨。"
+      ],
+      "stuck": [
+        {
+          "q": "我看不出差别，真的有吗？",
+          "a": "一定有。后面的差别只有百分之几的亮度，把手机或笔记本屏幕稍微倾斜，有时会更明显。"
+        },
+        {
+          "q": "色弱能玩吗？",
+          "a": "多半可以，因为差的是明暗，不是颜色。不过有些颜色可能会难一点。"
+        }
+      ],
+      "shots": [
+        "49 个方块里，正好有一个和别的不一样。"
+      ],
+      "aliases": [
+        "色差游戏",
+        "考眼力",
+        "找不同颜色"
+      ],
+      "seoDescription": "有一块颜色略深或略浅，限时把它找出来。从 4 块开始，最多到 49 块。点错或时间用完，三颗心就少一颗。不同的那块可能更亮，也可能更暗。每一片都换一种颜色，差别只在明暗。"
+    },
+    "ja": {
+      "title": "ちがう色はどれ？",
+      "seoTitle": "ちがう色はどれ？：無料で遊べる色の見分けゲーム",
+      "index": true,
+      "tagline": "1枚だけ色の明るさがちがいます。時間内にタップしましょう。",
+      "description": "同じ色のタイルの中に、少しだけ明るいか暗い1枚があります。はじめはすぐわかりますが、見つけるたびにタイルが増え、差は小さくなっていきます。",
+      "howTo": [
+        "全体を見渡します。",
+        "明るさのちがう1枚をタップします。",
+        "1つの盤の制限時間は15秒です。"
+      ],
+      "facts": [
+        "4枚から始まり、最後は49枚になります。",
+        "まちがいと時間切れで、3つのハートが1つ減ります。",
+        "ちがう1枚は、明るいことも暗いこともあります。",
+        "盤ごとに色が変わります。ちがうのは明るさだけです。"
+      ],
+      "tips": [
+        "1枚ずつさがさず、真ん中を見て、浮き出てくるのを待ちましょう。",
+        "後半が全部同じに見えたら、画面を明るくしてみます。",
+        "まばたきをしたり、少し目をそらしたりすると、小さな差が見えやすくなります。"
+      ],
+      "stuck": [
+        {
+          "q": "差がまったく見えません。本当にありますか？",
+          "a": "必ずあります。後半は明るさが数パーセントちがうだけです。画面を少し傾けると見やすくなることがあります。"
+        },
+        {
+          "q": "色の見分けが苦手でも遊べますか？",
+          "a": "多くの場合遊べます。ちがうのは色ではなく明るさだからです。ただし、色によっては難しいかもしれません。"
+        }
+      ],
+      "shots": [
+        "49枚のうち、1枚だけがほかとちがいます。"
+      ],
+      "aliases": [
+        "色彩 テスト",
+        "色の間違い探し",
+        "色覚 ゲーム"
+      ],
+      "seoDescription": "1枚だけ色の明るさがちがいます。時間内にタップしましょう。4枚から始まり、最後は49枚になります。まちがいと時間切れで、3つのハートが1つ減ります。ちがう1枚は、明るいことも暗いこともあります。"
+    },
+    "es": {
+      "title": "El tono distinto",
+      "seoTitle": "El tono distinto: encuentra el color diferente, juego gratis",
+      "index": true,
+      "tagline": "Una casilla tiene un tono apenas distinto. Tócala a tiempo.",
+      "description": "Un campo de casillas iguales, salvo una un poco más clara u oscura. Al principio se ve enseguida. Con cada acierto el campo crece y la diferencia se achica.",
+      "howTo": [
+        "Mira todo el campo.",
+        "Toca la casilla de tono distinto.",
+        "Date prisa: cada campo dura 15 segundos."
+      ],
+      "facts": [
+        "Empiezas con cuatro casillas y terminas con 49.",
+        "Una casilla errada o el tiempo agotado cuesta uno de tres corazones.",
+        "La distinta puede ser más clara o más oscura.",
+        "Cada campo trae un color nuevo, y solo cambia el brillo."
+      ],
+      "tips": [
+        "No busques una por una. Mira el centro y espera a que algo resalte.",
+        "Sube el brillo de la pantalla si al final todo parece igual.",
+        "Parpadea o aparta la vista un momento. El ojo descansado distingue mejor."
+      ],
+      "stuck": [
+        {
+          "q": "No veo ninguna diferencia. ¿La hay?",
+          "a": "Siempre. Al final es de unos pocos puntos de brillo. Inclinar un poco la pantalla puede ayudar."
+        },
+        {
+          "q": "¿Puedo jugar si distingo mal los colores?",
+          "a": "A menudo sí, porque cambia el brillo y no el color. Aun así, algunos tonos pueden costar más."
+        }
+      ],
+      "shots": [
+        "49 casillas, y solo una no es como las demás."
+      ],
+      "aliases": [
+        "color diferente",
+        "prueba de vista",
+        "encuentra el tono"
+      ],
+      "seoDescription": "Una casilla tiene un tono apenas distinto. Tócala a tiempo. Empiezas con cuatro casillas y terminas con 49. La distinta puede ser más clara o más oscura."
+    },
+    "pt": {
+      "title": "O tom diferente",
+      "seoTitle": "O tom diferente: ache a cor que destoa, jogo grátis",
+      "index": true,
+      "tagline": "Uma peça tem um tom quase igual. Toque nela a tempo.",
+      "description": "Um campo de peças iguais, menos uma, um pouco mais clara ou escura. No começo se vê na hora. A cada acerto o campo cresce e a diferença diminui.",
+      "howTo": [
+        "Olhe o campo todo.",
+        "Toque na peça de tom diferente.",
+        "Seja rápido: cada campo dura 15 segundos."
+      ],
+      "facts": [
+        "Você começa com quatro peças e termina com 49.",
+        "Peça errada ou tempo esgotado custa um de três corações.",
+        "A diferente pode ser mais clara ou mais escura.",
+        "Cada campo traz uma cor nova, e só o brilho muda."
+      ],
+      "tips": [
+        "Não procure uma por uma. Olhe o centro e espere algo se destacar.",
+        "Aumente o brilho da tela se no fim tudo parecer igual.",
+        "Pisque ou desvie o olhar um momento. O olho descansado distingue melhor."
+      ],
+      "stuck": [
+        {
+          "q": "Não vejo diferença nenhuma. Ela existe?",
+          "a": "Sempre. No fim são só alguns pontos de brilho. Inclinar um pouco a tela pode ajudar."
+        },
+        {
+          "q": "Posso jogar se distingo mal as cores?",
+          "a": "Muitas vezes sim, porque muda o brilho e não a cor. Mesmo assim, alguns tons podem ser mais difíceis."
+        }
+      ],
+      "shots": [
+        "49 peças, e só uma não é como as outras."
+      ],
+      "aliases": [
+        "cor diferente",
+        "teste de visão",
+        "ache o tom"
+      ],
+      "seoDescription": "Uma peça tem um tom quase igual. Toque nela a tempo. Você começa com quatro peças e termina com 49. Peça errada ou tempo esgotado custa um de três corações."
+    }
+  }
+}

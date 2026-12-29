@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "attention",
+    "quick",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 198,
+  "color": "#1d4a52",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Number Hunt",
+      "seoTitle": "Number Hunt: Free Speed Game, Tap the Numbers in Order",
+      "index": true,
+      "tagline": "Find 1, 2, 3 and so on as fast as you can in a mixed grid.",
+      "description": "All numbers are there, just not where you expect them. Tap them one after another from 1 to the last. The grid is known from reading and attention training, because it teaches the eyes to look wide.",
+      "howTo": [
+        "Press Play. The clock starts at once.",
+        "Tap 1, then 2, then 3 and so on.",
+        "The number you need stands above the grid."
+      ],
+      "facts": [
+        "Easy has 16 numbers, medium 25 and hard 36.",
+        "A wrong tap costs no extra time, but it is counted.",
+        "Found numbers turn grey and stay in the grid.",
+        "The numbers have different colors and shapes, which have no meaning."
+      ],
+      "tips": [
+        "Keep your eyes near the middle and look for shapes at the edge.",
+        "While you tap one number, already look for the next.",
+        "Do not read row by row. It takes longer than one calm look over everything."
+      ],
+      "stuck": [
+        {
+          "q": "What is a good time?",
+          "a": "For 25 numbers, many people need 30 to 50 seconds at first. Under 25 seconds is fast."
+        },
+        {
+          "q": "Why are some numbers bold and others slanted?",
+          "a": "To make the picture less even. It stops you from remembering only the look of the last grid."
+        }
+      ],
+      "shots": [
+        "The number 11 is wanted. The grey ones have already been found."
+      ],
+      "aliases": [
+        "number grid speed",
+        "find numbers in order",
+        "attention training game"
+      ],
+      "seoDescription": "Find 1, 2, 3 and so on as fast as you can in a mixed grid. Easy has 16 numbers, medium 25 and hard 36. A wrong tap costs no extra time, but it is counted."
+    },
+    "zh": {
+      "title": "顺序找数字",
+      "seoTitle": "顺序找数字：免费在线玩舒尔特方格式的专注力训练",
+      "index": true,
+      "tagline": "在打乱的方格里，从 1 开始按顺序越快点完越好。",
+      "description": "数字都在，只是不在你以为的地方。从 1 开始，一个接一个点到最后。这种方格常用来练阅读和专注力，因为它让眼睛学会看得更宽。",
+      "howTo": [
+        "点“开始”，计时马上开始。",
+        "依次点 1、2、3，一直点到最后。",
+        "现在要找的数字写在方格上方。"
+      ],
+      "facts": [
+        "简单难度 16 个数，普通 25 个，困难 36 个。",
+        "点错不加时间，但会记下次数。",
+        "找到的数字变灰，仍留在原处。",
+        "数字的颜色和粗细各不相同，没有特别含义。"
+      ],
+      "tips": [
+        "目光停在中间附近，用余光找四周的数字。",
+        "点着这个数时，就开始找下一个。",
+        "别一行一行地读，平静地看一眼整体会更快。"
+      ],
+      "stuck": [
+        {
+          "q": "多少秒算不错？",
+          "a": "25 个数字，刚开始常要 30 到 50 秒，能进 25 秒就很快了。"
+        },
+        {
+          "q": "为什么有的数字粗，有的是斜的？",
+          "a": "让画面不那么整齐，这样你就不能只凭上一局的印象去找。"
+        }
+      ],
+      "shots": [
+        "正在找 11，灰色的数字已经找到了。"
+      ],
+      "aliases": [
+        "舒尔特方格",
+        "专注力训练",
+        "找数字"
+      ],
+      "seoDescription": "在打乱的方格里，从 1 开始按顺序越快点完越好。简单难度 16 个数，普通 25 个，困难 36 个。点错不加时间，但会记下次数。找到的数字变灰，仍留在原处。数字的颜色和粗细各不相同，没有特别含义。"
+    },
+    "ja": {
+      "title": "順番に数字さがし",
+      "seoTitle": "順番に数字さがし：無料で遊べる集中力トレーニング",
+      "index": true,
+      "tagline": "ばらばらの数字を1から順に、できるだけ速くタップします。",
+      "description": "数字は全部そろっていますが、思った場所にはありません。1から最後まで順にタップしましょう。視野を広く使う練習になるので、速読や集中力のトレーニングでも知られています。",
+      "howTo": [
+        "「スタート」を押すと、すぐに時間が動きます。",
+        "1、2、3と順番にタップします。",
+        "次にさがす数は、上に大きく出ています。"
+      ],
+      "facts": [
+        "「かんたん」は16、「ふつう」は25、「むずかしい」は36の数字です。",
+        "まちがえても時間は増えませんが、回数が数えられます。",
+        "見つけた数字は灰色になり、その場に残ります。",
+        "数字の色や太さがちがうことに意味はありません。"
+      ],
+      "tips": [
+        "目を真ん中あたりに置き、まわりをぼんやり見渡しましょう。",
+        "1つタップしながら、もう次をさがします。",
+        "1行ずつ読むより、全体を落ち着いて一度に見るほうが速いです。"
+      ],
+      "stuck": [
+        {
+          "q": "どのくらいの時間なら速いですか？",
+          "a": "25個なら、はじめは30秒から50秒ほどです。25秒を切ればかなり速いです。"
+        },
+        {
+          "q": "太い数字やななめの数字があるのはなぜですか？",
+          "a": "見た目をばらばらにして、前の盤の印象だけでは見つけられないようにしています。"
+        }
+      ],
+      "shots": [
+        "今さがしているのは11。灰色の数字はもう見つけたものです。"
+      ],
+      "aliases": [
+        "数字 タッチ",
+        "集中力 ゲーム",
+        "数字を順番に"
+      ],
+      "seoDescription": "ばらばらの数字を1から順に、できるだけ速くタップします。「かんたん」は16、「ふつう」は25、「むずかしい」は36の数字です。まちがえても時間は増えませんが、回数が数えられます。"
+    },
+    "es": {
+      "title": "Caza de números",
+      "seoTitle": "Caza de números: toca los números en orden, juego gratis",
+      "index": true,
+      "tagline": "Encuentra 1, 2, 3 y los demás lo más rápido que puedas.",
+      "description": "Están todos, solo que no donde los esperas. Tócalos uno tras otro, desde el 1 hasta el último. Esta cuadrícula se usa para entrenar lectura y atención, porque acostumbra la vista a mirar amplio.",
+      "howTo": [
+        "Pulsa Jugar. El reloj arranca enseguida.",
+        "Toca el 1, luego el 2, el 3 y así hasta el final.",
+        "El número que buscas está arriba de la cuadrícula."
+      ],
+      "facts": [
+        "Fácil tiene 16 números, medio 25 y difícil 36.",
+        "Un toque equivocado no suma tiempo, pero se cuenta.",
+        "Los números encontrados se ponen grises y se quedan ahí.",
+        "Los colores y grosores son distintos y no significan nada."
+      ],
+      "tips": [
+        "Deja la vista cerca del centro y busca formas en los bordes.",
+        "Mientras tocas un número, ya busca el siguiente.",
+        "No leas fila por fila. Una mirada tranquila al conjunto es más rápida."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuál es un buen tiempo?",
+          "a": "Con 25 números, al principio es normal tardar de 30 a 50 segundos. Menos de 25 es rápido."
+        },
+        {
+          "q": "¿Por qué hay números gruesos y otros inclinados?",
+          "a": "Para que el dibujo sea menos parejo. Así no sirve recordar solo cómo se veía la partida anterior."
+        }
+      ],
+      "shots": [
+        "Se busca el 11. Los grises ya fueron encontrados."
+      ],
+      "aliases": [
+        "números en orden",
+        "juego de atención",
+        "buscar números"
+      ],
+      "seoDescription": "Encuentra 1, 2, 3 y los demás lo más rápido que puedas. Fácil tiene 16 números, medio 25 y difícil 36. Un toque equivocado no suma tiempo, pero se cuenta."
+    },
+    "pt": {
+      "title": "Caça aos números",
+      "seoTitle": "Caça aos números: toque nos números em ordem, jogo grátis",
+      "index": true,
+      "tagline": "Ache 1, 2, 3 e os outros o mais rápido que puder.",
+      "description": "Estão todos ali, só que não onde você espera. Toque neles um após o outro, do 1 até o último. Esta grade é usada para treinar leitura e atenção, porque acostuma os olhos a ver mais amplo.",
+      "howTo": [
+        "Clique em Jogar. O relógio começa na hora.",
+        "Toque no 1, depois no 2, no 3 e assim até o fim.",
+        "O número procurado está acima da grade."
+      ],
+      "facts": [
+        "O fácil tem 16 números, o médio 25 e o difícil 36.",
+        "Um toque errado não soma tempo, mas é contado.",
+        "Os números achados ficam cinza e continuam no lugar.",
+        "Cores e espessuras são diferentes e não significam nada."
+      ],
+      "tips": [
+        "Deixe os olhos perto do centro e procure formas nas bordas.",
+        "Enquanto toca em um número, já procure o próximo.",
+        "Não leia fileira por fileira. Um olhar calmo no todo é mais rápido."
+      ],
+      "stuck": [
+        {
+          "q": "Qual é um bom tempo?",
+          "a": "Com 25 números, no começo é normal levar de 30 a 50 segundos. Menos de 25 é rápido."
+        },
+        {
+          "q": "Por que há números grossos e outros inclinados?",
+          "a": "Para deixar a imagem menos uniforme. Assim não adianta lembrar só da cara da partida anterior."
+        }
+      ],
+      "shots": [
+        "Procura-se o 11. Os cinzas já foram achados."
+      ],
+      "aliases": [
+        "números em ordem",
+        "jogo de atenção",
+        "procurar números"
+      ],
+      "seoDescription": "Ache 1, 2, 3 e os outros o mais rápido que puder. O fácil tem 16 números, o médio 25 e o difícil 36. Um toque errado não soma tempo, mas é contado."
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "words",
+  "tags": [
+    "words",
+    "vocabulary",
+    "brain",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 189,
+  "color": "#33403a",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Five Letters",
+      "seoTitle": "Five Letters: Free Word Puzzle with Six Tries, Play Anytime",
+      "index": true,
+      "tagline": "Find the hidden word of five letters in six tries.",
+      "description": "Any five letters are allowed as a try. Colors then tell you which letters are in the word and which already stand in the right place. Play as many words as you like, not just one a day.",
+      "howTo": [
+        "Type five letters and press Check or Enter.",
+        "Green means right letter, right place. Yellow means right letter, wrong place.",
+        "Dark letters are not in the word. Find it within six tries."
+      ],
+      "facts": [
+        "There are more than 130 words to find, all in everyday use.",
+        "Your try does not have to be a real word, so you can test any letters.",
+        "Doubles are counted: a second E only lights up if the word has two.",
+        "The keyboard keeps the best color each letter has had."
+      ],
+      "tips": [
+        "Start with a word that has two or three vowels and an S, R or T.",
+        "Use the second try for five new letters instead of saving the green ones.",
+        "With one place open and many choices, put several of the missing letters into one try."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I type letters that make no word?",
+          "a": "A list of allowed words annoys more than it helps. Here you may test any letters you like."
+        },
+        {
+          "q": "What does my winning streak count?",
+          "a": "Every word you find in a row adds one. A word you do not find sets it back to zero."
+        }
+      ],
+      "shots": [
+        "The first try already shows which letters belong to the word."
+      ],
+      "aliases": [
+        "word puzzle five letters",
+        "guess the word in six tries",
+        "daily word game"
+      ],
+      "seoDescription": "Find the hidden word of five letters in six tries. There are more than 130 words to find, all in everyday use."
+    },
+    "zh": {
+      "title": "四字猜成语",
+      "seoTitle": "四字猜成语：免费在线玩六次机会猜出成语的游戏",
+      "index": true,
+      "tagline": "给你 21 个汉字，六次之内猜出藏着的成语。",
+      "description": "每次填四个字，颜色会告诉你哪些字用上了，哪些字的位置也对。没有一天一题的限制，想玩多少局都行。",
+      "howTo": [
+        "从下面选四个字，点“确定”。",
+        "绿色表示字和位置都对，黄色表示有这个字但位置不对。",
+        "深色的字不在成语里。六次之内猜出答案。"
+      ],
+      "facts": [
+        "题库有 78 个常见成语，每局给出 21 个候选汉字。",
+        "填的四个字不必是成语，可以随意试字。",
+        "同一个字出现两次时，只有答案里也有两个才会亮两次。",
+        "下方的字会保留它得到过的最好颜色。"
+      ],
+      "tips": [
+        "先扫一遍候选字，看能凑出哪几个成语。",
+        "第一次就填一个完整的成语，得到的信息最多。",
+        "想不出时，用四个没试过的字排除一批。"
+      ],
+      "stuck": [
+        {
+          "q": "填的不是成语也可以吗？",
+          "a": "可以。这里不检查你填的内容，方便你用来排除汉字。"
+        },
+        {
+          "q": "连胜怎么算？",
+          "a": "每猜出一个成语加一，六次没猜出就从零开始。"
+        }
+      ],
+      "shots": [
+        "第一次试填之后，已经看出哪些字属于答案。"
+      ],
+      "aliases": [
+        "猜成语",
+        "成语游戏",
+        "四字成语"
+      ],
+      "seoDescription": "给你 21 个汉字，六次之内猜出藏着的成语。题库有 78 个常见成语，每局给出 21 个候选汉字。填的四个字不必是成语，可以随意试字。同一个字出现两次时，只有答案里也有两个才会亮两次。下方的字会保留它得到过的最好颜色。"
+    },
+    "ja": {
+      "title": "5文字ことば当て",
+      "seoTitle": "5文字ことば当て：無料で何回でも遊べるひらがなパズル",
+      "index": true,
+      "tagline": "6回のうちに、かくれた5文字のことばを見つけます。",
+      "description": "ひらがな5文字を入れると、色でヒントが出ます。どの文字が入っているか、場所も合っているかがわかります。1日1問ではないので、何問でも遊べます。",
+      "howTo": [
+        "下の21文字から5文字を選んで「判定」を押します。",
+        "緑は文字も場所も正解、黄色は文字は合っていて場所がちがいます。",
+        "暗い文字は入っていません。6回以内に当てましょう。"
+      ],
+      "facts": [
+        "答えは「かたつむり」「なつやすみ」など、よく知られたことばです。",
+        "入れる5文字は、実際のことばでなくてもかまいません。",
+        "同じ文字が2回光るのは、答えにも2つあるときだけです。",
+        "キーの色は、それまでで一番よい結果を示します。"
+      ],
+      "tips": [
+        "最初にキーの21文字をながめて、作れそうなことばを探します。",
+        "1回目は本当のことばを入れると、手がかりが多くなります。",
+        "迷ったら、まだ使っていない文字を5つ入れて候補を減らします。"
+      ],
+      "stuck": [
+        {
+          "q": "意味のない文字の並びを入れてもいいのですか？",
+          "a": "はい。入れたことばの確認はしません。文字を調べるために自由に使えます。"
+        },
+        {
+          "q": "連勝はどう数えますか？",
+          "a": "1問当てるごとに1増え、6回で当てられないと0に戻ります。"
+        }
+      ],
+      "shots": [
+        "1回目の入力で、答えに入る文字がもうわかっています。"
+      ],
+      "aliases": [
+        "ひらがな 5文字",
+        "ことばパズル",
+        "単語当て"
+      ],
+      "seoDescription": "6回のうちに、かくれた5文字のことばを見つけます。答えは「かたつむり」「なつやすみ」など、よく知られたことばです。入れる5文字は、実際のことばでなくてもかまいません。同じ文字が2回光るのは、答えにも2つあるときだけです。"
+    },
+    "es": {
+      "title": "Cinco letras",
+      "seoTitle": "Cinco letras: juego de palabras gratis con seis intentos",
+      "index": true,
+      "tagline": "Encuentra la palabra escondida de cinco letras en seis intentos.",
+      "description": "Vale probar cualquier grupo de cinco letras. Los colores dicen cuáles están en la palabra y cuáles ya están en su lugar. Juega todas las palabras que quieras, no solo una al día.",
+      "howTo": [
+        "Escribe cinco letras y pulsa Probar o Enter.",
+        "Verde: letra y lugar correctos. Amarillo: la letra está, pero en otro lugar.",
+        "Las letras oscuras no están. Tienes seis intentos."
+      ],
+      "facts": [
+        "Hay más de 100 palabras, todas comunes y escritas sin tilde.",
+        "El intento no tiene que ser una palabra real: puedes probar cualquier letra.",
+        "Las letras dobles se cuentan: la segunda A solo se enciende si hay dos.",
+        "El teclado guarda el mejor color que tuvo cada letra."
+      ],
+      "tips": [
+        "Empieza con una palabra de tres vocales, como ABEJA o ARENA.",
+        "Usa el segundo intento para cinco letras nuevas en vez de repetir las verdes.",
+        "Si falta un lugar y hay muchas opciones, prueba varias letras juntas en un intento."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo escribir letras que no forman una palabra?",
+          "a": "Sí. Aquí no se revisa el intento, así puedes probar las letras que quieras."
+        },
+        {
+          "q": "¿Qué cuenta la racha?",
+          "a": "Cada palabra encontrada suma uno. Si no la encuentras en seis intentos, vuelve a cero."
+        }
+      ],
+      "shots": [
+        "El primer intento ya muestra qué letras pertenecen a la palabra."
+      ],
+      "aliases": [
+        "palabra de cinco letras",
+        "adivinar palabra en seis intentos",
+        "juego de letras"
+      ],
+      "seoDescription": "Encuentra la palabra escondida de cinco letras en seis intentos. Hay más de 100 palabras, todas comunes y escritas sin tilde."
+    },
+    "pt": {
+      "title": "Cinco letras",
+      "seoTitle": "Cinco letras: jogo de palavras grátis com seis tentativas",
+      "index": true,
+      "tagline": "Ache a palavra escondida de cinco letras em seis tentativas.",
+      "description": "Vale tentar qualquer grupo de cinco letras. As cores dizem quais estão na palavra e quais já estão no lugar. Jogue quantas palavras quiser, não só uma por dia.",
+      "howTo": [
+        "Digite cinco letras e clique em Testar ou Enter.",
+        "Verde: letra e lugar certos. Amarelo: a letra existe, mas em outro lugar.",
+        "Letras escuras não estão na palavra. São seis tentativas."
+      ],
+      "facts": [
+        "Há mais de 100 palavras, todas comuns e escritas sem acento.",
+        "A tentativa não precisa ser uma palavra real: dá para testar qualquer letra.",
+        "Letras duplas são contadas: o segundo A só acende se houver dois.",
+        "O teclado guarda a melhor cor que cada letra teve."
+      ],
+      "tips": [
+        "Comece com uma palavra de três vogais, como AREIA ou ALUNO.",
+        "Use a segunda tentativa para cinco letras novas em vez de repetir as verdes.",
+        "Se falta um lugar e há muitas opções, teste várias letras em uma só tentativa."
+      ],
+      "stuck": [
+        {
+          "q": "Posso digitar letras que não formam palavra?",
+          "a": "Sim. A tentativa não é conferida, assim você testa as letras que quiser."
+        },
+        {
+          "q": "O que a sequência conta?",
+          "a": "Cada palavra achada soma um. Se não achar em seis tentativas, volta a zero."
+        }
+      ],
+      "shots": [
+        "A primeira tentativa já mostra quais letras pertencem à palavra."
+      ],
+      "aliases": [
+        "palavra de cinco letras",
+        "adivinhar palavra em seis tentativas",
+        "jogo de letras"
+      ],
+      "seoDescription": "Ache a palavra escondida de cinco letras em seis tentativas. Há mais de 100 palavras, todas comuns e escritas sem acento."
+    }
+  }
+}

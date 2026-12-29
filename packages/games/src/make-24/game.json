@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "math",
+    "brain",
+    "quick"
+  ],
+  "added": "2026-12-29",
+  "rank": 192,
+  "color": "#2a3a66",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Make 24",
+      "seoTitle": "Make 24: Free Online Math Card Game with Four Numbers",
+      "index": true,
+      "tagline": "Use four numbers and + − × ÷ to reach exactly 24.",
+      "description": "Four numbers lie on the table. Join two of them with a sign, then the result with the next, until one number is left. It must be 24. You have three minutes for as many sets as possible.",
+      "howTo": [
+        "Tap a number, then a sign, then the second number.",
+        "The result takes the place of the second number. Go on until one is left.",
+        "Use all four numbers exactly once."
+      ],
+      "facts": [
+        "Every set can be solved, and there is often more than one way.",
+        "Easy has numbers up to 9 and never needs a division. Hard goes up to 13.",
+        "Results between may be negative or fractions, such as 8/3.",
+        "Undo takes back a step. Skip shows one solution and deals new numbers."
+      ],
+      "tips": [
+        "Look for 3 × 8, 4 × 6 and 2 × 12 first. Most solutions end with one of them.",
+        "With a 1 in the set you can multiply or divide by it and change nothing.",
+        "If products fail, try to reach a sum such as 18 + 6 or 20 + 4."
+      ],
+      "stuck": [
+        {
+          "q": "The last number is not 24. What now?",
+          "a": "Press Undo to go back a step, or several times to begin again. No time is taken away."
+        },
+        {
+          "q": "Do I need fractions?",
+          "a": "On easy never. On medium and hard a few sets work only with them, such as 3, 3, 8, 8."
+        }
+      ],
+      "shots": [
+        "The first two numbers are joined. Two numbers are still waiting."
+      ],
+      "aliases": [
+        "24 game",
+        "math cards",
+        "four numbers puzzle"
+      ],
+      "seoDescription": "Use four numbers and + − × ÷ to reach exactly 24. Every set can be solved, and there is often more than one way."
+    },
+    "zh": {
+      "title": "算 24 点",
+      "seoTitle": "算 24 点：免费在线玩四个数加减乘除凑二十四",
+      "index": true,
+      "tagline": "四个数，加减乘除，正好算出 24。",
+      "description": "桌上有四个数。选两个数和一个符号算出结果，再和下一个数继续算，直到剩下一个数，它必须是 24。三分钟内，看你能算出多少组。",
+      "howTo": [
+        "先点一个数，再点符号，再点另一个数。",
+        "结果会放在第二个数的位置上，接着算到只剩一个数。",
+        "四个数都要用上，而且只能用一次。"
+      ],
+      "facts": [
+        "每一组都一定有解，常常不止一种算法。",
+        "简单难度最大到 9，不需要除法；困难难度最大到 13。",
+        "中间结果可以是负数或分数，例如 8/3。",
+        "“撤销”退回一步，“看答案并跳过”显示一种算法并换一组。"
+      ],
+      "tips": [
+        "先想 3×8、4×6 和 2×12，多数题最后都落在这几个式子上。",
+        "有 1 的时候，乘或除以 1 不改变结果，可以把它用掉。",
+        "乘法凑不出时，试试 18+6、20+4 这样的加法。"
+      ],
+      "stuck": [
+        {
+          "q": "最后剩下的不是 24 怎么办？",
+          "a": "点“撤销”退回一步，或者多点几次从头再来，不会扣时间。"
+        },
+        {
+          "q": "一定要用分数吗？",
+          "a": "简单难度不用。普通和困难里有少数题只能靠分数，例如 3、3、8、8。"
+        }
+      ],
+      "shots": [
+        "前两个数已经合成一个，还剩两个数。"
+      ],
+      "aliases": [
+        "24点",
+        "二十四点",
+        "数学扑克"
+      ],
+      "seoDescription": "四个数，加减乘除，正好算出 24。每一组都一定有解，常常不止一种算法。简单难度最大到 9，不需要除法；困难难度最大到 13。中间结果可以是负数或分数，例如 8/3。“撤销”退回一步，“看答案并跳过”显示一种算法并换一组。"
+    },
+    "ja": {
+      "title": "メイク24",
+      "seoTitle": "メイク24：無料で遊べる4つの数の計算パズル",
+      "index": true,
+      "tagline": "4つの数と + − × ÷ で、ぴったり24を作ります。",
+      "description": "4つの数がならんでいます。2つを選んで計算し、その答えと次の数をまた計算します。最後に残った数が24なら成功です。3分間でいくつ作れるでしょうか。",
+      "howTo": [
+        "数、記号、もう1つの数の順にタップします。",
+        "答えは2つ目の数の場所に入ります。1つになるまで続けます。",
+        "4つの数を全部、1回ずつ使います。"
+      ],
+      "facts": [
+        "どの問題にも必ず解き方があります。いくつもあることも多いです。",
+        "「かんたん」は9までで、割り算はいりません。「むずかしい」は13まで出ます。",
+        "途中の答えは、マイナスや 8/3 のような分数でもかまいません。",
+        "「戻す」で1手戻り、「答えを見て次へ」で解き方の例が出ます。"
+      ],
+      "tips": [
+        "まず 3×8、4×6、2×12 を思い浮かべましょう。多くの問題はこの形で終わります。",
+        "1があれば、かけても割っても変わらないので、余った数の片づけに使えます。",
+        "かけ算でだめなら、18+6 や 20+4 のような足し算を試します。"
+      ],
+      "stuck": [
+        {
+          "q": "最後の数が24になりませんでした。",
+          "a": "「戻す」で前の形に戻れます。何度か押せば最初からやり直せます。時間は減りません。"
+        },
+        {
+          "q": "分数は必要ですか？",
+          "a": "「かんたん」ではいりません。「ふつう」と「むずかしい」には、3、3、8、8のように分数でしか解けない問題も少しあります。"
+        }
+      ],
+      "shots": [
+        "2つの数がまとまり、残りはあと2つです。"
+      ],
+      "aliases": [
+        "24ゲーム",
+        "計算パズル",
+        "四則演算 ゲーム"
+      ],
+      "seoDescription": "4つの数と + − × ÷ で、ぴったり24を作ります。どの問題にも必ず解き方があります。いくつもあることも多いです。「かんたん」は9までで、割り算はいりません。「むずかしい」は13まで出ます。"
+    },
+    "es": {
+      "title": "Llega a 24",
+      "seoTitle": "Llega a 24: juego de cálculo gratis con cuatro números",
+      "index": true,
+      "tagline": "Usa cuatro números y + − × ÷ para obtener exactamente 24.",
+      "description": "Hay cuatro números en la mesa. Une dos con un signo, luego el resultado con el siguiente, hasta que quede uno solo. Debe ser 24. Tienes tres minutos para resolver todas las series que puedas.",
+      "howTo": [
+        "Toca un número, un signo y el segundo número.",
+        "El resultado ocupa el lugar del segundo. Sigue hasta que quede uno.",
+        "Usa los cuatro números una sola vez cada uno."
+      ],
+      "facts": [
+        "Toda serie tiene solución, y a menudo más de una.",
+        "En fácil los números llegan a 9 y no hace falta dividir. En difícil llegan a 13.",
+        "Los resultados intermedios pueden ser negativos o fracciones, como 8/3.",
+        "Deshacer quita un paso. Ver y saltar muestra una solución y da otra serie."
+      ],
+      "tips": [
+        "Busca primero 3 × 8, 4 × 6 y 2 × 12. Casi todo termina en uno de ellos.",
+        "Con un 1 puedes multiplicar o dividir sin cambiar nada.",
+        "Si no sale con productos, prueba sumas como 18 + 6 o 20 + 4."
+      ],
+      "stuck": [
+        {
+          "q": "El último número no es 24. ¿Qué hago?",
+          "a": "Pulsa Deshacer para volver un paso, o varias veces para empezar de nuevo. No se pierde tiempo extra."
+        },
+        {
+          "q": "¿Hacen falta fracciones?",
+          "a": "En fácil nunca. En los otros niveles unas pocas series solo salen con ellas, como 3, 3, 8, 8."
+        }
+      ],
+      "shots": [
+        "Los dos primeros números ya están unidos. Quedan otros dos."
+      ],
+      "aliases": [
+        "juego del 24",
+        "cálculo mental",
+        "cuatro números"
+      ],
+      "seoDescription": "Usa cuatro números y + − × ÷ para obtener exactamente 24. Toda serie tiene solución, y a menudo más de una."
+    },
+    "pt": {
+      "title": "Chegue a 24",
+      "seoTitle": "Chegue a 24: jogo de cálculo grátis com quatro números",
+      "index": true,
+      "tagline": "Use quatro números e + − × ÷ para obter exatamente 24.",
+      "description": "Há quatro números na mesa. Junte dois com um sinal, depois o resultado com o próximo, até restar um só. Ele deve ser 24. Você tem três minutos para resolver quantas séries puder.",
+      "howTo": [
+        "Toque em um número, um sinal e o segundo número.",
+        "O resultado ocupa o lugar do segundo. Continue até restar um.",
+        "Use os quatro números uma única vez cada um."
+      ],
+      "facts": [
+        "Toda série tem solução, e muitas vezes mais de uma.",
+        "No fácil os números vão até 9 e não é preciso dividir. No difícil vão até 13.",
+        "Resultados no meio do caminho podem ser negativos ou frações, como 8/3.",
+        "Desfazer tira um passo. Ver e pular mostra uma solução e traz outra série."
+      ],
+      "tips": [
+        "Procure primeiro 3 × 8, 4 × 6 e 2 × 12. Quase tudo termina em um deles.",
+        "Com um 1 dá para multiplicar ou dividir sem mudar nada.",
+        "Se não sair com produtos, tente somas como 18 + 6 ou 20 + 4."
+      ],
+      "stuck": [
+        {
+          "q": "O último número não é 24. E agora?",
+          "a": "Clique em Desfazer para voltar um passo, ou várias vezes para recomeçar. Não se perde tempo extra."
+        },
+        {
+          "q": "Preciso de frações?",
+          "a": "No fácil nunca. Nos outros níveis poucas séries só saem com elas, como 3, 3, 8, 8."
+        }
+      ],
+      "shots": [
+        "Os dois primeiros números já estão juntos. Restam outros dois."
+      ],
+      "aliases": [
+        "jogo do 24",
+        "cálculo mental",
+        "quatro números"
+      ],
+      "seoDescription": "Use quatro números e + − × ÷ para obter exatamente 24. Toda série tem solução, e muitas vezes mais de uma."
+    }
+  }
+}

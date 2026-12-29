@@ -1,0 +1,4 @@
+:root { --bg: #1c4a40; --panel: #2d6b5d; --muted: #bfe0d6; }
+.screen { display: grid; align-content: center; justify-items: center; gap: 12px; width: 340px; height: 150px; border-radius: 16px; background: #0f2c26; } .digits { font-size: 46px; font-weight: 800; letter-spacing: 5px; font-variant-numeric: tabular-nums; } .small .digits { font-size: 34px; letter-spacing: 3px; } .tiny .digits { font-size: 24px; letter-spacing: 1px; }
+.screen.right { background: #1f7a45; } .screen.wrong { background: #7c2f2f; } .typed { font-size: 22px; letter-spacing: 3px; opacity: 0.8; } .wrong .typed { text-decoration: line-through; }
+.pad, .desk > .go { margin-bottom: 10px; } .pad { min-height: 98px; } .key.wide { grid-column: span 2; }

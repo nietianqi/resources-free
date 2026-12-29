@@ -1,0 +1,4 @@
+:root { --bg: #5b2f46; --panel: #7a4660; --muted: #ecc9d8; }
+.side .clock { width: 100%; height: 8px; margin-top: 6px; }
+.die.huge { width: 128px; height: 128px; border-radius: 26px; }
+.die.lost { background: #ffb3b3; }

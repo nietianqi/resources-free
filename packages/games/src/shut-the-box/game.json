@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "dice",
+    "numbers",
+    "luck",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 183,
+  "color": "#4a3320",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Shut the Box",
+      "seoTitle": "Shut the Box: Free Online Dice Game with Nine Flaps",
+      "index": true,
+      "tagline": "Roll, add and close the flaps from 1 to 9 before the dice stop you.",
+      "description": "An old pub game from the north of France and England. Two dice give a sum, and you close open numbers that add up to it. Close all nine and the box is shut.",
+      "howTo": [
+        "Press Roll two dice.",
+        "Tap open numbers that add up to the dice. With 7 you may close 7, or 3 and 4, or 1, 2 and 4.",
+        "Roll again. The round ends when no open numbers fit the dice."
+      ],
+      "facts": [
+        "You play five rounds, and the points of all rounds are added.",
+        "Every closed number counts its own value. All nine make 45.",
+        "A shut box counts 60 instead of 45.",
+        "Once 7, 8 and 9 are closed you may roll with one die."
+      ],
+      "tips": [
+        "Close high numbers first. They fit few sums, small ones fit many.",
+        "Before you tap, compare: 9 alone is better than 4 and 5.",
+        "With one die the high sums disappear. Change as soon as only small numbers are left."
+      ],
+      "stuck": [
+        {
+          "q": "Why did the round end with numbers still open?",
+          "a": "No choice of open numbers adds up to the dice. The points of the closed ones are yours, and a new round begins."
+        },
+        {
+          "q": "How do I take back a number I tapped?",
+          "a": "Tap it again before the sum is reached. When the sum is right, the flaps close at once."
+        }
+      ],
+      "shots": [
+        "Seven is on the dice and the flaps 7, 8 and 9 are still open."
+      ],
+      "aliases": [
+        "close the numbers",
+        "box dice game",
+        "dice and flaps"
+      ],
+      "seoDescription": "Roll, add and close the flaps from 1 to 9 before the dice stop you. You play five rounds, and the points of all rounds are added."
+    },
+    "zh": {
+      "title": "关盒子",
+      "seoTitle": "关盒子：免费在线玩掷骰子关数字牌的经典游戏",
+      "index": true,
+      "tagline": "掷骰子做加法，在卡住之前把 1 到 9 的牌全关上。",
+      "description": "这是流传在法国北部和英国酒馆里的老游戏。两颗骰子给出一个和，你要关上加起来正好等于它的数字牌。九张全关，盒子就关上了。",
+      "howTo": [
+        "点“掷两个骰子”。",
+        "点几张还开着的牌，让它们的和等于骰子。掷出 7 可以关 7，也可以关 3 和 4，或 1、2 和 4。",
+        "继续掷。没有牌能凑出点数时，这一轮结束。"
+      ],
+      "facts": [
+        "一共玩五轮，各轮分数相加。",
+        "关上的每张牌按数字计分，九张全关是 45。",
+        "全部关上时，这一轮算 60 分，而不是 45 分。",
+        "7、8、9 都关上以后，可以只掷一颗骰子。"
+      ],
+      "tips": [
+        "先关大数字。它们能配的点数少，小数字用处多。",
+        "点之前比一比：关一张 9，比关 4 和 5 更好。",
+        "只剩小数字时，马上改掷一颗骰子，就不会掷出太大的和。"
+      ],
+      "stuck": [
+        {
+          "q": "还有牌开着，为什么这一轮就结束了？",
+          "a": "因为剩下的牌怎么加都凑不出骰子的点数。已关上的分数归你，接着开始新一轮。"
+        },
+        {
+          "q": "点错了能取消吗？",
+          "a": "和还没凑够时，再点一下就能取消。凑够之后牌会马上关上。"
+        }
+      ],
+      "shots": [
+        "骰子掷出 7，7、8、9 三张牌还开着。"
+      ],
+      "aliases": [
+        "数字牌骰子",
+        "关数字",
+        "骰子加法"
+      ],
+      "seoDescription": "掷骰子做加法，在卡住之前把 1 到 9 的牌全关上。一共玩五轮，各轮分数相加。关上的每张牌按数字计分，九张全关是 45。全部关上时，这一轮算 60 分，而不是 45 分。7、8、9 都关上以后，可以只掷一颗骰子。"
+    },
+    "ja": {
+      "title": "シャット・ザ・ボックス",
+      "seoTitle": "シャット・ザ・ボックス：無料で遊べるサイコロと9枚の札",
+      "index": true,
+      "tagline": "サイコロの合計に合わせて、1から9の札を全部閉じましょう。",
+      "description": "フランス北部やイギリスの酒場で遊ばれてきた古いゲームです。2つのサイコロの合計になるように、開いている札を閉じます。9枚全部閉じれば完成です。",
+      "howTo": [
+        "「2つ振る」を押します。",
+        "合計がサイコロと同じになる札をタップします。7なら、7だけでも、3と4でも、1と2と4でもかまいません。",
+        "また振ります。合う札がなくなると、その回は終わりです。"
+      ],
+      "facts": [
+        "全部で5回遊び、点を足していきます。",
+        "閉じた札はその数が点になり、9枚で45点です。",
+        "全部閉じると、その回は45点ではなく60点です。",
+        "7、8、9を閉じたあとは、サイコロ1つで振れます。"
+      ],
+      "tips": [
+        "大きい数から閉じましょう。使い道が多いのは小さい数です。",
+        "タップの前に見くらべます。4と5より、9を1枚閉じるほうが得です。",
+        "小さい数だけになったら、すぐに1つで振ります。大きな合計が出なくなります。"
+      ],
+      "stuck": [
+        {
+          "q": "札が残っているのに終わったのはなぜですか？",
+          "a": "残りの札をどう足してもサイコロの合計にならないからです。閉じた分の点が入り、次の回が始まります。"
+        },
+        {
+          "q": "選んだ札を取り消せますか？",
+          "a": "合計に届く前なら、もう一度タップで戻せます。合計がそろうとすぐに閉じます。"
+        }
+      ],
+      "shots": [
+        "サイコロの合計は7。7、8、9の札はまだ開いています。"
+      ],
+      "aliases": [
+        "サイコロ 足し算",
+        "数字の札",
+        "箱を閉じる"
+      ],
+      "seoDescription": "サイコロの合計に合わせて、1から9の札を全部閉じましょう。全部で5回遊び、点を足していきます。閉じた札はその数が点になり、9枚で45点です。全部閉じると、その回は45点ではなく60点です。"
+    },
+    "es": {
+      "title": "Cierra la caja",
+      "seoTitle": "Cierra la caja: juego de dados gratis con nueve números",
+      "index": true,
+      "tagline": "Tira, suma y cierra los números del 1 al 9 antes de quedarte sin jugada.",
+      "description": "Un viejo juego de taberna del norte de Francia e Inglaterra. Dos dados dan una suma, y tú cierras números abiertos que la formen. Con los nueve cerrados, la caja está cerrada.",
+      "howTo": [
+        "Pulsa Tirar dos dados.",
+        "Toca números abiertos que sumen lo que muestran los dados. Con 7 puedes cerrar el 7, o 3 y 4, o 1, 2 y 4.",
+        "Tira otra vez. La ronda acaba cuando ningún número abierto sirve."
+      ],
+      "facts": [
+        "Se juegan cinco rondas y se suman sus puntos.",
+        "Cada número cerrado vale lo que marca. Los nueve suman 45.",
+        "Una caja cerrada vale 60 en lugar de 45.",
+        "Con el 7, 8 y 9 cerrados puedes tirar un solo dado."
+      ],
+      "tips": [
+        "Cierra primero los números altos. Los bajos sirven para más sumas.",
+        "Antes de tocar, compara: el 9 solo es mejor que 4 y 5.",
+        "Cuando solo queden números bajos, pasa a un dado: ya no saldrán sumas altas."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué acabó la ronda si quedan números abiertos?",
+          "a": "Porque ninguna combinación de ellos da la suma de los dados. Te quedas con los puntos cerrados y empieza otra ronda."
+        },
+        {
+          "q": "¿Puedo soltar un número que toqué?",
+          "a": "Sí, tócalo otra vez antes de llegar a la suma. Al completarla, los números se cierran enseguida."
+        }
+      ],
+      "shots": [
+        "Los dados suman 7 y los números 7, 8 y 9 siguen abiertos."
+      ],
+      "aliases": [
+        "caja de números",
+        "dados y sumas",
+        "cerrar los números"
+      ],
+      "seoDescription": "Tira, suma y cierra los números del 1 al 9 antes de quedarte sin jugada. Se juegan cinco rondas y se suman sus puntos. Una caja cerrada vale 60 en lugar de 45."
+    },
+    "pt": {
+      "title": "Feche a caixa",
+      "seoTitle": "Feche a caixa: jogo de dados grátis com nove números",
+      "index": true,
+      "tagline": "Role, some e feche os números de 1 a 9 antes de ficar sem jogada.",
+      "description": "Um velho jogo de taverna do norte da França e da Inglaterra. Dois dados dão uma soma, e você fecha números abertos que a formem. Com os nove fechados, a caixa está fechada.",
+      "howTo": [
+        "Clique em Rolar dois dados.",
+        "Toque em números abertos que somem o valor dos dados. Com 7 dá para fechar o 7, ou 3 e 4, ou 1, 2 e 4.",
+        "Role de novo. A rodada acaba quando nenhum número aberto serve."
+      ],
+      "facts": [
+        "São cinco rodadas, e os pontos de todas são somados.",
+        "Cada número fechado vale o que marca. Os nove somam 45.",
+        "Uma caixa fechada vale 60 em vez de 45.",
+        "Com 7, 8 e 9 fechados você pode rolar um dado só."
+      ],
+      "tips": [
+        "Feche primeiro os números altos. Os baixos servem para mais somas.",
+        "Antes de tocar, compare: o 9 sozinho é melhor que 4 e 5.",
+        "Quando só restarem números baixos, passe para um dado: somas altas não saem mais."
+      ],
+      "stuck": [
+        {
+          "q": "Por que a rodada acabou com números ainda abertos?",
+          "a": "Porque nenhuma combinação deles dá a soma dos dados. Os pontos fechados são seus e começa outra rodada."
+        },
+        {
+          "q": "Posso soltar um número que toquei?",
+          "a": "Sim, toque nele outra vez antes de chegar à soma. Com a soma completa, os números se fecham na hora."
+        }
+      ],
+      "shots": [
+        "Os dados somam 7, e os números 7, 8 e 9 seguem abertos."
+      ],
+      "aliases": [
+        "caixa de números",
+        "dados e somas",
+        "fechar os números"
+      ],
+      "seoDescription": "Role, some e feche os números de 1 a 9 antes de ficar sem jogada. São cinco rodadas, e os pontos de todas são somados. Uma caixa fechada vale 60 em vez de 45."
+    }
+  }
+}

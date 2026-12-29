@@ -1,0 +1,4 @@
+:root { --bg: #2a3a66; --panel: #40548a; --muted: #c8d3f0; }
+.note { font-size: 15px; padding: 0 8px; }
+.cards { display: grid; grid-template-columns: repeat(2, 120px); gap: 12px; } .number { height: 104px; border-radius: 14px; background: #fffdf4; color: #26335c; font-size: 40px; font-weight: 800; box-shadow: 0 5px 0 #0005; } .number.empty { background: #0003; box-shadow: none; } .number.held, .op.held { background: #ffc933; color: #221a02; }
+.ops { display: flex; gap: 10px; } .op { width: 62px; height: 56px; border-radius: 12px; background: var(--panel); font-size: 28px; font-weight: 700; } .op:disabled { opacity: 0.55; }

@@ -1,0 +1,2 @@
+:root { --bg: #3a3a44; --panel: #565664; --muted: #d5d5de; }
+.grid { display: grid; width: 340px; height: 340px; } .shade { border-radius: 10px; color: #fff; font-size: 24px; font-weight: 800; } .shade.here { outline: 4px solid #ffc933; outline-offset: 2px; }

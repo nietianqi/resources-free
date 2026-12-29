@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "math",
+    "brain",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 197,
+  "color": "#5b2a35",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Magic Square",
+      "seoTitle": "Magic Square: Free Number Puzzle in 3 × 3 and 4 × 4",
+      "index": true,
+      "tagline": "Fill the square so that every row, column and diagonal has the same sum.",
+      "description": "Magic squares have puzzled people for more than two thousand years. Every number appears once, and every line in every direction adds up to the same total. A few numbers are already there.",
+      "howTo": [
+        "Tap a number below, then a free field.",
+        "Tap a filled field to take the number back, or put another one on it.",
+        "The small numbers at the edge show the sum of each line."
+      ],
+      "facts": [
+        "Easy uses 1 to 9 with the sum 15. Medium and hard use 1 to 16 with 34.",
+        "A sum turns green when a full line is right, and red when it is not.",
+        "Any square that fits the rules counts, not only one.",
+        "In a 3 × 3 square the 5 is always in the middle."
+      ],
+      "tips": [
+        "Fill lines first where only one number is missing.",
+        "In a 3 × 3 square the even numbers stand in the corners.",
+        "In 4 × 4 look for lines with two gaps and list the pairs that fit."
+      ],
+      "stuck": [
+        {
+          "q": "Which diagonals count?",
+          "a": "The two long ones from corner to corner. Their sums stand at the top right and the bottom right."
+        },
+        {
+          "q": "Why is there always a 5 in the middle of the small square?",
+          "a": "The middle is part of four lines. Adding them up gives 60, which is the whole square, 45, plus three times the middle."
+        }
+      ],
+      "shots": [
+        "The first row makes 15. The other lines are still waiting."
+      ],
+      "aliases": [
+        "magic squares",
+        "sum 15 puzzle",
+        "number square"
+      ],
+      "seoDescription": "Fill the square so that every row, column and diagonal has the same sum. Easy uses 1 to 9 with the sum 15. Medium and hard use 1 to 16 with 34."
+    },
+    "zh": {
+      "title": "幻方",
+      "seoTitle": "幻方：免费在线玩三阶和四阶九宫数字填空",
+      "index": true,
+      "tagline": "让每行、每列和两条对角线的和都相等。",
+      "description": "幻方已经让人着迷两千多年，三阶的那个在中国古代叫洛书。每个数字只出现一次，每条线加起来都一样。几个数字已经填好，其余交给你。",
+      "howTo": [
+        "点下面的数字，再点空格。",
+        "点填好的格子可以收回数字，也可以直接换成别的。",
+        "边上的小数字是每条线现在的和。"
+      ],
+      "facts": [
+        "简单难度用 1 到 9，每条线和是 15；普通和困难用 1 到 16，和是 34。",
+        "一条线填满后，对了变绿，不对变红。",
+        "只要符合规则就算完成，不限定一种答案。",
+        "三阶幻方的正中间一定是 5。"
+      ],
+      "tips": [
+        "先填只差一个数的那条线。",
+        "三阶幻方里，双数都在四个角上。",
+        "四阶时找只差两个数的线，把可能的搭配列出来。"
+      ],
+      "stuck": [
+        {
+          "q": "对角线算哪几条？",
+          "a": "从角到角的两条长对角线，它们的和写在右上角和右下角。"
+        },
+        {
+          "q": "为什么中间一定是 5？",
+          "a": "经过中间的线有四条，加起来是 60，等于全部数字之和 45 再加三倍的中间数。"
+        }
+      ],
+      "shots": [
+        "第一行已经凑成 15，其他线还在等着。"
+      ],
+      "aliases": [
+        "九宫格数字",
+        "洛书",
+        "三阶幻方"
+      ],
+      "seoDescription": "让每行、每列和两条对角线的和都相等。简单难度用 1 到 9，每条线和是 15；普通和困难用 1 到 16，和是 34。一条线填满后，对了变绿，不对变红。只要符合规则就算完成，不限定一种答案。三阶幻方的正中间一定是 5。"
+    },
+    "ja": {
+      "title": "魔方陣",
+      "seoTitle": "魔方陣：無料で遊べる3×3と4×4の数字パズル",
+      "index": true,
+      "tagline": "縦、横、斜めの合計がすべて同じになるように数を入れます。",
+      "description": "魔方陣は2000年以上前から人々を楽しませてきました。どの数も1回だけ使い、どの方向に足しても同じ合計になります。いくつかの数は最初から入っています。",
+      "howTo": [
+        "下の数をタップし、空いたマスをタップします。",
+        "入れた数をタップすると戻り、別の数を上から入れることもできます。",
+        "外側の小さな数は、その列の今の合計です。"
+      ],
+      "facts": [
+        "「かんたん」は1から9で合計15。「ふつう」と「むずかしい」は1から16で合計34です。",
+        "列が全部うまると、正しければ緑、ちがえば赤になります。",
+        "条件に合えば、どんな並びでも正解です。",
+        "3×3では、真ん中は必ず5です。"
+      ],
+      "tips": [
+        "あと1つでうまる列から入れましょう。",
+        "3×3では、偶数は四すみに入ります。",
+        "4×4では、空きが2つの列を探し、合う組み合わせを書き出します。"
+      ],
+      "stuck": [
+        {
+          "q": "斜めはどの列ですか？",
+          "a": "角から角への長い2本です。合計は右上と右下に出ます。"
+        },
+        {
+          "q": "真ん中が必ず5なのはなぜですか？",
+          "a": "真ん中を通る列は4本あり、全部足すと60です。これは全体の45に、真ん中の3つ分を足した数だからです。"
+        }
+      ],
+      "shots": [
+        "1行目は合計15。ほかの列はこれからです。"
+      ],
+      "aliases": [
+        "数字 魔方陣",
+        "3×3 数字パズル",
+        "合計15"
+      ],
+      "seoDescription": "縦、横、斜めの合計がすべて同じになるように数を入れます。「かんたん」は1から9で合計15。「ふつう」と「むずかしい」は1から16で合計34です。列が全部うまると、正しければ緑、ちがえば赤になります。"
+    },
+    "es": {
+      "title": "Cuadrado mágico",
+      "seoTitle": "Cuadrado mágico: puzle de números gratis de 3 × 3 y 4 × 4",
+      "index": true,
+      "tagline": "Haz que cada fila, columna y diagonal sume lo mismo.",
+      "description": "Los cuadrados mágicos intrigan desde hace más de dos mil años. Cada número aparece una vez y toda línea, en cualquier dirección, da el mismo total. Algunos números ya están puestos.",
+      "howTo": [
+        "Toca un número de abajo y luego una casilla libre.",
+        "Toca una casilla llena para recuperar el número o pon otro encima.",
+        "Los números pequeños del borde muestran la suma de cada línea."
+      ],
+      "facts": [
+        "Fácil usa del 1 al 9 y suma 15. Medio y difícil usan del 1 al 16 y suman 34.",
+        "Una suma se pone verde si la línea completa está bien, y roja si no.",
+        "Vale cualquier cuadrado que cumpla las reglas, no solo uno.",
+        "En el de 3 × 3 el 5 siempre va en el centro."
+      ],
+      "tips": [
+        "Llena primero las líneas a las que les falta un solo número.",
+        "En el de 3 × 3 los números pares van en las esquinas.",
+        "En 4 × 4 busca líneas con dos huecos y anota las parejas posibles."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué diagonales cuentan?",
+          "a": "Las dos largas, de esquina a esquina. Sus sumas están arriba a la derecha y abajo a la derecha."
+        },
+        {
+          "q": "¿Por qué el 5 siempre está en el centro?",
+          "a": "Cuatro líneas pasan por el centro y juntas suman 60. Eso es todo el cuadrado, 45, más tres veces el centro."
+        }
+      ],
+      "shots": [
+        "La primera fila ya suma 15. Las demás líneas esperan."
+      ],
+      "aliases": [
+        "cuadrados mágicos",
+        "suma 15",
+        "cuadrado de números"
+      ],
+      "seoDescription": "Haz que cada fila, columna y diagonal sume lo mismo. Fácil usa del 1 al 9 y suma 15. Medio y difícil usan del 1 al 16 y suman 34."
+    },
+    "pt": {
+      "title": "Quadrado mágico",
+      "seoTitle": "Quadrado mágico: quebra-cabeça de números 3 × 3 e 4 × 4",
+      "index": true,
+      "tagline": "Faça cada linha, coluna e diagonal somar o mesmo valor.",
+      "description": "Quadrados mágicos intrigam as pessoas há mais de dois mil anos. Cada número aparece uma vez, e toda linha, em qualquer direção, dá o mesmo total. Alguns números já estão no lugar.",
+      "howTo": [
+        "Toque em um número embaixo e depois em uma casa livre.",
+        "Toque em uma casa cheia para pegar o número de volta ou ponha outro por cima.",
+        "Os números pequenos na borda mostram a soma de cada linha."
+      ],
+      "facts": [
+        "O fácil usa de 1 a 9 e soma 15. Médio e difícil usam de 1 a 16 e somam 34.",
+        "A soma fica verde se a linha cheia está certa e vermelha se não está.",
+        "Vale qualquer quadrado que siga as regras, não só um.",
+        "No de 3 × 3 o 5 fica sempre no centro."
+      ],
+      "tips": [
+        "Preencha primeiro as linhas em que falta um só número.",
+        "No de 3 × 3 os números pares ficam nos cantos.",
+        "No 4 × 4 procure linhas com dois vazios e anote os pares possíveis."
+      ],
+      "stuck": [
+        {
+          "q": "Quais diagonais contam?",
+          "a": "As duas longas, de canto a canto. As somas delas estão no alto à direita e embaixo à direita."
+        },
+        {
+          "q": "Por que o 5 fica sempre no centro?",
+          "a": "Quatro linhas passam pelo centro e juntas somam 60. Isso é o quadrado todo, 45, mais três vezes o centro."
+        }
+      ],
+      "shots": [
+        "A primeira linha já soma 15. As outras ainda esperam."
+      ],
+      "aliases": [
+        "quadrados mágicos",
+        "soma 15",
+        "quadrado de números"
+      ],
+      "seoDescription": "Faça cada linha, coluna e diagonal somar o mesmo valor. O fácil usa de 1 a 9 e soma 15. Médio e difícil usam de 1 a 16 e somam 34."
+    }
+  }
+}

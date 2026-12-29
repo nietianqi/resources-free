@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "math",
+    "brain",
+    "levels"
+  ],
+  "added": "2026-12-29",
+  "rank": 199,
+  "color": "#2f3f2a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Next Number",
+      "seoTitle": "Next Number: Free Number Sequence Puzzle with Explanations",
+      "index": true,
+      "tagline": "See the rule behind five numbers and choose the sixth.",
+      "description": "Five numbers stand in a row, and one rule holds them together. Find it before the clock runs out and choose what comes next. After every answer the game tells you the rule.",
+      "howTo": [
+        "Look at the five numbers and find how they grow or shrink.",
+        "Choose one of four answers. The keys 1 to 4 work too.",
+        "Read the rule, then go on to the next row."
+      ],
+      "facts": [
+        "You have three hearts and 30 seconds for each row.",
+        "A right answer brings 10 points and up to 10 more for speed.",
+        "The first rows add or multiply. Later come squares, sums and two rows in turn.",
+        "A wrong answer or a finished clock costs a heart."
+      ],
+      "tips": [
+        "Write the differences between neighbours in your mind. Most rules show there.",
+        "If the differences jump up and down, look at every second number alone.",
+        "Do the numbers double? Then try times 2 plus a small number."
+      ],
+      "stuck": [
+        {
+          "q": "What does two rows in turn mean?",
+          "a": "The first, third and fifth number follow one rule, the second and fourth another. Both are mixed into one row."
+        },
+        {
+          "q": "Could another answer fit too?",
+          "a": "With enough effort one can always invent a rule. The game means the simplest one and shows it afterwards."
+        }
+      ],
+      "shots": [
+        "The answer was 35, and the rule stands below it."
+      ],
+      "aliases": [
+        "number sequence game",
+        "number series puzzle",
+        "find the pattern"
+      ],
+      "seoDescription": "See the rule behind five numbers and choose the sixth. You have three hearts and 30 seconds for each row. A wrong answer or a finished clock costs a heart."
+    },
+    "zh": {
+      "title": "下一个数",
+      "seoTitle": "下一个数：免费在线玩找规律选数字的推理游戏",
+      "index": true,
+      "tagline": "看出五个数背后的规律，选出第六个。",
+      "description": "五个数排成一行，背后只有一条规律。在时间用完之前找到它，选出接下来的数。每次答完，游戏都会告诉你规律是什么。",
+      "howTo": [
+        "看五个数，想想它们怎样变大或变小。",
+        "从四个答案里选一个，也可以按 1 到 4 键。",
+        "看完规律，再进入下一题。"
+      ],
+      "facts": [
+        "一共三颗心，每题 30 秒。",
+        "答对得 10 分，答得快最多再加 10 分。",
+        "开头是加减和倍数，后面有平方数、前两数之和、两列交替。",
+        "答错或时间用完，扣一颗心。"
+      ],
+      "tips": [
+        "先在心里算相邻两数的差，多数规律就藏在差里。",
+        "差忽大忽小时，隔一个看一个。",
+        "数字接近翻倍，就试试乘以 2 再加一个小数目。"
+      ],
+      "stuck": [
+        {
+          "q": "“两列交替”是什么意思？",
+          "a": "第一、三、五个数是一条规律，第二、四个数是另一条，两列混排在一起。"
+        },
+        {
+          "q": "会不会有别的答案也说得通？",
+          "a": "硬要编，总能编出一条规律。这里指的是最简单的那一条，答完会显示出来。"
+        }
+      ],
+      "shots": [
+        "正确答案是 35，规律就写在下面。"
+      ],
+      "aliases": [
+        "找规律",
+        "数列推理",
+        "数字推理"
+      ],
+      "seoDescription": "看出五个数背后的规律，选出第六个。一共三颗心，每题 30 秒。答对得 10 分，答得快最多再加 10 分。开头是加减和倍数，后面有平方数、前两数之和、两列交替。答错或时间用完，扣一颗心。"
+    },
+    "ja": {
+      "title": "次の数は？",
+      "seoTitle": "次の数は？：無料で遊べる数列パズル、解説つき",
+      "index": true,
+      "tagline": "5つの数の決まりを見つけて、6つ目を選びます。",
+      "description": "5つの数がならび、1つの決まりでつながっています。時間がなくなる前に見つけて、次に来る数を選びましょう。答えたあとには、必ず決まりの説明が出ます。",
+      "howTo": [
+        "5つの数がどう増え、どう減るかを見ます。",
+        "4つの答えから1つを選びます。1から4のキーでも選べます。",
+        "説明を読んだら、次の問題へ進みます。"
+      ],
+      "facts": [
+        "ハートは3つ、1問は30秒です。",
+        "正解は10点。速さに応じて最大10点が加わります。",
+        "はじめは足し算とかけ算。先へ進むと平方数や、2つの列が交互に出る問題もあります。",
+        "まちがいと時間切れで、ハートが1つ減ります。"
+      ],
+      "tips": [
+        "となり同士の差を考えましょう。多くの決まりはそこに出ます。",
+        "差が大きくなったり小さくなったりするなら、1つおきに見ます。",
+        "ほぼ2倍なら、2倍して小さな数を足す決まりを試しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "「2つの列が交互」とは何ですか？",
+          "a": "1、3、5番目の数と、2、4番目の数が別々の決まりで動いています。それが1列にまざっています。"
+        },
+        {
+          "q": "ほかの答えも考えられませんか？",
+          "a": "こじつければどんな決まりも作れます。ここでは一番簡単なものが正解で、答えのあとに示されます。"
+        }
+      ],
+      "shots": [
+        "正解は35。決まりの説明が下に出ています。"
+      ],
+      "aliases": [
+        "数列 クイズ",
+        "規則性 パズル",
+        "数字 推理"
+      ],
+      "seoDescription": "5つの数の決まりを見つけて、6つ目を選びます。ハートは3つ、1問は30秒です。正解は10点。速さに応じて最大10点が加わります。はじめは足し算とかけ算。先へ進むと平方数や、2つの列が交互に出る問題もあります。"
+    },
+    "es": {
+      "title": "El número que sigue",
+      "seoTitle": "El número que sigue: series numéricas gratis con explicación",
+      "index": true,
+      "tagline": "Descubre la regla de cinco números y elige el sexto.",
+      "description": "Cinco números en fila y una regla que los une. Encuéntrala antes de que se acabe el tiempo y elige el que sigue. Después de cada respuesta el juego te cuenta la regla.",
+      "howTo": [
+        "Mira los cinco números y cómo crecen o bajan.",
+        "Elige una de cuatro respuestas. También sirven las teclas 1 a 4.",
+        "Lee la regla y pasa a la siguiente serie."
+      ],
+      "facts": [
+        "Tienes tres corazones y 30 segundos por serie.",
+        "Un acierto da 10 puntos y hasta 10 más por rapidez.",
+        "Al inicio se suma o multiplica. Luego llegan cuadrados, sumas y dos series alternadas.",
+        "Una respuesta errada o el tiempo agotado cuesta un corazón."
+      ],
+      "tips": [
+        "Calcula las diferencias entre vecinos. Casi toda regla se ve ahí.",
+        "Si las diferencias suben y bajan, mira un número sí y otro no.",
+        "¿Casi se duplican? Prueba por 2 más un número pequeño."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué son dos series alternadas?",
+          "a": "El primero, tercero y quinto siguen una regla; el segundo y el cuarto, otra. Ambas van mezcladas en una fila."
+        },
+        {
+          "q": "¿No podría valer otra respuesta?",
+          "a": "Con esfuerzo siempre se inventa una regla. Aquí vale la más sencilla, y se muestra al final."
+        }
+      ],
+      "shots": [
+        "La respuesta era 35, y la regla está escrita abajo."
+      ],
+      "aliases": [
+        "series numéricas",
+        "secuencias de números",
+        "encontrar el patrón"
+      ],
+      "seoDescription": "Descubre la regla de cinco números y elige el sexto. Tienes tres corazones y 30 segundos por serie. Un acierto da 10 puntos y hasta 10 más por rapidez."
+    },
+    "pt": {
+      "title": "O próximo número",
+      "seoTitle": "O próximo número: sequências numéricas grátis com explicação",
+      "index": true,
+      "tagline": "Descubra a regra de cinco números e escolha o sexto.",
+      "description": "Cinco números em fila e uma regra que os une. Ache-a antes que o tempo acabe e escolha o que vem depois. Após cada resposta o jogo conta qual era a regra.",
+      "howTo": [
+        "Olhe os cinco números e veja como crescem ou diminuem.",
+        "Escolha uma de quatro respostas. As teclas 1 a 4 também servem.",
+        "Leia a regra e siga para a próxima série."
+      ],
+      "facts": [
+        "São três corações e 30 segundos por série.",
+        "Um acerto dá 10 pontos e até 10 a mais pela rapidez.",
+        "No começo se soma ou multiplica. Depois vêm quadrados, somas e duas séries alternadas.",
+        "Resposta errada ou tempo esgotado custa um coração."
+      ],
+      "tips": [
+        "Calcule as diferenças entre vizinhos. Quase toda regra aparece ali.",
+        "Se as diferenças sobem e descem, olhe um número sim, outro não.",
+        "Quase dobram? Tente vezes 2 mais um número pequeno."
+      ],
+      "stuck": [
+        {
+          "q": "O que são duas séries alternadas?",
+          "a": "O primeiro, o terceiro e o quinto seguem uma regra; o segundo e o quarto, outra. As duas vêm misturadas em uma fila."
+        },
+        {
+          "q": "Não poderia valer outra resposta?",
+          "a": "Com esforço sempre se inventa uma regra. Aqui vale a mais simples, e ela aparece no fim."
+        }
+      ],
+      "shots": [
+        "A resposta era 35, e a regra está escrita embaixo."
+      ],
+      "aliases": [
+        "sequências numéricas",
+        "séries de números",
+        "achar o padrão"
+      ],
+      "seoDescription": "Descubra a regra de cinco números e escolha o sexto. São três corações e 30 segundos por série. Um acerto dá 10 pontos e até 10 a mais pela rapidez."
+    }
+  }
+}

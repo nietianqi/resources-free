@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "memory",
+    "attention",
+    "levels",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 204,
+  "color": "#1f3d63",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Tile Memory",
+      "seoTitle": "Tile Memory: Free Visual Memory Game with Growing Grids",
+      "index": true,
+      "tagline": "Bright tiles show themselves for a moment. Find them all again.",
+      "description": "Some tiles of a dark field light up for two seconds. Then everything is dark again, and you tap the places you remember. Each stage adds one more tile, and the field grows as well.",
+      "howTo": [
+        "Look at the whole pattern while it is bright.",
+        "When it is dark, tap the tiles in any order.",
+        "Find all of them to reach the next stage."
+      ],
+      "facts": [
+        "You begin with three tiles on nine fields. Later there are up to 20 on 49.",
+        "Every tile you find brings as many points as the stage number.",
+        "Two wrong tiles are free, the third costs a heart.",
+        "After that the stage comes again with a new pattern."
+      ],
+      "tips": [
+        "See the tiles as a shape, such as a letter, a snake or a face.",
+        "Start with the tiles you are unsure of. They fade first.",
+        "Use the edges: count how many tiles lie in the corners and along the sides."
+      ],
+      "stuck": [
+        {
+          "q": "Does the order matter?",
+          "a": "No. Unlike games with a melody, only the places count here."
+        },
+        {
+          "q": "Why do I see tiles in a dull yellow?",
+          "a": "After three mistakes the game shows you where the missing ones were. Then a new pattern follows."
+        }
+      ],
+      "shots": [
+        "Two tiles are found, one was wrong, and more are waiting."
+      ],
+      "aliases": [
+        "visual memory",
+        "memory grid",
+        "remember the pattern"
+      ],
+      "seoDescription": "Bright tiles show themselves for a moment. Find them all again. You begin with three tiles on nine fields. Later there are up to 20 on 49."
+    },
+    "zh": {
+      "title": "方块记忆",
+      "seoTitle": "方块记忆：免费在线玩记住亮起位置的记忆力游戏",
+      "index": true,
+      "tagline": "几块方格亮一下就灭，把它们全部点出来。",
+      "description": "深色方阵里有几块亮起两秒，然后全部变暗，你要点出刚才亮过的位置。每过一关多一块，方阵也会慢慢变大。",
+      "howTo": [
+        "亮着的时候，记住整个图形。",
+        "变暗之后，按任意顺序点出来。",
+        "全部找到就进入下一关。"
+      ],
+      "facts": [
+        "第一关是九格里的三块，后面最多是 49 格里的 20 块。",
+        "每找到一块，得到与关数相同的分数。",
+        "点错两次没关系，第三次扣一颗心。",
+        "扣心之后，同一关换一个新图形再来。"
+      ],
+      "tips": [
+        "把亮块看成一个形状，例如字母、蛇或笑脸。",
+        "先点最没把握的几块，它们最先被忘掉。",
+        "借助边缘：数一数角上和边上各有几块。"
+      ],
+      "stuck": [
+        {
+          "q": "要按亮起的顺序点吗？",
+          "a": "不用。它们是一起亮的，这里只看位置，不看顺序。"
+        },
+        {
+          "q": "暗黄色的方块是什么？",
+          "a": "错满三次后，游戏会显示漏掉的位置，然后换一个新图形。"
+        }
+      ],
+      "shots": [
+        "已经找到两块，点错了一块，还有几块没找到。"
+      ],
+      "aliases": [
+        "记忆方格",
+        "图形记忆",
+        "瞬间记忆方块"
+      ],
+      "seoDescription": "几块方格亮一下就灭，把它们全部点出来。第一关是九格里的三块，后面最多是 49 格里的 20 块。每找到一块，得到与关数相同的分数。点错两次没关系，第三次扣一颗心。扣心之后，同一关换一个新图形再来。"
+    },
+    "ja": {
+      "title": "タイルおぼえ",
+      "seoTitle": "タイルおぼえ：無料で遊べる位置の記憶ゲーム",
+      "index": true,
+      "tagline": "一瞬光ったタイルの場所を、全部思い出してタップします。",
+      "description": "暗い盤の中で、いくつかのタイルが2秒ほど光ります。消えたら、光っていた場所をタップします。面が進むごとに1枚増え、盤も少しずつ大きくなります。",
+      "howTo": [
+        "光っている間に、全体の形を覚えます。",
+        "暗くなったら、好きな順にタップします。",
+        "全部見つけると次の面へ進みます。"
+      ],
+      "facts": [
+        "最初は9マスに3枚。最後は49マスに20枚まで増えます。",
+        "1枚見つけるごとに、面の数字と同じ点が入ります。",
+        "2回までのまちがいは見のがされ、3回目でハートが1つ減ります。",
+        "そのあと、同じ面が新しい形でもう一度出ます。"
+      ],
+      "tips": [
+        "文字やへび、顔など、1つの形として見ましょう。",
+        "自信のないタイルから先にタップします。記憶は先に薄れるからです。",
+        "端を手がかりに。角と辺に何枚あるかを数えておきます。"
+      ],
+      "stuck": [
+        {
+          "q": "順番は関係ありますか？",
+          "a": "ありません。全部同時に光るので、場所だけを覚えればじゅうぶんです。"
+        },
+        {
+          "q": "くすんだ黄色のタイルは何ですか？",
+          "a": "3回まちがえたあと、見つけられなかった場所を示しています。そのあと新しい形が出ます。"
+        }
+      ],
+      "shots": [
+        "2枚見つけて1枚まちがい。残りはどこでしょうか。"
+      ],
+      "aliases": [
+        "位置記憶",
+        "パターン記憶",
+        "記憶力 パネル"
+      ],
+      "seoDescription": "一瞬光ったタイルの場所を、全部思い出してタップします。最初は9マスに3枚。最後は49マスに20枚まで増えます。1枚見つけるごとに、面の数字と同じ点が入ります。2回までのまちがいは見のがされ、3回目でハートが1つ減ります。"
+    },
+    "es": {
+      "title": "Memoria de casillas",
+      "seoTitle": "Memoria de casillas: juego gratis de memoria visual",
+      "index": true,
+      "tagline": "Unas casillas brillan un momento. Vuelve a encontrarlas todas.",
+      "description": "En un campo oscuro se encienden algunas casillas durante dos segundos. Luego todo se apaga y tocas los lugares que recuerdas. Cada nivel agrega una casilla, y el campo también crece.",
+      "howTo": [
+        "Mira la figura completa mientras brilla.",
+        "Cuando se apague, toca las casillas en cualquier orden.",
+        "Encuéntralas todas para subir de nivel."
+      ],
+      "facts": [
+        "Empiezas con tres casillas entre nueve. Al final llegan a 20 entre 49.",
+        "Cada casilla hallada da tantos puntos como el número del nivel.",
+        "Dos errores se perdonan; el tercero cuesta un corazón.",
+        "Después el nivel se repite con una figura nueva."
+      ],
+      "tips": [
+        "Mira las casillas como una forma: una letra, una serpiente, una cara.",
+        "Empieza por las que menos recuerdas, porque se borran primero.",
+        "Usa los bordes: cuenta cuántas hay en las esquinas y a los lados."
+      ],
+      "stuck": [
+        {
+          "q": "¿Importa el orden?",
+          "a": "No. Se encienden todas juntas, así que solo cuentan los lugares."
+        },
+        {
+          "q": "¿Por qué veo casillas de un amarillo apagado?",
+          "a": "Tras tres errores el juego muestra dónde estaban las que faltaban. Luego viene otra figura."
+        }
+      ],
+      "shots": [
+        "Dos casillas halladas, un error y varias por encontrar."
+      ],
+      "aliases": [
+        "memoria visual",
+        "recordar el patrón",
+        "cuadrícula de memoria"
+      ],
+      "seoDescription": "Unas casillas brillan un momento. Vuelve a encontrarlas todas. Empiezas con tres casillas entre nueve. Al final llegan a 20 entre 49."
+    },
+    "pt": {
+      "title": "Memória de casas",
+      "seoTitle": "Memória de casas: jogo grátis de memória visual",
+      "index": true,
+      "tagline": "Algumas casas brilham por um momento. Ache todas de novo.",
+      "description": "Em um campo escuro algumas casas se acendem por dois segundos. Depois tudo se apaga e você toca nos lugares de que se lembra. Cada nível traz mais uma casa, e o campo também cresce.",
+      "howTo": [
+        "Olhe a figura inteira enquanto ela brilha.",
+        "Quando apagar, toque nas casas em qualquer ordem.",
+        "Ache todas para subir de nível."
+      ],
+      "facts": [
+        "Você começa com três casas entre nove. No fim são até 20 entre 49.",
+        "Cada casa achada dá tantos pontos quanto o número do nível.",
+        "Dois erros são perdoados; o terceiro custa um coração.",
+        "Depois o nível se repete com uma figura nova."
+      ],
+      "tips": [
+        "Veja as casas como uma forma: uma letra, uma cobra, um rosto.",
+        "Comece pelas de que menos se lembra, porque elas somem primeiro.",
+        "Use as bordas: conte quantas há nos cantos e nos lados."
+      ],
+      "stuck": [
+        {
+          "q": "A ordem importa?",
+          "a": "Não. Todas acendem juntas, então só contam os lugares."
+        },
+        {
+          "q": "Por que vejo casas de um amarelo apagado?",
+          "a": "Depois de três erros o jogo mostra onde estavam as que faltavam. Em seguida vem outra figura."
+        }
+      ],
+      "shots": [
+        "Duas casas achadas, um erro e várias por achar."
+      ],
+      "aliases": [
+        "memória visual",
+        "lembrar o padrão",
+        "grade de memória"
+      ],
+      "seoDescription": "Algumas casas brilham por um momento. Ache todas de novo. Você começa com três casas entre nove. No fim são até 20 entre 49."
+    }
+  }
+}

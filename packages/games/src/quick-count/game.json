@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "attention",
+    "numbers",
+    "quick",
+    "levels"
+  ],
+  "added": "2026-12-29",
+  "rank": 206,
+  "color": "#5a2f2a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Quick Count",
+      "seoTitle": "Quick Count: Free Counting Game, How Many Ladybugs Did You See?",
+      "index": true,
+      "tagline": "Ladybugs sit on a leaf for a moment. How many were there?",
+      "description": "A leaf full of ladybugs, and hardly time to count them. When they are gone you choose the right number from four. Later blue beetles join them, and those do not count.",
+      "howTo": [
+        "Look at the leaf as soon as it appears.",
+        "Choose the right number below. The keys 1 to 4 work too.",
+        "From stage six on count only the red ones."
+      ],
+      "facts": [
+        "More ladybugs stay a little longer on the leaf.",
+        "A right answer brings as many points as there were ladybugs.",
+        "A wrong answer costs one of three hearts, and the leaf shows them again.",
+        "The four answers lie close together, later in steps of two."
+      ],
+      "tips": [
+        "See groups of three or four instead of single dots.",
+        "Split the leaf along the middle line and add up both halves.",
+        "When beetles are in the way, look only for red and let the blue ones blur."
+      ],
+      "stuck": [
+        {
+          "q": "How many can one see without counting?",
+          "a": "Up to four at a glance. Beyond that you count, group or guess."
+        },
+        {
+          "q": "There was no time to count. Is that intended?",
+          "a": "Yes. A good estimate is part of the game, and grouping makes it surprisingly exact."
+        }
+      ],
+      "shots": [
+        "Eight ladybugs were on the leaf, and the answer was right."
+      ],
+      "aliases": [
+        "counting game",
+        "how many dots",
+        "quick counting test"
+      ],
+      "seoDescription": "Ladybugs sit on a leaf for a moment. How many were there? More ladybugs stay a little longer on the leaf."
+    },
+    "zh": {
+      "title": "快速数虫",
+      "seoTitle": "快速数虫：免费在线玩一眼看出有几只瓢虫",
+      "index": true,
+      "tagline": "瓢虫在叶子上停一下就飞走，刚才有几只？",
+      "description": "叶子上满是瓢虫，却几乎没时间数。它们飞走以后，从四个数里选出正确的一个。后面还会混进蓝色甲虫，它们不算数。",
+      "howTo": [
+        "叶子一出现就赶快看。",
+        "在下面选出正确数量，也可以按 1 到 4 键。",
+        "从第六关起，只数红色的瓢虫。"
+      ],
+      "facts": [
+        "瓢虫越多，停留的时间越长。",
+        "答对时，有几只瓢虫就得几分。",
+        "答错从三颗心里扣一颗，叶子上会再显示一次。",
+        "四个答案很接近，后面每个相差二。"
+      ],
+      "tips": [
+        "三四只看成一组，别一只一只数。",
+        "沿中间的叶脉分成两半，再把两边加起来。",
+        "有蓝色甲虫时只找红色，让蓝色变模糊。"
+      ],
+      "stuck": [
+        {
+          "q": "不数的话一眼能看出几只？",
+          "a": "最多四只左右。再多就要数、分组或者估计。"
+        },
+        {
+          "q": "根本来不及数，是故意的吗？",
+          "a": "是的。估得准也是本事，分组之后会准得让你吃惊。"
+        }
+      ],
+      "shots": [
+        "叶子上有八只瓢虫，答对了。"
+      ],
+      "aliases": [
+        "数一数",
+        "一眼看数量",
+        "数瓢虫"
+      ],
+      "seoDescription": "瓢虫在叶子上停一下就飞走，刚才有几只？瓢虫越多，停留的时间越长。答对时，有几只瓢虫就得几分。答错从三颗心里扣一颗，叶子上会再显示一次。四个答案很接近，后面每个相差二。"
+    },
+    "ja": {
+      "title": "すばやく数えて",
+      "seoTitle": "すばやく数えて：無料で遊べるテントウムシの数当て",
+      "index": true,
+      "tagline": "葉の上に一瞬だけテントウムシ。何匹いましたか？",
+      "description": "葉の上にテントウムシがいっぱい。でも数える時間はほとんどありません。消えたら、4つの中から正しい数を選びます。先へ進むと青い虫もまざりますが、それは数えません。",
+      "howTo": [
+        "葉が出たら、すぐに見ます。",
+        "下から正しい数を選びます。1から4のキーでも選べます。",
+        "6面からは、赤い虫だけを数えます。"
+      ],
+      "facts": [
+        "数が多いほど、少し長く表示されます。",
+        "正解すると、テントウムシの数だけ点が入ります。",
+        "まちがえると3つのハートが1つ減り、もう一度葉が出ます。",
+        "4つの答えは近い数です。先へ進むと2つずつちがいます。"
+      ],
+      "tips": [
+        "1匹ずつではなく、3、4匹のかたまりで見ましょう。",
+        "真ん中の線で上下に分け、それぞれの数を足します。",
+        "青い虫がいるときは赤だけに注目し、青は気にしないようにします。"
+      ],
+      "stuck": [
+        {
+          "q": "数えなくてもわかるのは何匹までですか？",
+          "a": "ひと目でわかるのは4匹くらいまでです。それより多いと、数えるか、まとめるか、見当をつけます。"
+        },
+        {
+          "q": "数える時間がありません。わざとですか？",
+          "a": "はい。見当をつける力も大切です。かたまりで見ると、意外なほど正確になります。"
+        }
+      ],
+      "shots": [
+        "葉の上には8匹。正解でした。"
+      ],
+      "aliases": [
+        "数当て",
+        "すばやく数える",
+        "何匹いる"
+      ],
+      "seoDescription": "葉の上に一瞬だけテントウムシ。何匹いましたか？数が多いほど、少し長く表示されます。正解すると、テントウムシの数だけ点が入ります。まちがえると3つのハートが1つ減り、もう一度葉が出ます。"
+    },
+    "es": {
+      "title": "Cuenta rápida",
+      "seoTitle": "Cuenta rápida: ¿cuántas mariquitas viste? Juego gratis",
+      "index": true,
+      "tagline": "Las mariquitas se quedan un instante en la hoja. ¿Cuántas eran?",
+      "description": "Una hoja llena de mariquitas y casi nada de tiempo para contarlas. Cuando se van, eliges el número correcto entre cuatro. Más tarde llegan escarabajos azules, y esos no cuentan.",
+      "howTo": [
+        "Mira la hoja en cuanto aparezca.",
+        "Elige el número correcto abajo. También sirven las teclas 1 a 4.",
+        "Desde el nivel seis cuenta solo las rojas."
+      ],
+      "facts": [
+        "Si hay más mariquitas, se quedan un poco más.",
+        "Un acierto da tantos puntos como mariquitas había.",
+        "Un error cuesta uno de tres corazones, y la hoja las muestra otra vez.",
+        "Las cuatro respuestas son cercanas; después van de dos en dos."
+      ],
+      "tips": [
+        "Mira grupos de tres o cuatro en vez de una por una.",
+        "Divide la hoja por la línea del medio y suma las dos mitades.",
+        "Con escarabajos, busca solo el rojo y deja que el azul se borre."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuántas se ven sin contar?",
+          "a": "Hasta unas cuatro de un vistazo. Con más hay que contar, agrupar o estimar."
+        },
+        {
+          "q": "No alcancé a contar. ¿Es a propósito?",
+          "a": "Sí. Estimar bien es parte del juego, y agrupando sale sorprendentemente exacto."
+        }
+      ],
+      "shots": [
+        "Había ocho mariquitas en la hoja, y la respuesta fue correcta."
+      ],
+      "aliases": [
+        "juego de contar",
+        "cuántos puntos hay",
+        "contar rápido"
+      ],
+      "seoDescription": "Las mariquitas se quedan un instante en la hoja. ¿Cuántas eran? Si hay más mariquitas, se quedan un poco más."
+    },
+    "pt": {
+      "title": "Conte rápido",
+      "seoTitle": "Conte rápido: quantas joaninhas você viu? Jogo grátis",
+      "index": true,
+      "tagline": "As joaninhas ficam um instante na folha. Quantas eram?",
+      "description": "Uma folha cheia de joaninhas e quase nenhum tempo para contá-las. Quando somem, você escolhe o número certo entre quatro. Mais tarde chegam besouros azuis, e esses não contam.",
+      "howTo": [
+        "Olhe a folha assim que ela aparecer.",
+        "Escolha o número certo embaixo. As teclas 1 a 4 também servem.",
+        "A partir do nível seis conte só as vermelhas."
+      ],
+      "facts": [
+        "Se há mais joaninhas, elas ficam um pouco mais.",
+        "Um acerto dá tantos pontos quantas joaninhas havia.",
+        "Um erro custa um de três corações, e a folha as mostra de novo.",
+        "As quatro respostas são próximas; depois vão de duas em duas."
+      ],
+      "tips": [
+        "Veja grupos de três ou quatro em vez de uma por uma.",
+        "Divida a folha pela linha do meio e some as duas metades.",
+        "Com besouros, procure só o vermelho e deixe o azul borrar."
+      ],
+      "stuck": [
+        {
+          "q": "Quantas se veem sem contar?",
+          "a": "Até umas quatro de relance. Com mais é preciso contar, agrupar ou estimar."
+        },
+        {
+          "q": "Não deu tempo de contar. É de propósito?",
+          "a": "Sim. Estimar bem faz parte do jogo, e agrupando fica surpreendentemente exato."
+        }
+      ],
+      "shots": [
+        "Havia oito joaninhas na folha, e a resposta estava certa."
+      ],
+      "aliases": [
+        "jogo de contar",
+        "quantos pontos há",
+        "contar rápido"
+      ],
+      "seoDescription": "As joaninhas ficam um instante na folha. Quantas eram? Se há mais joaninhas, elas ficam um pouco mais. Um acerto dá tantos pontos quantas joaninhas havia."
+    }
+  }
+}

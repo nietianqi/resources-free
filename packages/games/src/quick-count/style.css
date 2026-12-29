@@ -1,0 +1,2 @@
+:root { --bg: #5a2f2a; --panel: #7d4741; --muted: #f0d1cc; }
+.leaf { width: 340px; height: 260px; } .four { display: flex; gap: 10px; } .choice { width: 76px; height: 60px; border-radius: 13px; background: var(--panel); font-size: 25px; font-weight: 800; } .choice:disabled { opacity: 0.55; } .choice.good, .choice.bad { opacity: 1; }

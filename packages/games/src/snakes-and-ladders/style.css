@@ -1,0 +1,5 @@
+:root { --bg: #2c4d63; --panel: #3f6983; --muted: #c3dae8; }
+.field { position: relative; width: 340px; height: 340px; border-radius: 4px; box-shadow: 0 0 0 5px #8a5a2b, 0 7px 0 3px #0004; }
+.pawn { position: absolute; width: 24px; height: 30px; margin: -21px 0 0 -12px; transition: left 0.45s, top 0.45s; filter: drop-shadow(0 2px 1px #0006); }
+.p0 { color: #d92f3a; } .p1 { color: #26313a; }
+.row { min-height: 86px; } .way { width: 92px; display: grid; justify-items: center; gap: 4px; } .way .die { width: 56px; height: 56px; }

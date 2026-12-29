@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "memory",
+    "attention",
+    "brain",
+    "reflex"
+  ],
+  "added": "2026-12-29",
+  "rank": 200,
+  "color": "#2b2f5c",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Steps Back",
+      "seoTitle": "Steps Back: Free N-Back Memory Game with Three Levels",
+      "index": true,
+      "tagline": "Is this field the same as one, two or three steps ago?",
+      "description": "Fields light up one after another. You press the button only when the field is the same as some steps before. Your mind has to hold a short list and change it all the time.",
+      "howTo": [
+        "Watch which field lights up.",
+        "Press Same field, or the space bar, when it matches the one some steps before.",
+        "Do nothing when it does not match."
+      ],
+      "facts": [
+        "Easy asks for one step back, medium for two, hard for three.",
+        "Every match you notice brings one point.",
+        "A wrong press or a missed match costs one of four hearts.",
+        "The fields come a little faster as the game goes on."
+      ],
+      "tips": [
+        "Say the places in your mind, such as top left, middle, bottom.",
+        "On medium keep only two places at a time and let the older one go.",
+        "If you lose the thread, wait two or three fields without pressing and start again."
+      ],
+      "stuck": [
+        {
+          "q": "Does this game make me smarter?",
+          "a": "It trains this very task. Studies do not agree on whether it helps with other things, so play it because it is fun."
+        },
+        {
+          "q": "Why does nothing count at the beginning?",
+          "a": "There is nothing to compare yet. On hard the first match is possible with the fourth field."
+        }
+      ],
+      "shots": [
+        "One field out of nine has just lit up. Was it there before?"
+      ],
+      "aliases": [
+        "n-back",
+        "memory training",
+        "brain training game"
+      ],
+      "seoDescription": "Is this field the same as one, two or three steps ago? Easy asks for one step back, medium for two, hard for three. Every match you notice brings one point."
+    },
+    "zh": {
+      "title": "几步之前",
+      "seoTitle": "几步之前：免费在线玩 N-back 工作记忆训练游戏",
+      "index": true,
+      "tagline": "这个位置，和一步、两步或三步之前相同吗？",
+      "description": "方格一个接一个亮起。只有当亮起的位置和几步之前相同时，才按下按钮。脑子里要记着一小串位置，还要不停更新。",
+      "howTo": [
+        "看清哪一格亮了。",
+        "和几步之前的位置相同，就按“位置相同”或空格键。",
+        "不相同就什么都不按。"
+      ],
+      "facts": [
+        "简单难度比较一步之前，普通两步，困难三步。",
+        "每发现一次相同得 1 分。",
+        "按错或漏掉，都会从四颗心里扣一颗。",
+        "游戏越往后，亮起的速度越快。"
+      ],
+      "tips": [
+        "在心里念出位置，例如“左上、中间、下面”。",
+        "普通难度只记两个位置，旧的马上放掉。",
+        "记乱了就先别按，看两三格，重新开始记。"
+      ],
+      "stuck": [
+        {
+          "q": "玩这个会变聪明吗？",
+          "a": "它练的就是这件事本身。对其他能力有没有帮助，研究结论并不一致，觉得好玩就玩。"
+        },
+        {
+          "q": "为什么一开始按了没反应？",
+          "a": "因为还没有可以比较的位置。困难难度要到第四格才可能相同。"
+        }
+      ],
+      "shots": [
+        "九格中的一格刚刚亮起，之前是不是也在这里？"
+      ],
+      "aliases": [
+        "工作记忆",
+        "记忆力训练",
+        "位置记忆"
+      ],
+      "seoDescription": "这个位置，和一步、两步或三步之前相同吗？简单难度比较一步之前，普通两步，困难三步。每发现一次相同得 1 分。按错或漏掉，都会从四颗心里扣一颗。游戏越往后，亮起的速度越快。"
+    },
+    "ja": {
+      "title": "何歩前？",
+      "seoTitle": "何歩前？：無料で遊べるNバック記憶トレーニング",
+      "index": true,
+      "tagline": "光った場所は、1つ前、2つ前、3つ前と同じ？",
+      "description": "マスが1つずつ光ります。何歩か前と同じ場所が光ったときだけ、ボタンを押します。短い並びを頭に入れ、次々に入れかえていくゲームです。",
+      "howTo": [
+        "どのマスが光ったかを見ます。",
+        "何歩か前と同じ場所なら「同じ場所」かスペースキーを押します。",
+        "ちがうときは何もしません。"
+      ],
+      "facts": [
+        "「かんたん」は1つ前、「ふつう」は2つ前、「むずかしい」は3つ前とくらべます。",
+        "同じ場所に気づくごとに1点です。",
+        "押しまちがいと見のがしで、4つのハートが1つずつ減ります。",
+        "進むほど、光る間隔が少しずつ短くなります。"
+      ],
+      "tips": [
+        "「左上、真ん中、下」のように、心の中で場所を言いましょう。",
+        "「ふつう」では2つだけ覚え、古いものはすぐ手放します。",
+        "わからなくなったら、2、3回押さずに見て覚え直します。"
+      ],
+      "stuck": [
+        {
+          "q": "頭がよくなりますか？",
+          "a": "この作業そのものは上達します。ほかの力に役立つかどうかは研究でも意見が分かれています。楽しいから遊ぶ、でじゅうぶんです。"
+        },
+        {
+          "q": "はじめに押しても反応しません。",
+          "a": "くらべる相手がまだないからです。「むずかしい」では4つ目から同じ場所が出る可能性があります。"
+        }
+      ],
+      "shots": [
+        "9つのうち1つが光りました。前にもここだったでしょうか。"
+      ],
+      "aliases": [
+        "Nバック",
+        "記憶力 トレーニング",
+        "ワーキングメモリ"
+      ],
+      "seoDescription": "光った場所は、1つ前、2つ前、3つ前と同じ？「かんたん」は1つ前、「ふつう」は2つ前、「むずかしい」は3つ前とくらべます。同じ場所に気づくごとに1点です。押しまちがいと見のがしで、4つのハートが1つずつ減ります。"
+    },
+    "es": {
+      "title": "Pasos atrás",
+      "seoTitle": "Pasos atrás: juego de memoria n-back gratis con tres niveles",
+      "index": true,
+      "tagline": "¿Es la misma casilla de hace uno, dos o tres pasos?",
+      "description": "Las casillas se encienden una tras otra. Pulsas solo cuando la casilla es la misma de unos pasos antes. La mente debe sostener una lista corta y cambiarla todo el tiempo.",
+      "howTo": [
+        "Mira qué casilla se enciende.",
+        "Pulsa Misma casilla o la barra espaciadora cuando coincida.",
+        "Si no coincide, no hagas nada."
+      ],
+      "facts": [
+        "Fácil compara con un paso atrás, medio con dos y difícil con tres.",
+        "Cada coincidencia que notas da un punto.",
+        "Pulsar mal o dejar pasar una cuesta uno de cuatro corazones.",
+        "Las casillas llegan cada vez un poco más rápido."
+      ],
+      "tips": [
+        "Di los lugares en tu mente: arriba a la izquierda, centro, abajo.",
+        "En medio guarda solo dos lugares y suelta el más viejo.",
+        "Si pierdes el hilo, deja pasar dos o tres casillas sin pulsar y empieza de nuevo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Este juego me hace más inteligente?",
+          "a": "Entrena justo esta tarea. Los estudios no coinciden en si ayuda con otras cosas, así que juégalo porque divierte."
+        },
+        {
+          "q": "¿Por qué al principio no pasa nada?",
+          "a": "Todavía no hay con qué comparar. En difícil la primera coincidencia puede llegar con la cuarta casilla."
+        }
+      ],
+      "shots": [
+        "Una de las nueve casillas se acaba de encender. ¿Ya estuvo ahí?"
+      ],
+      "aliases": [
+        "n-back",
+        "entrenar la memoria",
+        "juego mental"
+      ],
+      "seoDescription": "¿Es la misma casilla de hace uno, dos o tres pasos? Fácil compara con un paso atrás, medio con dos y difícil con tres. Cada coincidencia que notas da un punto."
+    },
+    "pt": {
+      "title": "Passos atrás",
+      "seoTitle": "Passos atrás: jogo de memória n-back grátis com três níveis",
+      "index": true,
+      "tagline": "É a mesma casa de um, dois ou três passos atrás?",
+      "description": "As casas se acendem uma após a outra. Você só clica quando a casa é a mesma de alguns passos antes. A mente precisa segurar uma lista curta e mudá-la o tempo todo.",
+      "howTo": [
+        "Veja qual casa se acende.",
+        "Clique em Mesma casa ou use a barra de espaço quando coincidir.",
+        "Se não coincidir, não faça nada."
+      ],
+      "facts": [
+        "O fácil compara com um passo atrás, o médio com dois e o difícil com três.",
+        "Cada coincidência que você nota dá um ponto.",
+        "Clicar errado ou deixar passar custa um de quatro corações.",
+        "As casas vêm cada vez um pouco mais rápido."
+      ],
+      "tips": [
+        "Diga os lugares na cabeça: alto à esquerda, centro, embaixo.",
+        "No médio guarde só dois lugares e solte o mais antigo.",
+        "Se perder o fio, deixe passar duas ou três casas sem clicar e recomece."
+      ],
+      "stuck": [
+        {
+          "q": "Este jogo me deixa mais inteligente?",
+          "a": "Ele treina exatamente esta tarefa. Os estudos não concordam se ajuda em outras coisas, então jogue porque é divertido."
+        },
+        {
+          "q": "Por que no começo nada acontece?",
+          "a": "Ainda não há com o que comparar. No difícil a primeira coincidência pode vir com a quarta casa."
+        }
+      ],
+      "shots": [
+        "Uma das nove casas acabou de acender. Ela já esteve ali?"
+      ],
+      "aliases": [
+        "n-back",
+        "treinar a memória",
+        "jogo mental"
+      ],
+      "seoDescription": "É a mesma casa de um, dois ou três passos atrás? O fácil compara com um passo atrás, o médio com dois e o difícil com três."
+    }
+  }
+}

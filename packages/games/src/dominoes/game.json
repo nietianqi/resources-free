@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "tiles",
+    "numbers",
+    "versus-computer",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 187,
+  "color": "#234a3c",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Dominoes",
+      "seoTitle": "Dominoes: Free Online Draw Game against the Computer",
+      "index": true,
+      "tagline": "Match the ends of the chain and be the first with an empty hand.",
+      "description": "You and the computer lay tiles at the two ends of one chain. Equal numbers must touch. Who empties the hand first gets the points of all tiles the other still holds.",
+      "howTo": [
+        "Tap a tile with a bright border. It fits one end of the chain.",
+        "If it fits both ends, choose the left or the right one.",
+        "If nothing fits, press Draw until a tile fits or the stock is empty."
+      ],
+      "facts": [
+        "The set has 28 tiles from double blank to double six. Both sides start with seven.",
+        "The highest double begins. Without a double it is the heaviest tile.",
+        "If nobody can move, the side with fewer dots wins the difference.",
+        "The first side with 60 points wins the game."
+      ],
+      "tips": [
+        "Lay heavy tiles and doubles early. They cost most if you lose.",
+        "Keep as many different numbers in your hand as you can.",
+        "Watch when the computer draws. It did not have the numbers at the ends."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not draw a tile?",
+          "a": "You have a tile that fits, and then you must lay it. Drawing is only for hands without a match."
+        },
+        {
+          "q": "What happens when the stock is empty?",
+          "a": "The button changes to Pass. If both sides pass, the round ends and the dots are counted."
+        }
+      ],
+      "shots": [
+        "A chain with two open ends and three tiles in the hand that fit."
+      ],
+      "aliases": [
+        "domino game",
+        "dominoes online",
+        "draw dominoes"
+      ],
+      "seoDescription": "Match the ends of the chain and be the first with an empty hand. The set has 28 tiles from double blank to double six. Both sides start with seven."
+    },
+    "zh": {
+      "title": "多米诺骨牌",
+      "seoTitle": "多米诺骨牌：免费在线与电脑对战的接龙玩法",
+      "index": true,
+      "tagline": "数字相同才能相接，先出完手牌的一方赢。",
+      "description": "你和电脑轮流把牌接在同一条长龙的两头，相接的数字必须一样。谁先出完手牌，对方手里剩下的点数就都算作他的得分。",
+      "howTo": [
+        "点一张边框发亮的牌，它能接上龙头或龙尾。",
+        "两头都能接时，选择左边或右边。",
+        "没有能接的牌，就点“摸牌”，直到能接或牌堆摸完。"
+      ],
+      "facts": [
+        "全套 28 张，从双白到双六，双方各拿七张。",
+        "有最大对子的一方先出，没有对子就比哪张牌点数最大。",
+        "双方都走不动时，点数少的一方赢得差额。",
+        "先得到 60 分的一方赢下整局。"
+      ],
+      "tips": [
+        "点数大的牌和对子尽早打出，输的时候代价最高。",
+        "手里尽量留着不同的数字，后面才有牌可接。",
+        "留意电脑什么时候摸牌，说明它没有两头的数字。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么不能摸牌？",
+          "a": "因为你手里有能接的牌，必须先打出去。没有牌可接时才能摸。"
+        },
+        {
+          "q": "牌堆空了怎么办？",
+          "a": "按钮会变成“过”。双方都过，本轮结束，按剩下的点数计分。"
+        }
+      ],
+      "shots": [
+        "一条两头都开着的长龙，手里有三张牌能接上。"
+      ],
+      "aliases": [
+        "骨牌接龙",
+        "多米诺对战",
+        "接龙骨牌"
+      ],
+      "seoDescription": "数字相同才能相接，先出完手牌的一方赢。全套 28 张，从双白到双六，双方各拿七张。有最大对子的一方先出，没有对子就比哪张牌点数最大。双方都走不动时，点数少的一方赢得差额。先得到 60 分的一方赢下整局。"
+    },
+    "ja": {
+      "title": "ドミノ",
+      "seoTitle": "ドミノ：無料でコンピューターと対戦できる定番の牌ゲーム",
+      "index": true,
+      "tagline": "端の数をつないで、先に手札をなくしたほうが勝ち。",
+      "description": "1本の列の両端に、交互に牌をつなげていきます。となり合う数は同じでなければなりません。先に出し切ると、相手の手に残った点が全部入ります。",
+      "howTo": [
+        "枠が光っている牌をタップします。どちらかの端につながります。",
+        "両端につながるときは、左か右を選びます。",
+        "出せる牌がなければ、出せるまで、または山札がなくなるまで引きます。"
+      ],
+      "facts": [
+        "牌は0と0から6と6までの28枚。どちらも7枚で始めます。",
+        "一番大きいダブルを持つ側が先に出します。なければ点の多い牌で決めます。",
+        "どちらも出せなくなると、残りの点が少ない側が差の分をもらいます。",
+        "先に60点に届いたほうが勝ちです。"
+      ],
+      "tips": [
+        "点の大きい牌とダブルは早めに出しましょう。負けたときに響きます。",
+        "手札にはなるべくいろいろな数を残します。",
+        "相手が引いたときをよく見ましょう。両端の数を持っていなかったということです。"
+      ],
+      "stuck": [
+        {
+          "q": "牌を引けないのはなぜですか？",
+          "a": "手札につながる牌があるからです。その場合は必ず出します。引けるのは出せないときだけです。"
+        },
+        {
+          "q": "山札がなくなったらどうなりますか？",
+          "a": "ボタンが「パス」に変わります。両方がパスすると回が終わり、残りの点を数えます。"
+        }
+      ],
+      "shots": [
+        "両端が開いた列と、つながる牌が3枚ある手札。"
+      ],
+      "aliases": [
+        "ドミノ 対戦",
+        "ドミノ ゲーム",
+        "牌をつなぐ"
+      ],
+      "seoDescription": "端の数をつないで、先に手札をなくしたほうが勝ち。牌は0と0から6と6までの28枚。どちらも7枚で始めます。一番大きいダブルを持つ側が先に出します。なければ点の多い牌で決めます。先に60点に届いたほうが勝ちです。"
+    },
+    "es": {
+      "title": "Dominó",
+      "seoTitle": "Dominó: juego gratis contra la computadora, con pozo",
+      "index": true,
+      "tagline": "Une los extremos de la cadena y quédate sin fichas primero.",
+      "description": "Tú y la computadora ponen fichas en los dos extremos de una cadena. Los números que se tocan deben ser iguales. Quien se queda sin fichas suma los puntos que le quedan al otro.",
+      "howTo": [
+        "Toca una ficha con borde brillante: encaja en un extremo.",
+        "Si encaja en los dos, elige el izquierdo o el derecho.",
+        "Si nada encaja, pulsa Robar hasta que algo sirva o el pozo se vacíe."
+      ],
+      "facts": [
+        "Son 28 fichas, del doble blanco al doble seis. Cada lado empieza con siete.",
+        "Sale el doble más alto. Si no hay dobles, la ficha con más puntos.",
+        "Si nadie puede jugar, gana la diferencia quien tenga menos puntos.",
+        "Gana la partida quien llega primero a 60 puntos."
+      ],
+      "tips": [
+        "Juega pronto las fichas pesadas y los dobles. Son las que más cuestan al perder.",
+        "Conserva en la mano la mayor variedad de números.",
+        "Fíjate cuándo roba la computadora: no tenía los números de los extremos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo robar?",
+          "a": "Porque tienes una ficha que encaja y debes jugarla. Solo se roba cuando nada sirve."
+        },
+        {
+          "q": "¿Qué pasa cuando el pozo se vacía?",
+          "a": "El botón cambia a Pasar. Si pasan los dos, termina la ronda y se cuentan los puntos."
+        }
+      ],
+      "shots": [
+        "Una cadena con dos extremos abiertos y tres fichas que encajan."
+      ],
+      "aliases": [
+        "juego de dominó",
+        "dominó online",
+        "dominó contra la computadora"
+      ],
+      "seoDescription": "Une los extremos de la cadena y quédate sin fichas primero. Son 28 fichas, del doble blanco al doble seis. Cada lado empieza con siete."
+    },
+    "pt": {
+      "title": "Dominó",
+      "seoTitle": "Dominó: jogo grátis contra o computador, com monte",
+      "index": true,
+      "tagline": "Ligue as pontas da corrente e fique sem peças primeiro.",
+      "description": "Você e o computador põem peças nas duas pontas de uma corrente. Os números que se tocam devem ser iguais. Quem ficar sem peças soma os pontos que restam ao outro.",
+      "howTo": [
+        "Toque em uma peça de borda clara: ela encaixa em uma ponta.",
+        "Se encaixar nas duas, escolha a esquerda ou a direita.",
+        "Se nada encaixar, clique em Comprar até servir ou o monte acabar."
+      ],
+      "facts": [
+        "São 28 peças, do duplo branco ao duplo seis. Cada lado começa com sete.",
+        "Sai o duplo mais alto. Sem duplos, a peça com mais pontos.",
+        "Se ninguém puder jogar, ganha a diferença quem tiver menos pontos.",
+        "Vence a partida quem chegar primeiro a 60 pontos."
+      ],
+      "tips": [
+        "Jogue logo as peças pesadas e os duplos. São os que mais custam ao perder.",
+        "Mantenha na mão a maior variedade de números.",
+        "Repare quando o computador compra: ele não tinha os números das pontas."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso comprar?",
+          "a": "Porque você tem uma peça que encaixa e deve jogá-la. Só se compra quando nada serve."
+        },
+        {
+          "q": "O que acontece quando o monte acaba?",
+          "a": "O botão muda para Passar. Se os dois passarem, a rodada termina e contam-se os pontos."
+        }
+      ],
+      "shots": [
+        "Uma corrente com duas pontas abertas e três peças que encaixam."
+      ],
+      "aliases": [
+        "jogo de dominó",
+        "dominó online",
+        "dominó contra o computador"
+      ],
+      "seoDescription": "Ligue as pontas da corrente e fique sem peças primeiro. São 28 peças, do duplo branco ao duplo seis. Cada lado começa com sete."
+    }
+  }
+}

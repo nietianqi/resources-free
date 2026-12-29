@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "words",
+  "tags": [
+    "words",
+    "vocabulary",
+    "quick",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 190,
+  "color": "#5a3b2e",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Letter Mix",
+      "seoTitle": "Letter Mix: Free Anagram Game, Unscramble Words in 2 Minutes",
+      "index": true,
+      "tagline": "Put mixed letters back in order, word after word, for two minutes.",
+      "description": "The letters of a word have been shaken. The theme tells you what kind of word it was. Tap them in the right order and the next mix is already waiting.",
+      "howTo": [
+        "Read the theme, then tap the letters in the right order.",
+        "You can also type the letters. Erase takes the last one back.",
+        "Stuck? Skip the word. That costs five seconds."
+      ],
+      "facts": [
+        "You have 120 seconds for as many words as you can.",
+        "Each word brings as many points as it has letters.",
+        "Words have five to eight letters and come from many themes.",
+        "A skipped word is shown, so you do not have to wonder about it."
+      ],
+      "tips": [
+        "Look for common endings first, such as ER, LE or ON.",
+        "Start with the consonants that cannot stand together at the beginning.",
+        "Do not think longer than ten seconds about a word. A skip costs only five."
+      ],
+      "stuck": [
+        {
+          "q": "What if another order is a word too?",
+          "a": "Only the word of the list counts. The theme shows which one is meant."
+        },
+        {
+          "q": "Where did my letters go?",
+          "a": "If all letters are used and the order is wrong, they go back so you can start again."
+        }
+      ],
+      "shots": [
+        "Mixed wooden letters and a theme that gives the word away."
+      ],
+      "aliases": [
+        "anagram game",
+        "unscramble words",
+        "word scramble"
+      ],
+      "seoDescription": "Put mixed letters back in order, word after word, for two minutes. You have 120 seconds for as many words as you can."
+    },
+    "zh": {
+      "title": "乱序成词",
+      "seoTitle": "乱序成词：免费在线玩两分钟汉字重新排序游戏",
+      "index": true,
+      "tagline": "把打乱的汉字排回原来的词语或成语，限时两分钟。",
+      "description": "词语里的字被摇乱了，主题告诉你它原来是哪一类。按正确的顺序点一遍，下一题马上就来。",
+      "howTo": [
+        "先看主题，再按顺序点汉字。",
+        "点错了用“删除”退回一个字。",
+        "想不出就点“跳过”，会扣掉五秒。"
+      ],
+      "facts": [
+        "一共 120 秒，排出的词越多越好。",
+        "每个词有几个字就得几分，四字成语得 4 分。",
+        "题目有三个字以上的词语，也有很多成语。",
+        "跳过的词会显示答案，不会让你一直惦记。"
+      ],
+      "tips": [
+        "先找能当开头的字，例如“一”“画”“守”。",
+        "看到“之”，它在成语里多半在第三个位置。",
+        "一题别想超过十秒，跳过只扣五秒。"
+      ],
+      "stuck": [
+        {
+          "q": "别的顺序也通，为什么不算？",
+          "a": "只有题库里的那个词才算，主题会提示是哪一个。"
+        },
+        {
+          "q": "点完之后字怎么都回来了？",
+          "a": "字都用完但顺序不对时，会全部退回，让你重新排。"
+        }
+      ],
+      "shots": [
+        "四个打乱的木块字，主题是成语。"
+      ],
+      "aliases": [
+        "成语排序",
+        "汉字排序",
+        "词语重组"
+      ],
+      "seoDescription": "把打乱的汉字排回原来的词语或成语，限时两分钟。一共 120 秒，排出的词越多越好。每个词有几个字就得几分，四字成语得 4 分。题目有三个字以上的词语，也有很多成语。跳过的词会显示答案，不会让你一直惦记。"
+    },
+    "ja": {
+      "title": "文字ならべ",
+      "seoTitle": "文字ならべ：無料で遊べる2分間のアナグラムゲーム",
+      "index": true,
+      "tagline": "ばらばらの文字を正しい順にならべ、2分でいくつ作れるか。",
+      "description": "ことばの文字がまぜられています。ヒントはテーマです。正しい順にタップすると、すぐに次の問題が出ます。",
+      "howTo": [
+        "テーマを見て、文字を正しい順にタップします。",
+        "「消す」で最後の1文字を戻せます。",
+        "わからないときは「とばす」。5秒減ります。"
+      ],
+      "facts": [
+        "制限時間は120秒です。",
+        "1つのことばで、文字の数だけ点が入ります。",
+        "ことばは4文字から8文字で、いろいろなテーマから出ます。",
+        "とばしたことばは答えが出るので、すっきり次へ進めます。"
+      ],
+      "tips": [
+        "「ん」や「ー」、小さい文字は最初に来ません。まず外して考えましょう。",
+        "テーマからことばを先に思い浮かべ、文字が合うか確かめるのが近道です。",
+        "10秒考えて出なければとばします。失うのは5秒だけです。"
+      ],
+      "stuck": [
+        {
+          "q": "別の並びでもことばになるのに、正解になりません。",
+          "a": "正解は用意された1つだけです。どれのことかはテーマからわかります。"
+        },
+        {
+          "q": "選んだ文字が全部戻ったのはなぜですか？",
+          "a": "文字を使い切って順番がちがうと、もう一度ならべられるように戻ります。"
+        }
+      ],
+      "shots": [
+        "まざった木の文字と、答えを知らせるテーマ。"
+      ],
+      "aliases": [
+        "アナグラム",
+        "文字並べ替え",
+        "ひらがな 並べ替え"
+      ],
+      "seoDescription": "ばらばらの文字を正しい順にならべ、2分でいくつ作れるか。制限時間は120秒です。1つのことばで、文字の数だけ点が入ります。ことばは4文字から8文字で、いろいろなテーマから出ます。"
+    },
+    "es": {
+      "title": "Letras revueltas",
+      "seoTitle": "Letras revueltas: juego de anagramas gratis en dos minutos",
+      "index": true,
+      "tagline": "Ordena las letras y forma palabra tras palabra durante dos minutos.",
+      "description": "Alguien agitó las letras de una palabra. El tema dice de qué tipo era. Tócalas en el orden correcto y la siguiente mezcla ya te espera.",
+      "howTo": [
+        "Lee el tema y toca las letras en orden.",
+        "También puedes escribirlas. Borrar quita la última.",
+        "¿No sale? Salta la palabra. Cuesta cinco segundos."
+      ],
+      "facts": [
+        "Tienes 120 segundos para todas las palabras que puedas.",
+        "Cada palabra da tantos puntos como letras tiene.",
+        "Las palabras tienen de cinco a ocho letras y vienen de muchos temas.",
+        "La palabra que saltas se muestra, para no quedarte con la duda."
+      ],
+      "tips": [
+        "Busca primero finales comunes, como ON, DOR o ERA.",
+        "Separa vocales y consonantes en tu mente: en español suelen alternarse.",
+        "No pienses más de diez segundos en una palabra. Saltar cuesta solo cinco."
+      ],
+      "stuck": [
+        {
+          "q": "¿Y si otro orden también forma una palabra?",
+          "a": "Solo cuenta la palabra de la lista. El tema muestra cuál es."
+        },
+        {
+          "q": "¿Por qué volvieron mis letras?",
+          "a": "Si usas todas y el orden no es correcto, regresan para que empieces de nuevo."
+        }
+      ],
+      "shots": [
+        "Letras de madera mezcladas y un tema que da la pista."
+      ],
+      "aliases": [
+        "anagramas",
+        "ordenar letras",
+        "palabras revueltas"
+      ],
+      "seoDescription": "Ordena las letras y forma palabra tras palabra durante dos minutos. Tienes 120 segundos para todas las palabras que puedas."
+    },
+    "pt": {
+      "title": "Letras embaralhadas",
+      "seoTitle": "Letras embaralhadas: jogo de anagramas grátis em dois minutos",
+      "index": true,
+      "tagline": "Ponha as letras em ordem, palavra após palavra, por dois minutos.",
+      "description": "Alguém sacudiu as letras de uma palavra. O tema diz de que tipo ela era. Toque nelas na ordem certa e a próxima mistura já espera por você.",
+      "howTo": [
+        "Leia o tema e toque nas letras em ordem.",
+        "Você também pode digitá-las. Apagar tira a última.",
+        "Não sai? Pule a palavra. Isso custa cinco segundos."
+      ],
+      "facts": [
+        "Você tem 120 segundos para quantas palavras conseguir.",
+        "Cada palavra dá tantos pontos quantas letras tem.",
+        "As palavras têm de cinco a oito letras e vêm de muitos temas.",
+        "A palavra pulada aparece, para você não ficar na dúvida."
+      ],
+      "tips": [
+        "Procure primeiro finais comuns, como AO, DOR ou EIRA.",
+        "Separe vogais e consoantes na cabeça: em português elas costumam se alternar.",
+        "Não pense mais de dez segundos em uma palavra. Pular custa só cinco."
+      ],
+      "stuck": [
+        {
+          "q": "E se outra ordem também formar uma palavra?",
+          "a": "Só vale a palavra da lista. O tema mostra qual é."
+        },
+        {
+          "q": "Por que minhas letras voltaram?",
+          "a": "Se você usa todas e a ordem não está certa, elas voltam para começar de novo."
+        }
+      ],
+      "shots": [
+        "Letras de madeira misturadas e um tema que dá a dica."
+      ],
+      "aliases": [
+        "anagramas",
+        "ordenar letras",
+        "palavras embaralhadas"
+      ],
+      "seoDescription": "Ponha as letras em ordem, palavra após palavra, por dois minutos. Você tem 120 segundos para quantas palavras conseguir."
+    }
+  }
+}

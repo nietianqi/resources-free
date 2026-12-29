@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "words",
+  "tags": [
+    "words",
+    "vocabulary",
+    "brain",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 191,
+  "color": "#4b2f58",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Proverb Order",
+      "seoTitle": "Proverb Order: Free Word Game, Rebuild Famous Sayings",
+      "index": true,
+      "tagline": "Tap the words of a well-known saying in the right order.",
+      "description": "Everyone knows these sayings, but here their words are mixed up. Put them back one after another. Five hearts stand between you and a long row of old wisdom.",
+      "howTo": [
+        "Look at all the words before you begin.",
+        "Tap the word that comes first, then the next one.",
+        "When the saying is complete, go on to the next."
+      ],
+      "facts": [
+        "Each word in the right place brings one point.",
+        "A wrong word costs a heart but stays where it was.",
+        "You have five hearts for the whole game.",
+        "There are 30 sayings, and none repeats before all have been seen."
+      ],
+      "tips": [
+        "A capital letter usually marks the first word.",
+        "Look for pairs that belong together, such as early and bird.",
+        "Words such as the, of and in are easy to mix up. Say the line aloud first."
+      ],
+      "stuck": [
+        {
+          "q": "My order makes sense too. Why is it wrong?",
+          "a": "The game wants the usual form of the saying, word for word. Even small changes count as a slip."
+        },
+        {
+          "q": "Two words are the same. Which one do I tap?",
+          "a": "Either of them. The game compares the word, not the place where it lay."
+        }
+      ],
+      "shots": [
+        "The beginning of a saying on a card and the remaining words below it."
+      ],
+      "aliases": [
+        "proverb game",
+        "sentence order game",
+        "sayings puzzle"
+      ],
+      "seoDescription": "Tap the words of a well-known saying in the right order. Each word in the right place brings one point. A wrong word costs a heart but stays where it was."
+    },
+    "zh": {
+      "title": "名句排序",
+      "seoTitle": "名句排序：免费在线玩把打乱的谚语和古文名句排好",
+      "index": true,
+      "tagline": "熟悉的名句被打乱了，按正确的顺序一个字一个字点回来。",
+      "description": "都是从小听到大的句子，只是字的顺序乱了。从第一个字开始，依次点出整句话。一共五颗心，看看能接上多少句。",
+      "howTo": [
+        "先把所有的字看一遍。",
+        "点第一个字，再点下一个。",
+        "整句完成后，进入下一句。"
+      ],
+      "facts": [
+        "每点对一个字得 1 分。",
+        "点错扣一颗心，那个字留在原处。",
+        "整局只有五颗心。",
+        "共有 30 句谚语和名句，全部出现过之前不会重复。"
+      ],
+      "tips": [
+        "先在心里把整句念出来，再开始点。",
+        "找最特别的字，例如“塞”“杵”，它们常常说出是哪一句。",
+        "“之”“而”“不”多次出现时要格外小心。"
+      ],
+      "stuck": [
+        {
+          "q": "意思通顺，为什么还算错？",
+          "a": "这里要的是通行的原句，一个字的顺序不同也算错。"
+        },
+        {
+          "q": "有两个一样的字，点哪个？",
+          "a": "点哪个都行。游戏看的是字，不是它原来的位置。"
+        }
+      ],
+      "shots": [
+        "卡片上已经排出名句的开头，下面是剩下的字。"
+      ],
+      "aliases": [
+        "名句接龙",
+        "谚语游戏",
+        "古文排序"
+      ],
+      "seoDescription": "熟悉的名句被打乱了，按正确的顺序一个字一个字点回来。每点对一个字得 1 分。点错扣一颗心，那个字留在原处。整局只有五颗心。共有 30 句谚语和名句，全部出现过之前不会重复。"
+    },
+    "ja": {
+      "title": "ことわざならべ",
+      "seoTitle": "ことわざならべ：無料で遊べる語順パズル",
+      "index": true,
+      "tagline": "ばらばらになったことわざを、正しい順にタップして戻します。",
+      "description": "だれでも聞いたことのあることわざが、ばらばらになっています。最初のことばから順に戻していきましょう。ハートは5つです。",
+      "howTo": [
+        "まず全部のことばに目を通します。",
+        "最初に来ることばをタップし、続けて次を選びます。",
+        "ことわざが完成したら、次へ進みます。"
+      ],
+      "facts": [
+        "正しく1つ選ぶごとに1点です。",
+        "まちがえるとハートが1つ減り、ことばはそのまま残ります。",
+        "ハートはゲーム全体で5つです。",
+        "ことわざは30あり、全部出るまで同じものは出ません。"
+      ],
+      "tips": [
+        "始める前に、心の中で全部言ってみましょう。",
+        "「猿」「石」「鬼」のような名詞が、どのことわざかを教えてくれます。",
+        "「に」「の」「も」などの助詞をまちがえやすいので気をつけます。"
+      ],
+      "stuck": [
+        {
+          "q": "意味は通じるのに、まちがいになりました。",
+          "a": "よく使われる形と、ことばの順が同じでなければなりません。"
+        },
+        {
+          "q": "同じことばが2つあります。どちらを選びますか？",
+          "a": "どちらでもかまいません。場所ではなく、ことばで判定します。"
+        }
+      ],
+      "shots": [
+        "カードにことわざの始まりが出て、下に残りのことばがあります。"
+      ],
+      "aliases": [
+        "ことわざ クイズ",
+        "語順 パズル",
+        "言葉 並べ替え"
+      ],
+      "seoDescription": "ばらばらになったことわざを、正しい順にタップして戻します。正しく1つ選ぶごとに1点です。まちがえるとハートが1つ減り、ことばはそのまま残ります。ハートはゲーム全体で5つです。"
+    },
+    "es": {
+      "title": "Refranes en orden",
+      "seoTitle": "Refranes en orden: juego de palabras gratis con dichos conocidos",
+      "index": true,
+      "tagline": "Toca las palabras de un refrán conocido en el orden correcto.",
+      "description": "Todos conocemos estos refranes, pero aquí sus palabras están mezcladas. Ponlas en orden una tras otra. Cinco corazones te separan de una larga fila de sabiduría popular.",
+      "howTo": [
+        "Mira todas las palabras antes de empezar.",
+        "Toca la que va primero y luego la siguiente.",
+        "Con el refrán completo, pasa al próximo."
+      ],
+      "facts": [
+        "Cada palabra bien puesta da un punto.",
+        "Un error cuesta un corazón, y la palabra queda donde estaba.",
+        "Tienes cinco corazones para toda la partida.",
+        "Hay 30 refranes y ninguno se repite antes de ver todos."
+      ],
+      "tips": [
+        "La mayúscula suele marcar la primera palabra.",
+        "Busca parejas que van juntas, como caballo y regalado.",
+        "Cuidado con palabras como de, que y no. Di el refrán en voz alta primero."
+      ],
+      "stuck": [
+        {
+          "q": "Mi orden también tiene sentido. ¿Por qué no vale?",
+          "a": "Se pide la forma habitual del refrán, palabra por palabra. Hasta un cambio pequeño cuenta como error."
+        },
+        {
+          "q": "Hay dos palabras iguales. ¿Cuál toco?",
+          "a": "Cualquiera de las dos. El juego compara la palabra y no su lugar."
+        }
+      ],
+      "shots": [
+        "El comienzo de un refrán en la tarjeta y las palabras que faltan abajo."
+      ],
+      "aliases": [
+        "juego de refranes",
+        "ordenar frases",
+        "dichos populares"
+      ],
+      "seoDescription": "Toca las palabras de un refrán conocido en el orden correcto. Cada palabra bien puesta da un punto. Tienes cinco corazones para toda la partida."
+    },
+    "pt": {
+      "title": "Ditados em ordem",
+      "seoTitle": "Ditados em ordem: jogo de palavras grátis com ditados populares",
+      "index": true,
+      "tagline": "Toque nas palavras de um ditado conhecido na ordem certa.",
+      "description": "Todo mundo conhece estes ditados, mas aqui as palavras estão misturadas. Ponha uma após a outra. Cinco corações separam você de uma longa fila de sabedoria popular.",
+      "howTo": [
+        "Olhe todas as palavras antes de começar.",
+        "Toque na que vem primeiro e depois na seguinte.",
+        "Com o ditado completo, siga para o próximo."
+      ],
+      "facts": [
+        "Cada palavra no lugar certo dá um ponto.",
+        "Um erro custa um coração, e a palavra fica onde estava.",
+        "São cinco corações para o jogo inteiro.",
+        "Há 30 ditados, e nenhum se repete antes de todos aparecerem."
+      ],
+      "tips": [
+        "A maiúscula costuma marcar a primeira palavra.",
+        "Procure pares que andam juntos, como cavalo e dado.",
+        "Cuidado com palavras como de, que e não. Diga o ditado em voz alta antes."
+      ],
+      "stuck": [
+        {
+          "q": "Minha ordem também faz sentido. Por que não vale?",
+          "a": "O jogo pede a forma mais comum do ditado, palavra por palavra. Até uma pequena troca conta como erro."
+        },
+        {
+          "q": "Há duas palavras iguais. Em qual toco?",
+          "a": "Em qualquer uma. O jogo compara a palavra e não o lugar dela."
+        }
+      ],
+      "shots": [
+        "O começo de um ditado no cartão e as palavras restantes embaixo."
+      ],
+      "aliases": [
+        "jogo de ditados",
+        "ordenar frases",
+        "ditados populares"
+      ],
+      "seoDescription": "Toque nas palavras de um ditado conhecido na ordem certa. Cada palavra no lugar certo dá um ponto. Um erro custa um coração, e a palavra fica onde estava."
+    }
+  }
+}

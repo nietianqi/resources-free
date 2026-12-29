@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "dice",
+    "luck",
+    "versus-computer",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 186,
+  "color": "#3b3564",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Ludo",
+      "seoTitle": "Ludo: Free Online Board Game against the Computer",
+      "index": true,
+      "tagline": "Bring four pieces around the board before the computer does.",
+      "description": "A six opens the yard, then your red pieces run once around the board and into their own lane. Catch the green ones on the way, and do not leave your own alone in the open.",
+      "howTo": [
+        "Press Roll or the space bar.",
+        "Tap the piece that should move. Pieces that can move are marked.",
+        "Bring all four pieces home before the computer."
+      ],
+      "facts": [
+        "Only a six brings a piece out of the yard.",
+        "A six lets you roll again, but after three in a row the turn ends.",
+        "On fields with a star and on the start fields no piece can be caught.",
+        "Two pieces of one color on a normal field block it for the other side."
+      ],
+      "tips": [
+        "Bring a second piece out early. With only one you have no choice.",
+        "Stop on stars whenever the number allows it.",
+        "A piece near home is worth the most. Protect it first, catch second."
+      ],
+      "stuck": [
+        {
+          "q": "Why is there no piece to move?",
+          "a": "All pieces wait in the yard and the die is no six, or the number is too high for the lane. The turn then passes on by itself."
+        },
+        {
+          "q": "Do I need the exact number to get home?",
+          "a": "Yes. A piece only enters the last field with the exact number. Until then move another one."
+        }
+      ],
+      "shots": [
+        "Two red pieces on their way, one of them safe on a star."
+      ],
+      "aliases": [
+        "board game with dice",
+        "ludo online",
+        "ludo against computer"
+      ],
+      "seoDescription": "Bring four pieces around the board before the computer does. Only a six brings a piece out of the yard."
+    },
+    "zh": {
+      "title": "飞行棋",
+      "seoTitle": "飞行棋：免费在线玩，与电脑对战的十字棋盘",
+      "index": true,
+      "tagline": "抢在电脑之前，让四枚棋子都绕场回家。",
+      "description": "掷出六点才能出门，红棋绕棋盘一圈，再走进自己的通道。路上可以把绿棋撞回家，也别让自己的棋子孤零零地留在外面。",
+      "howTo": [
+        "点“掷骰子”或按空格键。",
+        "点要走的棋子，能走的棋子会有标记。",
+        "四枚棋子先全部到家的一方获胜。"
+      ],
+      "facts": [
+        "只有掷出六点，棋子才能出门。",
+        "掷出六点可以再掷一次，连续三个六之后换对方。",
+        "站在星星格和起点格上的棋子不会被撞回。",
+        "同色两枚棋子停在同一个普通格上，对方就不能停在那里。"
+      ],
+      "tips": [
+        "早点让第二枚棋子出门，只有一枚就没得选。",
+        "点数合适时，尽量停在星星格上。",
+        "离家近的棋子最值钱，先保护它，再想着撞对方。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么没有棋子可走？",
+          "a": "棋子都在家里又没掷出六点，或者点数超过了通道剩下的格数。这时会自动轮到对方。"
+        },
+        {
+          "q": "到家需要正好的点数吗？",
+          "a": "需要。点数正好才能进最后一格，在那之前先走别的棋子。"
+        }
+      ],
+      "shots": [
+        "两枚红棋在路上，其中一枚安全地停在星星格。"
+      ],
+      "aliases": [
+        "十字棋",
+        "掷骰子走棋",
+        "飞行棋对战"
+      ],
+      "seoDescription": "抢在电脑之前，让四枚棋子都绕场回家。只有掷出六点，棋子才能出门。掷出六点可以再掷一次，连续三个六之后换对方。站在星星格和起点格上的棋子不会被撞回。同色两枚棋子停在同一个普通格上，对方就不能停在那里。"
+    },
+    "ja": {
+      "title": "ルドー",
+      "seoTitle": "ルドー：無料でコンピューターと対戦できるボードゲーム",
+      "index": true,
+      "tagline": "4つのコマを、相手より先に盤を一周させてゴールへ。",
+      "description": "6が出るとコマが出発し、赤いコマは盤を一周して自分の通路に入ります。途中で緑のコマに追いつけばふりだしに戻せます。自分のコマを1つだけで置き去りにしないようにしましょう。",
+      "howTo": [
+        "「振る」かスペースキーでサイコロを振ります。",
+        "動かしたいコマをタップします。動けるコマには印が付きます。",
+        "4つのコマを先に全部ゴールさせたほうが勝ちです。"
+      ],
+      "facts": [
+        "コマを出せるのは6が出たときだけです。",
+        "6が出るともう一度振れますが、3回続くと相手の番になります。",
+        "星のマスとスタートのマスにいるコマは戻されません。",
+        "普通のマスに同じ色が2つ並ぶと、相手はそこに止まれません。"
+      ],
+      "tips": [
+        "2つ目のコマは早めに出しましょう。1つだけでは選びようがありません。",
+        "目が合うときは、なるべく星のマスに止まります。",
+        "ゴールに近いコマほど大切です。まず守り、それから相手をねらいます。"
+      ],
+      "stuck": [
+        {
+          "q": "動かせるコマがないのはなぜですか？",
+          "a": "全部のコマが待っていて6が出なかったか、目が通路の残りより大きいからです。番は自動で移ります。"
+        },
+        {
+          "q": "ゴールにはぴったりの目が必要ですか？",
+          "a": "はい。最後のマスにはちょうどの目で入ります。それまでは別のコマを動かしましょう。"
+        }
+      ],
+      "shots": [
+        "赤いコマが2つ進み、1つは星のマスで安全です。"
+      ],
+      "aliases": [
+        "サイコロ すごろく 対戦",
+        "ルドー 無料",
+        "ボードゲーム 対戦"
+      ],
+      "seoDescription": "4つのコマを、相手より先に盤を一周させてゴールへ。コマを出せるのは6が出たときだけです。6が出るともう一度振れますが、3回続くと相手の番になります。星のマスとスタートのマスにいるコマは戻されません。"
+    },
+    "es": {
+      "title": "Ludo",
+      "seoTitle": "Ludo: juego de mesa gratis contra la computadora",
+      "index": true,
+      "tagline": "Lleva tus cuatro fichas a casa antes que la computadora.",
+      "description": "Con un seis sale la ficha, da una vuelta al tablero y entra en su propio carril. Por el camino puedes comer fichas verdes, y conviene no dejar las tuyas solas.",
+      "howTo": [
+        "Pulsa Tirar o la barra espaciadora.",
+        "Toca la ficha que quieres mover. Las que pueden moverse están marcadas.",
+        "Lleva las cuatro fichas a casa antes que la computadora."
+      ],
+      "facts": [
+        "Solo un seis saca una ficha.",
+        "Con un seis tiras otra vez, pero tras tres seguidos termina el turno.",
+        "En las casillas con estrella y en las de salida nadie puede comer.",
+        "Dos fichas del mismo color en una casilla normal la bloquean para el rival."
+      ],
+      "tips": [
+        "Saca pronto una segunda ficha. Con una sola no hay nada que elegir.",
+        "Detente en las estrellas siempre que el número lo permita.",
+        "La ficha más cercana a casa vale más. Primero protégela, después come."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no hay ficha para mover?",
+          "a": "Todas esperan y no salió un seis, o el número es muy alto para el carril. El turno pasa solo."
+        },
+        {
+          "q": "¿Necesito el número exacto para llegar a casa?",
+          "a": "Sí. La última casilla pide el número justo. Mientras tanto mueve otra ficha."
+        }
+      ],
+      "shots": [
+        "Dos fichas rojas en camino, una de ellas a salvo en una estrella."
+      ],
+      "aliases": [
+        "juego de mesa con dados",
+        "ludo online",
+        "ludo contra la computadora"
+      ],
+      "seoDescription": "Lleva tus cuatro fichas a casa antes que la computadora. Solo un seis saca una ficha. Con un seis tiras otra vez, pero tras tres seguidos termina el turno."
+    },
+    "pt": {
+      "title": "Ludo",
+      "seoTitle": "Ludo: jogo de tabuleiro grátis contra o computador",
+      "index": true,
+      "tagline": "Leve seus quatro peões para casa antes do computador.",
+      "description": "Com um seis o peão sai, dá uma volta no tabuleiro e entra na própria raia. No caminho dá para capturar peões verdes, e é bom não deixar os seus sozinhos.",
+      "howTo": [
+        "Clique em Rolar ou use a barra de espaço.",
+        "Toque no peão que quer mover. Os que podem andar ficam marcados.",
+        "Leve os quatro peões para casa antes do computador."
+      ],
+      "facts": [
+        "Só um seis tira um peão da base.",
+        "Com um seis você rola de novo, mas depois de três seguidos a vez acaba.",
+        "Nas casas com estrela e nas de saída ninguém pode ser capturado.",
+        "Dois peões da mesma cor em uma casa comum a bloqueiam para o rival."
+      ],
+      "tips": [
+        "Tire logo um segundo peão. Com um só não há o que escolher.",
+        "Pare nas estrelas sempre que o número permitir.",
+        "O peão mais perto de casa vale mais. Proteja-o primeiro, capture depois."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não há peão para mover?",
+          "a": "Todos esperam e não saiu seis, ou o número é alto demais para a raia. A vez passa sozinha."
+        },
+        {
+          "q": "Preciso do número exato para chegar em casa?",
+          "a": "Sim. A última casa pede o número certo. Até lá, mova outro peão."
+        }
+      ],
+      "shots": [
+        "Dois peões vermelhos a caminho, um deles a salvo em uma estrela."
+      ],
+      "aliases": [
+        "jogo de tabuleiro com dados",
+        "ludo online",
+        "ludo contra o computador"
+      ],
+      "seoDescription": "Leve seus quatro peões para casa antes do computador. Só um seis tira um peão da base. Com um seis você rola de novo, mas depois de três seguidos a vez acaba."
+    }
+  }
+}

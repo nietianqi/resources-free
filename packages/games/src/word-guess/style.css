@@ -1,0 +1,5 @@
+:root { --bg: #2f4f6b; --panel: #456b8c; --muted: #c6dbec; }
+.sky { width: 300px; height: 200px; border-radius: 14px; overflow: hidden; background: linear-gradient(#a9dcf5, #e6f6fb); }
+.word { display: flex; gap: 5px; } .slot { width: 34px; height: 44px; border-bottom: 4px solid var(--accent); font-size: 28px; font-weight: 800; line-height: 40px; } .slot.miss { color: #ff9c9c; }
+.word.long .slot { width: 24px; font-size: 21px; }
+.keys { display: grid; grid-template-columns: repeat(7, 46px); gap: 5px; min-height: 198px; align-content: center; } .keys.wide { min-height: 198px; } .key { height: 44px; } .key.gone { background: #0004; }

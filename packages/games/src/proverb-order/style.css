@@ -1,0 +1,3 @@
+:root { --bg: #4b2f58; --panel: #6a4779; --muted: #e0cdea; }
+.paper { display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 4px 9px; width: 340px; min-height: 150px; padding: 16px; border-radius: 12px; background: #fff7e2; color: #3a2844; font-size: 23px; font-weight: 700; box-shadow: 0 5px 0 #0004; } .paper.full { background: #d9f5dc; } .gap { opacity: 0.4; }
+.mix { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 8px; width: 350px; min-height: 160px; } .mix .tile { padding: 0 13px; }

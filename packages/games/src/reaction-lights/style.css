@@ -1,0 +1,4 @@
+:root { --bg: #26282f; --panel: #40434e; --muted: #cfd2dc; }
+.times { display: flex; gap: 6px; } .time { width: 62px; padding: 8px 0; border-radius: 9px; background: #0004; font-weight: 700; } .time.none { color: #ff8b8b; }
+.field { display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; width: 344px; height: 370px; border-radius: 22px; background: #4c505e; touch-action: none; } .field.go { background: #1f9a4a; color: #fff; } .field.early { background: #8a3434; } .field:disabled { opacity: 1; }
+.lights { width: 300px; height: 120px; pointer-events: none; } .big { min-height: 48px; } .say { min-height: 24px; font-size: 17px; }

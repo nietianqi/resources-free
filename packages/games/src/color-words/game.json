@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "arcade",
+  "tags": [
+    "attention",
+    "quick",
+    "reflex",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 202,
+  "color": "#4a2c52",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Color Words",
+      "seoTitle": "Color Words: Free Stroop Test Game, Name the Ink Color",
+      "index": true,
+      "tagline": "The word says red, but the letters are blue. Which color do you see?",
+      "description": "A color word is printed in another color, and you must name the color of the letters. Reading is so automatic that the word gets in the way. You have 45 seconds.",
+      "howTo": [
+        "Look at the color of the letters, not at the word.",
+        "Choose its name from four answers. The keys 1 to 4 work too.",
+        "After ten right answers the question above can change to the word itself."
+      ],
+      "facts": [
+        "A right answer brings 10 points and up to 10 more for a row of them.",
+        "A mistake costs 10 points and ends the row.",
+        "About every third card has word and ink in the same color.",
+        "The effect was described in 1935 by the psychologist John Ridley Stroop."
+      ],
+      "tips": [
+        "Blur your eyes a little. Then you see the color before you read.",
+        "Say the color silently before you look at the answers.",
+        "When the question turns yellow, read again. Now the word counts."
+      ],
+      "stuck": [
+        {
+          "q": "Why is it so hard?",
+          "a": "Reading runs by itself, naming a color does not. The word is ready first and has to be pushed aside."
+        },
+        {
+          "q": "Is it easier in a foreign language?",
+          "a": "For many people yes, because they read it less automatically. Switch the language of the page and try it."
+        }
+      ],
+      "shots": [
+        "The word names one color and the letters show another."
+      ],
+      "aliases": [
+        "stroop test",
+        "color word test",
+        "ink color game"
+      ],
+      "seoDescription": "The word says red, but the letters are blue. Which color do you see? A right answer brings 10 points and up to 10 more for a row of them."
+    },
+    "zh": {
+      "title": "字色大战",
+      "seoTitle": "字色大战：免费在线玩看字辨色的反应游戏",
+      "index": true,
+      "tagline": "写着“红色”，字却是蓝的。你看到的是什么颜色？",
+      "description": "一个表示颜色的词，用另一种颜色印出来，你要说出字的颜色。认字太自然了，字的意思总会来捣乱。一共 45 秒。",
+      "howTo": [
+        "看字的颜色，不看字的意思。",
+        "从四个答案里选出颜色，也可以按 1 到 4 键。",
+        "答对十题以后，上方的问题有时会改问字的意思。"
+      ],
+      "facts": [
+        "答对得 10 分，连对最多每题再加 10 分。",
+        "答错扣 10 分，连对中断。",
+        "大约每三题里有一题字和颜色相同。",
+        "这个现象由心理学家斯特鲁普在 1935 年发表。"
+      ],
+      "tips": [
+        "把目光放虚一点，会先看到颜色，再认出字。",
+        "先在心里说出颜色，再去看答案。",
+        "问题变成黄底时再读一遍，这时问的是字的意思。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么这么难？",
+          "a": "认字是自动的，说颜色却不是。字的意思先冒出来，要花力气压下去。"
+        },
+        {
+          "q": "换成外语会更容易吗？",
+          "a": "对很多人来说会，因为外语读得没那么自动。把网页换个语言试试看。"
+        }
+      ],
+      "shots": [
+        "字写的是一种颜色，显示的却是另一种。"
+      ],
+      "aliases": [
+        "斯特鲁普测试",
+        "看字说颜色",
+        "反应力测试"
+      ],
+      "seoDescription": "写着“红色”，字却是蓝的。你看到的是什么颜色？答对得 10 分，连对最多每题再加 10 分。答错扣 10 分，连对中断。大约每三题里有一题字和颜色相同。这个现象由心理学家斯特鲁普在 1935 年发表。"
+    },
+    "ja": {
+      "title": "色と文字",
+      "seoTitle": "色と文字：無料で遊べるストループ効果のゲーム",
+      "index": true,
+      "tagline": "「あか」と青い文字で書いてあります。文字の色は何色？",
+      "description": "色の名前が、別の色で書かれています。答えるのは文字の色です。読むことは自動的にできてしまうので、ことばの意味がじゃまをします。制限時間は45秒です。",
+      "howTo": [
+        "ことばではなく、文字の色を見ます。",
+        "4つの答えから色を選びます。1から4のキーでも選べます。",
+        "10問正解すると、書いてある色を聞かれることもあります。"
+      ],
+      "facts": [
+        "正解は10点。続けて正解すると、1問につき最大10点が加わります。",
+        "まちがえると10点減り、連続も止まります。",
+        "およそ3枚に1枚は、ことばと色が同じです。",
+        "1935年に心理学者ストループが発表した現象です。"
+      ],
+      "tips": [
+        "目の力を少し抜くと、読む前に色が見えます。",
+        "答えを見る前に、心の中で色を言いましょう。",
+        "質問が黄色になったら読み直します。そのときは書いてあることばが答えです。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜこんなに難しいのですか？",
+          "a": "読むのは自動的ですが、色を言うのはそうではありません。先に浮かんだことばをおさえる必要があります。"
+        },
+        {
+          "q": "外国語だと簡単になりますか？",
+          "a": "多くの人はそう感じます。母語ほど自動的に読めないからです。ページの言語を変えて試してみましょう。"
+        }
+      ],
+      "shots": [
+        "ことばが表す色と、文字の色がちがっています。"
+      ],
+      "aliases": [
+        "ストループ",
+        "色と言葉",
+        "脳トレ 色"
+      ],
+      "seoDescription": "「あか」と青い文字で書いてあります。文字の色は何色？正解は10点。続けて正解すると、1問につき最大10点が加わります。まちがえると10点減り、連続も止まります。およそ3枚に1枚は、ことばと色が同じです。"
+    },
+    "es": {
+      "title": "Palabras de color",
+      "seoTitle": "Palabras de color: prueba de Stroop gratis en 45 segundos",
+      "index": true,
+      "tagline": "Dice rojo, pero las letras son azules. ¿Qué color ves?",
+      "description": "Una palabra de color está escrita con otro color, y debes decir el de las letras. Leer es tan automático que la palabra estorba. Tienes 45 segundos.",
+      "howTo": [
+        "Mira el color de las letras, no la palabra.",
+        "Elige su nombre entre cuatro respuestas. También sirven las teclas 1 a 4.",
+        "Tras diez aciertos, la pregunta de arriba puede pasar a ser por la palabra."
+      ],
+      "facts": [
+        "Un acierto da 10 puntos y hasta 10 más si vienen seguidos.",
+        "Un error quita 10 puntos y corta la racha.",
+        "Más o menos en una de cada tres tarjetas coinciden palabra y color.",
+        "El efecto lo describió en 1935 el psicólogo John Ridley Stroop."
+      ],
+      "tips": [
+        "Relaja un poco la vista. Así ves el color antes de leer.",
+        "Di el color en silencio antes de mirar las respuestas.",
+        "Cuando la pregunta se pone amarilla, léela de nuevo: ahora cuenta la palabra."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué cuesta tanto?",
+          "a": "Leer sucede solo, nombrar un color no. La palabra llega primero y hay que apartarla."
+        },
+        {
+          "q": "¿Es más fácil en otro idioma?",
+          "a": "Para mucha gente sí, porque lo lee de forma menos automática. Cambia el idioma de la página y pruébalo."
+        }
+      ],
+      "shots": [
+        "La palabra nombra un color y las letras muestran otro."
+      ],
+      "aliases": [
+        "test de stroop",
+        "color y palabra",
+        "prueba de atención"
+      ],
+      "seoDescription": "Dice rojo, pero las letras son azules. ¿Qué color ves? Un acierto da 10 puntos y hasta 10 más si vienen seguidos. Un error quita 10 puntos y corta la racha."
+    },
+    "pt": {
+      "title": "Palavras de cor",
+      "seoTitle": "Palavras de cor: teste de Stroop grátis em 45 segundos",
+      "index": true,
+      "tagline": "Está escrito vermelho, mas as letras são azuis. Que cor você vê?",
+      "description": "Uma palavra de cor vem escrita com outra cor, e você deve dizer a das letras. Ler é tão automático que a palavra atrapalha. São 45 segundos.",
+      "howTo": [
+        "Olhe a cor das letras, não a palavra.",
+        "Escolha o nome dela entre quatro respostas. As teclas 1 a 4 também servem.",
+        "Depois de dez acertos, a pergunta de cima pode passar a ser sobre a palavra."
+      ],
+      "facts": [
+        "Um acerto dá 10 pontos e até 10 a mais se vierem seguidos.",
+        "Um erro tira 10 pontos e corta a sequência.",
+        "Mais ou menos em um de cada três cartões a palavra e a cor coincidem.",
+        "O efeito foi descrito em 1935 pelo psicólogo John Ridley Stroop."
+      ],
+      "tips": [
+        "Relaxe um pouco a vista. Assim você vê a cor antes de ler.",
+        "Diga a cor em silêncio antes de olhar as respostas.",
+        "Quando a pergunta ficar amarela, leia de novo: agora vale a palavra."
+      ],
+      "stuck": [
+        {
+          "q": "Por que é tão difícil?",
+          "a": "Ler acontece sozinho, dizer uma cor não. A palavra chega primeiro e precisa ser posta de lado."
+        },
+        {
+          "q": "É mais fácil em outro idioma?",
+          "a": "Para muita gente sim, porque lê de forma menos automática. Troque o idioma da página e experimente."
+        }
+      ],
+      "shots": [
+        "A palavra diz uma cor e as letras mostram outra."
+      ],
+      "aliases": [
+        "teste de stroop",
+        "cor e palavra",
+        "teste de atenção"
+      ],
+      "seoDescription": "Está escrito vermelho, mas as letras são azuis. Que cor você vê? Um acerto dá 10 pontos e até 10 a mais se vierem seguidos."
+    }
+  }
+}

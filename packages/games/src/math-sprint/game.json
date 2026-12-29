@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "math",
+    "quick",
+    "reflex"
+  ],
+  "added": "2026-12-29",
+  "rank": 194,
+  "color": "#1f4e5f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Math Sprint",
+      "seoTitle": "Math Sprint: Free 60-Second Mental Math Game, True or False",
+      "index": true,
+      "tagline": "Is the sum on the slate right or wrong? Decide for sixty seconds.",
+      "description": "A finished sum appears on the slate, and half of them are wrong. You only say true or false. That sounds easy until the clock runs and 7 × 8 suddenly looks odd.",
+      "howTo": [
+        "Read the sum and its result.",
+        "Tap True or False, or press the right or left arrow key.",
+        "Go on until the minute is over."
+      ],
+      "facts": [
+        "A right answer brings 10 points, a wrong one costs three seconds.",
+        "After every five right answers in a row the points grow, up to four times.",
+        "Easy adds and subtracts numbers up to 20. Medium and hard add times and divide.",
+        "Wrong results are off by only one, two or ten."
+      ],
+      "tips": [
+        "Check the last digit first. For 37 + 26 it must be a 3.",
+        "If the last digit fits, look at the tens. Some results are off by ten.",
+        "Keep your row alive. A second of care is cheaper than starting again at one."
+      ],
+      "stuck": [
+        {
+          "q": "Why do I lose time for a mistake?",
+          "a": "So that tapping at random does not pay. Three seconds are worth about two careful answers."
+        },
+        {
+          "q": "What do the numbers at the end mean?",
+          "a": "They show how many answers were right out of all you gave. Both together tell more than the points."
+        }
+      ],
+      "shots": [
+        "A quick look at the last digit is enough to spot the slip."
+      ],
+      "aliases": [
+        "mental math game",
+        "true or false math",
+        "quick maths"
+      ],
+      "seoDescription": "Is the sum on the slate right or wrong? Decide for sixty seconds. A right answer brings 10 points, a wrong one costs three seconds."
+    },
+    "zh": {
+      "title": "速算判断",
+      "seoTitle": "速算判断：免费在线玩一分钟口算对错挑战",
+      "index": true,
+      "tagline": "黑板上的算式对不对？一分钟内不停判断。",
+      "description": "黑板上写着算好的式子，其中一半是错的。你只要说对还是错。听起来简单，可时间一紧，7×8 都会看着不对劲。",
+      "howTo": [
+        "看清算式和结果。",
+        "点“对”或“错”，也可以按右、左方向键。",
+        "一直答到一分钟结束。"
+      ],
+      "facts": [
+        "答对得 10 分，答错扣三秒。",
+        "每连对五题，得分倍数加一，最高四倍。",
+        "简单难度用 20 以内的数做加减，普通和困难加入乘除。",
+        "错误的结果只差一、二或十。"
+      ],
+      "tips": [
+        "先看个位。37+26 的个位一定是 3。",
+        "个位对了再看十位，有些结果正好差十。",
+        "保住连对。多看一秒，比倍数归一划算。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么答错要扣时间？",
+          "a": "这样乱点就占不到便宜。三秒大约够认真答两题。"
+        },
+        {
+          "q": "结束时的两个数字是什么？",
+          "a": "是答对的题数和总题数。两个一起看，比分数更能说明水平。"
+        }
+      ],
+      "shots": [
+        "看一眼个位，就能发现算错了。"
+      ],
+      "aliases": [
+        "口算练习",
+        "速算",
+        "心算对错"
+      ],
+      "seoDescription": "黑板上的算式对不对？一分钟内不停判断。答对得 10 分，答错扣三秒。每连对五题，得分倍数加一，最高四倍。简单难度用 20 以内的数做加减，普通和困难加入乘除。错误的结果只差一、二或十。"
+    },
+    "ja": {
+      "title": "計算まる・ばつ",
+      "seoTitle": "計算まる・ばつ：無料の60秒暗算ゲーム",
+      "index": true,
+      "tagline": "黒板の計算は合っている？60秒間、次々と判断します。",
+      "description": "黒板には答えつきの計算が出ますが、半分はまちがいです。正しいかどうかを答えるだけ。簡単そうでも、時間に追われると 7×8 まであやしく見えてきます。",
+      "howTo": [
+        "計算と答えを読みます。",
+        "「正しい」か「まちがい」をタップ。矢印キーの右と左でも答えられます。",
+        "1分たつまで続けます。"
+      ],
+      "facts": [
+        "正解は10点、まちがえると3秒減ります。",
+        "5問続けて正解するたびに得点が増え、最大4倍になります。",
+        "「かんたん」は20までの数の足し算と引き算。上のレベルではかけ算と割り算も出ます。",
+        "まちがいの答えは、1、2、10だけずれています。"
+      ],
+      "tips": [
+        "まず一の位を見ましょう。37+26なら必ず3です。",
+        "一の位が合っていたら十の位も確認。ちょうど10ずれていることがあります。",
+        "連続正解を大切に。1秒ていねいに見るほうが、倍率が戻るより得です。"
+      ],
+      "stuck": [
+        {
+          "q": "まちがえると時間が減るのはなぜですか？",
+          "a": "でたらめに押しても得にならないようにするためです。3秒あれば2問ほど答えられます。"
+        },
+        {
+          "q": "最後に出る2つの数は何ですか？",
+          "a": "正解した数と、答えた数です。点数だけより、力がよくわかります。"
+        }
+      ],
+      "shots": [
+        "一の位を見るだけで、まちがいに気づきます。"
+      ],
+      "aliases": [
+        "暗算 ゲーム",
+        "計算 練習",
+        "足し算 引き算"
+      ],
+      "seoDescription": "黒板の計算は合っている？60秒間、次々と判断します。正解は10点、まちがえると3秒減ります。5問続けて正解するたびに得点が増え、最大4倍になります。まちがいの答えは、1、2、10だけずれています。"
+    },
+    "es": {
+      "title": "Cálculo veloz",
+      "seoTitle": "Cálculo veloz: cálculo mental gratis, verdadero o falso",
+      "index": true,
+      "tagline": "¿Está bien la cuenta de la pizarra? Decide durante sesenta segundos.",
+      "description": "En la pizarra aparece una cuenta ya resuelta, y la mitad están mal. Solo dices verdadero o falso. Parece fácil, hasta que corre el reloj y 7 × 8 empieza a sonar raro.",
+      "howTo": [
+        "Lee la cuenta y su resultado.",
+        "Toca Verdadero o Falso, o usa las flechas derecha e izquierda.",
+        "Sigue hasta que termine el minuto."
+      ],
+      "facts": [
+        "Un acierto da 10 puntos; un error quita tres segundos.",
+        "Cada cinco aciertos seguidos crecen los puntos, hasta cuatro veces.",
+        "En fácil se suman y restan números hasta 20. Medio y difícil agregan por y entre.",
+        "Los resultados falsos se desvían solo en uno, dos o diez."
+      ],
+      "tips": [
+        "Mira primero la última cifra. En 37 + 26 tiene que ser un 3.",
+        "Si coincide, mira las decenas: algunos resultados fallan justo por diez.",
+        "Cuida tu racha. Un segundo de atención cuesta menos que volver a empezar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué pierdo tiempo al fallar?",
+          "a": "Para que no convenga tocar al azar. En tres segundos caben unas dos respuestas pensadas."
+        },
+        {
+          "q": "¿Qué son los dos números del final?",
+          "a": "Los aciertos y el total de respuestas. Juntos dicen más que los puntos."
+        }
+      ],
+      "shots": [
+        "Basta mirar la última cifra para descubrir el error."
+      ],
+      "aliases": [
+        "cálculo mental",
+        "verdadero o falso matemáticas",
+        "sumas rápidas"
+      ],
+      "seoDescription": "¿Está bien la cuenta de la pizarra? Decide durante sesenta segundos. Un acierto da 10 puntos; un error quita tres segundos."
+    },
+    "pt": {
+      "title": "Conta relâmpago",
+      "seoTitle": "Conta relâmpago: cálculo mental grátis, verdadeiro ou falso",
+      "index": true,
+      "tagline": "A conta na lousa está certa? Decida durante sessenta segundos.",
+      "description": "Na lousa aparece uma conta já resolvida, e metade está errada. Você só diz verdadeiro ou falso. Parece fácil, até o relógio correr e 7 × 8 começar a parecer estranho.",
+      "howTo": [
+        "Leia a conta e o resultado.",
+        "Toque em Verdadeiro ou Falso, ou use as setas direita e esquerda.",
+        "Continue até o minuto acabar."
+      ],
+      "facts": [
+        "Um acerto dá 10 pontos; um erro tira três segundos.",
+        "A cada cinco acertos seguidos os pontos crescem, até quatro vezes.",
+        "No fácil somam-se e subtraem-se números até 20. Médio e difícil incluem vezes e divisão.",
+        "Resultados falsos erram só por um, dois ou dez."
+      ],
+      "tips": [
+        "Olhe primeiro o último algarismo. Em 37 + 26 ele tem de ser 3.",
+        "Se estiver certo, olhe as dezenas: alguns resultados erram justo por dez.",
+        "Cuide da sua sequência. Um segundo de atenção custa menos que recomeçar."
+      ],
+      "stuck": [
+        {
+          "q": "Por que perco tempo ao errar?",
+          "a": "Para que não compense tocar ao acaso. Em três segundos cabem umas duas respostas pensadas."
+        },
+        {
+          "q": "O que são os dois números do final?",
+          "a": "Os acertos e o total de respostas. Juntos eles dizem mais que os pontos."
+        }
+      ],
+      "shots": [
+        "Basta olhar o último algarismo para achar o erro."
+      ],
+      "aliases": [
+        "cálculo mental",
+        "verdadeiro ou falso matemática",
+        "contas rápidas"
+      ],
+      "seoDescription": "A conta na lousa está certa? Decida durante sessenta segundos. Um acerto dá 10 pontos; um erro tira três segundos."
+    }
+  }
+}

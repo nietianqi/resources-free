@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "dice",
+    "luck",
+    "strategy",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 181,
+  "color": "#23405f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Five Dice",
+      "seoTitle": "Five Dice: Free Online Dice Game with a 13-Line Score Card",
+      "index": true,
+      "tagline": "Roll up to three times, keep what you like and fill thirteen lines.",
+      "description": "Five dice, three rolls and a card with thirteen lines. After every turn you must fill one line, even if it brings nothing. The skill is to know which line can wait.",
+      "howTo": [
+        "Press Roll or the space bar. Tap the dice that should stay before you roll again.",
+        "You may roll three times per turn. You may also stop earlier.",
+        "Tap a free line of the card to write down the points. After thirteen turns the game ends."
+      ],
+      "facts": [
+        "The left side counts equal numbers: three fours in the line of fours bring 12.",
+        "Three or four alike count the sum of all five dice, a full house always 25.",
+        "Four in a row bring 30 points, five in a row 40 and five alike 50.",
+        "From 63 points on the left side you get 35 points extra."
+      ],
+      "tips": [
+        "Aim for three of each number on the left. That is exactly enough for the bonus.",
+        "Fill the line of ones when a turn goes wrong. It costs the least.",
+        "Keep the line for any dice free as long as you can. It saves a bad turn."
+      ],
+      "stuck": [
+        {
+          "q": "Must I fill a line when nothing fits?",
+          "a": "Yes. Every turn ends with one line. If nothing fits, choose the line you will miss least and take a zero."
+        },
+        {
+          "q": "Do five alike count as a full house?",
+          "a": "Yes, this card accepts them there and gives 25 points. The line for five alike still brings twice as much."
+        }
+      ],
+      "shots": [
+        "Two fives are kept while the score card shows what each line would bring."
+      ],
+      "aliases": [
+        "dice game",
+        "five dice score card",
+        "dice poker"
+      ],
+      "seoDescription": "Roll up to three times, keep what you like and fill thirteen lines. The left side counts equal numbers: three fours in the line of fours bring 12."
+    },
+    "zh": {
+      "title": "五骰计分",
+      "seoTitle": "五骰计分：免费在线玩五颗骰子填十三行计分表",
+      "index": true,
+      "tagline": "每回合最多掷三次，留下想要的骰子，填满十三行。",
+      "description": "五颗骰子，三次机会，一张十三行的计分表。每回合必须填一行，哪怕是零分。高手的本事在于知道哪一行可以再等等。",
+      "howTo": [
+        "点“掷骰子”或按空格键。再掷之前，点一下要留下的骰子。",
+        "每回合最多掷三次，也可以提前停手。",
+        "点计分表里的空行记分。十三回合之后游戏结束。"
+      ],
+      "facts": [
+        "左边按点数记分：在“四点”一行有三个四，就得 12 分。",
+        "三个相同或四个相同，按五颗骰子的总和记分，葫芦固定 25 分。",
+        "四连顺 30 分，五连顺 40 分，五个相同 50 分。",
+        "左边合计达到 63 分，另加 35 分。"
+      ],
+      "tips": [
+        "左边每种点数争取三个，正好够拿奖励分。",
+        "运气不好时先牺牲“一点”那一行，损失最小。",
+        "“任意点数”尽量留到后面，它能救一次坏运气。"
+      ],
+      "stuck": [
+        {
+          "q": "什么都不合适也必须填吗？",
+          "a": "必须填。每回合都以填一行结束。没有合适的，就挑最不可惜的一行记零分。"
+        },
+        {
+          "q": "五个相同能不能当葫芦？",
+          "a": "可以，这张计分表承认它，记 25 分。不过填在“五个相同”里有 50 分，多一倍。"
+        }
+      ],
+      "shots": [
+        "留下两个五，计分表同时显示每一行能得多少分。"
+      ],
+      "aliases": [
+        "骰子游戏",
+        "掷骰子计分",
+        "五颗骰子"
+      ],
+      "seoDescription": "每回合最多掷三次，留下想要的骰子，填满十三行。左边按点数记分：在“四点”一行有三个四，就得 12 分。三个相同或四个相同，按五颗骰子的总和记分，葫芦固定 25 分。四连顺 30 分，五连顺 40 分，五个相同 50 分。"
+    },
+    "ja": {
+      "title": "ファイブダイス",
+      "seoTitle": "ファイブダイス：無料で遊べる5つのサイコロと13行の得点表",
+      "index": true,
+      "tagline": "3回まで振って、残すサイコロを選び、13行を埋めます。",
+      "description": "サイコロ5つ、振れるのは3回、得点表は13行です。どの番も最後に必ず1行を埋めます。0点でもです。どの行を後に残すかが腕の見せどころです。",
+      "howTo": [
+        "「振る」かスペースキーで振ります。残したいサイコロはタップしておきます。",
+        "1回の番で3回まで振れます。途中でやめてもかまいません。",
+        "空いている行をタップして得点を書きます。13回で終わりです。"
+      ],
+      "facts": [
+        "左側は同じ目の合計です。4が3つなら「4」の行に12点入ります。",
+        "同じ目3つと4つは全部の目の合計、フルハウスはいつも25点です。",
+        "4つ続きは30点、5つ続きは40点、同じ目5つは50点です。",
+        "左側の合計が63点以上になると35点が追加されます。"
+      ],
+      "tips": [
+        "左側はどの目も3つずつを目標に。ちょうどボーナスに届きます。",
+        "うまくいかない番は「1」の行を使いましょう。失う点が一番少なくてすみます。",
+        "「目の合計」の行はなるべく後に残します。悪い目が出た番を救えます。"
+      ],
+      "stuck": [
+        {
+          "q": "合う行がないときも書くのですか？",
+          "a": "はい。どの番も1行を埋めて終わります。合う行がなければ、惜しくない行に0点を入れます。"
+        },
+        {
+          "q": "同じ目5つはフルハウスになりますか？",
+          "a": "なります。この得点表では25点です。ただし「同じ目5つ」の行なら2倍の50点です。"
+        }
+      ],
+      "shots": [
+        "5を2つ残し、各行で何点になるかを得点表が示しています。"
+      ],
+      "aliases": [
+        "サイコロゲーム",
+        "ダイスゲーム",
+        "サイコロ 得点表"
+      ],
+      "seoDescription": "3回まで振って、残すサイコロを選び、13行を埋めます。左側は同じ目の合計です。4が3つなら「4」の行に12点入ります。同じ目3つと4つは全部の目の合計、フルハウスはいつも25点です。"
+    },
+    "es": {
+      "title": "Cinco dados",
+      "seoTitle": "Cinco dados: juego gratis con tabla de trece líneas",
+      "index": true,
+      "tagline": "Tira hasta tres veces, guarda lo que sirva y llena trece líneas.",
+      "description": "Cinco dados, tres tiradas y una tabla de trece líneas. Cada turno termina con una línea llena, aunque valga cero. El arte está en saber qué línea puede esperar.",
+      "howTo": [
+        "Pulsa Tirar o la barra espaciadora. Toca antes los dados que quieres guardar.",
+        "Puedes tirar tres veces por turno, o parar antes.",
+        "Toca una línea libre para anotar los puntos. Tras trece turnos termina la partida."
+      ],
+      "facts": [
+        "A la izquierda se suman números iguales: tres cuatros valen 12.",
+        "Tres o cuatro iguales valen la suma de los cinco dados; el full siempre 25.",
+        "Cuatro seguidos dan 30 puntos, cinco seguidos 40 y cinco iguales 50.",
+        "Con 63 puntos o más a la izquierda recibes 35 extra."
+      ],
+      "tips": [
+        "Busca tres de cada número a la izquierda: alcanza justo para los puntos extra.",
+        "Usa la línea de los unos cuando un turno sale mal. Es la que menos cuesta.",
+        "Deja la suma libre para el final. Te salva de una mala tirada."
+      ],
+      "stuck": [
+        {
+          "q": "¿Tengo que llenar una línea si nada sirve?",
+          "a": "Sí. Todo turno termina con una línea. Si nada encaja, pon un cero en la que menos te duela."
+        },
+        {
+          "q": "¿Cinco iguales valen como full?",
+          "a": "Sí, esta tabla lo acepta y da 25 puntos. En su propia línea valen el doble."
+        }
+      ],
+      "shots": [
+        "Dos cincos guardados y la tabla con lo que valdría cada línea."
+      ],
+      "aliases": [
+        "juego de dados",
+        "dados con tabla",
+        "cinco dados online"
+      ],
+      "seoDescription": "Tira hasta tres veces, guarda lo que sirva y llena trece líneas. A la izquierda se suman números iguales: tres cuatros valen 12."
+    },
+    "pt": {
+      "title": "Cinco dados",
+      "seoTitle": "Cinco dados: jogo grátis com tabela de treze linhas",
+      "index": true,
+      "tagline": "Role até três vezes, guarde o que serve e preencha treze linhas.",
+      "description": "Cinco dados, três rolagens e uma tabela de treze linhas. Toda vez termina com uma linha preenchida, mesmo que valha zero. A arte é saber qual linha pode esperar.",
+      "howTo": [
+        "Clique em Rolar ou use a barra de espaço. Antes, toque nos dados que quer guardar.",
+        "Você pode rolar três vezes por rodada, ou parar antes.",
+        "Toque em uma linha livre para anotar os pontos. Depois de treze rodadas o jogo termina."
+      ],
+      "facts": [
+        "À esquerda somam-se números iguais: três quatros valem 12.",
+        "Três ou quatro iguais valem a soma dos cinco dados; o full house, sempre 25.",
+        "Quatro seguidos dão 30 pontos, cinco seguidos 40 e cinco iguais 50.",
+        "Com 63 pontos ou mais à esquerda você ganha 35 extras."
+      ],
+      "tips": [
+        "Busque três de cada número à esquerda: dá certinho para os pontos extras.",
+        "Use a linha dos uns quando a rodada der errado. É a que custa menos.",
+        "Deixe a soma livre para o fim. Ela salva uma rolagem ruim."
+      ],
+      "stuck": [
+        {
+          "q": "Preciso preencher uma linha mesmo sem nada que sirva?",
+          "a": "Sim. Toda rodada termina com uma linha. Se nada servir, ponha zero na que fizer menos falta."
+        },
+        {
+          "q": "Cinco iguais valem como full house?",
+          "a": "Sim, esta tabela aceita e dá 25 pontos. Na linha própria eles valem o dobro."
+        }
+      ],
+      "shots": [
+        "Dois cincos guardados e a tabela com o valor de cada linha."
+      ],
+      "aliases": [
+        "jogo de dados",
+        "dados com tabela",
+        "cinco dados online"
+      ],
+      "seoDescription": "Role até três vezes, guarde o que serve e preencha treze linhas. À esquerda somam-se números iguais: três quatros valem 12."
+    }
+  }
+}

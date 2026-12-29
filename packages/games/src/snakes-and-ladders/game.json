@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "board",
+  "tags": [
+    "dice",
+    "luck",
+    "versus-computer",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 185,
+  "color": "#2c4d63",
+  "scoreUnit": "streak",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Snakes and Ladders",
+      "seoTitle": "Snakes and Ladders: Free Online Board Game with a Choice",
+      "index": true,
+      "tagline": "Roll two dice, choose one of them, climb ladders and avoid snakes.",
+      "description": "The old board game with one small change: you roll two dice and choose which one to walk. So it is no longer pure luck. A look at the board tells you where a ladder waits.",
+      "howTo": [
+        "Press Roll two dice.",
+        "Tap the die you want to walk. Below it you see the field you would reach.",
+        "At the foot of a ladder you climb up, at the head of a snake you slide down."
+      ],
+      "facts": [
+        "Whoever stands on field 100 first wins against the computer.",
+        "You need the exact number at the end. If a die is too high, the piece stays.",
+        "The board has seven ladders and nine snakes.",
+        "On easy the computer chooses at random, on hard it knows the average way to the goal from every field."
+      ],
+      "tips": [
+        "Plan two turns ahead. A small step now can put you six fields before a ladder.",
+        "The ladder from 28 to 74 is the longest. It is worth slowing down for it.",
+        "From field 80 on snakes are thick. Look at both dice before you hurry."
+      ],
+      "stuck": [
+        {
+          "q": "Can both pieces stand on one field?",
+          "a": "Yes. Nobody is knocked off the board in this game. Only snakes throw you back."
+        },
+        {
+          "q": "Why did my piece not move near the end?",
+          "a": "Your die was higher than the fields left to 100. Take the other die if it fits, or wait for the next turn."
+        }
+      ],
+      "shots": [
+        "Two dice, two fields to choose from, and a ladder ahead."
+      ],
+      "aliases": [
+        "ladders board game",
+        "snakes ladders online",
+        "dice board game"
+      ],
+      "seoDescription": "Roll two dice, choose one of them, climb ladders and avoid snakes. Whoever stands on field 100 first wins against the computer."
+    },
+    "zh": {
+      "title": "蛇梯棋",
+      "seoTitle": "蛇梯棋：免费在线与电脑对战，两颗骰子任选一颗",
+      "index": true,
+      "tagline": "掷两颗骰子选一颗走，爬上梯子，躲开长蛇。",
+      "description": "还是小时候的蛇梯棋，只改了一处：每次掷两颗骰子，由你选一颗来走。这样就不只靠运气了，看看棋盘，就知道哪里有梯子在等你。",
+      "howTo": [
+        "点“掷两个骰子”。",
+        "点想走的那颗骰子，下面写着会走到第几格。",
+        "停在梯子脚下就爬上去，停在蛇头就滑下来。"
+      ],
+      "facts": [
+        "先站上第 100 格的一方获胜。",
+        "最后要正好走到 100，点数太大就原地不动。",
+        "棋盘上有七架梯子和九条蛇。",
+        "简单难度的电脑随便选，困难难度的电脑知道每一格到终点平均要几步。"
+      ],
+      "tips": [
+        "多想一步。现在走小一点，也许下次正好踩上梯子。",
+        "从 28 到 74 的梯子最长，值得为它放慢脚步。",
+        "第 80 格以后蛇很多，两颗骰子都看清楚再走。"
+      ],
+      "stuck": [
+        {
+          "q": "两个棋子能站在同一格吗？",
+          "a": "可以。这个游戏里不会把对方撞回去，只有蛇会让你后退。"
+        },
+        {
+          "q": "快到终点时棋子为什么不动？",
+          "a": "点数比到 100 剩下的格数大。如果另一颗合适就选它，否则等下一回合。"
+        }
+      ],
+      "shots": [
+        "两颗骰子，两个可去的格子，前面还有一架梯子。"
+      ],
+      "aliases": [
+        "蛇棋",
+        "梯子棋",
+        "蛇和梯子"
+      ],
+      "seoDescription": "掷两颗骰子选一颗走，爬上梯子，躲开长蛇。先站上第 100 格的一方获胜。最后要正好走到 100，点数太大就原地不动。棋盘上有七架梯子和九条蛇。简单难度的电脑随便选，困难难度的电脑知道每一格到终点平均要几步。"
+    },
+    "ja": {
+      "title": "へびとはしご",
+      "seoTitle": "へびとはしご：無料でコンピューターと遊べるすごろく",
+      "index": true,
+      "tagline": "サイコロを2つ振って1つを選び、はしごを登り、へびを避けます。",
+      "description": "昔からあるすごろくに、1つだけ工夫を加えました。サイコロを2つ振って、どちらで進むかを選べます。運だけではなく、盤を見て考えるゲームになりました。",
+      "howTo": [
+        "「2つ振る」を押します。",
+        "進みたいほうのサイコロをタップします。下に行き先のマスが出ます。",
+        "はしごの下に止まると登り、へびの頭に止まるとすべり落ちます。"
+      ],
+      "facts": [
+        "先に100のマスに着いたほうが勝ちです。",
+        "最後はぴったりの数が必要です。目が大きすぎると動けません。",
+        "はしごは7本、へびは9匹います。",
+        "「かんたん」の相手は適当に選び、「むずかしい」の相手はどのマスからでもゴールまでの平均の回数を知っています。"
+      ],
+      "tips": [
+        "1手先も考えましょう。今は小さく進み、次ではしごをねらう手もあります。",
+        "28から74へのはしごが一番長いので、少し待ってでもねらう価値があります。",
+        "80を過ぎるとへびだらけです。両方の行き先を見てから選びましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "同じマスに2つのコマが止まれますか？",
+          "a": "止まれます。相手のコマを戻すルールはありません。戻されるのはへびのせいだけです。"
+        },
+        {
+          "q": "ゴールの近くでコマが動かないのはなぜですか？",
+          "a": "目が100までの残りより大きいからです。もう1つのサイコロが合えばそちらを選び、だめなら次の番を待ちます。"
+        }
+      ],
+      "shots": [
+        "2つのサイコロ、2つの行き先。先にははしごが見えます。"
+      ],
+      "aliases": [
+        "すごろく",
+        "蛇と梯子",
+        "サイコロ ボードゲーム"
+      ],
+      "seoDescription": "サイコロを2つ振って1つを選び、はしごを登り、へびを避けます。先に100のマスに着いたほうが勝ちです。最後はぴったりの数が必要です。目が大きすぎると動けません。はしごは7本、へびは9匹います。"
+    },
+    "es": {
+      "title": "Serpientes y escaleras",
+      "seoTitle": "Serpientes y escaleras: gratis y con dos dados a elegir",
+      "index": true,
+      "tagline": "Tira dos dados, elige uno, sube escaleras y esquiva serpientes.",
+      "description": "El tablero de siempre con un pequeño cambio: tiras dos dados y eliges con cuál avanzar. Así ya no es pura suerte, y mirar el tablero dice dónde espera una escalera.",
+      "howTo": [
+        "Pulsa Tirar dos dados.",
+        "Toca el dado que quieres avanzar. Debajo ves la casilla a la que llegas.",
+        "Al pie de una escalera subes; en la cabeza de una serpiente, bajas."
+      ],
+      "facts": [
+        "Gana quien llegue primero a la casilla 100.",
+        "Al final necesitas el número exacto. Si el dado es muy alto, la ficha no se mueve.",
+        "El tablero tiene siete escaleras y nueve serpientes.",
+        "En fácil la computadora elige al azar; en difícil sabe cuánto falta en promedio desde cada casilla."
+      ],
+      "tips": [
+        "Piensa en dos turnos. Un paso corto puede dejarte justo antes de una escalera.",
+        "La escalera del 28 al 74 es la más larga. Vale la pena ir despacio por ella.",
+        "Desde la casilla 80 abundan las serpientes. Mira los dos dados antes de correr."
+      ],
+      "stuck": [
+        {
+          "q": "¿Pueden estar las dos fichas en la misma casilla?",
+          "a": "Sí. Aquí nadie manda a nadie al inicio. Solo las serpientes te hacen bajar."
+        },
+        {
+          "q": "¿Por qué mi ficha no se movió cerca del final?",
+          "a": "El dado era mayor que las casillas que faltan para 100. Usa el otro si sirve, o espera otro turno."
+        }
+      ],
+      "shots": [
+        "Dos dados, dos casillas para elegir y una escalera más adelante."
+      ],
+      "aliases": [
+        "escaleras y serpientes",
+        "serpientes y escaleras online",
+        "juego de mesa con dados"
+      ],
+      "seoDescription": "Tira dos dados, elige uno, sube escaleras y esquiva serpientes. Gana quien llegue primero a la casilla 100."
+    },
+    "pt": {
+      "title": "Cobras e escadas",
+      "seoTitle": "Cobras e escadas: jogo grátis com dois dados para escolher",
+      "index": true,
+      "tagline": "Role dois dados, escolha um, suba escadas e fuja das cobras.",
+      "description": "O tabuleiro de sempre com uma pequena mudança: você rola dois dados e escolhe com qual andar. Assim não é só sorte, e olhar o tabuleiro mostra onde uma escada espera.",
+      "howTo": [
+        "Clique em Rolar dois dados.",
+        "Toque no dado que quer andar. Embaixo aparece a casa aonde você chega.",
+        "No pé de uma escada você sobe; na cabeça de uma cobra, desce."
+      ],
+      "facts": [
+        "Vence quem chegar primeiro à casa 100.",
+        "No fim é preciso o número exato. Se o dado for alto demais, o peão não anda.",
+        "O tabuleiro tem sete escadas e nove cobras.",
+        "No fácil o computador escolhe ao acaso; no difícil ele sabe quanto falta em média de cada casa."
+      ],
+      "tips": [
+        "Pense em duas vezes. Um passo curto pode deixar você logo antes de uma escada.",
+        "A escada de 28 a 74 é a mais longa. Vale ir devagar por ela.",
+        "A partir da casa 80 há muitas cobras. Olhe os dois dados antes de correr."
+      ],
+      "stuck": [
+        {
+          "q": "Os dois peões podem ficar na mesma casa?",
+          "a": "Sim. Aqui ninguém manda ninguém de volta. Só as cobras fazem você descer."
+        },
+        {
+          "q": "Por que meu peão não andou perto do fim?",
+          "a": "O dado era maior que as casas que faltam até 100. Use o outro se servir, ou espere a próxima vez."
+        }
+      ],
+      "shots": [
+        "Dois dados, duas casas para escolher e uma escada à frente."
+      ],
+      "aliases": [
+        "escadas e cobras",
+        "cobras e escadas online",
+        "jogo de tabuleiro com dados"
+      ],
+      "seoDescription": "Role dois dados, escolha um, suba escadas e fuja das cobras. Vence quem chegar primeiro à casa 100. O tabuleiro tem sete escadas e nove cobras."
+    }
+  }
+}

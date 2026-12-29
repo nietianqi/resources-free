@@ -1,0 +1,235 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "memory",
+    "numbers",
+    "brain",
+    "levels"
+  ],
+  "added": "2026-12-29",
+  "rank": 203,
+  "color": "#1c4a40",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Number Memory",
+      "seoTitle": "Number Memory: Free Digit Span Game, How Many Can You Hold?",
+      "index": true,
+      "tagline": "Remember a number that grows by one digit every time.",
+      "description": "A number appears for a few seconds and disappears. Type it back. If it was right, the next one is a digit longer. Most people get stuck somewhere around seven. Where do you?",
+      "howTo": [
+        "Look at the number while the bar runs down.",
+        "Type it with the pad on the screen or your keyboard.",
+        "Go on to the next number when you are ready."
+      ],
+      "facts": [
+        "You start with three digits.",
+        "Longer numbers stay on the screen longer.",
+        "After a mistake you get another number of the same length.",
+        "You have three hearts. The score is the longest number you got right."
+      ],
+      "tips": [
+        "Split the number into groups of two or three, as with a phone number.",
+        "Say the groups to yourself in a steady rhythm.",
+        "Look for years, prices or birthdays hidden in the digits."
+      ],
+      "stuck": [
+        {
+          "q": "How many digits are normal?",
+          "a": "Most adults hold about seven, give or take two. With groups and practice much more is possible."
+        },
+        {
+          "q": "Can I correct a digit?",
+          "a": "Yes, with the erase key, as long as the last digit is missing. The number is checked with the last digit."
+        }
+      ],
+      "shots": [
+        "The first digits are typed, and the dots show how many are missing."
+      ],
+      "aliases": [
+        "digit span test",
+        "remember numbers",
+        "memory game numbers"
+      ],
+      "seoDescription": "Remember a number that grows by one digit every time. You start with three digits. Longer numbers stay on the screen longer."
+    },
+    "zh": {
+      "title": "数字记忆",
+      "seoTitle": "数字记忆：免费在线测试你能记住几位数",
+      "index": true,
+      "tagline": "记住一个数，每答对一次就多一位。",
+      "description": "一个数出现几秒后消失，你把它输进去。答对了，下一个就多一位。多数人会停在七位左右，你呢？",
+      "howTo": [
+        "趁进度条走完之前记住数字。",
+        "用屏幕上的数字键或键盘输入。",
+        "准备好以后，点“下一个数”。"
+      ],
+      "facts": [
+        "第一个数只有三位，很容易。",
+        "位数越多，显示的时间越长。",
+        "答错之后，会换一个同样长度的数。",
+        "一共三颗心，得分是你答对的最长位数。"
+      ],
+      "tips": [
+        "把数字两三个分成一组，就像记电话号码。",
+        "在心里用稳定的节奏念出来。",
+        "看看里面有没有年份、价格或生日。"
+      ],
+      "stuck": [
+        {
+          "q": "一般能记住几位？",
+          "a": "多数成年人大约是七位，上下差两位。会分组再加练习，可以记住更多。"
+        },
+        {
+          "q": "输错了能改吗？",
+          "a": "最后一位输入之前都可以用删除键。输入最后一位时会立刻判断。"
+        }
+      ],
+      "shots": [
+        "前几位已经输好，圆点表示还差几位。"
+      ],
+      "aliases": [
+        "记数字",
+        "记忆力测试",
+        "瞬间记忆"
+      ],
+      "seoDescription": "记住一个数，每答对一次就多一位。第一个数只有三位，很容易。位数越多，显示的时间越长。答错之后，会换一个同样长度的数。一共三颗心，得分是你答对的最长位数。"
+    },
+    "ja": {
+      "title": "数字おぼえ",
+      "seoTitle": "数字おぼえ：無料で試せる記憶力テスト、何けた覚えられる？",
+      "index": true,
+      "tagline": "出てきた数を覚えて入力。正解するたびに1けた増えます。",
+      "description": "数が数秒だけ出て、消えます。それを入力しましょう。正解すると、次は1けた長くなります。多くの人は7けたあたりで苦しくなります。あなたは何けたまで？",
+      "howTo": [
+        "バーがなくなる前に、数を覚えます。",
+        "画面の数字キーかキーボードで入力します。",
+        "準備ができたら「次の数」へ進みます。"
+      ],
+      "facts": [
+        "3けたから始まります。",
+        "けたが増えるほど、長く表示されます。",
+        "まちがえると、同じけた数の別の数が出ます。",
+        "ハートは3つ。スコアは正解した一番長いけた数です。"
+      ],
+      "tips": [
+        "電話番号のように、2つか3つずつに区切りましょう。",
+        "一定のリズムで、心の中で読み上げます。",
+        "年号や値段、誕生日がかくれていないかさがします。"
+      ],
+      "stuck": [
+        {
+          "q": "ふつうは何けた覚えられますか？",
+          "a": "大人の多くは7けた前後です。区切り方と練習で、もっと長く覚えられます。"
+        },
+        {
+          "q": "入力を直せますか？",
+          "a": "最後のけたを入れるまでは「消す」で直せます。最後の1けたを入れると、すぐに判定されます。"
+        }
+      ],
+      "shots": [
+        "最初の数けたを入力済み。点は残りのけた数です。"
+      ],
+      "aliases": [
+        "数字 記憶",
+        "記憶力テスト",
+        "短期記憶"
+      ],
+      "seoDescription": "出てきた数を覚えて入力。正解するたびに1けた増えます。3けたから始まります。けたが増えるほど、長く表示されます。まちがえると、同じけた数の別の数が出ます。ハートは3つ。スコアは正解した一番長いけた数です。"
+    },
+    "es": {
+      "title": "Memoria de números",
+      "seoTitle": "Memoria de números: ¿cuántas cifras recuerdas? Juego gratis",
+      "index": true,
+      "tagline": "Recuerda un número que crece una cifra cada vez.",
+      "description": "Un número aparece unos segundos y se va. Escríbelo. Si acertaste, el siguiente tiene una cifra más. La mayoría se atasca cerca de las siete. ¿Y tú?",
+      "howTo": [
+        "Mira el número mientras la barra se acorta.",
+        "Escríbelo con las teclas de la pantalla o tu teclado.",
+        "Pasa al siguiente cuando estés listo."
+      ],
+      "facts": [
+        "Empiezas con tres cifras.",
+        "Los números más largos se ven por más tiempo.",
+        "Tras un error viene otro número del mismo largo.",
+        "Tienes tres corazones. Los puntos son el número más largo que acertaste."
+      ],
+      "tips": [
+        "Divide el número en grupos de dos o tres, como un teléfono.",
+        "Di los grupos en tu mente con un ritmo parejo.",
+        "Busca años, precios o cumpleaños escondidos entre las cifras."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuántas cifras son normales?",
+          "a": "La mayoría de los adultos retiene unas siete, dos más o dos menos. Con grupos y práctica se llega más lejos."
+        },
+        {
+          "q": "¿Puedo corregir una cifra?",
+          "a": "Sí, con la tecla de borrar, mientras falte la última. Al escribirla el número se revisa."
+        }
+      ],
+      "shots": [
+        "Las primeras cifras ya están, y los puntos muestran cuántas faltan."
+      ],
+      "aliases": [
+        "recordar números",
+        "prueba de memoria",
+        "memoria a corto plazo"
+      ],
+      "seoDescription": "Recuerda un número que crece una cifra cada vez. Empiezas con tres cifras. Los números más largos se ven por más tiempo."
+    },
+    "pt": {
+      "title": "Memória de números",
+      "seoTitle": "Memória de números: quantos algarismos você guarda? Grátis",
+      "index": true,
+      "tagline": "Lembre-se de um número que cresce um algarismo por vez.",
+      "description": "Um número aparece por alguns segundos e some. Digite-o. Se acertou, o próximo tem um algarismo a mais. A maioria trava perto dos sete. E você?",
+      "howTo": [
+        "Olhe o número enquanto a barra diminui.",
+        "Digite-o com as teclas da tela ou o seu teclado.",
+        "Siga para o próximo quando estiver pronto."
+      ],
+      "facts": [
+        "Você começa com três algarismos.",
+        "Números mais longos ficam mais tempo na tela.",
+        "Depois de um erro vem outro número do mesmo tamanho.",
+        "São três corações. Os pontos são o número mais longo que você acertou."
+      ],
+      "tips": [
+        "Divida o número em grupos de dois ou três, como um telefone.",
+        "Diga os grupos na cabeça com um ritmo constante.",
+        "Procure anos, preços ou aniversários escondidos nos algarismos."
+      ],
+      "stuck": [
+        {
+          "q": "Quantos algarismos são normais?",
+          "a": "A maioria dos adultos guarda uns sete, dois a mais ou a menos. Com grupos e prática dá para ir bem além."
+        },
+        {
+          "q": "Posso corrigir um algarismo?",
+          "a": "Sim, com a tecla de apagar, enquanto faltar o último. Ao digitá-lo o número é conferido."
+        }
+      ],
+      "shots": [
+        "Os primeiros algarismos já estão lá, e os pontos mostram quantos faltam."
+      ],
+      "aliases": [
+        "lembrar números",
+        "teste de memória",
+        "memória de curto prazo"
+      ],
+      "seoDescription": "Lembre-se de um número que cresce um algarismo por vez. Você começa com três algarismos. Números mais longos ficam mais tempo na tela."
+    }
+  }
+}

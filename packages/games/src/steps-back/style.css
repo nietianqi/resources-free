@@ -1,0 +1,4 @@
+:root { --bg: #2b2f5c; --panel: #424886; --muted: #cbcff2; }
+.grid { display: grid; grid-template-columns: repeat(3, 96px); grid-auto-rows: 96px; gap: 10px; padding: 14px; border-radius: 22px; background: #0003 !important; border: 4px solid transparent; transition: border-color 0.2s; } .grid.good { border-color: #5fd68a; } .grid.bad { border-color: #ff7f7f; }
+.field { border-radius: 16px; background: #ffffff1c; transition: background 0.12s; } .field.lit { background: #ffc933; box-shadow: 0 0 22px #ffc93388; }
+.desk .go { width: 300px; height: 64px; font-size: 20px; }

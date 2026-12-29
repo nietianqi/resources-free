@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "logic",
+  "tags": [
+    "numbers",
+    "math",
+    "brain",
+    "puzzle"
+  ],
+  "added": "2026-12-29",
+  "rank": 195,
+  "color": "#3f3a63",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Cross Math",
+      "seoTitle": "Cross Math: Free Number Crossword, Fill In Every Equation",
+      "index": true,
+      "tagline": "Place the numbers so that every row and every column is a true equation.",
+      "description": "Equations run across and down through one square, and some of their numbers have fallen out. All of them lie in the tray. Each number belongs to a row and a column at once.",
+      "howTo": [
+        "Tap a number in the tray, then a free field.",
+        "Tap a filled field to take its number back.",
+        "All rows and columns must be right at the end."
+      ],
+      "facts": [
+        "Easy is a square of 3 × 3 numbers, medium and hard have 4 × 4.",
+        "All rows use the same signs, and all columns use the same signs.",
+        "Rows are worked out from left to right, step by step.",
+        "Any filling that makes all equations true is accepted."
+      ],
+      "tips": [
+        "Begin with an equation where only one number is missing.",
+        "In an easy grid with × and ÷ the largest numbers stand at the end of a product.",
+        "A green field is right in both directions. It may still belong elsewhere if you get stuck."
+      ],
+      "stuck": [
+        {
+          "q": "A field is red, but the numbers are from the tray. Why?",
+          "a": "Its row or column is full and the equation does not work. Exchange one of the numbers."
+        },
+        {
+          "q": "Can there be several solutions?",
+          "a": "Sometimes two numbers can change places. The game checks the equations, not a fixed answer."
+        }
+      ],
+      "shots": [
+        "Three equations across, three down, and two numbers left in the tray."
+      ],
+      "aliases": [
+        "math crossword",
+        "number crossword",
+        "equation puzzle"
+      ],
+      "seoDescription": "Place the numbers so that every row and every column is a true equation. Easy is a square of 3 × 3 numbers, medium and hard have 4 × 4."
+    },
+    "zh": {
+      "title": "交叉算式",
+      "seoTitle": "交叉算式：免费在线玩横竖等式都要成立的数字填空",
+      "index": true,
+      "tagline": "把数字放进空格，让每一行和每一列的算式都成立。",
+      "description": "算式横着竖着穿过同一个方阵，有些数字掉了出来，都放在下面的托盘里。每个数字同时属于一行和一列。",
+      "howTo": [
+        "先点托盘里的数字，再点空格。",
+        "点已经填好的格子，可以把数字收回来。",
+        "所有的行和列都算对，就完成了。"
+      ],
+      "facts": [
+        "简单难度是 3×3 个数，普通和困难是 4×4。",
+        "每一行的符号都相同，每一列的符号也都相同。",
+        "算式从左到右、从上到下依次计算。",
+        "只要全部算式成立，任何填法都算对。"
+      ],
+      "tips": [
+        "先找只缺一个数的算式。",
+        "简单难度里出现 × 和 ÷ 时，最大的数通常在乘法的结果处。",
+        "绿色表示横竖都对。如果后面卡住，它也可能要换位置。"
+      ],
+      "stuck": [
+        {
+          "q": "格子变红了是怎么回事？",
+          "a": "它所在的行或列已经填满，但算式不成立，换掉其中一个数试试。"
+        },
+        {
+          "q": "会有好几种答案吗？",
+          "a": "有时两个数可以互换。游戏检查的是算式，而不是固定答案。"
+        }
+      ],
+      "shots": [
+        "横三道、竖三道算式，托盘里还剩两个数。"
+      ],
+      "aliases": [
+        "算式填空",
+        "数字填字",
+        "交叉计算"
+      ],
+      "seoDescription": "把数字放进空格，让每一行和每一列的算式都成立。简单难度是 3×3 个数，普通和困难是 4×4。每一行的符号都相同，每一列的符号也都相同。算式从左到右、从上到下依次计算。只要全部算式成立，任何填法都算对。"
+    },
+    "ja": {
+      "title": "クロス計算",
+      "seoTitle": "クロス計算：無料で遊べる縦横の式の穴うめパズル",
+      "index": true,
+      "tagline": "縦も横もすべての式が正しくなるように、数を入れます。",
+      "description": "1つの四角の中を、式が縦と横に走っています。抜けた数はすべて下のトレイにあります。どの数も、横の式と縦の式の両方に入ります。",
+      "howTo": [
+        "トレイの数をタップし、空いているマスをタップします。",
+        "入れた数をタップすると、トレイに戻ります。",
+        "縦と横の式がすべて正しくなれば完成です。"
+      ],
+      "facts": [
+        "「かんたん」は3×3、「ふつう」と「むずかしい」は4×4の数です。",
+        "横の式はどれも同じ記号、縦の式もどれも同じ記号です。",
+        "式は左から右へ、上から下へ順に計算します。",
+        "すべての式が正しければ、どんな入れ方でも正解です。"
+      ],
+      "tips": [
+        "まず、抜けた数が1つだけの式から始めましょう。",
+        "「かんたん」で×と÷が出たら、一番大きい数はかけ算の答えに入ることが多いです。",
+        "緑のマスは縦も横も合っています。それでも行きづまったら、入れかえが必要なこともあります。"
+      ],
+      "stuck": [
+        {
+          "q": "マスが赤いのはなぜですか？",
+          "a": "その行か列が全部うまっているのに、式が正しくないからです。どれか1つを入れかえましょう。"
+        },
+        {
+          "q": "答えは1つだけですか？",
+          "a": "2つの数を入れかえても成り立つことがあります。決まった答えではなく、式が正しいかどうかを調べています。"
+        }
+      ],
+      "shots": [
+        "横に3つ、縦に3つの式。トレイには数が2つ残っています。"
+      ],
+      "aliases": [
+        "計算クロスワード",
+        "穴うめ計算",
+        "式パズル"
+      ],
+      "seoDescription": "縦も横もすべての式が正しくなるように、数を入れます。「かんたん」は3×3、「ふつう」と「むずかしい」は4×4の数です。横の式はどれも同じ記号、縦の式もどれも同じ記号です。式は左から右へ、上から下へ順に計算します。"
+    },
+    "es": {
+      "title": "Cuentas cruzadas",
+      "seoTitle": "Cuentas cruzadas: crucigrama de números gratis",
+      "index": true,
+      "tagline": "Coloca los números para que cada fila y cada columna sea correcta.",
+      "description": "Las cuentas cruzan un mismo cuadrado a lo ancho y a lo alto, y algunos números se cayeron. Todos están en la bandeja. Cada número pertenece a una fila y a una columna a la vez.",
+      "howTo": [
+        "Toca un número de la bandeja y luego una casilla libre.",
+        "Toca una casilla llena para recuperar su número.",
+        "Al final deben cumplirse todas las filas y columnas."
+      ],
+      "facts": [
+        "En fácil son 3 × 3 números; en medio y difícil, 4 × 4.",
+        "Todas las filas usan los mismos signos, y todas las columnas también.",
+        "Las cuentas se hacen de izquierda a derecha, paso a paso.",
+        "Vale cualquier solución que cumpla todas las cuentas."
+      ],
+      "tips": [
+        "Empieza por una cuenta a la que le falte un solo número.",
+        "En fácil, con × y ÷, los números más grandes suelen ser resultado de un producto.",
+        "Una casilla verde está bien en ambos sentidos. Si te trabas, aun así puede ir en otro lugar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué hay una casilla roja?",
+          "a": "Su fila o columna está completa y la cuenta no da. Cambia uno de los números."
+        },
+        {
+          "q": "¿Puede haber varias soluciones?",
+          "a": "A veces dos números pueden intercambiarse. El juego revisa las cuentas, no una respuesta fija."
+        }
+      ],
+      "shots": [
+        "Tres cuentas a lo ancho, tres a lo alto y dos números en la bandeja."
+      ],
+      "aliases": [
+        "crucigrama matemático",
+        "cuentas para completar",
+        "ecuaciones cruzadas"
+      ],
+      "seoDescription": "Coloca los números para que cada fila y cada columna sea correcta. En fácil son 3 × 3 números; en medio y difícil, 4 × 4."
+    },
+    "pt": {
+      "title": "Contas cruzadas",
+      "seoTitle": "Contas cruzadas: cruzadinha de números grátis",
+      "index": true,
+      "tagline": "Coloque os números para que cada linha e cada coluna fique certa.",
+      "description": "As contas cruzam um mesmo quadrado na horizontal e na vertical, e alguns números caíram. Todos estão na bandeja. Cada número pertence a uma linha e a uma coluna ao mesmo tempo.",
+      "howTo": [
+        "Toque em um número da bandeja e depois em uma casa livre.",
+        "Toque em uma casa cheia para pegar o número de volta.",
+        "No fim todas as linhas e colunas devem estar certas."
+      ],
+      "facts": [
+        "No fácil são 3 × 3 números; no médio e no difícil, 4 × 4.",
+        "Todas as linhas usam os mesmos sinais, e todas as colunas também.",
+        "As contas são feitas da esquerda para a direita, passo a passo.",
+        "Vale qualquer preenchimento que acerte todas as contas."
+      ],
+      "tips": [
+        "Comece por uma conta em que falte um só número.",
+        "No fácil, com × e ÷, os números maiores costumam ser resultado de um produto.",
+        "Uma casa verde está certa nos dois sentidos. Se você travar, ela ainda pode mudar de lugar."
+      ],
+      "stuck": [
+        {
+          "q": "Por que há uma casa vermelha?",
+          "a": "A linha ou coluna dela está cheia e a conta não fecha. Troque um dos números."
+        },
+        {
+          "q": "Pode haver várias soluções?",
+          "a": "Às vezes dois números podem trocar de lugar. O jogo confere as contas, não uma resposta fixa."
+        }
+      ],
+      "shots": [
+        "Três contas na horizontal, três na vertical e dois números na bandeja."
+      ],
+      "aliases": [
+        "cruzadinha matemática",
+        "contas para completar",
+        "equações cruzadas"
+      ],
+      "seoDescription": "Coloque os números para que cada linha e cada coluna fique certa. No fácil são 3 × 3 números; no médio e no difícil, 4 × 4."
+    }
+  }
+}

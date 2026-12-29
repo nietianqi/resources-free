@@ -1,0 +1,4 @@
+:root { --bg: #4a2c52; --panel: #6a4474; --muted: #e3cdea; }
+.ask { padding: 6px 16px; border-radius: 20px; background: #0003; font-weight: 700; } .ask.word { background: #ffc933; color: #2a1a02; }
+.paper { display: grid; place-items: center; width: 330px; height: 150px; border-radius: 16px; background: #fff !important; border: 6px solid #cdb9d6; transition: border-color 0.2s; } .paper.good { border-color: #4fc67c; } .paper.bad { border-color: #ff6f6f; } .print { font-size: 58px; font-weight: 900; }
+.four { display: grid; grid-template-columns: repeat(2, 160px); gap: 10px; } .choice { height: 58px; border-radius: 12px; background: var(--panel); font-size: 20px; font-weight: 700; }

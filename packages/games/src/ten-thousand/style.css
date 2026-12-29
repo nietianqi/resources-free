@@ -1,0 +1,5 @@
+:root { --bg: #1f4b42; --panel: #2f6a5e; --muted: #bfdcd3; }
+.side .clock { width: 100%; height: 8px; margin-top: 6px; }
+.felt { display: grid; grid-template-columns: repeat(3, 64px); justify-content: center; align-content: center; gap: 12px 20px; width: 300px; height: 172px; border-radius: 14px; background: #17382f; box-shadow: inset 0 3px 9px #0007; }
+.felt .die { width: 64px; height: 64px; } .die.keep { background: #ffd968; transform: translateY(-4px); } .die.lost { background: #c9bdbd; }
+.table { display: grid; grid-template-columns: repeat(5, 64px); gap: 5px; } .entry { padding: 4px 0; border-radius: 7px; background: #0003; font-size: 13px; line-height: 1.25; } .entry .b { font-weight: 800; color: #ffd968; }
