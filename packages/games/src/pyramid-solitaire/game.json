@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "numbers"
+  ],
+  "added": "2026-12-29",
+  "rank": 74,
+  "color": "#7a5a24",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Pyramid Solitaire",
+      "seoTitle": "Pyramid Solitaire: Free Pairs of 13 Card Game Online",
+      "index": true,
+      "tagline": "Find two cards that add up to 13 and take the pyramid apart from the bottom.",
+      "description": "A pyramid of 28 open cards and one sum to keep in mind: thirteen. You see almost everything from the start, so this is a game of choosing which pair to take and which card to save for later.",
+      "howTo": [
+        "Tap two free cards that add up to 13. A jack is 11, a queen 12 and an ace 1.",
+        "A king counts 13 and leaves alone with one tap.",
+        "Tap the stock for a new card. When it is empty, tap it again to turn the pile back over."
+      ],
+      "facts": [
+        "A card of the pyramid is free when both cards that lie on it are gone.",
+        "The stock has 24 cards, and you may go through it three times.",
+        "You win when all 28 cards of the pyramid are gone. Cards left in the stock do not matter.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Learn the pairs: queen and ace, jack and 2, 10 and 3, 9 and 4, 8 and 5, 7 and 6.",
+        "Check where the four partners of a card lie before you use one of them up.",
+        "Prefer pairs inside the pyramid. A pair with the open card frees only half as much."
+      ],
+      "stuck": [
+        {
+          "q": "Which cards can I pair?",
+          "a": "Any two free cards: two in the pyramid, or one in the pyramid and the open card next to the stock."
+        },
+        {
+          "q": "I lost although every deal can be won. Why?",
+          "a": "There is a way, but not every way leads there. Take back some moves and save the card whose partners are buried."
+        }
+      ],
+      "shots": [
+        "A pyramid of seven rows with the stock below it."
+      ],
+      "aliases": [
+        "pyramid 13",
+        "add to 13 card game",
+        "tut solitaire"
+      ],
+      "seoDescription": "Find two cards that add up to 13 and take the pyramid apart from the bottom. A card of the pyramid is free when both cards that lie on it are gone."
+    },
+    "zh": {
+      "title": "金字塔接龙",
+      "seoTitle": "金字塔接龙：凑成 13 的免费在线纸牌游戏",
+      "index": true,
+      "tagline": "找出相加等于 13 的两张牌，从底部开始拆掉金字塔。",
+      "description": "28 张明牌搭成金字塔，心里只要记一个数：13。几乎所有的牌一开始就看得见，所以关键在于先拿哪一对、把哪张牌留到后面。",
+      "howTo": [
+        "点两张没被压住、相加等于 13 的牌。J 是 11，Q 是 12，A 是 1。",
+        "K 本身就是 13，点一下单独拿走。",
+        "点牌堆翻出新牌。牌堆空了再点一下，可以把翻过的牌倒回来。"
+      ],
+      "facts": [
+        "压在上面的两张牌都拿走后，下面那张才能用。",
+        "牌堆有 24 张，一共可以翻三遍。",
+        "金字塔的 28 张全部拿走就算赢，牌堆剩多少都没关系。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "记熟配对：Q 配 A、J 配 2、10 配 3、9 配 4、8 配 5、7 配 6。",
+        "用掉一张牌之前，先看看它的四个搭档都在哪里。",
+        "优先拿金字塔里的一对，和明牌配对只能拆掉一张。"
+      ],
+      "stuck": [
+        {
+          "q": "哪些牌可以配对？",
+          "a": "任意两张没被压住的牌都行：金字塔里的两张，或者金字塔里一张加上牌堆旁的明牌。"
+        },
+        {
+          "q": "都说每局能赢，我为什么输了？",
+          "a": "确实有解，但不是每条路都通。撤销几步，把搭档被压住的那张牌先留着。"
+        }
+      ],
+      "shots": [
+        "七层的金字塔，下面是牌堆。"
+      ],
+      "aliases": [
+        "金字塔纸牌",
+        "凑十三",
+        "十三点接龙"
+      ],
+      "seoDescription": "找出相加等于 13 的两张牌，从底部开始拆掉金字塔。压在上面的两张牌都拿走后，下面那张才能用。牌堆有 24 张，一共可以翻三遍。金字塔的 28 张全部拿走就算赢，牌堆剩多少都没关系。每一局都能赢，我们用电脑逐一验证过。"
+    },
+    "ja": {
+      "title": "ピラミッド",
+      "seoTitle": "ピラミッド ソリティア：合計13で取る無料トランプ",
+      "index": true,
+      "tagline": "足して13になる2枚を見つけ、ピラミッドを下から崩します。",
+      "description": "28枚の表向きカードのピラミッドと、覚える数は13だけ。最初からほとんど見えているので、どのペアを取り、どのカードを残すかを考えるゲームです。",
+      "howTo": [
+        "空いている2枚で合計が13になるものをタップします。Jは11、Qは12、Aは1です。",
+        "Kは13なので、1回のタップで単独で取れます。",
+        "山札をタップすると新しいカードが出ます。空になったらもう一度タップして戻します。"
+      ],
+      "facts": [
+        "上に乗っている2枚がなくなると、その下のカードが使えます。",
+        "山札は24枚で、3周まで使えます。",
+        "ピラミッドの28枚を全部取れば勝ちです。山札の残りは関係ありません。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "ペアを覚えましょう。QとA、Jと2、10と3、9と4、8と5、7と6です。",
+        "カードを使う前に、相手になる4枚がどこにあるかを確認しましょう。",
+        "ピラミッドの中のペアを優先しましょう。表のカードとのペアでは1枚しか減りません。"
+      ],
+      "stuck": [
+        {
+          "q": "どのカードを組み合わせられますか？",
+          "a": "空いている2枚なら何でもかまいません。ピラミッドの2枚でも、ピラミッドの1枚と山札横のカードでも取れます。"
+        },
+        {
+          "q": "必ず解けるのに負けました。なぜですか？",
+          "a": "解く手順はありますが、どの道でも着くわけではありません。何手か戻し、相手が埋まっているカードを残しましょう。"
+        }
+      ],
+      "shots": [
+        "7段のピラミッドと、その下の山札。"
+      ],
+      "aliases": [
+        "ピラミッド 13",
+        "合計13 トランプ"
+      ],
+      "seoDescription": "足して13になる2枚を見つけ、ピラミッドを下から崩します。上に乗っている2枚がなくなると、その下のカードが使えます。山札は24枚で、3周まで使えます。ピラミッドの28枚を全部取れば勝ちです。山札の残りは関係ありません。"
+    },
+    "es": {
+      "title": "Solitario Pirámide",
+      "seoTitle": "Solitario Pirámide gratis: parejas que suman 13",
+      "index": true,
+      "tagline": "Encuentra dos cartas que sumen 13 y desarma la pirámide desde abajo.",
+      "description": "Una pirámide de 28 cartas abiertas y una sola suma en la cabeza: trece. Casi todo se ve desde el principio, así que el juego está en elegir qué pareja tomar y qué carta guardar.",
+      "howTo": [
+        "Toca dos cartas libres que sumen 13. La jota vale 11, la reina 12 y el as 1.",
+        "El rey vale 13 y sale solo con un toque.",
+        "Toca el mazo para ver otra carta. Cuando se acabe, tócalo de nuevo para darlo vuelta."
+      ],
+      "facts": [
+        "Una carta de la pirámide queda libre cuando se van las dos que tiene encima.",
+        "El mazo tiene 24 cartas y puedes recorrerlo tres veces.",
+        "Ganas al quitar las 28 cartas de la pirámide. No importa lo que quede en el mazo.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Aprende las parejas: reina y as, jota y 2, 10 y 3, 9 y 4, 8 y 5, 7 y 6.",
+        "Antes de gastar una carta, mira dónde están sus cuatro compañeras.",
+        "Prefiere parejas dentro de la pirámide. Con la carta del mazo solo quitas una."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué cartas puedo unir?",
+          "a": "Dos cartas libres cualesquiera: dos de la pirámide, o una de la pirámide y la carta abierta junto al mazo."
+        },
+        {
+          "q": "Perdí aunque todas se pueden ganar. ¿Por qué?",
+          "a": "Hay un camino, pero no todos llegan. Deshaz algunas jugadas y guarda la carta cuyas parejas siguen tapadas."
+        }
+      ],
+      "shots": [
+        "Una pirámide de siete filas con el mazo debajo."
+      ],
+      "aliases": [
+        "pirámide de cartas",
+        "suma 13"
+      ],
+      "seoDescription": "Encuentra dos cartas que sumen 13 y desarma la pirámide desde abajo. Una carta de la pirámide queda libre cuando se van las dos que tiene encima."
+    },
+    "pt": {
+      "title": "Paciência Pirâmide",
+      "seoTitle": "Paciência Pirâmide grátis: pares que somam 13",
+      "index": true,
+      "tagline": "Ache duas cartas que somem 13 e desmonte a pirâmide de baixo para cima.",
+      "description": "Uma pirâmide de 28 cartas abertas e uma só conta na cabeça: treze. Quase tudo está à vista desde o começo, então o jogo é escolher qual par tirar e qual carta guardar.",
+      "howTo": [
+        "Toque em duas cartas livres que somem 13. O valete vale 11, a dama 12 e o ás 1.",
+        "O rei vale 13 e sai sozinho com um toque.",
+        "Toque no monte para ver outra carta. Quando acabar, toque de novo para virar tudo de volta."
+      ],
+      "facts": [
+        "Uma carta da pirâmide fica livre quando saem as duas que estão sobre ela.",
+        "O monte tem 24 cartas, e você pode passar por ele três vezes.",
+        "Você vence ao tirar as 28 cartas da pirâmide. O que sobra no monte não importa.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Decore os pares: dama e ás, valete e 2, 10 e 3, 9 e 4, 8 e 5, 7 e 6.",
+        "Antes de gastar uma carta, veja onde estão os quatro pares possíveis dela.",
+        "Prefira pares dentro da pirâmide. Com a carta do monte você tira só uma."
+      ],
+      "stuck": [
+        {
+          "q": "Quais cartas posso juntar?",
+          "a": "Quaisquer duas livres: duas da pirâmide, ou uma da pirâmide e a carta aberta ao lado do monte."
+        },
+        {
+          "q": "Perdi, mas toda partida tem solução. Por quê?",
+          "a": "Existe um caminho, mas nem todos chegam lá. Desfaça algumas jogadas e guarde a carta cujos pares estão cobertos."
+        }
+      ],
+      "shots": [
+        "Uma pirâmide de sete fileiras com o monte embaixo."
+      ],
+      "aliases": [
+        "pirâmide de cartas",
+        "somar 13"
+      ],
+      "seoDescription": "Ache duas cartas que somem 13 e desmonte a pirâmide de baixo para cima. Uma carta da pirâmide fica livre quando saem as duas que estão sobre ela."
+    }
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 92,
+  "color": "#6e1f2f",
+  "scoreUnit": "score",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Hearts",
+      "seoTitle": "Hearts: Free Online Card Game Against Three Players",
+      "index": true,
+      "tagline": "Avoid hearts and the queen of spades, or take them all. Four players, no sign-up.",
+      "description": "A trick-taking game turned upside down: winning tricks is usually bad. Every heart costs a point and the queen of spades costs thirteen. Unless you dare to collect every single one, because then the others pay.",
+      "howTo": [
+        "Before most deals, choose three cards to pass on. The table tells you who gets them.",
+        "Follow the suit that was led if you can. The highest card of that suit takes the trick.",
+        "Tap a bright card to play it. Dimmed cards are not allowed right now."
+      ],
+      "facts": [
+        "Every heart is worth 1 point and the queen of spades 13, so 26 in each deal.",
+        "Whoever takes all 26 gets none, and the other three get 26 each.",
+        "You pass left, then right, then across. In every fourth deal nobody passes.",
+        "The game ends when somebody reaches 50 points. The lowest score wins."
+      ],
+      "tips": [
+        "Pass high spades unless you hold at least five of them. Low spades protect you.",
+        "Play your highest card when a trick is already safe and you are the last one.",
+        "Keep track of the queen of spades. Until it falls, do not lead the ace or king of spades."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not lead a heart?",
+          "a": "Hearts may only be led after one has been thrown on another suit. Until then lead something else, unless you hold nothing but hearts."
+        },
+        {
+          "q": "Who plays the first card?",
+          "a": "The player with the 2 of clubs. No points may be thrown on that first trick unless there is no other card in the hand."
+        }
+      ],
+      "shots": [
+        "Four seats, one trick in the middle and thirteen cards in hand."
+      ],
+      "aliases": [
+        "black queen card game",
+        "avoid the queen",
+        "trick taking game"
+      ],
+      "seoDescription": "Avoid hearts and the queen of spades, or take them all. Four players, no sign-up. Every heart is worth 1 point and the queen of spades 13, so 26 in each deal."
+    },
+    "zh": {
+      "title": "红心大战",
+      "seoTitle": "红心大战：和三个电脑玩家的免费在线纸牌",
+      "index": true,
+      "tagline": "躲开红桃和黑桃 Q，或者干脆全部收下。四人牌局，无需注册。",
+      "description": "一种反过来的吃墩游戏：赢墩通常是坏事。每张红桃罚 1 分，黑桃 Q 罚 13 分。除非你敢把它们全部收齐，那样罚的就是别人。",
+      "howTo": [
+        "大多数牌局开始前要选三张牌传出去，桌上会提示传给谁。",
+        "有领出的花色就必须跟，该花色最大的牌赢得这一墩。",
+        "点亮着的牌出牌，变暗的牌现在不能出。"
+      ],
+      "facts": [
+        "每张红桃 1 分，黑桃 Q 13 分，每局共 26 分。",
+        "一个人收齐 26 分时自己不记分，其他三家各记 26 分。",
+        "依次传左边、右边、对家，每第四局不传牌。",
+        "有人达到 50 分时结束，分数最低的人获胜。"
+      ],
+      "tips": [
+        "黑桃不到五张时，把大黑桃传出去。小黑桃能保护你。",
+        "这一墩已经安全、你又最后出牌时，趁机打掉最大的牌。",
+        "留意黑桃 Q 在哪里。它出现之前，不要领出黑桃 A 或 K。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么我不能领出红桃？",
+          "a": "要等有人在别的花色上垫过红桃之后才能领出。在那之前先出别的，除非手里只剩红桃。"
+        },
+        {
+          "q": "谁先出牌？",
+          "a": "拿着梅花 2 的人。第一墩不能垫罚分的牌，除非手里没有别的牌可出。"
+        }
+      ],
+      "shots": [
+        "四个座位，中间是这一墩，手里有十三张牌。"
+      ],
+      "aliases": [
+        "红桃大战",
+        "黑桃皇后",
+        "躲红桃"
+      ],
+      "seoDescription": "躲开红桃和黑桃 Q，或者干脆全部收下。四人牌局，无需注册。每张红桃 1 分，黑桃 Q 13 分，每局共 26 分。一个人收齐 26 分时自己不记分，其他三家各记 26 分。依次传左边、右边、对家，每第四局不传牌。"
+    },
+    "ja": {
+      "title": "ハーツ",
+      "seoTitle": "ハーツ：3人のコンピューターと遊ぶ無料トランプ",
+      "index": true,
+      "tagline": "ハートとスペードのQを避けるか、いっそ全部取るか。4人用、登録不要。",
+      "description": "トリックを取るとたいてい損をする、逆さまのトランプです。ハートは1枚1点、スペードのQは13点の失点。ただし、全部集める度胸があれば、払うのはほかの3人です。",
+      "howTo": [
+        "ほとんどの回で、始める前に3枚を選んで渡します。渡す相手は画面に出ます。",
+        "最初に出されたマークを持っていれば必ず出します。そのマークで一番強いカードが取ります。",
+        "明るいカードをタップして出します。暗いカードは今は出せません。"
+      ],
+      "facts": [
+        "ハートは1枚1点、スペードのQは13点で、1回に合計26点あります。",
+        "26点すべてを取った人は0点になり、ほかの3人に26点ずつ付きます。",
+        "渡す相手は左、右、向かいの順で、4回に1回は渡しません。",
+        "だれかが50点に達すると終わり、一番少ない人が勝ちです。"
+      ],
+      "tips": [
+        "スペードが5枚以上ないなら、強いスペードを渡しましょう。弱いスペードはお守りになります。",
+        "安全なトリックで最後に出すときは、一番強いカードを処分しましょう。",
+        "スペードのQの行方に注意。出るまでは、スペードのAやKから出さないこと。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜハートから出せないのですか？",
+          "a": "だれかが別のマークのときにハートを捨てるまで、最初には出せません。手札がハートだけのときは別です。"
+        },
+        {
+          "q": "最初に出すのはだれですか？",
+          "a": "クラブの2を持っている人です。最初のトリックでは、ほかに出せるカードがあるかぎり失点カードを捨てられません。"
+        }
+      ],
+      "shots": [
+        "4つの席と中央のトリック、手札は13枚。"
+      ],
+      "aliases": [
+        "ハート トランプ",
+        "ブラックレディ",
+        "スペードのクイーン"
+      ],
+      "seoDescription": "ハートとスペードのQを避けるか、いっそ全部取るか。4人用、登録不要。ハートは1枚1点、スペードのQは13点で、1回に合計26点あります。26点すべてを取った人は0点になり、ほかの3人に26点ずつ付きます。"
+    },
+    "es": {
+      "title": "Corazones",
+      "seoTitle": "Corazones: juego de cartas gratis contra tres jugadores",
+      "index": true,
+      "tagline": "Evita los corazones y la reina de picas, o llévatelos todos. Cuatro jugadores, sin registro.",
+      "description": "Un juego de bazas al revés: ganar bazas suele ser malo. Cada corazón cuesta un punto y la reina de picas trece. A menos que te animes a juntarlos todos, porque entonces pagan los demás.",
+      "howTo": [
+        "Antes de casi todas las manos eliges tres cartas para pasar. La mesa dice a quién.",
+        "Sigue el palo de salida si puedes. La carta más alta de ese palo se lleva la baza.",
+        "Toca una carta clara para jugarla. Las oscuras no se permiten en ese momento."
+      ],
+      "facts": [
+        "Cada corazón vale 1 punto y la reina de picas 13, 26 en cada mano.",
+        "Quien se lleva los 26 no suma nada, y los otros tres suman 26 cada uno.",
+        "Se pasa a la izquierda, a la derecha y enfrente. En cada cuarta mano nadie pasa.",
+        "La partida termina cuando alguien llega a 50. Gana quien tenga menos."
+      ],
+      "tips": [
+        "Pasa las picas altas si no tienes al menos cinco. Las bajas te protegen.",
+        "Cuando la baza ya es segura y juegas último, suelta tu carta más alta.",
+        "Sigue la pista de la reina de picas. Hasta que salga, no abras con el as ni el rey de picas."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo salir con un corazón?",
+          "a": "Solo se puede después de que alguien tire uno en otro palo. Hasta entonces sal con otra cosa, salvo que solo tengas corazones."
+        },
+        {
+          "q": "¿Quién juega la primera carta?",
+          "a": "Quien tiene el 2 de tréboles. En esa primera baza no se tiran puntos, salvo que no haya otra carta en la mano."
+        }
+      ],
+      "shots": [
+        "Cuatro lugares, una baza en el centro y trece cartas en la mano."
+      ],
+      "aliases": [
+        "reina de picas",
+        "juego de bazas",
+        "dama negra"
+      ],
+      "seoDescription": "Evita los corazones y la reina de picas, o llévatelos todos. Cuatro jugadores, sin registro. Cada corazón vale 1 punto y la reina de picas 13, 26 en cada mano."
+    },
+    "pt": {
+      "title": "Copas",
+      "seoTitle": "Copas: jogo de cartas grátis contra três jogadores",
+      "index": true,
+      "tagline": "Fuja das copas e da dama de espadas, ou leve todas. Quatro jogadores, sem cadastro.",
+      "description": "Um jogo de vazas ao contrário: ganhar vazas costuma ser ruim. Cada carta de copas custa um ponto, e a dama de espadas custa treze. A não ser que você ouse juntar todas, porque aí quem paga são os outros.",
+      "howTo": [
+        "Antes de quase toda mão você escolhe três cartas para passar. A mesa diz a quem.",
+        "Siga o naipe de saída se puder. A carta mais alta desse naipe leva a vaza.",
+        "Toque em uma carta clara para jogar. As escuras não são permitidas naquele momento."
+      ],
+      "facts": [
+        "Cada copas vale 1 ponto e a dama de espadas 13, 26 em cada mão.",
+        "Quem leva todos os 26 não marca nada, e os outros três marcam 26 cada.",
+        "Passa-se à esquerda, à direita e à frente. Em cada quarta mão ninguém passa.",
+        "O jogo acaba quando alguém chega a 50. Vence quem tem menos."
+      ],
+      "tips": [
+        "Passe as espadas altas se não tiver pelo menos cinco. As baixas protegem você.",
+        "Quando a vaza já é segura e você joga por último, solte sua carta mais alta.",
+        "Fique de olho na dama de espadas. Até ela sair, não abra com o ás nem o rei de espadas."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso sair com copas?",
+          "a": "Só depois que alguém descartar uma em outro naipe. Até lá saia com outra coisa, a menos que só tenha copas."
+        },
+        {
+          "q": "Quem joga a primeira carta?",
+          "a": "Quem tem o 2 de paus. Nessa primeira vaza não se descartam pontos, a menos que não haja outra carta na mão."
+        }
+      ],
+      "shots": [
+        "Quatro lugares, uma vaza no meio e treze cartas na mão."
+      ],
+      "aliases": [
+        "jogo de copas",
+        "dama de espadas",
+        "copas fora"
+      ],
+      "seoDescription": "Fuja das copas e da dama de espadas, ou leve todas. Quatro jogadores, sem cadastro. Cada copas vale 1 ponto e a dama de espadas 13, 26 em cada mão."
+    }
+  }
+}

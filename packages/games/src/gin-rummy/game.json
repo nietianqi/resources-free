@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 94,
+  "color": "#1d5a4a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Gin Rummy",
+      "seoTitle": "Gin Rummy: Free Online Card Game Against the Computer",
+      "index": true,
+      "tagline": "Draw, sort, throw away. Build sets and runs and knock before Mia does.",
+      "description": "A quick duel of ten cards. You collect groups of one rank and runs in one suit, and every other card counts against you. Stop early with a few loose points, or wait for the perfect hand and risk that Mia is faster.",
+      "howTo": [
+        "Draw a card from the stock or take the open one. Then tap a card to throw it away.",
+        "Collect three or four cards of one rank, or three and more in a row in one suit.",
+        "When your loose cards count 10 points or less, you may knock and end the deal."
+      ],
+      "facts": [
+        "Each player has 10 cards. Pictures count 10, an ace 1, and other cards their number.",
+        "If you knock and have fewer loose points, you get the difference. If Mia has as few or fewer, she gets it plus 25.",
+        "A hand without loose cards is called gin. It gives 25 points plus everything Mia has loose.",
+        "The game goes to 100 points. Your score is how far ahead you are."
+      ],
+      "tips": [
+        "Take the open card only if it completes a group. Otherwise it tells Mia what you collect.",
+        "Middle cards such as 6, 7 and 8 fit into more runs than kings and aces.",
+        "Knock early if you can. In the first turns the other hand is usually still full of points."
+      ],
+      "stuck": [
+        {
+          "q": "Which card is thrown away when I knock?",
+          "a": "The game picks the card whose loss leaves you with the fewest loose points. The number beside the text shows what you would have left."
+        },
+        {
+          "q": "Why can I not throw away the card I just took?",
+          "a": "The rules forbid putting the open card straight back. A card from the stock may be thrown away at once."
+        }
+      ],
+      "shots": [
+        "Your ten cards in groups, the stock and the open card."
+      ],
+      "aliases": [
+        "gin card game",
+        "rummy for two",
+        "knock rummy"
+      ],
+      "seoDescription": "Draw, sort, throw away. Build sets and runs and knock before Mia does. Each player has 10 cards. Pictures count 10, an ace 1, and other cards their number."
+    },
+    "zh": {
+      "title": "金拉米",
+      "seoTitle": "金拉米：和电脑对战的免费在线纸牌",
+      "index": true,
+      "tagline": "摸牌、理牌、打牌，凑成组和顺子，抢在米娅之前敲牌。",
+      "description": "十张牌的快节奏对决。你要凑同点数的组和同花色的顺子，剩下的散牌都算在自己头上。可以带着少量散牌提前结束，也可以等一手完美的牌，但米娅可能更快。",
+      "howTo": [
+        "从牌堆摸一张，或拿走明牌，然后点一张牌打出去。",
+        "凑三张或四张同点数的牌，或同花色连续三张以上。",
+        "散牌总点数在 10 以内时，可以敲牌结束这一局。"
+      ],
+      "facts": [
+        "每人 10 张牌。J、Q、K 算 10 点，A 算 1 点，其余按点数。",
+        "敲牌后你的散牌点数更少，就得到差额。如果米娅的一样少或更少，她得差额再加 25 分。",
+        "没有散牌叫 gin，得 25 分再加上米娅的全部散牌点数。",
+        "先到 100 分结束，成绩是你领先的分数。"
+      ],
+      "tips": [
+        "只有能凑成一组时才拿明牌，否则等于告诉米娅你在收什么。",
+        "6、7、8 这样的中间牌，比 K 和 A 更容易连成顺子。",
+        "能敲就早点敲，前几轮对手手里通常还有很多散牌。"
+      ],
+      "stuck": [
+        {
+          "q": "敲牌时会打出哪张？",
+          "a": "系统会选打掉后散牌点数最少的那张。文字旁边的数字就是打出后剩下的点数。"
+        },
+        {
+          "q": "为什么不能把刚拿的牌打出去？",
+          "a": "规则不允许把刚拿的明牌直接放回去。从牌堆摸的牌可以马上打掉。"
+        }
+      ],
+      "shots": [
+        "十张牌按组排好，还有牌堆和明牌。"
+      ],
+      "aliases": [
+        "金罗美",
+        "拉米纸牌",
+        "双人拉米"
+      ],
+      "seoDescription": "摸牌、理牌、打牌，凑成组和顺子，抢在米娅之前敲牌。每人 10 张牌。J、Q、K 算 10 点，A 算 1 点，其余按点数。敲牌后你的散牌点数更少，就得到差额。如果米娅的一样少或更少，她得差额再加 25 分。"
+    },
+    "ja": {
+      "title": "ジンラミー",
+      "seoTitle": "ジンラミー：コンピューターと遊ぶ無料トランプ",
+      "index": true,
+      "tagline": "引いて、そろえて、捨てる。組と連番を作り、ミアより先にノックしましょう。",
+      "description": "10枚で競う手早い対戦です。同じ数字の組と同じマークの連番を集め、余ったカードは自分の失点になります。少し残して早く終えるか、完璧な手を待つか。待つ間にミアが先に上がるかもしれません。",
+      "howTo": [
+        "山札から引くか表のカードを取り、そのあと1枚をタップして捨てます。",
+        "同じ数字を3、4枚、または同じマークの連番を3枚以上集めます。",
+        "残ったカードの合計が10点以下なら、ノックしてその回を終えられます。"
+      ],
+      "facts": [
+        "手札は10枚ずつ。絵札は10点、Aは1点、ほかは数字どおりです。",
+        "ノックして残り点が少なければ差の点をもらえます。ミアが同じか少なければ、差に25点を足してミアに入ります。",
+        "残りなしは「ジン」と呼ばれ、25点にミアの残り点すべてが加わります。",
+        "100点に達すると終わりです。スコアは相手との差です。"
+      ],
+      "tips": [
+        "表のカードは組が完成するときだけ取りましょう。取ると集めているものが相手に伝わります。",
+        "6、7、8のような真ん中のカードは、KやAより連番になりやすいです。",
+        "ノックできるなら早めに。序盤は相手の手に点がたくさん残っています。"
+      ],
+      "stuck": [
+        {
+          "q": "ノックするとどのカードが捨てられますか？",
+          "a": "残り点が最も少なくなるカードが選ばれます。文の横の数字が、捨てたあとに残る点です。"
+        },
+        {
+          "q": "取ったばかりのカードを捨てられないのはなぜですか？",
+          "a": "表から取ったカードをそのまま戻すことは禁止です。山札から引いたカードならすぐ捨てられます。"
+        }
+      ],
+      "shots": [
+        "組に並んだ10枚の手札と、山札、表のカード。"
+      ],
+      "aliases": [
+        "ジン ラミー",
+        "ラミー 2人",
+        "ノックラミー"
+      ],
+      "seoDescription": "引いて、そろえて、捨てる。組と連番を作り、ミアより先にノックしましょう。手札は10枚ずつ。絵札は10点、Aは1点、ほかは数字どおりです。残りなしは「ジン」と呼ばれ、25点にミアの残り点すべてが加わります。"
+    },
+    "es": {
+      "title": "Gin Rummy",
+      "seoTitle": "Gin Rummy gratis: juego de cartas contra la computadora",
+      "index": true,
+      "tagline": "Roba, ordena y descarta. Forma grupos y escaleras y cierra antes que Mía.",
+      "description": "Un duelo rápido de diez cartas. Juntas grupos de un número y escaleras de un palo, y toda carta suelta cuenta en tu contra. Puedes cerrar pronto con pocos puntos sueltos o esperar la mano perfecta, con el riesgo de que Mía sea más rápida.",
+      "howTo": [
+        "Roba una carta del mazo o toma la abierta. Después toca una carta para descartarla.",
+        "Junta tres o cuatro cartas de un número, o tres o más seguidas de un palo.",
+        "Cuando tus cartas sueltas sumen 10 puntos o menos, puedes cerrar y terminar la mano."
+      ],
+      "facts": [
+        "Cada jugador tiene 10 cartas. Las figuras valen 10, el as 1 y las demás su número.",
+        "Si cierras con menos puntos sueltos, ganas la diferencia. Si Mía tiene los mismos o menos, la gana ella más 25.",
+        "Una mano sin cartas sueltas se llama gin. Da 25 puntos más todo lo que Mía tenga suelto.",
+        "Se juega a 100 puntos. Tu puntaje es la ventaja que sacaste."
+      ],
+      "tips": [
+        "Toma la carta abierta solo si completa un grupo. Si no, le cuenta a Mía qué juntas.",
+        "Las cartas del medio, como 6, 7 y 8, entran en más escaleras que reyes y ases.",
+        "Cierra pronto si puedes. En los primeros turnos la otra mano suele estar llena de puntos."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué carta se descarta al cerrar?",
+          "a": "La que te deja con menos puntos sueltos. El número junto al texto muestra cuántos te quedarían."
+        },
+        {
+          "q": "¿Por qué no puedo descartar la carta que acabo de tomar?",
+          "a": "La regla prohíbe devolver enseguida la carta abierta. Una carta del mazo sí se puede descartar al momento."
+        }
+      ],
+      "shots": [
+        "Tus diez cartas en grupos, el mazo y la carta abierta."
+      ],
+      "aliases": [
+        "rummy para dos",
+        "gin cartas",
+        "ramy"
+      ],
+      "seoDescription": "Roba, ordena y descarta. Forma grupos y escaleras y cierra antes que Mía. Cada jugador tiene 10 cartas. Las figuras valen 10, el as 1 y las demás su número."
+    },
+    "pt": {
+      "title": "Gin Rummy",
+      "seoTitle": "Gin Rummy grátis: jogo de cartas contra o computador",
+      "index": true,
+      "tagline": "Compre, organize e descarte. Forme grupos e sequências e bata antes da Mia.",
+      "description": "Um duelo rápido de dez cartas. Você junta grupos de um número e sequências de um naipe, e toda carta solta conta contra você. Dá para bater cedo com poucos pontos soltos ou esperar a mão perfeita, correndo o risco de a Mia ser mais rápida.",
+      "howTo": [
+        "Compre uma carta do monte ou pegue a aberta. Depois toque em uma carta para descartá-la.",
+        "Junte três ou quatro cartas de um número, ou três ou mais seguidas de um naipe.",
+        "Quando suas cartas soltas somam 10 pontos ou menos, você pode bater e encerrar a mão."
+      ],
+      "facts": [
+        "Cada jogador tem 10 cartas. As figuras valem 10, o ás 1 e as demais o seu número.",
+        "Se você bate com menos pontos soltos, ganha a diferença. Se a Mia tem o mesmo ou menos, ela ganha a diferença mais 25.",
+        "Uma mão sem cartas soltas se chama gin. Dá 25 pontos mais tudo o que a Mia tiver solto.",
+        "O jogo vai até 100 pontos. Sua pontuação é a vantagem que você abriu."
+      ],
+      "tips": [
+        "Pegue a carta aberta só se ela completa um grupo. Senão, conta à Mia o que você junta.",
+        "As cartas do meio, como 6, 7 e 8, cabem em mais sequências do que reis e ases.",
+        "Bata cedo se puder. Nas primeiras jogadas a outra mão costuma estar cheia de pontos."
+      ],
+      "stuck": [
+        {
+          "q": "Qual carta é descartada quando eu bato?",
+          "a": "A que deixa você com menos pontos soltos. O número ao lado do texto mostra quantos restariam."
+        },
+        {
+          "q": "Por que não posso descartar a carta que acabei de pegar?",
+          "a": "A regra proíbe devolver na hora a carta aberta. Uma carta do monte pode ser descartada logo."
+        }
+      ],
+      "shots": [
+        "Suas dez cartas em grupos, o monte e a carta aberta."
+      ],
+      "aliases": [
+        "rummy para dois",
+        "gin cartas",
+        "pife"
+      ],
+      "seoDescription": "Compre, organize e descarte. Forme grupos e sequências e bata antes da Mia. Cada jogador tem 10 cartas. As figuras valem 10, o ás 1 e as demais o seu número."
+    }
+  }
+}

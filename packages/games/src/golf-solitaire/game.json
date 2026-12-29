@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 72,
+  "color": "#2c6b2f",
+  "scoreUnit": "score",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Golf Solitaire",
+      "seoTitle": "Golf Solitaire: Free Online Card Game, Every Deal Solvable",
+      "index": true,
+      "tagline": "Clear seven columns with cards one higher or one lower. Fewer cards left is a better round.",
+      "description": "A fast patience game that plays in two or three minutes. One card lies open, and you take cards from the table that are one step above or below it. Long chains are the whole fun, and like in golf the lowest score wins.",
+      "howTo": [
+        "Tap a card at the end of a column when it is one higher or one lower than the open card. Suits do not matter.",
+        "Tap the stock when nothing fits. It turns over a new open card.",
+        "The round ends when the table is empty or when the stock is used up and nothing fits."
+      ],
+      "facts": [
+        "There are 7 columns of 5 cards and 16 cards in the stock.",
+        "A king only takes a queen and an ace only takes a two. The row does not go around the corner.",
+        "The score is the number of cards left. Once the table is empty, every card still in the stock takes one off.",
+        "Every deal has at least one way to clear the table. We checked them with a computer."
+      ],
+      "tips": [
+        "Before you take a card, look for the one after it. A chain of four beats two chains of two.",
+        "Free kings and aces early, while queens and twos are still around.",
+        "If two cards of the same rank are open, take the one that uncovers the more useful card."
+      ],
+      "stuck": [
+        {
+          "q": "Can the score go below zero?",
+          "a": "Yes. If you clear the table with five cards left in the stock, your score is minus five, and that is an excellent round."
+        },
+        {
+          "q": "Why can I not put an ace on a king?",
+          "a": "In this version the row ends at the king and at the ace. That makes these two ranks the hardest to get rid of, so plan for them."
+        }
+      ],
+      "shots": [
+        "Seven columns of open cards with the stock and the open card below."
+      ],
+      "aliases": [
+        "golf patience",
+        "golf card game",
+        "one up one down solitaire"
+      ],
+      "seoDescription": "Clear seven columns with cards one higher or one lower. Fewer cards left is a better round. There are 7 columns of 5 cards and 16 cards in the stock."
+    },
+    "zh": {
+      "title": "高尔夫接龙",
+      "seoTitle": "高尔夫接龙：免费在线纸牌，每一局都有解",
+      "index": true,
+      "tagline": "用大一点或小一点的牌清空七列，剩得越少成绩越好。",
+      "description": "两三分钟一局的快节奏接龙。桌上有一张明牌，你从七列里拿走比它大一点或小一点的牌。最有意思的是连成长长一串，而且和高尔夫一样，分数越低越好。",
+      "howTo": [
+        "点每列最下面的牌，只要比明牌大一点或小一点就能拿走，不看花色。",
+        "没有能拿的牌时点牌堆，翻出一张新的明牌。",
+        "桌面清空，或者牌堆用完又没有牌可拿时，本局结束。"
+      ],
+      "facts": [
+        "一共 7 列，每列 5 张，牌堆有 16 张。",
+        "K 只能接 Q，A 只能接 2，两头不相连。",
+        "得分是剩下的张数。桌面清空后，牌堆里每剩一张再减一分。",
+        "每一局都至少有一种清空的办法，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "拿牌前先看下一张接什么，一串四张好过两串两张。",
+        "趁 Q 和 2 还在的时候，早点处理掉 K 和 A。",
+        "同一点数有两张可拿时，选能翻出更有用的牌的那一张。"
+      ],
+      "stuck": [
+        {
+          "q": "分数可以低于零吗？",
+          "a": "可以。清空桌面时牌堆还剩五张，得分就是负五分，这是非常好的成绩。"
+        },
+        {
+          "q": "为什么 A 不能接在 K 上？",
+          "a": "这个版本里 K 和 A 是两头，不相连。所以这两种牌最难处理，要提前安排。"
+        }
+      ],
+      "shots": [
+        "七列明牌，下面是牌堆和当前的明牌。"
+      ],
+      "aliases": [
+        "高尔夫纸牌",
+        "加一减一接龙"
+      ],
+      "seoDescription": "用大一点或小一点的牌清空七列，剩得越少成绩越好。一共 7 列，每列 5 张，牌堆有 16 张。K 只能接 Q，A 只能接 2，两头不相连。得分是剩下的张数。桌面清空后，牌堆里每剩一张再减一分。"
+    },
+    "ja": {
+      "title": "ゴルフソリティア",
+      "seoTitle": "ゴルフソリティア：必ず解ける配札の無料トランプゲーム",
+      "index": true,
+      "tagline": "1つ大きいか小さいカードで7列を片づけます。残りが少ないほど好成績。",
+      "description": "2、3分で遊べるテンポのよいソリティアです。表のカードより1つ大きいか小さいカードを場から取っていきます。長くつながるほど気持ちよく、ゴルフと同じでスコアは低いほど上です。",
+      "howTo": [
+        "列の一番下のカードが表のカードより1つ大きいか小さければ、タップして取れます。マークは関係ありません。",
+        "取れるカードがなければ山札をタップします。新しい表のカードが出ます。",
+        "場が空になるか、山札が尽きて取れるカードがなくなると終わりです。"
+      ],
+      "facts": [
+        "7列に5枚ずつ並び、山札は16枚です。",
+        "Kに続くのはQだけ、Aに続くのは2だけです。KとAはつながりません。",
+        "スコアは残った枚数です。場を空にすると、山札の残り1枚につき1点引かれます。",
+        "どの配札にも全部片づける手順があります。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "取る前にその次を探しましょう。4枚のつながり1回は、2枚を2回より得です。",
+        "Qと2が残っているうちに、KとAを片づけましょう。",
+        "同じ数字が2枚取れるときは、下から役に立つカードが出るほうを選びます。"
+      ],
+      "stuck": [
+        {
+          "q": "スコアがマイナスになることはありますか？",
+          "a": "あります。山札を5枚残して場を空にするとマイナス5点で、とても良い成績です。"
+        },
+        {
+          "q": "なぜKにAを重ねられないのですか？",
+          "a": "このルールではKとAが両端で、つながらないからです。最も残りやすい2種類なので、早めに計画しましょう。"
+        }
+      ],
+      "shots": [
+        "表向きの7列と、その下の山札と表のカード。"
+      ],
+      "aliases": [
+        "ゴルフ トランプ",
+        "ゴルフ ペイシェンス"
+      ],
+      "seoDescription": "1つ大きいか小さいカードで7列を片づけます。残りが少ないほど好成績。7列に5枚ずつ並び、山札は16枚です。Kに続くのはQだけ、Aに続くのは2だけです。KとAはつながりません。"
+    },
+    "es": {
+      "title": "Solitario Golf",
+      "seoTitle": "Solitario Golf gratis: todas las partidas tienen solución",
+      "index": true,
+      "tagline": "Vacía siete columnas con cartas una más altas o una más bajas. Gana quien deja menos.",
+      "description": "Un solitario rápido, de dos o tres minutos. Hay una carta abierta y tomas de la mesa las que estén un paso por encima o por debajo. Lo divertido son las cadenas largas y, como en el golf, cuanto menos puntaje, mejor.",
+      "howTo": [
+        "Toca la última carta de una columna si es una más alta o una más baja que la carta abierta. El palo no importa.",
+        "Si nada encaja, toca el mazo. Sale una nueva carta abierta.",
+        "La ronda termina cuando la mesa queda vacía o cuando se acaba el mazo y nada encaja."
+      ],
+      "facts": [
+        "Hay 7 columnas de 5 cartas y 16 cartas en el mazo.",
+        "Al rey solo le sigue la reina y al as solo el dos. La serie no da la vuelta.",
+        "El puntaje es el número de cartas que quedan. Con la mesa vacía, cada carta del mazo resta uno.",
+        "Cada partida tiene al menos una forma de vaciar la mesa. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Antes de tomar una carta, busca la siguiente. Una cadena de cuatro vale más que dos de dos.",
+        "Quita reyes y ases pronto, mientras queden reinas y doses.",
+        "Si hay dos cartas iguales libres, toma la que destape algo más útil."
+      ],
+      "stuck": [
+        {
+          "q": "¿El puntaje puede bajar de cero?",
+          "a": "Sí. Si vacías la mesa y quedan cinco cartas en el mazo, tu puntaje es menos cinco, y es una ronda excelente."
+        },
+        {
+          "q": "¿Por qué no puedo poner un as sobre un rey?",
+          "a": "En esta versión la serie termina en el rey y en el as. Son las cartas más difíciles de quitar, así que piensa en ellas pronto."
+        }
+      ],
+      "shots": [
+        "Siete columnas de cartas abiertas, con el mazo y la carta abierta debajo."
+      ],
+      "aliases": [
+        "solitario de golf",
+        "golf con cartas"
+      ],
+      "seoDescription": "Vacía siete columnas con cartas una más altas o una más bajas. Gana quien deja menos. Hay 7 columnas de 5 cartas y 16 cartas en el mazo."
+    },
+    "pt": {
+      "title": "Paciência Golfe",
+      "seoTitle": "Paciência Golfe grátis: todas as partidas têm solução",
+      "index": true,
+      "tagline": "Limpe sete colunas com cartas uma acima ou uma abaixo. Quanto menos sobrar, melhor.",
+      "description": "Uma paciência rápida, de dois ou três minutos. Há uma carta aberta, e você tira da mesa as que estão um passo acima ou abaixo dela. O gostoso são as sequências longas e, como no golfe, vence a menor pontuação.",
+      "howTo": [
+        "Toque na última carta de uma coluna se ela for uma acima ou uma abaixo da carta aberta. O naipe não importa.",
+        "Se nada servir, toque no monte. Uma nova carta aberta aparece.",
+        "A rodada acaba quando a mesa fica vazia ou quando o monte termina e nada serve."
+      ],
+      "facts": [
+        "São 7 colunas de 5 cartas e 16 cartas no monte.",
+        "Ao rei só segue a dama, e ao ás só o dois. A sequência não dá a volta.",
+        "A pontuação é o número de cartas que sobram. Com a mesa vazia, cada carta do monte tira um ponto.",
+        "Toda partida tem pelo menos um jeito de limpar a mesa. Conferimos com um computador."
+      ],
+      "tips": [
+        "Antes de tirar uma carta, procure a seguinte. Uma sequência de quatro vale mais que duas de duas.",
+        "Tire reis e ases cedo, enquanto ainda há damas e dois.",
+        "Se duas cartas iguais estiverem livres, tire a que revela algo mais útil."
+      ],
+      "stuck": [
+        {
+          "q": "A pontuação pode ficar abaixo de zero?",
+          "a": "Sim. Se você limpar a mesa com cinco cartas no monte, faz menos cinco, e isso é uma rodada excelente."
+        },
+        {
+          "q": "Por que não posso pôr um ás sobre um rei?",
+          "a": "Nesta versão a sequência termina no rei e no ás. São as cartas mais difíceis de tirar, então pense nelas cedo."
+        }
+      ],
+      "shots": [
+        "Sete colunas de cartas abertas, com o monte e a carta aberta embaixo."
+      ],
+      "aliases": [
+        "golfe com cartas",
+        "jogo de paciência golf"
+      ],
+      "seoDescription": "Limpe sete colunas com cartas uma acima ou uma abaixo. Quanto menos sobrar, melhor. São 7 colunas de 5 cartas e 16 cartas no monte."
+    }
+  }
+}

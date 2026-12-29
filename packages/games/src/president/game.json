@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "versus-computer",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 95,
+  "color": "#7a4a12",
+  "scoreUnit": "score",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "President",
+      "seoTitle": "President Card Game: Free Online Against Three Players",
+      "index": true,
+      "tagline": "Play higher cards of one rank, know when to pass and be the first to run out.",
+      "description": "A climbing game for four that is learned in a minute. Someone leads one, two or more cards of the same rank, and everyone else has to top them with just as many. The first one out is President, and the last one is just last.",
+      "howTo": [
+        "When you lead, play any number of cards of one rank.",
+        "Otherwise play as many cards as lie on the table, all of one higher rank, or pass.",
+        "When everybody else has passed, the table is cleared and the last to play leads again."
+      ],
+      "facts": [
+        "Threes are the lowest cards. Then it goes up to king and ace, and twos are the highest.",
+        "Four players get 13 cards each. The 3 of clubs decides who begins.",
+        "Once you pass, you are out until the table is cleared.",
+        "Your score is your place, so 1 is best."
+      ],
+      "tips": [
+        "Lead your low pairs and threes of a kind early. They are hard to get rid of later.",
+        "Keep a two for the moment when you need the lead.",
+        "Before you break up a pair to top a single card, think about whether passing is cheaper."
+      ],
+      "stuck": [
+        {
+          "q": "How do I choose only one card of a pair?",
+          "a": "A tap on a card picks what is needed. When you lead, the whole group is picked first. Tap a picked card again to leave it out."
+        },
+        {
+          "q": "Do two threes beat a single king?",
+          "a": "No. You always need the same number of cards as lie on the table. Two threes can only top nothing, because three is the lowest rank."
+        }
+      ],
+      "shots": [
+        "Three players, two cards on the table and your hand below."
+      ],
+      "aliases": [
+        "climbing card game"
+      ],
+      "seoDescription": "Play higher cards of one rank, know when to pass and be the first to run out. Four players get 13 cards each. The 3 of clubs decides who begins."
+    },
+    "zh": {
+      "title": "争上游",
+      "seoTitle": "争上游：和三个电脑玩家的免费在线纸牌",
+      "index": true,
+      "tagline": "用更大的同点数牌压过去，该不要时就不要，抢先出完当头游。",
+      "description": "一分钟就能学会的四人牌。领出的人出一张、两张或更多同点数的牌，其他人必须用同样张数的更大的牌来压。第一个出完的是头游，最后一个就是末游。",
+      "howTo": [
+        "轮到你领出时，可以出任意张同点数的牌。",
+        "否则要出和桌上同样张数、点数更大的牌，或者选择不要。",
+        "其他人都不要时，桌面清空，由最后出牌的人重新领出。"
+      ],
+      "facts": [
+        "3 最小，往上到 K 和 A，2 最大。",
+        "四人各 13 张牌，有梅花 3 的人先出。",
+        "选了不要之后，要等桌面清空才能再出。",
+        "成绩就是名次，1 最好。"
+      ],
+      "tips": [
+        "小对子和三张要早点领出，留到后面很难出掉。",
+        "留一张 2，在需要夺回出牌权时使用。",
+        "想拆对子去压单张之前，先想想不要是不是更划算。"
+      ],
+      "stuck": [
+        {
+          "q": "怎样只出对子中的一张？",
+          "a": "点一张牌会自动选好需要的张数。领出时会先选中整组，再点一下选中的牌就能取消。"
+        },
+        {
+          "q": "两张 3 能压一张 K 吗？",
+          "a": "不能。张数必须和桌上的一样。而且 3 是最小的点数，两张 3 压不过任何对子。"
+        }
+      ],
+      "shots": [
+        "三位玩家，桌上两张牌，下方是你的手牌。"
+      ],
+      "aliases": [
+        "大富豪纸牌",
+        "跑得快",
+        "上游纸牌"
+      ],
+      "seoDescription": "用更大的同点数牌压过去，该不要时就不要，抢先出完当头游。3 最小，往上到 K 和 A，2 最大。四人各 13 张牌，有梅花 3 的人先出。选了不要之后，要等桌面清空才能再出。成绩就是名次，1 最好。"
+    },
+    "ja": {
+      "title": "大富豪",
+      "seoTitle": "大富豪：3人のコンピューターと遊ぶ無料トランプ",
+      "index": true,
+      "tagline": "同じ数字の強いカードを重ね、パスを使い分け、一番に上がりましょう。",
+      "description": "おなじみの4人用トランプです。最初の人が同じ数字を1枚、2枚、またはそれ以上出し、ほかの人は同じ枚数でもっと強い数字を出します。最初に上がれば大富豪、最後は大貧民です。",
+      "howTo": [
+        "自分から始めるときは、同じ数字を好きな枚数出せます。",
+        "それ以外は、場と同じ枚数でもっと強い数字を出すか、パスします。",
+        "ほかの全員がパスすると場が流れ、最後に出した人がまた始めます。"
+      ],
+      "facts": [
+        "一番弱いのは3、そこからKとAまで上がり、2が一番強いカードです。",
+        "4人に13枚ずつ配り、クラブの3を持つ人から始めます。",
+        "一度パスすると、場が流れるまで出せません。",
+        "スコアは順位で、1位が最高です。革命や8切りなどの特別ルールはありません。"
+      ],
+      "tips": [
+        "弱いペアや3枚組は早めに出しましょう。あとに残すと出しにくくなります。",
+        "2を1枚、自分の番を取り戻すために残しましょう。",
+        "ペアを崩して1枚に重ねる前に、パスのほうが得でないか考えましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "ペアのうち1枚だけ出すにはどうしますか？",
+          "a": "タップすると必要な枚数が選ばれます。自分から始めるときは組全体が選ばれるので、出さないカードをもう一度タップします。"
+        },
+        {
+          "q": "3のペアでKの1枚に勝てますか？",
+          "a": "勝てません。場と同じ枚数が必要です。しかも3は最も弱いので、3のペアで勝てるペアはありません。"
+        }
+      ],
+      "shots": [
+        "3人の相手と場の2枚、下に自分の手札。"
+      ],
+      "aliases": [
+        "大貧民",
+        "ど貧民",
+        "階級トランプ"
+      ],
+      "seoDescription": "同じ数字の強いカードを重ね、パスを使い分け、一番に上がりましょう。一番弱いのは3、そこからKとAまで上がり、2が一番強いカードです。4人に13枚ずつ配り、クラブの3を持つ人から始めます。"
+    },
+    "es": {
+      "title": "Presidente",
+      "seoTitle": "Presidente: juego de cartas gratis contra tres jugadores",
+      "index": true,
+      "tagline": "Supera con cartas más altas, pasa a tiempo y sé el primero en quedarte sin cartas.",
+      "description": "Un juego de subir para cuatro que se aprende en un minuto. Alguien sale con una, dos o más cartas del mismo número y los demás deben superarlas con la misma cantidad. El primero en terminar es Presidente, y el último es solo el último.",
+      "howTo": [
+        "Cuando sales, juega cuantas cartas quieras de un mismo número.",
+        "Si no, juega tantas cartas como hay en la mesa, de un número más alto, o pasa.",
+        "Cuando todos los demás pasan, la mesa se limpia y sale quien jugó último."
+      ],
+      "facts": [
+        "El tres es la carta más baja. Sube hasta el rey y el as, y el dos es la más alta.",
+        "Cuatro jugadores con 13 cartas cada uno. Empieza quien tiene el 3 de tréboles.",
+        "Si pasas, quedas fuera hasta que se limpie la mesa.",
+        "Tu puntaje es tu puesto, así que 1 es lo mejor."
+      ],
+      "tips": [
+        "Sal pronto con tus pares y tríos bajos. Después cuesta soltarlos.",
+        "Guarda un dos para cuando necesites recuperar la salida.",
+        "Antes de romper un par para superar una carta sola, piensa si no conviene pasar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo elijo solo una carta de un par?",
+          "a": "Un toque elige lo necesario. Al salir se elige primero el grupo entero. Toca otra vez una carta elegida para dejarla fuera."
+        },
+        {
+          "q": "¿Dos treses ganan a un rey solo?",
+          "a": "No. Siempre hace falta la misma cantidad que hay en la mesa. Y el tres es el número más bajo, así que dos treses no superan a ningún par."
+        }
+      ],
+      "shots": [
+        "Tres jugadores, dos cartas en la mesa y tu mano abajo."
+      ],
+      "aliases": [
+        "presidente cartas",
+        "juego de subir"
+      ],
+      "seoDescription": "Supera con cartas más altas, pasa a tiempo y sé el primero en quedarte sin cartas. Si pasas, quedas fuera hasta que se limpie la mesa."
+    },
+    "pt": {
+      "title": "Presidente",
+      "seoTitle": "Presidente: jogo de cartas grátis contra três jogadores",
+      "index": true,
+      "tagline": "Supere com cartas mais altas, passe na hora certa e seja o primeiro a ficar sem cartas.",
+      "description": "Um jogo de subir para quatro que se aprende em um minuto. Alguém abre com uma, duas ou mais cartas do mesmo número, e os outros precisam superar com a mesma quantidade. O primeiro a acabar é Presidente, e o último é só o último.",
+      "howTo": [
+        "Quando você abre, jogue quantas cartas quiser de um mesmo número.",
+        "Senão, jogue tantas cartas quantas há na mesa, de um número mais alto, ou passe.",
+        "Quando todos os outros passam, a mesa é limpa e abre quem jogou por último."
+      ],
+      "facts": [
+        "O três é a carta mais baixa. Sobe até o rei e o ás, e o dois é a mais alta.",
+        "Quatro jogadores com 13 cartas cada. Começa quem tem o 3 de paus.",
+        "Quem passa fica fora até a mesa ser limpa.",
+        "Sua pontuação é a sua colocação, então 1 é o melhor."
+      ],
+      "tips": [
+        "Abra cedo com seus pares e trincas baixos. Depois é difícil se livrar deles.",
+        "Guarde um dois para quando precisar retomar a vez de abrir.",
+        "Antes de quebrar um par para superar uma carta só, pense se passar não sai mais barato."
+      ],
+      "stuck": [
+        {
+          "q": "Como escolho só uma carta de um par?",
+          "a": "Um toque escolhe o necessário. Ao abrir, o grupo inteiro é escolhido primeiro. Toque de novo em uma carta escolhida para deixá-la de fora."
+        },
+        {
+          "q": "Dois três vencem um rei sozinho?",
+          "a": "Não. É sempre preciso ter a mesma quantidade que há na mesa. E o três é o número mais baixo, então dois três não superam nenhum par."
+        }
+      ],
+      "shots": [
+        "Três jogadores, duas cartas na mesa e sua mão embaixo."
+      ],
+      "aliases": [
+        "presidente cartas",
+        "jogo de subir"
+      ],
+      "seoDescription": "Supere com cartas mais altas, passe na hora certa e seja o primeiro a ficar sem cartas. Quatro jogadores com 13 cartas cada. Começa quem tem o 3 de paus."
+    }
+  }
+}

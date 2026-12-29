@@ -1,0 +1,233 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "versus-computer",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 90,
+  "color": "#5a2a7a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Crazy Eights",
+      "seoTitle": "Crazy Eights: Free Online Card Game Against Three Players",
+      "index": true,
+      "tagline": "Match the suit or the rank, keep your eights for the right moment and run out of cards first.",
+      "description": "The card game almost every family knows in some form. You sit at a table with three computer players, match the open card, and use an eight to change the suit when it hurts the others most.",
+      "howTo": [
+        "Play a card with the same suit or the same rank as the open card.",
+        "An eight always fits. After playing one, choose the suit that comes next.",
+        "If you cannot or do not want to play, draw a card. After that you may still play, or pass."
+      ],
+      "facts": [
+        "Four players start with five cards each.",
+        "The first player without cards wins the points left in the other three hands.",
+        "An eight counts 50 points, picture cards count 10, an ace 1, and the rest their number.",
+        "If the stock runs out, the played cards are turned over and used again."
+      ],
+      "tips": [
+        "Save an eight for the end. It is the one last card that always fits.",
+        "Name the suit you hold most of, not the one you like.",
+        "Get rid of high cards early if somebody else is close to finishing."
+      ],
+      "stuck": [
+        {
+          "q": "Can I play an eight when I could play something else?",
+          "a": "Yes, whenever it is your turn. It is rarely wise early on, because an eight can save you later."
+        },
+        {
+          "q": "How many cards can I draw in one turn?",
+          "a": "One. If the new card does not fit, tap Pass and the next player goes on."
+        }
+      ],
+      "shots": [
+        "Your hand below, three computer players and the open card."
+      ],
+      "aliases": [
+        "eights card game",
+        "change the suit",
+        "switch cards"
+      ],
+      "seoDescription": "Match the suit or the rank, keep your eights for the right moment and run out of cards first. Four players start with five cards each."
+    },
+    "zh": {
+      "title": "疯狂八点",
+      "seoTitle": "疯狂八点：和三个电脑玩家的免费纸牌游戏",
+      "index": true,
+      "tagline": "跟花色或点数，把 8 留到关键时刻，抢先出完手牌。",
+      "description": "几乎每个家庭都玩过类似的牌。你和三个电脑玩家同桌，跟着明牌的花色或点数出牌，再用一张 8 在对手最难受的时候改变花色。",
+      "howTo": [
+        "出一张与明牌同花色或同点数的牌。",
+        "8 任何时候都能出。出完后选择接下来要跟的花色。",
+        "不能出或不想出时摸一张牌，摸完仍然可以出牌，也可以跳过。"
+      ],
+      "facts": [
+        "四个玩家，每人开局五张牌。",
+        "最先出完牌的人，赢得其他三家手里剩下的点数。",
+        "8 算 50 分，J、Q、K 各 10 分，A 算 1 分，其余按点数。",
+        "牌堆用完后，把打出的牌翻过来继续用。"
+      ],
+      "tips": [
+        "留一张 8 到最后，它是唯一肯定能出的最后一张牌。",
+        "改花色时选你手里最多的那种。",
+        "有人快出完时，先把大牌打掉。"
+      ],
+      "stuck": [
+        {
+          "q": "有别的牌能出时，也可以出 8 吗？",
+          "a": "可以，轮到你时随时能出。不过一开始就用往往不划算，后面它能救你一次。"
+        },
+        {
+          "q": "一个回合能摸几张？",
+          "a": "一张。新摸的牌还是不能出，就点“跳过”，轮到下一家。"
+        }
+      ],
+      "shots": [
+        "下方是你的手牌，还有三个电脑玩家和明牌。"
+      ],
+      "aliases": [
+        "八点纸牌",
+        "变色龙纸牌",
+        "跟牌游戏"
+      ],
+      "seoDescription": "跟花色或点数，把 8 留到关键时刻，抢先出完手牌。四个玩家，每人开局五张牌。最先出完牌的人，赢得其他三家手里剩下的点数。8 算 50 分，J、Q、K 各 10 分，A 算 1 分，其余按点数。"
+    },
+    "ja": {
+      "title": "クレイジーエイト",
+      "seoTitle": "クレイジーエイト：3人のコンピューターと遊ぶ無料トランプ",
+      "index": true,
+      "tagline": "マークか数字を合わせ、8をここぞで使い、最初に手札をなくしましょう。",
+      "description": "どこの家庭でも似た遊びがある定番のトランプです。3人のコンピューターと同じテーブルにつき、場のカードに合わせて出します。相手が困る瞬間に8でマークを変えましょう。",
+      "howTo": [
+        "場のカードと同じマークか、同じ数字のカードを出します。",
+        "8はいつでも出せます。出したら、次のマークを選びます。",
+        "出せないとき、出したくないときは1枚引きます。そのあと出すこともパスもできます。"
+      ],
+      "facts": [
+        "4人で遊び、最初の手札は5枚ずつです。",
+        "最初に手札をなくした人が、ほかの3人に残ったカードの点数をもらいます。",
+        "8は50点、絵札は10点、Aは1点、そのほかは数字どおりです。",
+        "山札がなくなると、出されたカードを裏返して使います。"
+      ],
+      "tips": [
+        "8を1枚最後まで残しましょう。必ず出せる唯一の最後の1枚です。",
+        "マークを変えるときは、自分が一番多く持っているものを選びましょう。",
+        "だれかが上がりそうなら、点の高いカードを先に出しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "ほかのカードが出せるときでも8を出せますか？",
+          "a": "はい、自分の番ならいつでも出せます。ただし早く使うのは損なことが多く、後で助けになります。"
+        },
+        {
+          "q": "1回の番で何枚引けますか？",
+          "a": "1枚です。引いたカードも出せなければ「パス」を押し、次の人に回ります。"
+        }
+      ],
+      "shots": [
+        "下に自分の手札、3人のコンピューターと場のカード。"
+      ],
+      "aliases": [
+        "エイト トランプ",
+        "8切り替え",
+        "クレイジー8"
+      ],
+      "seoDescription": "マークか数字を合わせ、8をここぞで使い、最初に手札をなくしましょう。4人で遊び、最初の手札は5枚ずつです。最初に手札をなくした人が、ほかの3人に残ったカードの点数をもらいます。"
+    },
+    "es": {
+      "title": "Ocho Loco",
+      "seoTitle": "Ocho Loco: juego de cartas gratis contra tres jugadores",
+      "index": true,
+      "tagline": "Sigue el palo o el número, guarda los ochos para el momento justo y termina primero.",
+      "description": "El juego de cartas que casi toda familia conoce de alguna forma. Te sientas con tres jugadores de la computadora, sigues la carta abierta y usas un ocho para cambiar el palo cuando más les duele.",
+      "howTo": [
+        "Juega una carta del mismo palo o del mismo número que la abierta.",
+        "El ocho siempre entra. Al jugarlo, eliges el palo que sigue.",
+        "Si no puedes o no quieres jugar, roba una carta. Después aún puedes jugarla o pasar."
+      ],
+      "facts": [
+        "Son cuatro jugadores con cinco cartas cada uno.",
+        "Quien se queda sin cartas gana los puntos que quedan en las otras tres manos.",
+        "Un ocho vale 50 puntos, las figuras 10, el as 1 y las demás su número.",
+        "Si el mazo se acaba, las cartas jugadas se dan vuelta y se usan otra vez."
+      ],
+      "tips": [
+        "Guarda un ocho para el final. Es la única última carta que siempre entra.",
+        "Pide el palo que más tienes en la mano.",
+        "Suelta las cartas altas si alguien está por terminar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo jugar un ocho si tengo otra carta que sirve?",
+          "a": "Sí, siempre que sea tu turno. Al principio pocas veces conviene, porque después puede salvarte."
+        },
+        {
+          "q": "¿Cuántas cartas puedo robar por turno?",
+          "a": "Una. Si la nueva no sirve, toca Pasar y sigue el próximo jugador."
+        }
+      ],
+      "shots": [
+        "Tu mano abajo, tres jugadores de la computadora y la carta abierta."
+      ],
+      "aliases": [
+        "ochos locos",
+        "cambio de palo"
+      ],
+      "seoDescription": "Sigue el palo o el número, guarda los ochos para el momento justo y termina primero. Son cuatro jugadores con cinco cartas cada uno."
+    },
+    "pt": {
+      "title": "Oito Maluco",
+      "seoTitle": "Oito Maluco: jogo de cartas grátis contra três jogadores",
+      "index": true,
+      "tagline": "Siga o naipe ou o número, guarde os oitos para a hora certa e acabe primeiro.",
+      "description": "O jogo de cartas que quase toda família conhece de algum jeito. Você se senta com três jogadores do computador, acompanha a carta aberta e usa um oito para mudar o naipe quando mais dói nos outros.",
+      "howTo": [
+        "Jogue uma carta do mesmo naipe ou do mesmo número da carta aberta.",
+        "O oito sempre serve. Depois de jogá-lo, escolha o próximo naipe.",
+        "Se não puder ou não quiser jogar, compre uma carta. Depois ainda pode jogar ou passar."
+      ],
+      "facts": [
+        "São quatro jogadores com cinco cartas cada.",
+        "Quem fica sem cartas ganha os pontos que restam nas outras três mãos.",
+        "Um oito vale 50 pontos, as figuras 10, o ás 1 e as demais o seu número.",
+        "Se o monte acabar, as cartas jogadas são viradas e usadas de novo."
+      ],
+      "tips": [
+        "Guarde um oito para o fim. É a única última carta que sempre serve.",
+        "Peça o naipe que você mais tem na mão.",
+        "Livre-se das cartas altas se alguém está perto de acabar."
+      ],
+      "stuck": [
+        {
+          "q": "Posso jogar um oito se tenho outra carta que serve?",
+          "a": "Sim, sempre que for a sua vez. No começo raramente vale a pena, porque ele pode salvar você depois."
+        },
+        {
+          "q": "Quantas cartas posso comprar por vez?",
+          "a": "Uma. Se a nova não servir, toque em Passar e o próximo jogador continua."
+        }
+      ],
+      "shots": [
+        "Sua mão embaixo, três jogadores do computador e a carta aberta."
+      ],
+      "aliases": [
+        "oitos malucos",
+        "troca de naipe",
+        "mau mau"
+      ],
+      "seoDescription": "Siga o naipe ou o número, guarde os oitos para a hora certa e acabe primeiro. São quatro jogadores com cinco cartas cada."
+    }
+  }
+}

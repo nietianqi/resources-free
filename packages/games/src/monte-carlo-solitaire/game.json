@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 83,
+  "color": "#14506b",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Monte Carlo Solitaire",
+      "seoTitle": "Monte Carlo Solitaire: Free Online Pairs Card Game",
+      "index": true,
+      "tagline": "Take pairs that touch, close the gaps and watch new neighbors meet.",
+      "description": "Twenty-five cards in a square and a simple hunt: two cards of the same rank that touch each other. When you run out, the gaps close and everything moves up, so a good player thinks about who will be next to whom afterwards.",
+      "howTo": [
+        "Tap two cards of the same rank that touch, across, down or at a corner. Both leave the table.",
+        "Tap the stock to close the gaps. All cards move up in reading order, and new ones fill the square.",
+        "The game is won when all 26 pairs are gone."
+      ],
+      "facts": [
+        "The square holds 5 × 5 cards, and 27 more wait in the stock.",
+        "You can close the gaps whenever there is at least one. You do not have to take every pair first.",
+        "The score is the number of pairs you took.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "With three equal cards that touch, choose the two that leave a better square after closing up.",
+        "Near the end, think about each rank on its own. Two left over can only meet if the gaps bring them together.",
+        "Cards early in reading order move the least. Clear those that keep a pair apart."
+      ],
+      "stuck": [
+        {
+          "q": "Do diagonal neighbors count?",
+          "a": "Yes. A card in the middle has eight neighbors, a card on the edge five and one in a corner three."
+        },
+        {
+          "q": "When should I tap the stock?",
+          "a": "When no useful pair is left, or when you see that closing up now brings two equal cards together."
+        }
+      ],
+      "shots": [
+        "A square of 25 cards with the stock beside it."
+      ],
+      "aliases": [
+        "weddings solitaire",
+        "pair cards solitaire"
+      ],
+      "seoDescription": "Take pairs that touch, close the gaps and watch new neighbors meet. The square holds 5 × 5 cards, and 27 more wait in the stock."
+    },
+    "zh": {
+      "title": "蒙特卡洛接龙",
+      "seoTitle": "蒙特卡洛接龙：免费在线相邻配对纸牌",
+      "index": true,
+      "tagline": "拿走相邻的一对，合拢空位，看新的邻居出现。",
+      "description": "25 张牌摆成正方形，目标很简单：找出相邻的两张同点数的牌。拿完之后空位会合拢，所有牌往前移，所以高手会提前想好合拢后谁会挨着谁。",
+      "howTo": [
+        "点两张相邻且点数相同的牌，横、竖、斜都算，两张一起拿走。",
+        "点牌堆合拢空位。所有牌按阅读顺序往前移，再由新牌补满。",
+        "26 对全部拿走就赢了。"
+      ],
+      "facts": [
+        "方阵是 5 × 5，牌堆里还有 27 张。",
+        "只要有空位，随时可以合拢，不必先拿完所有的对子。",
+        "得分是拿走的对数。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "三张同点数的牌挨在一起时，选合拢后局面更好的那两张。",
+        "快结束时逐个点数考虑，剩下的两张只有靠合拢才能碰到一起。",
+        "靠前的牌移动得最少，优先拿掉挡在一对中间的牌。"
+      ],
+      "stuck": [
+        {
+          "q": "斜着挨着也算相邻吗？",
+          "a": "算。中间的牌有八个邻居，边上的有五个，角上的有三个。"
+        },
+        {
+          "q": "什么时候该点牌堆？",
+          "a": "没有有用的对子时，或者看出现在合拢正好能让两张相同的牌碰到一起时。"
+        }
+      ],
+      "shots": [
+        "25 张牌的方阵，旁边是牌堆。"
+      ],
+      "aliases": [
+        "蒙特卡罗纸牌",
+        "配对接龙",
+        "婚礼接龙"
+      ],
+      "seoDescription": "拿走相邻的一对，合拢空位，看新的邻居出现。方阵是 5 × 5，牌堆里还有 27 张。只要有空位，随时可以合拢，不必先拿完所有的对子。得分是拿走的对数。每一局都能赢，我们用电脑逐一验证过。"
+    },
+    "ja": {
+      "title": "モンテカルロ",
+      "seoTitle": "モンテカルロ ソリティア：となり合うペアを取る無料トランプ",
+      "index": true,
+      "tagline": "触れ合うペアを取り、すき間を詰めて、新しいとなり同士を作ります。",
+      "description": "25枚の正方形の中から、となり合う同じ数字の2枚を探します。なくなったらすき間を詰めると全部が前へ動くので、上手な人は詰めたあとに何がとなり合うかまで考えます。",
+      "howTo": [
+        "縦、横、斜めでとなり合う同じ数字の2枚をタップすると、両方取れます。",
+        "山札をタップするとすき間が詰まります。左上から順に前へ動き、新しいカードが補われます。",
+        "26組すべて取れば勝ちです。"
+      ],
+      "facts": [
+        "場は5 × 5枚で、山札には27枚あります。",
+        "すき間が1つでもあれば、いつでも詰められます。先にペアを全部取る必要はありません。",
+        "スコアは取った組の数です。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "同じ数字が3枚触れているときは、詰めたあとの形が良くなる2枚を選びましょう。",
+        "終盤は数字ごとに考えましょう。残った2枚は、詰めて近づけるしかありません。",
+        "順番の前のほうのカードはあまり動きません。ペアの間にあるカードから取りましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "斜めもとなりに数えますか？",
+          "a": "はい。中央のカードには8枚、端には5枚、角には3枚のとなりがあります。"
+        },
+        {
+          "q": "いつ山札をタップすればよいですか？",
+          "a": "役立つペアがないとき、または今詰めれば同じ数字が並ぶとわかったときです。"
+        }
+      ],
+      "shots": [
+        "25枚の正方形と、その横の山札。"
+      ],
+      "aliases": [
+        "モンテカルロ トランプ",
+        "ペア取り"
+      ],
+      "seoDescription": "触れ合うペアを取り、すき間を詰めて、新しいとなり同士を作ります。場は5 × 5枚で、山札には27枚あります。すき間が1つでもあれば、いつでも詰められます。先にペアを全部取る必要はありません。スコアは取った組の数です。"
+    },
+    "es": {
+      "title": "Solitario Montecarlo",
+      "seoTitle": "Solitario Montecarlo gratis: parejas de cartas vecinas",
+      "index": true,
+      "tagline": "Toma parejas que se tocan, cierra los huecos y mira qué vecinas aparecen.",
+      "description": "Veinticinco cartas en un cuadrado y una búsqueda sencilla: dos cartas del mismo número que se toquen. Cuando no queda ninguna, los huecos se cierran y todo avanza, así que conviene pensar quién quedará junto a quién.",
+      "howTo": [
+        "Toca dos cartas del mismo número que se toquen de lado, arriba, abajo o en esquina. Las dos salen.",
+        "Toca el mazo para cerrar los huecos. Las cartas avanzan en orden de lectura y entran nuevas.",
+        "Ganas cuando se van las 26 parejas."
+      ],
+      "facts": [
+        "El cuadrado tiene 5 × 5 cartas y otras 27 esperan en el mazo.",
+        "Puedes cerrar los huecos cuando haya al menos uno. No hace falta tomar antes todas las parejas.",
+        "El puntaje es el número de parejas que tomaste.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Con tres cartas iguales que se tocan, elige las dos que dejen un mejor cuadrado al cerrar.",
+        "Cerca del final piensa número por número. Dos que quedan solo se juntan si los huecos las acercan.",
+        "Las cartas del principio se mueven menos. Quita las que separan a una pareja."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cuentan las vecinas en diagonal?",
+          "a": "Sí. Una carta del centro tiene ocho vecinas, una del borde cinco y una de la esquina tres."
+        },
+        {
+          "q": "¿Cuándo toco el mazo?",
+          "a": "Cuando no quede una pareja útil, o cuando veas que cerrar ahora junta dos cartas iguales."
+        }
+      ],
+      "shots": [
+        "Un cuadrado de 25 cartas con el mazo al lado."
+      ],
+      "aliases": [
+        "monte carlo cartas",
+        "solitario de parejas"
+      ],
+      "seoDescription": "Toma parejas que se tocan, cierra los huecos y mira qué vecinas aparecen. El cuadrado tiene 5 × 5 cartas y otras 27 esperan en el mazo."
+    },
+    "pt": {
+      "title": "Paciência Monte Carlo",
+      "seoTitle": "Paciência Monte Carlo grátis: pares de cartas vizinhas",
+      "index": true,
+      "tagline": "Tire pares que se tocam, feche os espaços e veja que vizinhas aparecem.",
+      "description": "Vinte e cinco cartas em um quadrado e uma busca simples: duas cartas do mesmo número que se tocam. Quando acabam, os espaços se fecham e tudo anda, então vale pensar em quem vai ficar ao lado de quem.",
+      "howTo": [
+        "Toque em duas cartas do mesmo número que se tocam de lado, em cima, embaixo ou no canto. As duas saem.",
+        "Toque no monte para fechar os espaços. As cartas andam na ordem de leitura e entram novas.",
+        "Você vence quando os 26 pares saem."
+      ],
+      "facts": [
+        "O quadrado tem 5 × 5 cartas, e outras 27 esperam no monte.",
+        "Dá para fechar os espaços sempre que houver ao menos um. Não é preciso tirar todos os pares antes.",
+        "A pontuação é o número de pares que você tirou.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Com três cartas iguais que se tocam, escolha as duas que deixam um quadrado melhor ao fechar.",
+        "Perto do fim, pense número por número. Duas que sobram só se juntam se os espaços as aproximarem.",
+        "As cartas do começo andam menos. Tire as que separam um par."
+      ],
+      "stuck": [
+        {
+          "q": "Vizinhas na diagonal contam?",
+          "a": "Sim. Uma carta do meio tem oito vizinhas, uma da borda cinco e uma do canto três."
+        },
+        {
+          "q": "Quando devo tocar no monte?",
+          "a": "Quando não houver par útil, ou quando perceber que fechar agora junta duas cartas iguais."
+        }
+      ],
+      "shots": [
+        "Um quadrado de 25 cartas com o monte ao lado."
+      ],
+      "aliases": [
+        "monte carlo cartas",
+        "paciência de pares"
+      ],
+      "seoDescription": "Tire pares que se tocam, feche os espaços e veja que vizinhas aparecem. O quadrado tem 5 × 5 cartas, e outras 27 esperam no monte."
+    }
+  }
+}

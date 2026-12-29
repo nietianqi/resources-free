@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 86,
+  "color": "#7a2948",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Fan Solitaire",
+      "seoTitle": "Fan Solitaire: Free La Belle Lucie Card Game Online",
+      "index": true,
+      "tagline": "Eighteen little fans of three cards. Build down in suit and use your two new deals well.",
+      "description": "A pretty layout with a sharp edge. Cards go only onto the next higher card of their own suit, an empty fan is lost, and each move blocks another. Two new deals of everything still on the table give you a second and a third chance.",
+      "howTo": [
+        "Move the last card of a fan onto a card of the same suit that is one higher.",
+        "Build the four suits at the top from ace to king.",
+        "Tap the button at the top right to gather all fans, mix them and deal them again in threes."
+      ],
+      "facts": [
+        "There are 18 fans. Seventeen hold three cards, and the last one holds a single card.",
+        "Only the outermost card of a fan can move, and an empty fan stays empty.",
+        "You may deal again two times.",
+        "Not every deal can be won. Most games are decided on the third deal."
+      ],
+      "tips": [
+        "Never put a card on another before you know how both get away again.",
+        "Kings at the end of a fan lock it, so do not waste moves on the cards behind them.",
+        "On the first deals, get out all the aces, twos and threes you can. The new deal sorts the rest."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not fill an empty fan?",
+          "a": "That is part of what makes the game hard. Since nothing goes to an empty fan, clear one only if the cards leave for the suits."
+        },
+        {
+          "q": "When should I deal again?",
+          "a": "When no card can go up and every move left would block another. There is no reward for saving a new deal."
+        }
+      ],
+      "shots": [
+        "Eighteen fans of cards below the four suits."
+      ],
+      "aliases": [
+        "la belle lucie",
+        "clover leaf patience",
+        "fan patience"
+      ],
+      "seoDescription": "Eighteen little fans of three cards. Build down in suit and use your two new deals well. You may deal again two times."
+    },
+    "zh": {
+      "title": "扇形接龙",
+      "seoTitle": "扇形接龙：美丽的露西，免费在线纸牌",
+      "index": true,
+      "tagline": "十八把三张一组的小扇子，同花色往下接，用好两次重发机会。",
+      "description": "布局漂亮，规则却很锋利。牌只能接在同花色、大一点的牌上，空了的扇子不能再用，每走一步都会堵住另一张。桌上剩下的牌可以重发两次，给你第二次和第三次机会。",
+      "howTo": [
+        "把扇子最外面的牌移到同花色、大一点的牌上。",
+        "在上方把四种花色从 A 收到 K。",
+        "点右上角的按钮，收起所有扇子，洗牌后重新三张一组发出。"
+      ],
+      "facts": [
+        "一共 18 把扇子，17 把各三张，最后一把只有一张。",
+        "只有最外面的牌能动，空了的扇子不能再放牌。",
+        "可以重新发牌两次。",
+        "不是每局都有解，多数牌局在第三次发牌时见分晓。"
+      ],
+      "tips": [
+        "没想好两张牌以后怎么脱身，就不要把一张压到另一张上。",
+        "末尾是 K 的扇子等于锁住了，别为它后面的牌浪费步数。",
+        "前两轮尽量把 A、2、3 都收上去，剩下的交给重发。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么空扇子不能放牌？",
+          "a": "这正是难点之一。既然不能再放牌，只有当里面的牌都能收进花色堆时，清空一把才有意义。"
+        },
+        {
+          "q": "什么时候该重发？",
+          "a": "没有牌能收上去，而且剩下的每一步都会堵住别的牌时。省着不用没有奖励。"
+        }
+      ],
+      "shots": [
+        "十八把扇形的牌，上面是四个花色堆。"
+      ],
+      "aliases": [
+        "美丽的露西",
+        "扇子纸牌",
+        "三叶草接龙"
+      ],
+      "seoDescription": "十八把三张一组的小扇子，同花色往下接，用好两次重发机会。一共 18 把扇子，17 把各三张，最后一把只有一张。只有最外面的牌能动，空了的扇子不能再放牌。可以重新发牌两次。不是每局都有解，多数牌局在第三次发牌时见分晓。"
+    },
+    "ja": {
+      "title": "扇ソリティア",
+      "seoTitle": "扇ソリティア：ラ・ベル・ルーシーの無料トランプ",
+      "index": true,
+      "tagline": "3枚ずつの小さな扇が18個。同じマークで重ね、2回の配り直しを生かします。",
+      "description": "見た目はきれいでも手ごわいゲームです。置けるのは同じマークの1つ大きいカードだけ。空いた扇は使えず、1手ごとに別のカードがふさがります。場に残ったカードの配り直しが2回あり、2度目、3度目のチャンスになります。",
+      "howTo": [
+        "扇の一番外のカードを、同じマークで1つ大きいカードに重ねます。",
+        "上の4か所にAからKまでマークごとに積みます。",
+        "右上のボタンで扇をすべて集め、混ぜて3枚ずつ配り直します。"
+      ],
+      "facts": [
+        "扇は18個。17個は3枚ずつで、最後の1個は1枚だけです。",
+        "動かせるのは一番外の1枚だけで、空いた扇には何も置けません。",
+        "配り直しは2回までです。",
+        "解けない配札もあります。多くは3回目の配札で決まります。"
+      ],
+      "tips": [
+        "どちらのカードもあとで動かせると分かるまで、重ねないこと。",
+        "端がKの扇は動きません。その後ろのカードに手数を使わないようにしましょう。",
+        "最初の2回でA、2、3をできるだけ出し、残りは配り直しに任せましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "空いた扇に置けないのはなぜですか？",
+          "a": "それがこのゲームの難しさの一つです。中のカードがマークの置き場へ出ていくときだけ、空にする意味があります。"
+        },
+        {
+          "q": "いつ配り直せばよいですか？",
+          "a": "上がるカードがなく、残りの手がどれも別のカードをふさぐときです。配り直しを残しても得はありません。"
+        }
+      ],
+      "shots": [
+        "4つの置き場の下に並ぶ18個の扇。"
+      ],
+      "aliases": [
+        "ラベルルーシー",
+        "扇 トランプ"
+      ],
+      "seoDescription": "3枚ずつの小さな扇が18個。同じマークで重ね、2回の配り直しを生かします。扇は18個。17個は3枚ずつで、最後の1個は1枚だけです。動かせるのは一番外の1枚だけで、空いた扇には何も置けません。配り直しは2回までです。"
+    },
+    "es": {
+      "title": "Solitario Abanico",
+      "seoTitle": "Solitario Abanico gratis: La Belle Lucie en línea",
+      "index": true,
+      "tagline": "Dieciocho abanicos de tres cartas. Baja en el mismo palo y aprovecha dos repartos nuevos.",
+      "description": "Una mesa bonita con filo. Las cartas solo van sobre la siguiente más alta de su palo, un abanico vacío se pierde y cada jugada tapa otra. Dos repartos nuevos de lo que queda te dan una segunda y una tercera oportunidad.",
+      "howTo": [
+        "Mueve la última carta de un abanico sobre una del mismo palo que sea una más alta.",
+        "Forma arriba los cuatro palos del as al rey.",
+        "Toca el botón de arriba a la derecha para juntar los abanicos, mezclarlos y repartir de a tres."
+      ],
+      "facts": [
+        "Hay 18 abanicos. Diecisiete tienen tres cartas y el último una sola.",
+        "Solo se mueve la carta de afuera, y un abanico vacío queda vacío.",
+        "Puedes repartir de nuevo dos veces.",
+        "No todas las partidas se pueden ganar. La mayoría se decide en el tercer reparto."
+      ],
+      "tips": [
+        "No pongas una carta sobre otra sin saber cómo saldrán las dos.",
+        "Un rey en la punta cierra el abanico. No gastes jugadas en las cartas que tiene detrás.",
+        "En los primeros repartos saca todos los ases, doses y treses que puedas. Lo demás se mezcla."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo llenar un abanico vacío?",
+          "a": "Es parte de la dificultad. Como nada entra allí, vacía uno solo si sus cartas van a los palos."
+        },
+        {
+          "q": "¿Cuándo conviene repartir de nuevo?",
+          "a": "Cuando ninguna carta puede subir y cada jugada taparía otra. Guardar un reparto no da ningún premio."
+        }
+      ],
+      "shots": [
+        "Dieciocho abanicos de cartas bajo los cuatro palos."
+      ],
+      "aliases": [
+        "la belle lucie",
+        "trébol solitario"
+      ],
+      "seoDescription": "Dieciocho abanicos de tres cartas. Baja en el mismo palo y aprovecha dos repartos nuevos. Hay 18 abanicos. Diecisiete tienen tres cartas y el último una sola."
+    },
+    "pt": {
+      "title": "Paciência Leque",
+      "seoTitle": "Paciência Leque grátis: La Belle Lucie online",
+      "index": true,
+      "tagline": "Dezoito leques de três cartas. Desça no mesmo naipe e use bem duas novas distribuições.",
+      "description": "Uma mesa bonita e afiada. As cartas só vão sobre a próxima mais alta do mesmo naipe, um leque vazio se perde e cada jogada cobre outra. Duas novas distribuições do que sobrou dão uma segunda e uma terceira chance.",
+      "howTo": [
+        "Mova a última carta de um leque sobre uma do mesmo naipe que seja uma acima.",
+        "Monte no topo os quatro naipes do ás ao rei.",
+        "Toque no botão no alto à direita para juntar os leques, embaralhar e dar de novo de três em três."
+      ],
+      "facts": [
+        "São 18 leques. Dezessete têm três cartas, e o último tem uma só.",
+        "Só a carta de fora anda, e um leque vazio fica vazio.",
+        "Você pode dar as cartas de novo duas vezes.",
+        "Nem toda partida pode ser vencida. A maioria se decide na terceira distribuição."
+      ],
+      "tips": [
+        "Não ponha uma carta sobre outra sem saber como as duas vão sair.",
+        "Um rei na ponta tranca o leque. Não gaste jogadas com as cartas atrás dele.",
+        "Nas primeiras distribuições, tire todos os ases, dois e três que puder. O resto será embaralhado."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso encher um leque vazio?",
+          "a": "Isso faz parte da dificuldade. Como nada entra ali, só esvazie um se as cartas forem para os naipes."
+        },
+        {
+          "q": "Quando devo dar as cartas de novo?",
+          "a": "Quando nenhuma carta pode subir e toda jogada cobriria outra. Guardar uma distribuição não rende nada."
+        }
+      ],
+      "shots": [
+        "Dezoito leques de cartas sob os quatro naipes."
+      ],
+      "aliases": [
+        "la belle lucie",
+        "trevo paciência"
+      ],
+      "seoDescription": "Dezoito leques de três cartas. Desça no mesmo naipe e use bem duas novas distribuições. São 18 leques. Dezessete têm três cartas, e o último tem uma só."
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 79,
+  "color": "#3a2a6a",
+  "scoreUnit": "score",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Aces Up",
+      "seoTitle": "Aces Up Solitaire: Quick Free Card Game for One",
+      "index": true,
+      "tagline": "Throw out every card but the four aces. A one-minute patience with a mean streak.",
+      "description": "Four piles, and one rule for throwing out: when two piles end in the same suit, the lower card goes. In the end only the aces should be left. It sounds easy, and then you count the cards that remain.",
+      "howTo": [
+        "Tap a card when another pile ends in a higher card of the same suit. It leaves the game.",
+        "Move the last card of a pile to an empty place whenever there is one.",
+        "Tap the stock to deal one new card to each of the four piles."
+      ],
+      "facts": [
+        "Aces are high, so nothing can throw them out.",
+        "The stock deals four cards at a time, thirteen rows in all with the first one.",
+        "The score is the number of cards left, and 4 is a perfect game.",
+        "Many deals cannot be won. Any result below 10 is a good one."
+      ],
+      "tips": [
+        "Throw out everything you can before you deal, but look at the order. The card below may help too.",
+        "Use an empty place for a card that covers something useful, or for an ace.",
+        "Aces do not belong on top of long piles. Get them to the bottom."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not throw out this card?",
+          "a": "There has to be a higher card of the same suit at the end of another pile. Cards further up in a pile do not count."
+        },
+        {
+          "q": "Is moving a card to an empty place always good?",
+          "a": "Nearly always, but think first about which card. The best one uncovers a card you can throw out right away."
+        }
+      ],
+      "shots": [
+        "Four piles with the stock on the left."
+      ],
+      "aliases": [
+        "idiot's delight",
+        "aces up patience",
+        "four aces"
+      ],
+      "seoDescription": "Throw out every card but the four aces. A one-minute patience with a mean streak. Aces are high, so nothing can throw them out."
+    },
+    "zh": {
+      "title": "四张 A",
+      "seoTitle": "四张 A 接龙：一分钟一局的免费单人纸牌",
+      "index": true,
+      "tagline": "把除了四张 A 以外的牌全部丢掉，一分钟的小接龙，没那么好对付。",
+      "description": "四叠牌，丢牌规则只有一条：两叠的末尾是同一花色时，丢掉较小的那张。最后应该只剩四张 A。听着容易，直到你数一数还剩多少张。",
+      "howTo": [
+        "如果别的牌堆末尾有同花色、更大的牌，点这张牌就能丢掉。",
+        "有空位时，可以把任意一叠的最后一张移过去。",
+        "点牌堆，给四叠各发一张新牌。"
+      ],
+      "facts": [
+        "A 最大，所以没有牌能丢掉它。",
+        "牌堆每次发四张，连同开局一共十三排。",
+        "得分是剩下的张数，剩 4 张就是满分。",
+        "很多牌局无解，低于 10 张就很不错。"
+      ],
+      "tips": [
+        "发牌前先把能丢的都丢掉，但要看顺序，下面那张可能也有用。",
+        "空位用来放压住有用牌的那张，或者放 A。",
+        "A 不要压在长牌堆上，尽量让它到底部。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么这张牌丢不掉？",
+          "a": "另一叠的末尾必须有同花色且更大的牌。压在里面的牌不算。"
+        },
+        {
+          "q": "有空位就该马上移牌吗？",
+          "a": "多数时候是，但先想好移哪一张。最好是移开后，下面的牌能立刻丢掉。"
+        }
+      ],
+      "shots": [
+        "四叠牌，左边是牌堆。"
+      ],
+      "aliases": [
+        "只剩A",
+        "四A接龙",
+        "傻瓜的乐趣"
+      ],
+      "seoDescription": "把除了四张 A 以外的牌全部丢掉，一分钟的小接龙，没那么好对付。A 最大，所以没有牌能丢掉它。牌堆每次发四张，连同开局一共十三排。得分是剩下的张数，剩 4 张就是满分。很多牌局无解，低于 10 张就很不错。"
+    },
+    "ja": {
+      "title": "エースアップ",
+      "seoTitle": "エースアップ：1分で遊べる無料の一人用トランプ",
+      "index": true,
+      "tagline": "4枚のA以外をすべて捨てます。1分で終わる、意外と手ごわいソリティア。",
+      "description": "4つの山と、捨てるルールが1つ。2つの山の端が同じマークなら、小さいほうを捨てます。最後に残るのはAだけのはず。簡単そうに聞こえますが、残った枚数を数えてみてください。",
+      "howTo": [
+        "別の山の端に同じマークでもっと大きいカードがあれば、タップして捨てられます。",
+        "空きがあれば、どの山の最後のカードでもそこへ動かせます。",
+        "山札をタップすると、4つの山に1枚ずつ配られます。"
+      ],
+      "facts": [
+        "Aが一番強いので、捨てられることはありません。",
+        "山札は4枚ずつ配られ、最初の列を含めて全部で13列です。",
+        "スコアは残った枚数で、4枚なら完璧です。",
+        "解けない配札も多く、10枚を切れば良い成績です。"
+      ],
+      "tips": [
+        "配る前に捨てられるものは全部捨てましょう。ただし順番に注意。下のカードも役立つかもしれません。",
+        "空きには、役立つカードを隠している1枚か、Aを置きましょう。",
+        "Aを長い山の上に置いたままにせず、一番下へ移しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "このカードが捨てられないのはなぜですか？",
+          "a": "別の山の端に、同じマークでもっと大きいカードが必要です。山の途中にあるカードは数えません。"
+        },
+        {
+          "q": "空きができたらすぐ動かすべきですか？",
+          "a": "たいていはそうですが、どれを動かすか考えましょう。下のカードがすぐ捨てられるようになる1枚が理想です。"
+        }
+      ],
+      "shots": [
+        "4つの山と、左の山札。"
+      ],
+      "aliases": [
+        "エースアップ トランプ",
+        "フォーエース"
+      ],
+      "seoDescription": "4枚のA以外をすべて捨てます。1分で終わる、意外と手ごわいソリティア。Aが一番強いので、捨てられることはありません。山札は4枚ずつ配られ、最初の列を含めて全部で13列です。スコアは残った枚数で、4枚なら完璧です。"
+    },
+    "es": {
+      "title": "Ases Arriba",
+      "seoTitle": "Ases Arriba: solitario rápido y gratis para una persona",
+      "index": true,
+      "tagline": "Descarta todo menos los cuatro ases. Un solitario de un minuto con mala idea.",
+      "description": "Cuatro montones y una regla para descartar: si dos terminan en el mismo palo, se va la carta más baja. Al final solo deberían quedar los ases. Suena fácil, hasta que cuentas las cartas que quedan.",
+      "howTo": [
+        "Toca una carta si otro montón termina en una más alta del mismo palo. Sale del juego.",
+        "Mueve la última carta de un montón a un lugar vacío cuando lo haya.",
+        "Toca el mazo para dar una carta nueva a cada uno de los cuatro montones."
+      ],
+      "facts": [
+        "El as es la carta más alta, así que nada lo descarta.",
+        "El mazo da cuatro cartas cada vez, trece filas en total con la primera.",
+        "El puntaje es el número de cartas que quedan, y 4 es una partida perfecta.",
+        "Muchas partidas no se pueden ganar. Menos de 10 ya es un buen resultado."
+      ],
+      "tips": [
+        "Descarta todo lo posible antes de repartir, pero mira el orden. La carta de abajo también puede servir.",
+        "Usa el lugar vacío para una carta que tape algo útil, o para un as.",
+        "Los ases no deben quedar sobre montones largos. Llévalos al fondo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo descartar esta carta?",
+          "a": "Tiene que haber una más alta del mismo palo al final de otro montón. Las que están más arriba no cuentan."
+        },
+        {
+          "q": "¿Siempre conviene mover al lugar vacío?",
+          "a": "Casi siempre, pero piensa qué carta. La mejor es la que destapa otra que puedes descartar enseguida."
+        }
+      ],
+      "shots": [
+        "Cuatro montones con el mazo a la izquierda."
+      ],
+      "aliases": [
+        "cuatro ases",
+        "solitario de ases"
+      ],
+      "seoDescription": "Descarta todo menos los cuatro ases. Un solitario de un minuto con mala idea. El as es la carta más alta, así que nada lo descarta."
+    },
+    "pt": {
+      "title": "Ases no Topo",
+      "seoTitle": "Ases no Topo: paciência rápida e grátis para um jogador",
+      "index": true,
+      "tagline": "Descarte tudo menos os quatro ases. Uma paciência de um minuto cheia de malícia.",
+      "description": "Quatro pilhas e uma regra para descartar: se duas terminam no mesmo naipe, sai a carta mais baixa. No fim só deveriam restar os ases. Parece fácil, até você contar as cartas que sobraram.",
+      "howTo": [
+        "Toque em uma carta se outra pilha termina em uma mais alta do mesmo naipe. Ela sai do jogo.",
+        "Mova a última carta de uma pilha para um lugar vazio quando houver.",
+        "Toque no monte para dar uma carta nova a cada uma das quatro pilhas."
+      ],
+      "facts": [
+        "O ás é a carta mais alta, então nada o descarta.",
+        "O monte dá quatro cartas por vez, treze fileiras ao todo com a primeira.",
+        "A pontuação é o número de cartas que sobram, e 4 é a partida perfeita.",
+        "Muitas partidas não têm solução. Menos de 10 já é um bom resultado."
+      ],
+      "tips": [
+        "Descarte tudo o que puder antes de dar as cartas, mas veja a ordem. A carta de baixo também pode ajudar.",
+        "Use o lugar vazio para uma carta que cobre algo útil, ou para um ás.",
+        "Ases não devem ficar sobre pilhas longas. Leve-os para o fundo."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso descartar esta carta?",
+          "a": "É preciso haver uma mais alta do mesmo naipe no fim de outra pilha. As que estão mais acima não contam."
+        },
+        {
+          "q": "Mover para o lugar vazio é sempre bom?",
+          "a": "Quase sempre, mas pense em qual carta. A melhor é a que revela outra que já pode ser descartada."
+        }
+      ],
+      "shots": [
+        "Quatro pilhas com o monte à esquerda."
+      ],
+      "aliases": [
+        "quatro ases",
+        "paciência dos ases"
+      ],
+      "seoDescription": "Descarte tudo menos os quatro ases. Uma paciência de um minuto cheia de malícia. O ás é a carta mais alta, então nada o descarta."
+    }
+  }
+}

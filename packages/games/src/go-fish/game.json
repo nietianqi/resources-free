@@ -1,0 +1,232 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "versus-computer",
+    "kids"
+  ],
+  "added": "2026-12-29",
+  "rank": 91,
+  "color": "#12557a",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Go Fish",
+      "seoTitle": "Go Fish: Free Online Card Game Against the Computer",
+      "index": true,
+      "tagline": "Ask for the cards you need, remember who asked for what and collect sets of four.",
+      "description": "A first card game for children and a fair memory test for everyone else. You ask another player for a rank you already hold. If they have it, you get all of them and go again. If not, you go fishing in the stock.",
+      "howTo": [
+        "Tap a card in your hand to choose a rank, then tap the player you want to ask.",
+        "If they have that rank, you get all of those cards and may ask again.",
+        "If not, you draw a card. Draw the rank you asked for, and it is still your turn."
+      ],
+      "facts": [
+        "You play against Mia, Leo and Ana, each starting with five cards.",
+        "Four cards of one rank make a set and leave the hand at once.",
+        "There are 13 sets. When all are made, the player with the most wins.",
+        "A player without cards draws up to five new ones while the stock lasts."
+      ],
+      "tips": [
+        "Listen to the others. Whoever asked for sevens and did not get them still has a seven.",
+        "Ask for ranks you hold three of as soon as you know where the last one is.",
+        "Vary your questions, because the computer players remember what you ask."
+      ],
+      "stuck": [
+        {
+          "q": "Can I ask for a rank I do not have?",
+          "a": "No. You always need at least one card of that rank in your own hand, so everybody learns something from your question."
+        },
+        {
+          "q": "Do the computer players see my cards?",
+          "a": "No. They only use what has been asked and handed over so far, and they forget some of it."
+        }
+      ],
+      "shots": [
+        "Three players on top, the stock in the middle and your hand below."
+      ],
+      "aliases": [
+        "fish card game",
+        "ask for cards",
+        "set collecting"
+      ],
+      "seoDescription": "Ask for the cards you need, remember who asked for what and collect sets of four. You play against Mia, Leo and Ana, each starting with five cards."
+    },
+    "zh": {
+      "title": "钓鱼纸牌",
+      "seoTitle": "钓鱼纸牌：和电脑玩的免费凑四张游戏",
+      "index": true,
+      "tagline": "向别人要你需要的牌，记住谁要过什么，凑齐四张一组。",
+      "description": "适合孩子入门的第一款纸牌游戏，对大人来说也是不错的记忆测试。你向另一位玩家要自己手里已有的点数：对方有，就全部给你，你再要一次；没有，就去牌堆里钓鱼。",
+      "howTo": [
+        "先点自己的一张手牌选点数，再点想问的玩家。",
+        "对方有这个点数，就把所有同点数的牌给你，你可以继续问。",
+        "没有的话你摸一张牌。正好摸到你要的点数时，仍然轮到你。"
+      ],
+      "facts": [
+        "对手是米娅、里奥和安娜，每人开局五张牌。",
+        "同点数的四张凑成一组，立刻从手里拿出来。",
+        "一共 13 组，全部凑齐后，组数最多的人获胜。",
+        "手里没牌的玩家会从牌堆补最多五张，直到牌堆用完。"
+      ],
+      "tips": [
+        "留心听别人问什么。问过 7 又没要到的人，手里一定还有 7。",
+        "手里有三张同点数，又知道最后一张在谁那里时，马上去要。",
+        "换着点数问，电脑玩家会记得你问过什么。"
+      ],
+      "stuck": [
+        {
+          "q": "可以要自己没有的点数吗？",
+          "a": "不可以。你手里至少要有一张这个点数，所以每次提问都会让别人得到一点信息。"
+        },
+        {
+          "q": "电脑玩家看得见我的牌吗？",
+          "a": "看不见。它们只根据已经问过和交出去的牌来判断，而且还会忘掉一部分。"
+        }
+      ],
+      "shots": [
+        "上方是三位玩家，中间是牌堆，下方是你的手牌。"
+      ],
+      "aliases": [
+        "钓鱼牌",
+        "要牌游戏",
+        "凑四张"
+      ],
+      "seoDescription": "向别人要你需要的牌，记住谁要过什么，凑齐四张一组。对手是米娅、里奥和安娜，每人开局五张牌。同点数的四张凑成一组，立刻从手里拿出来。一共 13 组，全部凑齐后，组数最多的人获胜。"
+    },
+    "ja": {
+      "title": "ゴーフィッシュ",
+      "seoTitle": "ゴーフィッシュ：コンピューターと遊ぶ無料トランプ",
+      "index": true,
+      "tagline": "必要なカードを聞き、だれが何を聞いたか覚えて、4枚組を集めます。",
+      "description": "子どもの最初のトランプにぴったりで、大人には良い記憶力試しです。自分が持っている数字をほかの人に聞き、持っていれば全部もらって続けます。なければ山札から1枚引きます。",
+      "howTo": [
+        "手札をタップして数字を選び、聞きたい相手をタップします。",
+        "相手が持っていれば全部もらえ、もう一度聞けます。",
+        "なければ1枚引きます。聞いた数字を引けば、まだあなたの番です。"
+      ],
+      "facts": [
+        "相手はミア、レオ、アナの3人で、最初は5枚ずつです。",
+        "同じ数字が4枚そろうと1組になり、すぐ手札から出ます。",
+        "全部で13組。すべてそろったとき、一番多い人が勝ちです。",
+        "手札がなくなった人は、山札があるかぎり最大5枚補充します。"
+      ],
+      "tips": [
+        "ほかの人の質問をよく聞きましょう。7を聞いてもらえなかった人は、まだ7を持っています。",
+        "3枚持っている数字は、最後の1枚の場所が分かったらすぐ聞きましょう。",
+        "聞く数字を変えましょう。コンピューターはあなたの質問を覚えています。"
+      ],
+      "stuck": [
+        {
+          "q": "持っていない数字を聞けますか？",
+          "a": "聞けません。その数字を少なくとも1枚持っている必要があるので、質問のたびに相手にも情報が伝わります。"
+        },
+        {
+          "q": "コンピューターには私の手札が見えていますか？",
+          "a": "見えません。これまでの質問と渡されたカードだけで判断し、一部は忘れてしまいます。"
+        }
+      ],
+      "shots": [
+        "上に3人の相手、中央に山札、下に自分の手札。"
+      ],
+      "aliases": [
+        "魚釣り トランプ",
+        "4枚集め"
+      ],
+      "seoDescription": "必要なカードを聞き、だれが何を聞いたか覚えて、4枚組を集めます。相手はミア、レオ、アナの3人で、最初は5枚ずつです。同じ数字が4枚そろうと1組になり、すぐ手札から出ます。"
+    },
+    "es": {
+      "title": "A Pescar",
+      "seoTitle": "A Pescar: juego de cartas gratis contra la computadora",
+      "index": true,
+      "tagline": "Pide las cartas que necesitas, recuerda quién pidió qué y junta grupos de cuatro.",
+      "description": "Un primer juego de cartas para niños y una buena prueba de memoria para los demás. Pides a otro jugador un número que ya tienes. Si lo tiene, te da todas y sigues. Si no, vas a pescar al mazo.",
+      "howTo": [
+        "Toca una carta de tu mano para elegir el número y luego al jugador que quieres preguntar.",
+        "Si lo tiene, recibes todas esas cartas y puedes pedir otra vez.",
+        "Si no, robas una carta. Si sale el número que pediste, sigue siendo tu turno."
+      ],
+      "facts": [
+        "Juegas contra Mía, Leo y Ana, y cada uno empieza con cinco cartas.",
+        "Cuatro cartas del mismo número forman un grupo y salen de la mano enseguida.",
+        "Hay 13 grupos. Cuando están todos, gana quien tenga más.",
+        "Quien se queda sin cartas roba hasta cinco nuevas mientras haya mazo."
+      ],
+      "tips": [
+        "Escucha a los demás. Quien pidió sietes y no los recibió todavía tiene un siete.",
+        "Si tienes tres iguales, pide la última en cuanto sepas quién la tiene.",
+        "Varía tus preguntas, porque la computadora recuerda lo que pides."
+      ],
+      "stuck": [
+        {
+          "q": "¿Puedo pedir un número que no tengo?",
+          "a": "No. Siempre necesitas al menos una carta de ese número, así que cada pregunta les dice algo a los demás."
+        },
+        {
+          "q": "¿La computadora ve mis cartas?",
+          "a": "No. Solo usa lo que se ha pedido y entregado hasta el momento, y olvida una parte."
+        }
+      ],
+      "shots": [
+        "Tres jugadores arriba, el mazo en el centro y tu mano abajo."
+      ],
+      "aliases": [
+        "pesca cartas",
+        "ve a pescar",
+        "juntar cuatro"
+      ],
+      "seoDescription": "Pide las cartas que necesitas, recuerda quién pidió qué y junta grupos de cuatro. Juegas contra Mía, Leo y Ana, y cada uno empieza con cinco cartas."
+    },
+    "pt": {
+      "title": "Vá Pescar",
+      "seoTitle": "Vá Pescar: jogo de cartas grátis contra o computador",
+      "index": true,
+      "tagline": "Peça as cartas de que precisa, lembre quem pediu o quê e junte grupos de quatro.",
+      "description": "Um primeiro jogo de cartas para crianças e um bom teste de memória para os outros. Você pede a outro jogador um número que já tem. Se ele tiver, entrega todas e você continua. Se não, você vai pescar no monte.",
+      "howTo": [
+        "Toque em uma carta da sua mão para escolher o número e depois no jogador a quem quer pedir.",
+        "Se ele tiver, você recebe todas essas cartas e pode pedir de novo.",
+        "Se não, você compra uma carta. Se vier o número pedido, a vez continua sua."
+      ],
+      "facts": [
+        "Você joga contra Mia, Leo e Ana, e cada um começa com cinco cartas.",
+        "Quatro cartas do mesmo número formam um grupo e saem da mão na hora.",
+        "São 13 grupos. Quando todos estão prontos, vence quem tem mais.",
+        "Quem fica sem cartas compra até cinco novas enquanto houver monte."
+      ],
+      "tips": [
+        "Ouça os outros. Quem pediu setes e não recebeu ainda tem um sete.",
+        "Se você tem três iguais, peça a última assim que souber com quem está.",
+        "Varie os pedidos, porque o computador lembra o que você pede."
+      ],
+      "stuck": [
+        {
+          "q": "Posso pedir um número que não tenho?",
+          "a": "Não. Você sempre precisa de pelo menos uma carta desse número, então cada pedido conta algo aos outros."
+        },
+        {
+          "q": "O computador vê as minhas cartas?",
+          "a": "Não. Ele só usa o que já foi pedido e entregue, e esquece uma parte."
+        }
+      ],
+      "shots": [
+        "Três jogadores no alto, o monte no meio e sua mão embaixo."
+      ],
+      "aliases": [
+        "pescaria cartas",
+        "juntar quatro"
+      ],
+      "seoDescription": "Peça as cartas de que precisa, lembre quem pediu o quê e junte grupos de quatro. Você joga contra Mia, Leo e Ana, e cada um começa com cinco cartas."
+    }
+  }
+}

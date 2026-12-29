@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 80,
+  "color": "#0f4f4a",
+  "scoreUnit": "score",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Accordion Solitaire",
+      "seoTitle": "Accordion Solitaire: Free Online Card Folding Game",
+      "index": true,
+      "tagline": "Fold a row of 52 cards into as few piles as you can. Each move closes the row a little.",
+      "description": "The whole deck lies open in one long row, and your job is to squeeze it together like an accordion. A pile may jump onto its left neighbor or onto the third pile to its left. Getting down to a single pile is rare, so every pile less is a small triumph.",
+      "howTo": [
+        "Put a pile on the one directly to its left, or on the third one to its left, if the top cards match in suit or rank.",
+        "Tap a card to make a move that fits. Drag it when you want to choose between two.",
+        "The row closes up after every move, so new neighbors meet."
+      ],
+      "facts": [
+        "All 52 cards are open from the start and lie in lines of nine, read from left to right.",
+        "Only the top card of a pile counts for a match.",
+        "A move over three piles skips exactly two of them.",
+        "The score is the number of piles left. Under 10 is good, under 5 is excellent."
+      ],
+      "tips": [
+        "Look at both possible targets before you tap. The jump over two piles often opens more than the short step.",
+        "Think about what the gap brings together. The next match may appear on the far right.",
+        "Try to keep a card on top whose rank and suit are still common."
+      ],
+      "stuck": [
+        {
+          "q": "Does the row continue in the next line?",
+          "a": "Yes. It is one row, broken into lines to fit the screen. The first card of a line has the last card of the line above as its left neighbor."
+        },
+        {
+          "q": "Can every deal be folded into one pile?",
+          "a": "No, and a perfect result is very rare. The game is about beating your own best."
+        }
+      ],
+      "shots": [
+        "One long row of cards in several lines."
+      ],
+      "aliases": [
+        "tower of babel cards",
+        "accordion patience"
+      ],
+      "seoDescription": "Fold a row of 52 cards into as few piles as you can. Each move closes the row a little. Only the top card of a pile counts for a match."
+    },
+    "zh": {
+      "title": "手风琴接龙",
+      "seoTitle": "手风琴接龙：免费在线折叠纸牌游戏",
+      "index": true,
+      "tagline": "把一长排 52 张牌折叠成尽可能少的几叠，每走一步都会缩短一点。",
+      "description": "整副牌明着摆成一长排，你要像合上手风琴那样把它压短。一叠牌可以跳到左边相邻的那叠，或左边第三叠上。压成一叠极其少见，所以每少一叠都是小小的胜利。",
+      "howTo": [
+        "最上面的牌花色或点数相同时，可以把一叠放到左边第一叠，或左边第三叠上。",
+        "点一张牌会走一步合适的。有两种选择时，拖动来自己决定。",
+        "每走一步整排都会合拢，出现新的邻居。"
+      ],
+      "facts": [
+        "52 张牌一开始全部可见，每行九张，从左往右读。",
+        "只看每叠最上面的一张是否匹配。",
+        "跳到第三叠，正好越过中间两叠。",
+        "得分是剩下的叠数。少于 10 叠不错，少于 5 叠非常好。"
+      ],
+      "tips": [
+        "点牌之前先看看两个可能的去处，越过两叠的那步往往能打开更多机会。",
+        "想一想合拢之后谁会和谁相邻，下一个匹配可能出现在很右边。",
+        "尽量让点数和花色都还常见的牌留在最上面。"
+      ],
+      "stuck": [
+        {
+          "q": "换行之后还算相邻吗？",
+          "a": "算。这是一整排，只是为了适应屏幕才分行。每行第一张的左邻居，就是上一行的最后一张。"
+        },
+        {
+          "q": "每一局都能折成一叠吗？",
+          "a": "不能，完美结果非常罕见。这个游戏的乐趣在于打破自己的纪录。"
+        }
+      ],
+      "shots": [
+        "一长排牌，分成好几行显示。"
+      ],
+      "aliases": [
+        "手风琴纸牌",
+        "巴别塔接龙"
+      ],
+      "seoDescription": "把一长排 52 张牌折叠成尽可能少的几叠，每走一步都会缩短一点。52 张牌一开始全部可见，每行九张，从左往右读。只看每叠最上面的一张是否匹配。跳到第三叠，正好越过中间两叠。"
+    },
+    "ja": {
+      "title": "アコーディオン",
+      "seoTitle": "アコーディオン ソリティア：無料で折りたたむトランプ",
+      "index": true,
+      "tagline": "52枚の長い列をできるだけ少ない山に折りたたみます。1手ごとに列が縮みます。",
+      "description": "デッキ全体が表向きの長い列に並んでいます。それをアコーディオンのように縮めていくゲームです。山は左どなりか、左へ3つ目の山に重ねられます。1つの山になるのはまれなので、1つ減るたびに小さな勝利です。",
+      "howTo": [
+        "一番上のカードのマークか数字が同じなら、左どなり、または左へ3つ目の山に重ねられます。",
+        "カードをタップすると合う手を打ちます。2つから選びたいときはドラッグします。",
+        "1手ごとに列が詰まり、新しいとなり同士ができます。"
+      ],
+      "facts": [
+        "52枚すべてが最初から見えていて、9枚ずつの行に左から右へ並びます。",
+        "合うかどうかは、山の一番上のカードだけで決まります。",
+        "3つ目への移動では、ちょうど2つの山を飛び越えます。",
+        "スコアは残った山の数です。10未満なら上手、5未満なら見事です。"
+      ],
+      "tips": [
+        "タップする前に両方の行き先を見ましょう。2つ飛び越える手のほうが先が広がることが多いです。",
+        "列が詰まったあとに何がとなり合うかを考えましょう。次の組はずっと右に現れるかもしれません。",
+        "まだたくさん残っている数字やマークのカードを一番上に残しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "行が変わっても、となり同士ですか？",
+          "a": "はい。画面に合わせて折り返しているだけで、全体が1つの列です。行の先頭の左どなりは、上の行の最後のカードです。"
+        },
+        {
+          "q": "どの配札も1つの山にできますか？",
+          "a": "できません。完全な結果はとてもまれです。自分の記録を破るのを楽しむゲームです。"
+        }
+      ],
+      "shots": [
+        "何行にも折り返された長いカードの列。"
+      ],
+      "aliases": [
+        "アコーディオン トランプ",
+        "バベルの塔"
+      ],
+      "seoDescription": "52枚の長い列をできるだけ少ない山に折りたたみます。1手ごとに列が縮みます。52枚すべてが最初から見えていて、9枚ずつの行に左から右へ並びます。合うかどうかは、山の一番上のカードだけで決まります。"
+    },
+    "es": {
+      "title": "Solitario Acordeón",
+      "seoTitle": "Solitario Acordeón gratis: pliega la fila de cartas",
+      "index": true,
+      "tagline": "Pliega una fila de 52 cartas en los menos montones posibles. Cada jugada la acorta.",
+      "description": "Toda la baraja está abierta en una fila larga, y tu tarea es cerrarla como un acordeón. Un montón puede saltar sobre su vecino de la izquierda o sobre el tercero a su izquierda. Llegar a un solo montón es raro, así que cada montón menos es un pequeño triunfo.",
+      "howTo": [
+        "Pon un montón sobre el de su izquierda o sobre el tercero a la izquierda si las cartas de arriba coinciden en palo o número.",
+        "Toca una carta para hacer una jugada válida. Arrástrala si quieres elegir entre dos.",
+        "La fila se cierra después de cada jugada y aparecen vecinos nuevos."
+      ],
+      "facts": [
+        "Las 52 cartas están abiertas desde el inicio, en líneas de nueve que se leen de izquierda a derecha.",
+        "Para coincidir solo cuenta la carta de arriba de cada montón.",
+        "El salto al tercero pasa exactamente sobre dos montones.",
+        "El puntaje es el número de montones que quedan. Menos de 10 es bueno y menos de 5, excelente."
+      ],
+      "tips": [
+        "Mira los dos destinos posibles antes de tocar. El salto sobre dos montones suele abrir más.",
+        "Piensa qué cartas se juntan al cerrarse la fila. La próxima coincidencia puede salir muy a la derecha.",
+        "Procura dejar arriba una carta cuyo número y palo sigan siendo comunes."
+      ],
+      "stuck": [
+        {
+          "q": "¿La fila sigue en la línea de abajo?",
+          "a": "Sí. Es una sola fila, partida para caber en la pantalla. La primera carta de una línea tiene a su izquierda la última de la línea anterior."
+        },
+        {
+          "q": "¿Toda partida puede acabar en un solo montón?",
+          "a": "No, y el resultado perfecto es muy raro. Se trata de superar tu propio récord."
+        }
+      ],
+      "shots": [
+        "Una fila larga de cartas repartida en varias líneas."
+      ],
+      "aliases": [
+        "acordeón de cartas",
+        "torre de babel"
+      ],
+      "seoDescription": "Pliega una fila de 52 cartas en los menos montones posibles. Cada jugada la acorta. Para coincidir solo cuenta la carta de arriba de cada montón."
+    },
+    "pt": {
+      "title": "Paciência Acordeão",
+      "seoTitle": "Paciência Acordeão grátis: dobre a fila de cartas",
+      "index": true,
+      "tagline": "Dobre uma fila de 52 cartas no menor número de pilhas. Cada jogada encurta a fila.",
+      "description": "O baralho inteiro está aberto em uma longa fila, e você precisa fechá-la como um acordeão. Uma pilha pode pular sobre a vizinha da esquerda ou sobre a terceira à esquerda. Chegar a uma única pilha é raro, então cada pilha a menos é uma pequena vitória.",
+      "howTo": [
+        "Ponha uma pilha sobre a da esquerda ou sobre a terceira à esquerda se as cartas de cima combinam em naipe ou número.",
+        "Toque em uma carta para fazer uma jogada válida. Arraste quando quiser escolher entre duas.",
+        "A fila se fecha depois de cada jogada e surgem novos vizinhos."
+      ],
+      "facts": [
+        "As 52 cartas estão abertas desde o início, em linhas de nove lidas da esquerda para a direita.",
+        "Só a carta de cima de cada pilha conta para combinar.",
+        "O pulo até a terceira passa exatamente sobre duas pilhas.",
+        "A pontuação é o número de pilhas que sobram. Menos de 10 é bom, menos de 5 é excelente."
+      ],
+      "tips": [
+        "Veja os dois destinos possíveis antes de tocar. O pulo sobre duas pilhas costuma abrir mais.",
+        "Pense no que se junta quando a fila fecha. A próxima combinação pode surgir bem à direita.",
+        "Tente deixar em cima uma carta cujo número e naipe ainda sejam comuns."
+      ],
+      "stuck": [
+        {
+          "q": "A fila continua na linha de baixo?",
+          "a": "Sim. É uma fila só, dividida para caber na tela. A primeira carta de uma linha tem à esquerda a última da linha anterior."
+        },
+        {
+          "q": "Toda partida pode acabar em uma única pilha?",
+          "a": "Não, e o resultado perfeito é muito raro. O jogo é bater o seu próprio recorde."
+        }
+      ],
+      "shots": [
+        "Uma longa fila de cartas dividida em várias linhas."
+      ],
+      "aliases": [
+        "acordeão de cartas",
+        "torre de babel"
+      ],
+      "seoDescription": "Dobre uma fila de 52 cartas no menor número de pilhas. Cada jogada encurta a fila. Só a carta de cima de cada pilha conta para combinar."
+    }
+  }
+}

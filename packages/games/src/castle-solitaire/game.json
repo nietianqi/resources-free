@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 84,
+  "color": "#44484f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Castle Solitaire",
+      "seoTitle": "Castle Solitaire: Free Beleaguered Castle Card Game Online",
+      "index": true,
+      "tagline": "Free the aces' walls from both sides. All cards open, one card at a time.",
+      "description": "Four suits stand in the middle like a castle, with rows of cards laying siege on both sides. Only the outermost card of each row can move. There is no stock to save you, so the first empty row is what everything turns on.",
+      "howTo": [
+        "Move the last card of a row onto any card that is one higher. Suits do not matter there.",
+        "Build the four suits in the middle from ace to king.",
+        "Any single card may go to an empty row."
+      ],
+      "facts": [
+        "The aces lie in the middle from the start. The other 48 cards form eight rows of six.",
+        "Only one card moves at a time, and it is always the last one of its row.",
+        "All cards are open, so there is no luck after the deal.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Empty one row as early as you can. Before that you have almost no room.",
+        "Pick a row with few high cards at its start, as those are the hardest to place.",
+        "Let the suits grow together. If one runs far ahead, its cards are missing in the rows."
+      ],
+      "stuck": [
+        {
+          "q": "Which card of a row can move?",
+          "a": "The one at the right end, which nothing covers. The other cards are only freed one after another."
+        },
+        {
+          "q": "What is an empty row good for?",
+          "a": "It takes any card. Use it to move a longer sequence in steps, and try to have it empty again soon after."
+        }
+      ],
+      "shots": [
+        "Rows of cards on both sides of the four suits."
+      ],
+      "aliases": [
+        "beleaguered castle",
+        "sham battle",
+        "laying siege"
+      ],
+      "seoDescription": "Free the aces' walls from both sides. All cards open, one card at a time. The aces lie in the middle from the start. The other 48 cards form eight rows of six."
+    },
+    "zh": {
+      "title": "围城接龙",
+      "seoTitle": "围城接龙：全部明牌的免费在线纸牌游戏",
+      "index": true,
+      "tagline": "从两侧解开围住 A 的牌墙。全部明牌，一次只动一张。",
+      "description": "四种花色像城堡一样立在中间，两侧是一排排围城的牌，每排只有最外面那张能动。没有牌堆来救场，所以第一个空排怎么弄出来，几乎决定了整局。",
+      "howTo": [
+        "把一排最后的牌放到任何大一点的牌上，不看花色。",
+        "在中间把四种花色从 A 收到 K。",
+        "空排可以放任意一张牌。"
+      ],
+      "facts": [
+        "四张 A 一开始就在中间，其余 48 张分成八排，每排六张。",
+        "一次只能移动一张，而且总是每排的最后一张。",
+        "所有的牌都看得见，发完牌后没有运气成分。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "尽早清空一排，在那之前几乎没有周转的地方。",
+        "选开头大牌少的那一排，大牌最难安置。",
+        "四种花色要齐头并进。某一种收得太快，桌上就缺少能接的牌。"
+      ],
+      "stuck": [
+        {
+          "q": "一排里哪张牌能动？",
+          "a": "最右端、没有被压住的那张。其余的牌要等外面的先走。"
+        },
+        {
+          "q": "空排有什么用？",
+          "a": "可以放任何一张牌。用它来分步移动一串牌，用完尽快再空出来。"
+        }
+      ],
+      "shots": [
+        "中间是四个花色堆，两侧是一排排的牌。"
+      ],
+      "aliases": [
+        "被围困的城堡",
+        "城堡纸牌"
+      ],
+      "seoDescription": "从两侧解开围住 A 的牌墙。全部明牌，一次只动一张。四张 A 一开始就在中间，其余 48 张分成八排，每排六张。一次只能移动一张，而且总是每排的最后一张。所有的牌都看得见，发完牌后没有运气成分。"
+    },
+    "ja": {
+      "title": "城攻めソリティア",
+      "seoTitle": "城攻めソリティア：全部見える無料トランプゲーム",
+      "index": true,
+      "tagline": "Aの城を囲むカードを両側からほどきます。全部表向き、動かすのは1枚ずつ。",
+      "description": "中央に4つのマークが城のように立ち、両側からカードの列が取り囲みます。動かせるのは各列の一番外の1枚だけ。助けてくれる山札はないので、最初の空き列をどう作るかがすべてです。",
+      "howTo": [
+        "列の最後のカードを、1つ大きいカードに重ねます。マークは関係ありません。",
+        "中央の4つのマークをAからKまで積みます。",
+        "空いた列にはどのカードでも1枚置けます。"
+      ],
+      "facts": [
+        "Aは最初から中央にあり、残りの48枚が6枚ずつの8列に並びます。",
+        "動かせるのは1枚ずつで、必ず列の最後のカードです。",
+        "すべて表向きなので、配られたあとに運はありません。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "できるだけ早く1列を空にしましょう。それまでは余裕がほとんどありません。",
+        "先頭に大きいカードが少ない列を選びましょう。大きいカードは置き場所に困ります。",
+        "4つのマークをそろえて進めましょう。1つだけ先に進むと、列で受けるカードが足りなくなります。"
+      ],
+      "stuck": [
+        {
+          "q": "列のどのカードを動かせますか？",
+          "a": "右端の、何も乗っていない1枚です。ほかのカードは外側から順に空いていきます。"
+        },
+        {
+          "q": "空いた列は何に使いますか？",
+          "a": "どのカードでも置けます。続きのカードを何手かに分けて動かすのに使い、すぐまた空けましょう。"
+        }
+      ],
+      "shots": [
+        "4つのマークの両側に並ぶカードの列。"
+      ],
+      "aliases": [
+        "包囲された城",
+        "キャッスル トランプ"
+      ],
+      "seoDescription": "Aの城を囲むカードを両側からほどきます。全部表向き、動かすのは1枚ずつ。Aは最初から中央にあり、残りの48枚が6枚ずつの8列に並びます。動かせるのは1枚ずつで、必ず列の最後のカードです。"
+    },
+    "es": {
+      "title": "Solitario Castillo",
+      "seoTitle": "Solitario Castillo gratis: el castillo sitiado, todo abierto",
+      "index": true,
+      "tagline": "Libera el castillo de los ases por ambos lados. Todo a la vista, una carta a la vez.",
+      "description": "Cuatro palos forman un castillo en el centro y filas de cartas lo sitian por los dos lados. Solo se mueve la carta de afuera de cada fila. No hay mazo que te salve, así que todo gira en torno a la primera fila vacía.",
+      "howTo": [
+        "Mueve la última carta de una fila sobre cualquiera que sea una más alta. El palo no importa.",
+        "Forma los cuatro palos del centro del as al rey.",
+        "En una fila vacía entra cualquier carta sola."
+      ],
+      "facts": [
+        "Los ases están en el centro desde el inicio. Las otras 48 cartas forman ocho filas de seis.",
+        "Se mueve una sola carta a la vez, siempre la última de su fila.",
+        "Todas las cartas están abiertas, así que no hay suerte después de repartir.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Vacía una fila cuanto antes. Hasta entonces casi no tienes espacio.",
+        "Elige una fila con pocas cartas altas al inicio, que son las más difíciles de colocar.",
+        "Sube los palos parejos. Si uno se adelanta mucho, sus cartas faltan en las filas."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué carta de la fila se mueve?",
+          "a": "La del extremo derecho, que no tiene nada encima. Las demás se liberan una tras otra."
+        },
+        {
+          "q": "¿Para qué sirve una fila vacía?",
+          "a": "Recibe cualquier carta. Úsala para mover por pasos una serie más larga y procura vaciarla otra vez pronto."
+        }
+      ],
+      "shots": [
+        "Filas de cartas a los dos lados de los cuatro palos."
+      ],
+      "aliases": [
+        "castillo sitiado",
+        "beleaguered castle"
+      ],
+      "seoDescription": "Libera el castillo de los ases por ambos lados. Todo a la vista, una carta a la vez. Se mueve una sola carta a la vez, siempre la última de su fila."
+    },
+    "pt": {
+      "title": "Paciência Castelo",
+      "seoTitle": "Paciência Castelo grátis: o castelo sitiado, tudo aberto",
+      "index": true,
+      "tagline": "Liberte o castelo dos ases pelos dois lados. Tudo à vista, uma carta por vez.",
+      "description": "Quatro naipes formam um castelo no centro, e fileiras de cartas o cercam dos dois lados. Só a carta de fora de cada fileira anda. Não há monte para salvar você, então tudo gira em torno da primeira fileira vazia.",
+      "howTo": [
+        "Mova a última carta de uma fileira sobre qualquer uma que seja uma acima. O naipe não importa.",
+        "Monte os quatro naipes do centro do ás ao rei.",
+        "Em fileira vazia entra qualquer carta sozinha."
+      ],
+      "facts": [
+        "Os ases estão no centro desde o início. As outras 48 cartas formam oito fileiras de seis.",
+        "Só uma carta anda por vez, sempre a última da fileira.",
+        "Todas as cartas estão abertas, então não há sorte depois de dar as cartas.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Esvazie uma fileira o quanto antes. Até lá você quase não tem espaço.",
+        "Escolha uma fileira com poucas cartas altas no começo, que são as mais difíceis de colocar.",
+        "Suba os naipes juntos. Se um dispara, as cartas dele fazem falta nas fileiras."
+      ],
+      "stuck": [
+        {
+          "q": "Qual carta da fileira pode andar?",
+          "a": "A da ponta direita, que não tem nada em cima. As outras se soltam uma após a outra."
+        },
+        {
+          "q": "Para que serve uma fileira vazia?",
+          "a": "Ela recebe qualquer carta. Use-a para mover uma série mais longa em etapas e tente esvaziá-la logo de novo."
+        }
+      ],
+      "shots": [
+        "Fileiras de cartas dos dois lados dos quatro naipes."
+      ],
+      "aliases": [
+        "castelo sitiado",
+        "beleaguered castle"
+      ],
+      "seoDescription": "Liberte o castelo dos ases pelos dois lados. Tudo à vista, uma carta por vez. Só uma carta anda por vez, sempre a última da fileira."
+    }
+  }
+}

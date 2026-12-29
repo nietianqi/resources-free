@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 78,
+  "color": "#5b3a12",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Scorpion Solitaire",
+      "seoTitle": "Scorpion Solitaire: Free Online, Every Deal Can Be Won",
+      "index": true,
+      "tagline": "Build four complete suits right on the table, moving any card with all that lies on it.",
+      "description": "Scorpion mixes two favorites: you build whole suits from king to ace on the table, and you may lift any card with everything on top of it. A game takes only about forty to sixty moves, and nearly every one of them matters.",
+      "howTo": [
+        "Put a card on the card of the same suit that is one higher. Everything on it moves along.",
+        "Only a king, with its cards, may go to an empty column.",
+        "Tap the three cards on the right to deal one each to the first three columns. This works once."
+      ],
+      "facts": [
+        "There are seven columns of seven cards. Twelve cards are covered at the start.",
+        "Each card fits in only one place: on the next higher card of its suit.",
+        "You win with four columns, each holding one suit from king down to ace.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Turn over the covered cards in the first four columns before anything else.",
+        "Watch for loops: if the 6 lies on the 7 it needs further up in the same column, you must take the column apart first.",
+        "Keep the three extra cards for when you are stuck, but look first at what they will cover."
+      ],
+      "stuck": [
+        {
+          "q": "Why does a card have only one possible move?",
+          "a": "It fits only on the next higher card of the same suit, and there is just one of those. The question is never where to put a card, only when."
+        },
+        {
+          "q": "Where do finished suits go?",
+          "a": "Nowhere. They stay in their column, and the game is won when four such columns are complete."
+        }
+      ],
+      "shots": [
+        "Seven columns with covered cards and three cards in reserve."
+      ],
+      "aliases": [
+        "scorpion patience",
+        "scorpion card game"
+      ],
+      "seoDescription": "Build four complete suits right on the table, moving any card with all that lies on it. Each card fits in only one place: on the next higher card of its suit."
+    },
+    "zh": {
+      "title": "蝎子接龙",
+      "seoTitle": "蝎子接龙：免费在线纸牌，每一局都能赢",
+      "index": true,
+      "tagline": "直接在桌面上排好四组完整花色，任何牌都能连同上面的牌一起移动。",
+      "description": "蝎子接龙结合了两种经典玩法：在桌面上把花色从 K 排到 A，而且任何一张明牌都能连同压在上面的牌一起搬走。一局只要四十到六十步左右，几乎每一步都很关键。",
+      "howTo": [
+        "把牌放到同花色、大一点的牌上，压在上面的牌一起走。",
+        "空列只能放 K，连同它上面的牌。",
+        "点右边的三张牌，会给前三列各发一张。只能用一次。"
+      ],
+      "facts": [
+        "七列，每列七张。开局有 12 张暗牌。",
+        "每张牌只有一个去处：同花色、大一点的那张。",
+        "四列各自排成同一花色的 K 到 A 就赢了。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "首先翻开前四列的暗牌。",
+        "小心死循环：如果 6 压在同一列它需要的 7 上方，就要先把这列拆开。",
+        "右边三张留到走不动时再用，用之前先看会压住什么。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么每张牌只有一种走法？",
+          "a": "它只能放到同花色、大一点的牌上，而那样的牌只有一张。所以问题从来不是放哪里，而是什么时候放。"
+        },
+        {
+          "q": "排好的花色会收走吗？",
+          "a": "不会，它们留在原来的列里。四列都排完整时就赢了。"
+        }
+      ],
+      "shots": [
+        "七列牌，有暗牌，右边留着三张。"
+      ],
+      "aliases": [
+        "蝎子纸牌",
+        "天蝎接龙"
+      ],
+      "seoDescription": "直接在桌面上排好四组完整花色，任何牌都能连同上面的牌一起移动。七列，每列七张。开局有 12 张暗牌。每张牌只有一个去处：同花色、大一点的那张。四列各自排成同一花色的 K 到 A 就赢了。"
+    },
+    "ja": {
+      "title": "スコーピオン",
+      "seoTitle": "スコーピオン ソリティア：必ず解ける無料トランプ",
+      "index": true,
+      "tagline": "場の上で4つのマークを完成させます。どのカードも上の束ごと動かせます。",
+      "description": "2つの人気ルールを合わせたゲームです。場の上でKからAまでマークをそろえ、表向きのカードなら上に乗った束ごと動かせます。1回は40手から60手ほどで、そのほとんどが大事な一手です。",
+      "howTo": [
+        "同じマークで1つ大きいカードの上に置きます。上に乗ったカードも一緒に動きます。",
+        "空いた列に置けるのは、Kとその上の束だけです。",
+        "右の3枚をタップすると、左の3列に1枚ずつ配られます。使えるのは1回だけです。"
+      ],
+      "facts": [
+        "7枚ずつの7列で、最初は12枚が伏せてあります。",
+        "どのカードも行き先は1つだけ。同じマークの1つ大きいカードです。",
+        "4つの列がそれぞれ1つのマークでKからAまでそろえば勝ちです。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "まず左の4列の伏せたカードをめくりましょう。",
+        "堂々めぐりに注意。6が、同じ列で必要な7の上に乗っているなら、先に列を分ける必要があります。",
+        "3枚の予備は行き詰まるまで残し、使う前に何が隠れるかを確認しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜ1枚に1つの動きしかないのですか？",
+          "a": "置けるのは同じマークの1つ大きいカードだけで、それは1枚しかありません。考えるのは「どこへ」ではなく「いつ」です。"
+        },
+        {
+          "q": "そろったマークはどこへ行きますか？",
+          "a": "動きません。その列に残り、4列がそろったところで勝ちになります。"
+        }
+      ],
+      "shots": [
+        "伏せたカードのある7列と、3枚の予備。"
+      ],
+      "aliases": [
+        "スコーピオン トランプ",
+        "さそりソリティア"
+      ],
+      "seoDescription": "場の上で4つのマークを完成させます。どのカードも上の束ごと動かせます。7枚ずつの7列で、最初は12枚が伏せてあります。どのカードも行き先は1つだけ。同じマークの1つ大きいカードです。"
+    },
+    "es": {
+      "title": "Solitario Escorpión",
+      "seoTitle": "Solitario Escorpión gratis: todas las partidas se ganan",
+      "index": true,
+      "tagline": "Forma cuatro palos completos en la mesa moviendo cualquier carta con todo lo que lleva encima.",
+      "description": "Escorpión une dos ideas favoritas: formas palos enteros del rey al as en la misma mesa y puedes levantar cualquier carta con todo lo que tenga encima. Una partida dura unas cuarenta a sesenta jugadas, y casi todas importan.",
+      "howTo": [
+        "Pon una carta sobre la del mismo palo que sea una más alta. Lo que tiene encima va con ella.",
+        "A una columna vacía solo va un rey, con sus cartas.",
+        "Toca las tres cartas de la derecha para dar una a cada una de las tres primeras columnas. Solo una vez."
+      ],
+      "facts": [
+        "Hay siete columnas de siete cartas. Doce están tapadas al empezar.",
+        "Cada carta tiene un solo lugar: sobre la siguiente más alta de su palo.",
+        "Ganas con cuatro columnas, cada una de un palo del rey al as.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Destapa antes que nada las cartas de las cuatro primeras columnas.",
+        "Cuidado con los círculos: si el 6 está encima del 7 que necesita en la misma columna, primero hay que separarla.",
+        "Guarda las tres cartas extra para cuando te atasques, pero mira antes qué van a tapar."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué cada carta tiene un solo movimiento?",
+          "a": "Solo encaja sobre la siguiente más alta de su palo, y hay una sola. La pregunta nunca es dónde, sino cuándo."
+        },
+        {
+          "q": "¿Adónde van los palos terminados?",
+          "a": "A ningún lado. Se quedan en su columna, y ganas cuando hay cuatro columnas completas."
+        }
+      ],
+      "shots": [
+        "Siete columnas con cartas tapadas y tres cartas de reserva."
+      ],
+      "aliases": [
+        "escorpión cartas",
+        "scorpion solitario"
+      ],
+      "seoDescription": "Forma cuatro palos completos en la mesa moviendo cualquier carta con todo lo que lleva encima. Ganas con cuatro columnas, cada una de un palo del rey al as."
+    },
+    "pt": {
+      "title": "Paciência Escorpião",
+      "seoTitle": "Paciência Escorpião grátis: toda partida pode ser vencida",
+      "index": true,
+      "tagline": "Monte quatro naipes completos na mesa, movendo qualquer carta com tudo o que está sobre ela.",
+      "description": "Escorpião junta duas ideias queridas: você monta naipes inteiros do rei ao ás na própria mesa e pode levantar qualquer carta com tudo o que está em cima. Uma partida leva umas quarenta a sessenta jogadas, e quase todas contam.",
+      "howTo": [
+        "Ponha uma carta sobre a do mesmo naipe que seja uma acima. O que está sobre ela vai junto.",
+        "Em coluna vazia só entra um rei, com as cartas dele.",
+        "Toque nas três cartas da direita para dar uma a cada uma das três primeiras colunas. Só uma vez."
+      ],
+      "facts": [
+        "São sete colunas de sete cartas. Doze estão cobertas no início.",
+        "Cada carta tem um só lugar: sobre a próxima mais alta do seu naipe.",
+        "Você vence com quatro colunas, cada uma de um naipe do rei ao ás.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Vire antes de tudo as cartas cobertas das quatro primeiras colunas.",
+        "Cuidado com círculos: se o 6 está sobre o 7 de que precisa na mesma coluna, é preciso separá-la primeiro.",
+        "Guarde as três cartas extras para quando travar, mas veja antes o que elas vão cobrir."
+      ],
+      "stuck": [
+        {
+          "q": "Por que cada carta tem só uma jogada?",
+          "a": "Ela só serve sobre a próxima mais alta do mesmo naipe, e só existe uma. A questão nunca é onde, e sim quando."
+        },
+        {
+          "q": "Para onde vão os naipes prontos?",
+          "a": "Para lugar nenhum. Ficam na coluna, e você vence quando quatro colunas estão completas."
+        }
+      ],
+      "shots": [
+        "Sete colunas com cartas cobertas e três cartas de reserva."
+      ],
+      "aliases": [
+        "escorpião cartas",
+        "scorpion paciência"
+      ],
+      "seoDescription": "Monte quatro naipes completos na mesa, movendo qualquer carta com tudo o que está sobre ela. São sete colunas de sete cartas. Doze estão cobertas no início."
+    }
+  }
+}

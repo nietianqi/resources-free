@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 87,
+  "color": "#3c5a1e",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Osmosis Solitaire",
+      "seoTitle": "Osmosis Solitaire: Free Online, Every Deal Can Be Won",
+      "index": true,
+      "tagline": "Four rows, one suit each. A card may only go down once its rank lies in the row above.",
+      "description": "An unusual patience where the order within a suit does not matter. What counts is the row above: only ranks that already lie there may enter the row below. The cards seep down from row to row, and that is where the name comes from.",
+      "howTo": [
+        "The first row takes any card of its suit, in any order.",
+        "A lower row takes a card only if the same rank already lies in the row above it.",
+        "Tap the stock to turn three cards, and use the top one or the open cards of the four piles on the left."
+      ],
+      "facts": [
+        "The rank of the first card decides which card starts each of the other rows.",
+        "Each of the four piles on the left holds four cards, with only the top one open.",
+        "You may go through the stock as often as you like.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Free the piles on the left first. The stock comes around again, those cards do not.",
+        "Put a card in the first row whenever you can. Each one opens the way for three others.",
+        "If you are stuck, find out which rank is missing in the row above and look for it in the piles."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not play this card?",
+          "a": "Its row is waiting for the same rank in the row above. A 9 of clubs in the third row needs a 9 in the second row first."
+        },
+        {
+          "q": "Which suit belongs in which row?",
+          "a": "The first card sets the first row. The others follow in the order in which you play cards of the starting rank."
+        }
+      ],
+      "shots": [
+        "Four long rows with one suit each and small piles on the left."
+      ],
+      "aliases": [
+        "treasure trove patience",
+        "osmosis patience"
+      ],
+      "seoDescription": "Four rows, one suit each. A card may only go down once its rank lies in the row above. You may go through the stock as often as you like."
+    },
+    "zh": {
+      "title": "渗透接龙",
+      "seoTitle": "渗透接龙：免费在线纸牌，每一局都能赢",
+      "index": true,
+      "tagline": "四行各一种花色，上一行有了这个点数，下一行才能放。",
+      "description": "一种很特别的接龙：同一花色内的顺序无所谓，要看的是上一行。只有上一行已经出现的点数，下一行才能放。牌像水一样一行一行渗下去，名字就是这么来的。",
+      "howTo": [
+        "第一行可以按任意顺序放同花色的牌。",
+        "下面的行，只有上一行已有相同点数时才能放牌。",
+        "点牌堆一次翻三张，可以用最上面那张，也可以用左侧四叠的明牌。"
+      ],
+      "facts": [
+        "第一张牌的点数，决定其他各行由哪张牌开头。",
+        "左侧四叠各有四张，只有最上面一张是明的。",
+        "牌堆可以无限次翻。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "先处理左侧四叠。牌堆会再翻一遍，那些牌不会。",
+        "能放第一行就放，每一张都会为另外三张打开通道。",
+        "走不动时，看看上一行缺哪个点数，再到各叠里找。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么这张牌放不上去？",
+          "a": "它要等上一行先有相同点数。例如第三行的梅花 9，需要第二行已经有一张 9。"
+        },
+        {
+          "q": "哪种花色在哪一行？",
+          "a": "第一张牌决定第一行，其余的按你打出起始点数的先后顺序排。"
+        }
+      ],
+      "shots": [
+        "四行长长的牌，每行一种花色，左边是四小叠。"
+      ],
+      "aliases": [
+        "渗透纸牌",
+        "宝藏接龙"
+      ],
+      "seoDescription": "四行各一种花色，上一行有了这个点数，下一行才能放。第一张牌的点数，决定其他各行由哪张牌开头。左侧四叠各有四张，只有最上面一张是明的。牌堆可以无限次翻。每一局都能赢，我们用电脑逐一验证过。"
+    },
+    "ja": {
+      "title": "オスモシス",
+      "seoTitle": "オスモシス ソリティア：必ず解ける無料トランプゲーム",
+      "index": true,
+      "tagline": "4つの行に1マークずつ。上の行に出た数字だけが下の行に置けます。",
+      "description": "同じマークの中の順番は関係ない、変わったソリティアです。大事なのは上の行で、すでに出ている数字だけが次の行に入れます。カードが上から下へしみ込むように進むので、浸透という意味の名前が付いています。",
+      "howTo": [
+        "1行目には、そのマークのカードを好きな順番で置けます。",
+        "下の行には、すぐ上の行に同じ数字があるときだけ置けます。",
+        "山札をタップすると3枚めくれます。その一番上か、左の4つの山の表のカードが使えます。"
+      ],
+      "facts": [
+        "最初のカードの数字が、ほかの行を始めるカードを決めます。",
+        "左の4つの山は4枚ずつで、一番上だけが表向きです。",
+        "山札は何周でも使えます。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "左の山から先に片づけましょう。山札はまた回ってきますが、そこのカードは出てきません。",
+        "1行目に置けるカードはすぐ置きましょう。1枚が、ほかの3枚の道を開きます。",
+        "行き詰まったら、上の行に足りない数字を調べ、左の山の中を探しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "このカードが置けないのはなぜですか？",
+          "a": "上の行に同じ数字が必要です。3行目のクラブの9なら、先に2行目に9がなければなりません。"
+        },
+        {
+          "q": "どのマークがどの行になりますか？",
+          "a": "最初のカードで1行目が決まります。残りは、始まりの数字のカードを出した順番になります。"
+        }
+      ],
+      "shots": [
+        "マークごとの長い4行と、左の小さな山。"
+      ],
+      "aliases": [
+        "浸透 ソリティア",
+        "オズモーシス"
+      ],
+      "seoDescription": "4つの行に1マークずつ。上の行に出た数字だけが下の行に置けます。最初のカードの数字が、ほかの行を始めるカードを決めます。左の4つの山は4枚ずつで、一番上だけが表向きです。山札は何周でも使えます。"
+    },
+    "es": {
+      "title": "Solitario Ósmosis",
+      "seoTitle": "Solitario Ósmosis gratis: todas las partidas se ganan",
+      "index": true,
+      "tagline": "Cuatro filas, un palo en cada una. Una carta baja solo si su número ya está arriba.",
+      "description": "Un solitario distinto, en el que el orden dentro del palo no importa. Lo que cuenta es la fila de arriba: solo los números que ya están allí pueden entrar en la de abajo. Las cartas se filtran de fila en fila, y de ahí viene el nombre.",
+      "howTo": [
+        "La primera fila recibe cualquier carta de su palo, en cualquier orden.",
+        "Una fila de abajo recibe una carta solo si el mismo número ya está en la fila de encima.",
+        "Toca el mazo para voltear tres cartas. Usa la de arriba o las cartas abiertas de los cuatro montones de la izquierda."
+      ],
+      "facts": [
+        "El número de la primera carta decide con qué carta empiezan las otras filas.",
+        "Los cuatro montones de la izquierda tienen cuatro cartas, y solo la de arriba está abierta.",
+        "Puedes recorrer el mazo cuantas veces quieras.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Libera primero los montones de la izquierda. El mazo vuelve a pasar, esas cartas no.",
+        "Pon cartas en la primera fila siempre que puedas. Cada una abre paso a otras tres.",
+        "Si te atascas, mira qué número falta en la fila de arriba y búscalo en los montones."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo jugar esta carta?",
+          "a": "Espera el mismo número en la fila de encima. Un 9 de tréboles en la tercera fila necesita antes un 9 en la segunda."
+        },
+        {
+          "q": "¿Qué palo va en cada fila?",
+          "a": "La primera carta fija la primera fila. Los demás siguen el orden en que juegues las cartas del número inicial."
+        }
+      ],
+      "shots": [
+        "Cuatro filas largas, una por palo, y montones pequeños a la izquierda."
+      ],
+      "aliases": [
+        "ósmosis cartas",
+        "solitario del tesoro"
+      ],
+      "seoDescription": "Cuatro filas, un palo en cada una. Una carta baja solo si su número ya está arriba. Puedes recorrer el mazo cuantas veces quieras."
+    },
+    "pt": {
+      "title": "Paciência Osmose",
+      "seoTitle": "Paciência Osmose grátis: toda partida pode ser vencida",
+      "index": true,
+      "tagline": "Quatro fileiras, um naipe em cada. A carta só desce se o número dela já está acima.",
+      "description": "Uma paciência diferente, em que a ordem dentro do naipe não importa. O que conta é a fileira de cima: só os números que já estão lá podem entrar na de baixo. As cartas se infiltram de fileira em fileira, e daí vem o nome.",
+      "howTo": [
+        "A primeira fileira recebe qualquer carta do seu naipe, em qualquer ordem.",
+        "Uma fileira de baixo só recebe uma carta se o mesmo número já está na fileira de cima.",
+        "Toque no monte para virar três cartas. Use a de cima ou as cartas abertas das quatro pilhas à esquerda."
+      ],
+      "facts": [
+        "O número da primeira carta decide com qual carta as outras fileiras começam.",
+        "As quatro pilhas à esquerda têm quatro cartas, e só a de cima está aberta.",
+        "Você pode passar pelo monte quantas vezes quiser.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Libere primeiro as pilhas da esquerda. O monte passa de novo, aquelas cartas não.",
+        "Ponha cartas na primeira fileira sempre que puder. Cada uma abre caminho para outras três.",
+        "Se travar, veja qual número falta na fileira de cima e procure-o nas pilhas."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso jogar esta carta?",
+          "a": "Ela espera o mesmo número na fileira de cima. Um 9 de paus na terceira fileira precisa antes de um 9 na segunda."
+        },
+        {
+          "q": "Qual naipe vai em cada fileira?",
+          "a": "A primeira carta define a primeira fileira. Os outros seguem a ordem em que você joga as cartas do número inicial."
+        }
+      ],
+      "shots": [
+        "Quatro fileiras longas, uma por naipe, e pilhas pequenas à esquerda."
+      ],
+      "aliases": [
+        "osmose cartas",
+        "paciência do tesouro"
+      ],
+      "seoDescription": "Quatro fileiras, um naipe em cada. A carta só desce se o número dela já está acima. As quatro pilhas à esquerda têm quatro cartas, e só a de cima está aberta."
+    }
+  }
+}

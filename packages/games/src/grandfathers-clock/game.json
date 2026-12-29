@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 88,
+  "color": "#4b2e1c",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Grandfather's Clock",
+      "seoTitle": "Grandfather's Clock Solitaire: Free Online Card Game",
+      "index": true,
+      "tagline": "Build a clock face from cards until every pile shows its own hour.",
+      "description": "Twelve cards lie in a ring like the hours on a clock. Build each pile up in its suit until the top card names the hour: a jack at eleven, a queen at twelve, an ace at one. All other cards are open, so it is a friendly game that rewards a calm look.",
+      "howTo": [
+        "Put a card on a clock pile if it is the same suit and one higher. After the king comes the ace.",
+        "In the columns, put a card on any card that is one higher. Suits do not matter there.",
+        "A pile is done when its top card shows its hour. The game is won when the columns are empty."
+      ],
+      "facts": [
+        "The clock starts with the 10 of hearts at one o'clock and goes up to the 9 of clubs at twelve.",
+        "The other 40 cards lie open in eight columns of five.",
+        "Only one card moves at a time, and any card may go to an empty column.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Read the clock first. Each pile needs only three or four more cards, so you know exactly which ones to dig for.",
+        "Empty a column early and keep it empty as long as you can.",
+        "Kings sit in the way in the columns. See where the clock takes them: at one, two and three o'clock."
+      ],
+      "stuck": [
+        {
+          "q": "How do I know which card a clock pile needs?",
+          "a": "Take the top card and go one up in the same suit. The pile on the right, at three o'clock, starts with the queen of diamonds and needs king, ace, 2 and 3."
+        },
+        {
+          "q": "What is at twelve and eleven o'clock?",
+          "a": "The queen stands for twelve and the jack for eleven. All other hours are the plain numbers, with the ace as one."
+        }
+      ],
+      "shots": [
+        "A ring of twelve card piles next to eight columns."
+      ],
+      "aliases": [
+        "clock solitaire",
+        "clock patience"
+      ],
+      "seoDescription": "Build a clock face from cards until every pile shows its own hour. The other 40 cards lie open in eight columns of five."
+    },
+    "zh": {
+      "title": "老爷钟接龙",
+      "seoTitle": "老爷钟接龙：免费在线拼时钟的纸牌游戏",
+      "index": true,
+      "tagline": "用纸牌拼出钟面，让每一叠都显示自己的钟点。",
+      "description": "十二张牌像钟点一样围成一圈。每叠按同花色往上接，直到最上面的牌正好是那个钟点：J 在十一点，Q 在十二点，A 在一点。其余的牌全部明着，是一款温和、耐心看就能赢的接龙。",
+      "howTo": [
+        "把同花色、大一点的牌放到钟面的牌堆上，K 之后接 A。",
+        "在各列中，可以把牌放到任何大一点的牌上，不看花色。",
+        "最上面的牌等于钟点时，这一叠就完成。所有列都空了就赢。"
+      ],
+      "facts": [
+        "钟面从一点的红桃 10 开始，到十二点的梅花 9。",
+        "其余 40 张牌明着摆成八列，每列五张。",
+        "一次只能移动一张，空列可以放任何牌。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "先读一遍钟面。每叠只差三四张，要找哪些牌一清二楚。",
+        "尽早清空一列，并尽量让它一直空着。",
+        "K 在列里很碍事，看看钟面哪里会用到它们：一点、二点和三点。"
+      ],
+      "stuck": [
+        {
+          "q": "怎么知道钟面的一叠需要哪张牌？",
+          "a": "看最上面的牌，同花色加一就是。右侧三点的那叠从方块 Q 开始，依次需要 K、A、2、3。"
+        },
+        {
+          "q": "十二点和十一点是什么牌？",
+          "a": "Q 代表十二，J 代表十一。其他钟点就是数字本身，A 代表一点。"
+        }
+      ],
+      "shots": [
+        "十二叠牌围成一圈，旁边是八列牌。"
+      ],
+      "aliases": [
+        "时钟接龙",
+        "钟面纸牌",
+        "祖父的钟"
+      ],
+      "seoDescription": "用纸牌拼出钟面，让每一叠都显示自己的钟点。钟面从一点的红桃 10 开始，到十二点的梅花 9。其余 40 张牌明着摆成八列，每列五张。一次只能移动一张，空列可以放任何牌。每一局都能赢，我们用电脑逐一验证过。"
+    },
+    "ja": {
+      "title": "おじいさんの時計",
+      "seoTitle": "おじいさんの時計：文字盤を作る無料ソリティア",
+      "index": true,
+      "tagline": "カードで時計の文字盤を作り、どの山も自分の時刻を示すようにします。",
+      "description": "12枚のカードが時計の数字のように輪になっています。それぞれを同じマークで大きくしていき、一番上が時刻と同じになれば完成です。11時はJ、12時はQ、1時はA。ほかのカードも全部見えているので、落ち着いて眺めれば解けるやさしいゲームです。",
+      "howTo": [
+        "時計の山に、同じマークで1つ大きいカードを置きます。Kの次はAです。",
+        "列では、1つ大きいカードならマークに関係なく重ねられます。",
+        "一番上が時刻と同じになった山は完成です。列が空になれば勝ちです。"
+      ],
+      "facts": [
+        "時計は1時のハートの10から始まり、12時のクラブの9まで並びます。",
+        "残りの40枚は表向きで、5枚ずつの8列です。",
+        "動かせるのは1枚ずつで、空いた列には何でも置けます。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "まず文字盤を読みましょう。どの山もあと3、4枚なので、探すカードがはっきりします。",
+        "早めに1列を空にし、できるだけ空けておきましょう。",
+        "Kは列の中で邪魔になります。1時、2時、3時の山で使うことを覚えておきましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "時計の山に必要なカードはどう分かりますか？",
+          "a": "一番上のカードと同じマークで1つ大きいものです。右側の3時の山はダイヤのQから始まり、K、A、2、3が必要です。"
+        },
+        {
+          "q": "12時と11時は何のカードですか？",
+          "a": "Qが12、Jが11です。ほかの時刻は数字のままで、1時はAです。"
+        }
+      ],
+      "shots": [
+        "輪になった12の山と、その横の8列。"
+      ],
+      "aliases": [
+        "時計 ソリティア",
+        "クロック トランプ"
+      ],
+      "seoDescription": "カードで時計の文字盤を作り、どの山も自分の時刻を示すようにします。時計は1時のハートの10から始まり、12時のクラブの9まで並びます。残りの40枚は表向きで、5枚ずつの8列です。"
+    },
+    "es": {
+      "title": "El Reloj del Abuelo",
+      "seoTitle": "El Reloj del Abuelo: solitario gratis en línea",
+      "index": true,
+      "tagline": "Arma la esfera de un reloj con cartas hasta que cada montón muestre su hora.",
+      "description": "Doce cartas forman un círculo como las horas de un reloj. Sube cada montón en su palo hasta que la carta de arriba diga la hora: la jota a las once, la reina a las doce, el as a la una. Lo demás está a la vista, así que es un juego amable que premia mirar con calma.",
+      "howTo": [
+        "Pon una carta en un montón del reloj si es del mismo palo y una más alta. Tras el rey viene el as.",
+        "En las columnas, pon una carta sobre cualquiera que sea una más alta. El palo no importa.",
+        "Un montón está listo cuando su carta muestra la hora. Ganas al vaciar las columnas."
+      ],
+      "facts": [
+        "El reloj empieza con el 10 de corazones a la una y llega al 9 de tréboles a las doce.",
+        "Las otras 40 cartas están abiertas en ocho columnas de cinco.",
+        "Se mueve una sola carta a la vez, y en una columna vacía entra cualquiera.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Lee primero el reloj. A cada montón le faltan tres o cuatro cartas, así sabes cuáles buscar.",
+        "Vacía pronto una columna y mantenla libre cuanto puedas.",
+        "Los reyes estorban en las columnas. El reloj los usa a la una, a las dos y a las tres."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo sé qué carta necesita un montón del reloj?",
+          "a": "La siguiente en el mismo palo. El de la derecha, a las tres, empieza con la reina de diamantes y necesita rey, as, 2 y 3."
+        },
+        {
+          "q": "¿Qué carta va a las doce y a las once?",
+          "a": "La reina vale doce y la jota once. Las demás horas son los números, con el as como uno."
+        }
+      ],
+      "shots": [
+        "Un círculo de doce montones junto a ocho columnas."
+      ],
+      "aliases": [
+        "solitario del reloj",
+        "reloj de cartas"
+      ],
+      "seoDescription": "Arma la esfera de un reloj con cartas hasta que cada montón muestre su hora. Las otras 40 cartas están abiertas en ocho columnas de cinco."
+    },
+    "pt": {
+      "title": "O Relógio do Vovô",
+      "seoTitle": "O Relógio do Vovô: paciência grátis online",
+      "index": true,
+      "tagline": "Monte o mostrador de um relógio com cartas até cada pilha marcar a sua hora.",
+      "description": "Doze cartas formam um círculo como as horas de um relógio. Suba cada pilha no seu naipe até a carta de cima dizer a hora: o valete às onze, a dama às doze, o ás à uma. O resto está à vista, então é um jogo gentil que premia quem olha com calma.",
+      "howTo": [
+        "Ponha uma carta em uma pilha do relógio se ela for do mesmo naipe e uma acima. Depois do rei vem o ás.",
+        "Nas colunas, ponha uma carta sobre qualquer uma que seja uma acima. O naipe não importa.",
+        "Uma pilha está pronta quando a carta mostra a hora. Você vence ao esvaziar as colunas."
+      ],
+      "facts": [
+        "O relógio começa com o 10 de copas à uma e vai até o 9 de paus às doze.",
+        "As outras 40 cartas estão abertas em oito colunas de cinco.",
+        "Só uma carta anda por vez, e em coluna vazia entra qualquer uma.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Leia primeiro o relógio. Faltam só três ou quatro cartas em cada pilha, então você sabe quais procurar.",
+        "Esvazie cedo uma coluna e mantenha-a livre o quanto puder.",
+        "Os reis atrapalham nas colunas. O relógio os usa à uma, às duas e às três."
+      ],
+      "stuck": [
+        {
+          "q": "Como sei de que carta uma pilha do relógio precisa?",
+          "a": "Da seguinte no mesmo naipe. A pilha da direita, às três, começa com a dama de ouros e precisa de rei, ás, 2 e 3."
+        },
+        {
+          "q": "Que carta fica às doze e às onze?",
+          "a": "A dama vale doze e o valete onze. As outras horas são os próprios números, com o ás como um."
+        }
+      ],
+      "shots": [
+        "Um círculo de doze pilhas ao lado de oito colunas."
+      ],
+      "aliases": [
+        "paciência do relógio",
+        "relógio de cartas"
+      ],
+      "seoDescription": "Monte o mostrador de um relógio com cartas até cada pilha marcar a sua hora. O relógio começa com o 10 de copas à uma e vai até o 9 de paus às doze."
+    }
+  }
+}

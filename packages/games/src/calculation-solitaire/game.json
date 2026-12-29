@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "numbers"
+  ],
+  "added": "2026-12-29",
+  "rank": 82,
+  "color": "#234a7a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Calculation Solitaire",
+      "seoTitle": "Calculation Solitaire: Free Card Game of Ones, Twos, Threes",
+      "index": true,
+      "tagline": "Four piles that count by one, two, three and four. Where you park the other cards decides it all.",
+      "description": "One card comes at a time, and suits mean nothing. What matters is the order in which four piles are built: one counts up by one, the next by two, then by three and by four. Skill weighs far more than luck here, which is rare among patience games.",
+      "howTo": [
+        "Put the open card on one of the top piles when it is the next number there. The label above each pile helps you.",
+        "Otherwise put it on one of the four waiting piles below. You choose which one.",
+        "The last card of a waiting pile can go up at any time, but never to another waiting pile."
+      ],
+      "facts": [
+        "The piles start with ace, 2, 3 and 4 and count by one, two, three and four.",
+        "After the king counting goes on from the ace. From queen, two steps lead to ace.",
+        "Every pile ends with a king after thirteen cards.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Kings are needed last, so give them a pile of their own or put them at the very bottom.",
+        "Stack waiting cards in reverse order of their use, so that they come off one after another.",
+        "Keep one waiting pile short for cards you need soon."
+      ],
+      "stuck": [
+        {
+          "q": "How do I work out the next number?",
+          "a": "You do not have to. The rank needed next is shown on every top pile. By twos it goes 2, 4, 6, 8, 10, Q, A, 3, 5, 7, 9, J, K."
+        },
+        {
+          "q": "Can I look at the cards in the waiting piles?",
+          "a": "Yes. They lie spread out, so you can see each card and plan the order in which you will need them."
+        }
+      ],
+      "shots": [
+        "Four counting piles above four waiting piles."
+      ],
+      "aliases": [
+        "broken intervals",
+        "counting solitaire"
+      ],
+      "seoDescription": "Four piles that count by one, two, three and four. Where you park the other cards decides it all. Every pile ends with a king after thirteen cards."
+    },
+    "zh": {
+      "title": "计算接龙",
+      "seoTitle": "计算接龙：按一、二、三、四递增的免费纸牌",
+      "index": true,
+      "tagline": "四叠牌分别每次加一、加二、加三、加四，其余的牌先放哪儿决定一切。",
+      "description": "牌一张一张来，花色完全不管，重要的是四叠牌的递增方式：第一叠每次加一，第二叠加二，然后是加三和加四。这里技巧比运气重要得多，在单人接龙里很少见。",
+      "howTo": [
+        "翻开的牌如果正是上方某叠需要的点数，就放上去。每叠都标着下一个需要的点数。",
+        "否则放到下面四个等候堆之一，放哪堆由你决定。",
+        "等候堆最后一张随时可以上去，但不能移到别的等候堆。"
+      ],
+      "facts": [
+        "四叠分别从 A、2、3、4 开始，每次加一、二、三、四。",
+        "数过 K 之后从 A 接着数。Q 加二就是 A。",
+        "每叠满十三张，最后一张都是 K。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "K 最后才用得上，单独放一堆，或者压在最底下。",
+        "等候的牌按使用顺序倒着叠，这样可以一张接一张拿出来。",
+        "留一堆短的，专门放马上要用的牌。"
+      ],
+      "stuck": [
+        {
+          "q": "怎么算出下一张要几？",
+          "a": "不用算，每叠都标着下一个点数。例如每次加二的顺序是 2、4、6、8、10、Q、A、3、5、7、9、J、K。"
+        },
+        {
+          "q": "能看到等候堆里的牌吗？",
+          "a": "能。牌是错开摆的，每张都看得见，方便你安排使用的顺序。"
+        }
+      ],
+      "shots": [
+        "上面四叠递增的牌，下面四个等候堆。"
+      ],
+      "aliases": [
+        "计数接龙",
+        "等差接龙",
+        "算术纸牌"
+      ],
+      "seoDescription": "四叠牌分别每次加一、加二、加三、加四，其余的牌先放哪儿决定一切。四叠分别从 A、2、3、4 开始，每次加一、二、三、四。数过 K 之后从 A 接着数。Q 加二就是 A。每叠满十三张，最后一张都是 K。"
+    },
+    "ja": {
+      "title": "カルキュレーション",
+      "seoTitle": "カルキュレーション：1、2、3、4ずつ数える無料ソリティア",
+      "index": true,
+      "tagline": "1つ飛び、2つ飛びと数える4つの山。ほかのカードの置き方がすべてを決めます。",
+      "description": "カードは1枚ずつ出て、マークは関係ありません。大事なのは4つの山の数え方です。1ずつ、2ずつ、3ずつ、4ずつ増えていきます。運より腕がものを言う、ソリティアでは珍しいゲームです。",
+      "howTo": [
+        "出たカードが上の山の次の数字なら、そこへ置きます。必要な数字は山に表示されます。",
+        "そうでなければ、下の4つの待ち場のどれかに置きます。どこに置くかはあなた次第です。",
+        "待ち場の最後のカードはいつでも上へ動かせますが、別の待ち場へは移せません。"
+      ],
+      "facts": [
+        "山はA、2、3、4から始まり、1、2、3、4ずつ増えます。",
+        "Kの次はAに戻って数えます。Qから2つ進むとAです。",
+        "どの山も13枚でKになって終わります。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "Kは最後に使うので、専用の場所にまとめるか、一番下に置きましょう。",
+        "待ち場には使う順番と逆に重ねると、続けて取り出せます。",
+        "すぐ使うカードのために、短い待ち場を1つ残しましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "次の数字はどう計算しますか？",
+          "a": "計算は不要で、山に表示されます。2ずつなら2、4、6、8、10、Q、A、3、5、7、9、J、Kの順です。"
+        },
+        {
+          "q": "待ち場の中のカードは見えますか？",
+          "a": "はい。ずらして並べてあるので全部見えます。使う順番を考えるのに役立てましょう。"
+        }
+      ],
+      "shots": [
+        "数える4つの山と、その下の4つの待ち場。"
+      ],
+      "aliases": [
+        "計算 ソリティア",
+        "数えるトランプ"
+      ],
+      "seoDescription": "1つ飛び、2つ飛びと数える4つの山。ほかのカードの置き方がすべてを決めます。山はA、2、3、4から始まり、1、2、3、4ずつ増えます。Kの次はAに戻って数えます。Qから2つ進むとAです。"
+    },
+    "es": {
+      "title": "Solitario Cálculo",
+      "seoTitle": "Solitario Cálculo gratis: cuenta de uno, dos, tres y cuatro",
+      "index": true,
+      "tagline": "Cuatro montones que cuentan de uno en uno hasta de cuatro en cuatro. Guardar bien es todo.",
+      "description": "Llega una carta a la vez y los palos no cuentan. Lo que importa es cómo crecen cuatro montones: uno suma uno, el siguiente dos, luego tres y cuatro. Aquí pesa mucho más la habilidad que la suerte, algo raro en los solitarios.",
+      "howTo": [
+        "Pon la carta abierta en un montón de arriba si es el número que sigue. Cada montón muestra cuál espera.",
+        "Si no, déjala en uno de los cuatro montones de espera. Tú eliges cuál.",
+        "La última carta de un montón de espera puede subir en cualquier momento, pero no pasar a otro."
+      ],
+      "facts": [
+        "Los montones empiezan con as, 2, 3 y 4 y suman uno, dos, tres y cuatro.",
+        "Después del rey se sigue contando desde el as. Dos pasos después de la reina está el as.",
+        "Cada montón termina en rey tras trece cartas.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Los reyes se usan al final: dales un montón propio o ponlos en el fondo.",
+        "Apila las cartas de espera al revés de su uso, para que salgan una tras otra.",
+        "Deja un montón corto para las que necesitas pronto."
+      ],
+      "stuck": [
+        {
+          "q": "¿Cómo calculo el número que sigue?",
+          "a": "No hace falta. Cada montón lo muestra. De dos en dos el orden es 2, 4, 6, 8, 10, Q, A, 3, 5, 7, 9, J, K."
+        },
+        {
+          "q": "¿Puedo ver las cartas de los montones de espera?",
+          "a": "Sí. Están escalonadas y se ven todas, para que planees el orden en que las usarás."
+        }
+      ],
+      "shots": [
+        "Cuatro montones que cuentan sobre cuatro de espera."
+      ],
+      "aliases": [
+        "solitario de cuentas",
+        "solitario de cálculo"
+      ],
+      "seoDescription": "Cuatro montones que cuentan de uno en uno hasta de cuatro en cuatro. Guardar bien es todo. Cada montón termina en rey tras trece cartas."
+    },
+    "pt": {
+      "title": "Paciência Cálculo",
+      "seoTitle": "Paciência Cálculo grátis: conte de um, dois, três e quatro",
+      "index": true,
+      "tagline": "Quatro pilhas que contam de um em um até de quatro em quatro. Saber guardar é tudo.",
+      "description": "Vem uma carta por vez, e os naipes não contam. O que importa é como crescem quatro pilhas: uma soma um, a seguinte dois, depois três e quatro. Aqui a habilidade pesa muito mais que a sorte, coisa rara nas paciências.",
+      "howTo": [
+        "Ponha a carta aberta em uma pilha de cima se for o número seguinte. Cada pilha mostra o que espera.",
+        "Se não for, deixe-a em uma das quatro pilhas de espera. Você escolhe qual.",
+        "A última carta de uma pilha de espera pode subir a qualquer hora, mas não passar para outra."
+      ],
+      "facts": [
+        "As pilhas começam com ás, 2, 3 e 4 e somam um, dois, três e quatro.",
+        "Depois do rei a contagem segue no ás. Dois passos depois da dama vem o ás.",
+        "Cada pilha termina em rei, com treze cartas.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Os reis são usados por último: dê a eles uma pilha própria ou ponha-os no fundo.",
+        "Empilhe as cartas de espera na ordem inversa do uso, para saírem uma após a outra.",
+        "Deixe uma pilha curta para as que serão usadas logo."
+      ],
+      "stuck": [
+        {
+          "q": "Como calculo o próximo número?",
+          "a": "Não precisa. Cada pilha mostra. De dois em dois a ordem é 2, 4, 6, 8, 10, Q, A, 3, 5, 7, 9, J, K."
+        },
+        {
+          "q": "Posso ver as cartas das pilhas de espera?",
+          "a": "Sim. Elas ficam escalonadas e todas aparecem, para você planejar a ordem de uso."
+        }
+      ],
+      "shots": [
+        "Quatro pilhas que contam sobre quatro pilhas de espera."
+      ],
+      "aliases": [
+        "paciência de contas",
+        "paciência calculada"
+      ],
+      "seoDescription": "Quatro pilhas que contam de um em um até de quatro em quatro. Saber guardar é tudo. As pilhas começam com ás, 2, 3 e 4 e somam um, dois, três e quatro."
+    }
+  }
+}

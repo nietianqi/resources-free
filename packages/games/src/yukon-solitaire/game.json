@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 75,
+  "color": "#1f4454",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Yukon Solitaire",
+      "seoTitle": "Yukon Solitaire: Free Online, Every Deal Can Be Won",
+      "index": true,
+      "tagline": "Like the solitaire you know, but any group of cards may move, and there is no stock.",
+      "description": "All 52 cards are on the table from the start. You may pick up any open card with everything that lies on it, in order or not. That freedom makes room for clever plans, and for mistakes that show ten moves later.",
+      "howTo": [
+        "Put a card on one that is one higher and of the other color. All cards on top of it move along.",
+        "Turn over covered cards by moving the open cards away from them.",
+        "Build the four suits from ace to king on the right. Only kings may go to an empty column."
+      ],
+      "facts": [
+        "21 cards are covered at the start, one to six in each column but the first.",
+        "A group does not have to be in order. Only its lowest card has to fit.",
+        "There is no stock, so nothing new comes in during the game.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Uncovering a hidden card is nearly always better than a move that only looks tidy.",
+        "Do not empty a column before you have a king to put there.",
+        "Leave low cards on the table while they still hold a card of the other color."
+      ],
+      "stuck": [
+        {
+          "q": "Can I really move a mixed group?",
+          "a": "Yes. If a red 7 lies under five cards in any order, you can move all six onto a black 8. This is what sets the game apart."
+        },
+        {
+          "q": "Which move does a tap make?",
+          "a": "It takes the card to its suit if it fits there. Otherwise it picks the column that turns over a card or helps the most. Drag to choose yourself."
+        }
+      ],
+      "shots": [
+        "Seven columns with covered cards and long mixed groups."
+      ],
+      "aliases": [
+        "yukon patience",
+        "solitaire without stock"
+      ],
+      "seoDescription": "Like the solitaire you know, but any group of cards may move, and there is no stock. A group does not have to be in order. Only its lowest card has to fit."
+    },
+    "zh": {
+      "title": "育空接龙",
+      "seoTitle": "育空接龙：免费在线纸牌，每一局都能赢",
+      "index": true,
+      "tagline": "像经典接龙，但任意一叠牌都能整体移动，而且没有牌堆。",
+      "description": "52 张牌一开始就全在桌上。任何一张明牌都可以连同压在它上面的牌一起搬走，不管顺序对不对。这份自由让你能布置巧妙的计划，也会让错误在十步之后才显现。",
+      "howTo": [
+        "把牌放到大一点且颜色不同的牌上，压在上面的牌会一起移动。",
+        "移开明牌，把下面的暗牌翻出来。",
+        "在右侧把四种花色从 A 收到 K。空列只能放 K。"
+      ],
+      "facts": [
+        "开局有 21 张暗牌，除第一列外每列一到六张。",
+        "整叠不需要按顺序，只要最下面那张能接上就行。",
+        "没有牌堆，中途不会有新牌加入。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "能翻开暗牌的走法，几乎总比只是看着整齐的走法好。",
+        "手里没有 K 可放时，不要急着清空一列。",
+        "小牌如果还能接住另一种颜色的牌，就先留在桌上。"
+      ],
+      "stuck": [
+        {
+          "q": "真的可以移动乱序的一叠牌吗？",
+          "a": "可以。红 7 上面压着五张任意的牌，也能六张一起放到黑 8 上。这正是它和普通接龙不同的地方。"
+        },
+        {
+          "q": "点一下牌会怎么走？",
+          "a": "能收进花色堆就收。否则会选能翻开暗牌或帮助最大的那一列。想自己决定就用拖动。"
+        }
+      ],
+      "shots": [
+        "七列牌，有暗牌，也有长长的混合牌叠。"
+      ],
+      "aliases": [
+        "育空纸牌",
+        "无牌堆接龙"
+      ],
+      "seoDescription": "像经典接龙，但任意一叠牌都能整体移动，而且没有牌堆。开局有 21 张暗牌，除第一列外每列一到六张。整叠不需要按顺序，只要最下面那张能接上就行。没有牌堆，中途不会有新牌加入。每一局都能赢，我们用电脑逐一验证过。"
+    },
+    "ja": {
+      "title": "ユーコン",
+      "seoTitle": "ユーコン ソリティア：必ず解ける無料トランプゲーム",
+      "index": true,
+      "tagline": "定番ソリティアに似ていますが、どの束も動かせて、山札がありません。",
+      "description": "52枚すべてが最初から場にあります。表向きのカードなら、上に乗っているカードごと、並び順に関係なく動かせます。自由なぶん巧みな計画が立ち、10手あとで気づくミスも生まれます。",
+      "howTo": [
+        "1つ大きく色の違うカードの上に置きます。上に乗ったカードも一緒に動きます。",
+        "表のカードをどけて、伏せたカードをめくりましょう。",
+        "右側にAからKまでマークごとに積みます。空いた列に置けるのはKだけです。"
+      ],
+      "facts": [
+        "最初に伏せてあるのは21枚。1列目以外に1枚から6枚ずつあります。",
+        "束は順番どおりでなくてかまいません。一番下のカードが合えば動かせます。",
+        "山札はないので、途中で新しいカードは出ません。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "見た目を整える手より、伏せたカードをめくる手がほぼ必ず得です。",
+        "置くKがないうちは、列を空にしないこと。",
+        "別の色のカードを受けられる小さいカードは、場に残しておきましょう。"
+      ],
+      "stuck": [
+        {
+          "q": "本当にばらばらの束を動かせますか？",
+          "a": "はい。赤の7の上に5枚がどんな順で乗っていても、6枚まとめて黒の8に置けます。これがこのゲームの特徴です。"
+        },
+        {
+          "q": "タップするとどこへ動きますか？",
+          "a": "マークの置き場に合えばそこへ、なければカードをめくれる列や最も役立つ列へ動きます。自分で選ぶときはドラッグします。"
+        }
+      ],
+      "shots": [
+        "伏せたカードと長い束が並ぶ7列。"
+      ],
+      "aliases": [
+        "ユーコン トランプ",
+        "山札なしソリティア"
+      ],
+      "seoDescription": "定番ソリティアに似ていますが、どの束も動かせて、山札がありません。最初に伏せてあるのは21枚。1列目以外に1枚から6枚ずつあります。束は順番どおりでなくてかまいません。一番下のカードが合えば動かせます。"
+    },
+    "es": {
+      "title": "Solitario Yukón",
+      "seoTitle": "Solitario Yukón gratis: todas las partidas se pueden ganar",
+      "index": true,
+      "tagline": "Como el solitario de siempre, pero puedes mover cualquier grupo y no hay mazo.",
+      "description": "Las 52 cartas están en la mesa desde el principio. Puedes tomar cualquier carta abierta con todo lo que tenga encima, esté en orden o no. Esa libertad permite planes ingeniosos, y errores que se notan diez jugadas después.",
+      "howTo": [
+        "Pon una carta sobre otra una más alta y del otro color. Todo lo que tiene encima va con ella.",
+        "Destapa las cartas ocultas quitando las que están encima.",
+        "Forma los cuatro palos del as al rey a la derecha. En una columna vacía solo entra un rey."
+      ],
+      "facts": [
+        "Hay 21 cartas tapadas al empezar, de una a seis en cada columna menos la primera.",
+        "El grupo no tiene que estar en orden. Solo debe encajar su carta de más abajo.",
+        "No hay mazo, así que no entra nada nuevo durante la partida.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Destapar una carta casi siempre es mejor que una jugada que solo ordena.",
+        "No vacíes una columna si no tienes un rey para ella.",
+        "Deja las cartas bajas en la mesa mientras sostengan una del otro color."
+      ],
+      "stuck": [
+        {
+          "q": "¿De verdad puedo mover un grupo mezclado?",
+          "a": "Sí. Si un 7 rojo tiene cinco cartas encima en cualquier orden, puedes llevar las seis a un 8 negro. Eso distingue a este juego."
+        },
+        {
+          "q": "¿Qué jugada hace un toque?",
+          "a": "Lleva la carta a su palo si encaja. Si no, elige la columna que destapa una carta o ayuda más. Arrastra para decidir tú."
+        }
+      ],
+      "shots": [
+        "Siete columnas con cartas tapadas y grupos largos mezclados."
+      ],
+      "aliases": [
+        "yukon cartas",
+        "solitario sin mazo"
+      ],
+      "seoDescription": "Como el solitario de siempre, pero puedes mover cualquier grupo y no hay mazo. El grupo no tiene que estar en orden. Solo debe encajar su carta de más abajo."
+    },
+    "pt": {
+      "title": "Paciência Yukon",
+      "seoTitle": "Paciência Yukon grátis: toda partida pode ser vencida",
+      "index": true,
+      "tagline": "Como a paciência de sempre, mas qualquer grupo pode andar e não há monte.",
+      "description": "As 52 cartas estão na mesa desde o início. Você pode pegar qualquer carta aberta com tudo o que está sobre ela, em ordem ou não. Essa liberdade permite planos espertos, e erros que só aparecem dez jogadas depois.",
+      "howTo": [
+        "Ponha uma carta sobre outra uma acima e da outra cor. Tudo o que está sobre ela vai junto.",
+        "Vire as cartas cobertas tirando as que estão por cima.",
+        "Monte os quatro naipes do ás ao rei à direita. Em coluna vazia só entra rei."
+      ],
+      "facts": [
+        "São 21 cartas cobertas no início, de uma a seis em cada coluna menos a primeira.",
+        "O grupo não precisa estar em ordem. Só a carta de baixo tem de servir.",
+        "Não há monte, então nada novo entra durante o jogo.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Virar uma carta quase sempre é melhor do que uma jogada que só arruma.",
+        "Não esvazie uma coluna sem ter um rei para ela.",
+        "Deixe as cartas baixas na mesa enquanto elas ainda seguram uma da outra cor."
+      ],
+      "stuck": [
+        {
+          "q": "Posso mesmo mover um grupo misturado?",
+          "a": "Sim. Se um 7 vermelho tem cinco cartas em cima, em qualquer ordem, você leva as seis para um 8 preto. É isso que diferencia este jogo."
+        },
+        {
+          "q": "Que jogada o toque faz?",
+          "a": "Leva a carta ao naipe dela, se servir. Senão, escolhe a coluna que vira uma carta ou ajuda mais. Arraste para decidir você mesmo."
+        }
+      ],
+      "shots": [
+        "Sete colunas com cartas cobertas e grupos longos misturados."
+      ],
+      "aliases": [
+        "yukon cartas",
+        "paciência sem monte"
+      ],
+      "seoDescription": "Como a paciência de sempre, mas qualquer grupo pode andar e não há monte. São 21 cartas cobertas no início, de uma a seis em cada coluna menos a primeira."
+    }
+  }
+}

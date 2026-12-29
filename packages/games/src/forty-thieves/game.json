@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 76,
+  "color": "#4a1f3a",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Forty Thieves",
+      "seoTitle": "Forty Thieves Solitaire: Free Online Two-Deck Card Game",
+      "index": true,
+      "tagline": "Two decks, ten columns and one card at a time. A hard patience for people who like to plan.",
+      "description": "Forty cards lie open in ten columns, and 64 wait in the stock, which you see only once. Cards build down in one suit and move one by one. It is among the hardest well-known patience games, so a win feels earned.",
+      "howTo": [
+        "Put the last card of a column on a card of the same suit that is one higher.",
+        "Build eight suits from ace to king at the top. Aces start them.",
+        "Tap the stock for a new card. You may play the open one at any time, but the stock never comes around again."
+      ],
+      "facts": [
+        "The game uses two full decks, 104 cards in all.",
+        "Only one card moves at a time, even when several are in order.",
+        "Any card may go to an empty column.",
+        "Not every deal can be won, and good players win only a small part of their games."
+      ],
+      "tips": [
+        "An empty column is worth more than any other move. Work on the shortest one first.",
+        "Before you put a card on a column, check what you bury. You will need the low cards soon.",
+        "Use the open card at once if you can. Under the next one it is hard to reach."
+      ],
+      "stuck": [
+        {
+          "q": "Why can I not move two cards together?",
+          "a": "The rules allow one card at a time. With an empty column you can still do it: park the upper card there, move the lower one, then put the upper one back."
+        },
+        {
+          "q": "Is there a limit on taking moves back?",
+          "a": "No. Undo goes back as far as 500 moves, and that is a good way to learn which decision cost you the game."
+        }
+      ],
+      "shots": [
+        "Ten columns under eight suit piles and the stock."
+      ],
+      "aliases": [
+        "40 thieves",
+        "two deck solitaire",
+        "napoleon patience"
+      ],
+      "seoDescription": "Two decks, ten columns and one card at a time. A hard patience for people who like to plan. The game uses two full decks, 104 cards in all."
+    },
+    "zh": {
+      "title": "四十大盗",
+      "seoTitle": "四十大盗接龙：免费在线双副牌纸牌游戏",
+      "index": true,
+      "tagline": "两副牌、十列、一次只能动一张，给喜欢谋划的人准备的高难度接龙。",
+      "description": "四十张牌明着摆成十列，另外 64 张在牌堆里，只能翻一遍。同花色往下接，一次移动一张。它是有名的接龙里最难的几种之一，赢一局很有成就感。",
+      "howTo": [
+        "把每列最后一张牌放到同花色、大一点的牌上。",
+        "在上方把八组花色从 A 收到 K，由 A 开始。",
+        "点牌堆翻新牌。翻开的牌随时可以用，但牌堆只能走一遍。"
+      ],
+      "facts": [
+        "用两副完整的牌，共 104 张。",
+        "一次只能移动一张，即使几张已经排好也一样。",
+        "空列可以放任何牌。",
+        "不是每局都有解，高手也只能赢一小部分。"
+      ],
+      "tips": [
+        "空列比其他任何走法都值钱，先处理最短的那一列。",
+        "往列上放牌前，先看看压住了什么，小牌很快就要用。",
+        "翻开的牌能用就马上用，被下一张盖住后就难拿了。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么不能两张一起移动？",
+          "a": "规则只允许一次一张。有空列时可以分步完成：先把上面那张放到空列，移动下面那张，再把上面那张放回去。"
+        },
+        {
+          "q": "撤销有次数限制吗？",
+          "a": "可以一直撤销，最多回退 500 步。用它来弄清是哪一步输掉的，是很好的练习。"
+        }
+      ],
+      "shots": [
+        "十列牌，上面是八个花色堆和牌堆。"
+      ],
+      "aliases": [
+        "四十强盗",
+        "双副牌接龙",
+        "拿破仑接龙"
+      ],
+      "seoDescription": "两副牌、十列、一次只能动一张，给喜欢谋划的人准备的高难度接龙。用两副完整的牌，共 104 张。一次只能移动一张，即使几张已经排好也一样。空列可以放任何牌。不是每局都有解，高手也只能赢一小部分。"
+    },
+    "ja": {
+      "title": "フォーティーシーブス",
+      "seoTitle": "フォーティーシーブス：2組で遊ぶ無料ソリティア",
+      "index": true,
+      "tagline": "2組のカード、10列、動かせるのは1枚ずつ。計画好きのための難問です。",
+      "description": "40枚を表向きに10列並べ、残り64枚の山札は1周しか使えません。同じマークで小さくなるように重ね、1枚ずつ動かします。有名なソリティアの中でも特に難しく、勝てたときの喜びは格別です。",
+      "howTo": [
+        "列の最後のカードを、同じマークで1つ大きいカードに重ねます。",
+        "上の8か所に、Aから始めてKまでマークごとに積みます。",
+        "山札をタップすると新しいカードが出ます。表のカードはいつでも使えますが、山札は戻せません。"
+      ],
+      "facts": [
+        "2組、合計104枚を使います。",
+        "順番に並んでいても、動かせるのは1枚ずつです。",
+        "空いた列にはどのカードでも置けます。",
+        "すべての配札が解けるわけではなく、上手な人でも勝てるのは一部です。"
+      ],
+      "tips": [
+        "空き列はほかのどの手より価値があります。短い列から片づけましょう。",
+        "重ねる前に、何が下に埋まるかを確認しましょう。小さいカードはすぐ必要になります。",
+        "表のカードは使えるならすぐ使いましょう。次のカードの下になると取りにくくなります。"
+      ],
+      "stuck": [
+        {
+          "q": "2枚まとめて動かせないのはなぜですか？",
+          "a": "1枚ずつというルールだからです。空き列があれば、上のカードをそこに置き、下のカードを動かしてから戻せます。"
+        },
+        {
+          "q": "元に戻す回数に制限はありますか？",
+          "a": "500手前まで戻せます。どの判断で負けたのかを調べるのは、とても良い練習になります。"
+        }
+      ],
+      "shots": [
+        "8つの置き場と山札の下に並ぶ10列。"
+      ],
+      "aliases": [
+        "40人の盗賊",
+        "2組ソリティア",
+        "ナポレオン"
+      ],
+      "seoDescription": "2組のカード、10列、動かせるのは1枚ずつ。計画好きのための難問です。2組、合計104枚を使います。順番に並んでいても、動かせるのは1枚ずつです。空いた列にはどのカードでも置けます。"
+    },
+    "es": {
+      "title": "Cuarenta Ladrones",
+      "seoTitle": "Cuarenta Ladrones: solitario gratis con dos barajas",
+      "index": true,
+      "tagline": "Dos barajas, diez columnas y una carta a la vez. Difícil, para quien disfruta planear.",
+      "description": "Cuarenta cartas abiertas en diez columnas y 64 en el mazo, que solo ves una vez. Se baja en el mismo palo y las cartas se mueven de una en una. Es de los solitarios conocidos más difíciles, así que ganar se siente merecido.",
+      "howTo": [
+        "Pon la última carta de una columna sobre una del mismo palo que sea una más alta.",
+        "Forma ocho palos del as al rey arriba. Empiezan con los ases.",
+        "Toca el mazo para ver otra carta. La abierta se puede usar siempre, pero el mazo no vuelve a empezar."
+      ],
+      "facts": [
+        "Se juega con dos barajas completas, 104 cartas en total.",
+        "Solo se mueve una carta a la vez, aunque varias estén en orden.",
+        "En una columna vacía entra cualquier carta.",
+        "No todas las partidas se pueden ganar, y los buenos jugadores ganan solo una parte pequeña."
+      ],
+      "tips": [
+        "Una columna vacía vale más que cualquier otra jugada. Empieza por la más corta.",
+        "Antes de poner una carta, mira qué tapas. Pronto necesitarás las bajas.",
+        "Usa la carta abierta enseguida si puedes. Debajo de la siguiente cuesta alcanzarla."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo mover dos cartas juntas?",
+          "a": "La regla permite una a la vez. Con una columna vacía se puede: deja allí la de arriba, mueve la de abajo y vuelve a ponerla encima."
+        },
+        {
+          "q": "¿Hay límite para deshacer?",
+          "a": "Puedes volver hasta 500 jugadas. Es una buena forma de aprender qué decisión te costó la partida."
+        }
+      ],
+      "shots": [
+        "Diez columnas bajo ocho montones de palos y el mazo."
+      ],
+      "aliases": [
+        "40 ladrones",
+        "solitario de dos barajas",
+        "napoleón"
+      ],
+      "seoDescription": "Dos barajas, diez columnas y una carta a la vez. Difícil, para quien disfruta planear. Se juega con dos barajas completas, 104 cartas en total."
+    },
+    "pt": {
+      "title": "Quarenta Ladrões",
+      "seoTitle": "Quarenta Ladrões: paciência grátis com dois baralhos",
+      "index": true,
+      "tagline": "Dois baralhos, dez colunas e uma carta por vez. Difícil, para quem gosta de planejar.",
+      "description": "Quarenta cartas abertas em dez colunas e 64 no monte, que você vê uma única vez. Desce-se no mesmo naipe, e as cartas andam uma a uma. É uma das paciências conhecidas mais difíceis, então vencer tem gosto de conquista.",
+      "howTo": [
+        "Ponha a última carta de uma coluna sobre uma do mesmo naipe que seja uma acima.",
+        "Monte oito naipes do ás ao rei no topo. Eles começam com os ases.",
+        "Toque no monte para ver outra carta. A aberta pode ser usada sempre, mas o monte não recomeça."
+      ],
+      "facts": [
+        "São dois baralhos completos, 104 cartas ao todo.",
+        "Só uma carta anda por vez, mesmo que várias estejam em ordem.",
+        "Em coluna vazia entra qualquer carta.",
+        "Nem toda partida pode ser vencida, e bons jogadores ganham só uma pequena parte."
+      ],
+      "tips": [
+        "Uma coluna vazia vale mais que qualquer outra jogada. Comece pela mais curta.",
+        "Antes de pôr uma carta, veja o que você cobre. As baixas logo farão falta.",
+        "Use a carta aberta na hora, se puder. Debaixo da próxima ela fica difícil de alcançar."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso mover duas cartas juntas?",
+          "a": "A regra permite uma por vez. Com uma coluna vazia dá certo: deixe ali a de cima, mova a de baixo e ponha a outra de volta."
+        },
+        {
+          "q": "Há limite para desfazer?",
+          "a": "Você pode voltar até 500 jogadas. É um bom jeito de descobrir qual decisão custou a partida."
+        }
+      ],
+      "shots": [
+        "Dez colunas sob oito pilhas de naipes e o monte."
+      ],
+      "aliases": [
+        "40 ladrões",
+        "paciência com dois baralhos",
+        "napoleão"
+      ],
+      "seoDescription": "Dois baralhos, dez colunas e uma carta por vez. Difícil, para quem gosta de planejar. São dois baralhos completos, 104 cartas ao todo."
+    }
+  }
+}

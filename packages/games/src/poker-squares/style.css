@@ -1,0 +1,9 @@
+:root { --bg: #14506b; --panel: #2a6d8b; --muted: #c4e3f0; }
+.poker { display: grid; justify-items: center; gap: 10px; } .poker.wide { grid-template-columns: auto auto; align-items: center; gap: 36px; }
+.squares { display: grid; grid-template-columns: repeat(5, var(--u)) calc(var(--u) * 0.6); grid-template-rows: repeat(5, calc(var(--u) * 1.3)) calc(var(--u) * 0.45); gap: 4px; }
+.squares button, .next { position: relative; min-width: 0; padding: 0; border: 2px solid #ffffff2e; border-radius: calc(var(--u) * 0.1); background: #0000002a; color: #1a2330; } .squares button:not(.card):hover { background: #ffffff26; }
+.poker .card { border: 1px solid #0005; background: #fffdf6; } .poker .red { color: #c4202f; } .next { width: var(--u); height: calc(var(--u) * 1.3); outline: 3px solid #ffd34d; }
+.poker b { position: absolute; left: 8%; top: 5%; font-size: calc(var(--u) * 0.42); line-height: 1; letter-spacing: -0.06em; } .poker i { position: absolute; right: 10%; bottom: 7%; font-size: calc(var(--u) * 0.6); line-height: 1; font-style: normal; }
+.squares small { display: grid; place-items: center; font-size: calc(var(--u) * 0.3); font-weight: 800; color: #ffd34d; }
+.side { display: flex; align-items: center; justify-content: center; gap: 12px; font-weight: 700; } .side em { font-style: normal; color: var(--muted); }
+.help { display: none; margin: 18px 0 0; grid-template-columns: auto auto; gap: 3px 18px; font-size: 15px; } .poker.wide .help { display: grid; } .help dt { color: var(--muted); } .help dd { margin: 0; text-align: right; font-weight: 700; }

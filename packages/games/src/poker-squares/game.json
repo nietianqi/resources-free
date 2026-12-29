@@ -1,0 +1,230 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "strategy",
+    "classic"
+  ],
+  "added": "2026-12-29",
+  "rank": 89,
+  "color": "#14506b",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Poker Squares",
+      "seoTitle": "Poker Squares: Free Card Puzzle, 25 Cards and Ten Hands",
+      "index": true,
+      "tagline": "Place 25 cards one by one and make good hands across and down. No bets, just points.",
+      "description": "Every card has to go somewhere, and it stays there. You fill a square of five by five, and each row and each column counts as a hand of five. A card that helps the row often hurts the column, which is what makes each placement a small decision.",
+      "howTo": [
+        "Tap an empty place to put down the next card. It cannot be moved later.",
+        "Each of the five rows and five columns is scored as a hand.",
+        "The game ends after 25 cards. Add up your ten hands and try to beat your best."
+      ],
+      "facts": [
+        "A royal flush gives 100 points, a straight flush 75, four of a kind 50 and a full house 25.",
+        "A flush gives 20, a straight 15, three of a kind 10, two pairs 5 and a pair 2.",
+        "The order of the cards within a row does not matter.",
+        "You see one card at a time and never the next one. 27 cards of the deck stay unused."
+      ],
+      "tips": [
+        "Collect suits in the columns and equal ranks in the rows, or the other way around. Mixing both ruins both.",
+        "Give useless cards one row or column of their own and accept that it scores nothing.",
+        "A flush is worth more here than a straight and far easier to plan."
+      ],
+      "stuck": [
+        {
+          "q": "Does an ace count high or low?",
+          "a": "Both. A straight may run from ace to 5 or from 10 to ace, but it cannot go around the corner, such as queen, king, ace, 2, 3."
+        },
+        {
+          "q": "What is a good score?",
+          "a": "Around 60 is fine for a start. Above 100 you have planned well, and 150 is excellent."
+        }
+      ],
+      "shots": [
+        "A half-filled square with points beside the rows and below the columns."
+      ],
+      "aliases": [
+        "poker solitaire",
+        "poker patience"
+      ],
+      "seoDescription": "Place 25 cards one by one and make good hands across and down. No bets, just points. The order of the cards within a row does not matter."
+    },
+    "zh": {
+      "title": "扑克方阵",
+      "seoTitle": "扑克方阵：25 张牌组成十手牌的免费益智游戏",
+      "index": true,
+      "tagline": "一张张放下 25 张牌，横竖都要凑出好牌型。没有下注，只算分数。",
+      "description": "每张牌都必须放下，放下就不能动。你要填满五乘五的方阵，每行每列都算一手五张的牌。对横行有利的牌往往会破坏竖列，所以每放一张都是一次小小的抉择。",
+      "howTo": [
+        "点一个空位放下当前的牌，放下后不能移动。",
+        "五行五列，每一条都按一手牌计分。",
+        "放完 25 张后结束，十手牌的分数加起来，挑战自己的纪录。"
+      ],
+      "facts": [
+        "皇家同花顺 100 分，同花顺 75 分，四条 50 分，葫芦 25 分。",
+        "同花 20 分，顺子 15 分，三条 10 分，两对 5 分，一对 2 分。",
+        "一行里牌的先后顺序没有关系。",
+        "每次只能看到当前这张，看不到下一张。整副牌里有 27 张用不到。"
+      ],
+      "tips": [
+        "竖列攒同花色、横行攒同点数，或者反过来。混着来两边都做不成。",
+        "用不上的牌集中放在一行或一列，接受那里不得分。",
+        "这里同花比顺子分高，而且好规划得多。"
+      ],
+      "stuck": [
+        {
+          "q": "A 算大还是算小？",
+          "a": "都可以。顺子可以是 A 到 5，也可以是 10 到 A，但不能绕圈，比如 Q、K、A、2、3 就不算。"
+        },
+        {
+          "q": "多少分算好？",
+          "a": "刚开始 60 分左右就不错，超过 100 分说明规划得好，150 分非常出色。"
+        }
+      ],
+      "shots": [
+        "填了一半的方阵，行尾和列下标着分数。"
+      ],
+      "aliases": [
+        "扑克单人棋",
+        "扑克拼图",
+        "纸牌方阵"
+      ],
+      "seoDescription": "一张张放下 25 张牌，横竖都要凑出好牌型。没有下注，只算分数。皇家同花顺 100 分，同花顺 75 分，四条 50 分，葫芦 25 分。同花 20 分，顺子 15 分，三条 10 分，两对 5 分，一对 2 分。"
+    },
+    "ja": {
+      "title": "ポーカースクエア",
+      "seoTitle": "ポーカースクエア：25枚で10の役を作る無料パズル",
+      "index": true,
+      "tagline": "25枚を1枚ずつ置き、縦と横で良い役を作ります。賭けはなし、点数だけの勝負。",
+      "description": "どのカードも必ず置き、置いたら動かせません。5 × 5のマスを埋め、各行と各列がそれぞれ5枚の役になります。横に良いカードが縦を壊すことも多く、1枚ごとに小さな決断があります。",
+      "howTo": [
+        "空いているマスをタップして次のカードを置きます。あとから動かせません。",
+        "5つの行と5つの列が、それぞれ1つの役として数えられます。",
+        "25枚で終わりです。10の役を合計し、自己ベストを目指しましょう。"
+      ],
+      "facts": [
+        "ロイヤルフラッシュは100点、ストレートフラッシュ75点、フォーカード50点、フルハウス25点です。",
+        "フラッシュ20点、ストレート15点、スリーカード10点、ツーペア5点、ワンペア2点です。",
+        "行の中でのカードの順番は関係ありません。",
+        "見えるのは今の1枚だけで、次のカードは分かりません。27枚は使われずに残ります。"
+      ],
+      "tips": [
+        "縦にマーク、横に数字、またはその逆で集めましょう。混ぜると両方だめになります。",
+        "使えないカードは1つの行か列にまとめ、そこは0点と割り切りましょう。",
+        "ここではフラッシュのほうがストレートより高得点で、ずっと狙いやすいです。"
+      ],
+      "stuck": [
+        {
+          "q": "Aは大きい数ですか、小さい数ですか？",
+          "a": "どちらにも使えます。ストレートはAから5、または10からAまでで、Q、K、A、2、3のようにはつながりません。"
+        },
+        {
+          "q": "何点なら上手ですか？",
+          "a": "初めは60点前後で十分です。100点を超えれば計画どおり、150点なら見事です。"
+        }
+      ],
+      "shots": [
+        "半分埋まったマスと、行の横と列の下の点数。"
+      ],
+      "aliases": [
+        "ポーカー ソリティア",
+        "ポーカー パズル"
+      ],
+      "seoDescription": "25枚を1枚ずつ置き、縦と横で良い役を作ります。賭けはなし、点数だけの勝負。ロイヤルフラッシュは100点、ストレートフラッシュ75点、フォーカード50点、フルハウス25点です。行の中でのカードの順番は関係ありません。"
+    },
+    "es": {
+      "title": "Cuadro de Póker",
+      "seoTitle": "Cuadro de Póker gratis: 25 cartas y diez manos",
+      "index": true,
+      "tagline": "Coloca 25 cartas una por una y forma buenas manos a lo ancho y a lo alto. Sin apuestas.",
+      "description": "Cada carta tiene que ir a algún lado y allí se queda. Llenas un cuadro de cinco por cinco, y cada fila y cada columna cuenta como una mano de cinco. Lo que ayuda a la fila suele dañar la columna, y por eso cada carta es una pequeña decisión.",
+      "howTo": [
+        "Toca un lugar vacío para poner la carta siguiente. Después no se mueve.",
+        "Cada una de las cinco filas y cinco columnas se puntúa como una mano.",
+        "La partida termina con 25 cartas. Suma tus diez manos y supera tu récord."
+      ],
+      "facts": [
+        "La escalera real da 100 puntos, la escalera de color 75, el póker 50 y el full 25.",
+        "El color da 20, la escalera 15, el trío 10, el doble par 5 y el par 2.",
+        "El orden de las cartas dentro de una fila no importa.",
+        "Ves una carta a la vez y nunca la siguiente. Quedan 27 cartas sin usar."
+      ],
+      "tips": [
+        "Junta palos en las columnas y números en las filas, o al revés. Mezclarlo arruina las dos cosas.",
+        "Reserva una fila o columna para las cartas inútiles y acepta que no sume.",
+        "Aquí el color vale más que la escalera y es mucho más fácil de planear."
+      ],
+      "stuck": [
+        {
+          "q": "¿El as vale alto o bajo?",
+          "a": "Las dos cosas. La escalera puede ir del as al 5 o del 10 al as, pero no dar la vuelta, como reina, rey, as, 2, 3."
+        },
+        {
+          "q": "¿Qué puntaje es bueno?",
+          "a": "Unos 60 está bien para empezar. Con más de 100 planeaste bien, y 150 es excelente."
+        }
+      ],
+      "shots": [
+        "Un cuadro a medio llenar con puntos al lado de las filas y bajo las columnas."
+      ],
+      "aliases": [
+        "póker solitario",
+        "manos de póker puzle"
+      ],
+      "seoDescription": "Coloca 25 cartas una por una y forma buenas manos a lo ancho y a lo alto. Sin apuestas. El color da 20, la escalera 15, el trío 10, el doble par 5 y el par 2."
+    },
+    "pt": {
+      "title": "Quadrado de Pôquer",
+      "seoTitle": "Quadrado de Pôquer grátis: 25 cartas e dez mãos",
+      "index": true,
+      "tagline": "Coloque 25 cartas uma a uma e forme boas mãos na horizontal e na vertical. Sem apostas.",
+      "description": "Toda carta precisa ir para algum lugar, e ali ela fica. Você preenche um quadrado de cinco por cinco, e cada linha e cada coluna conta como uma mão de cinco. O que ajuda a linha costuma estragar a coluna, e por isso cada carta é uma pequena decisão.",
+      "howTo": [
+        "Toque em um lugar vazio para pôr a próxima carta. Depois ela não se move.",
+        "Cada uma das cinco linhas e cinco colunas vale como uma mão.",
+        "O jogo acaba com 25 cartas. Some as dez mãos e tente bater seu recorde."
+      ],
+      "facts": [
+        "O royal flush dá 100 pontos, o straight flush 75, a quadra 50 e o full house 25.",
+        "O flush dá 20, a sequência 15, a trinca 10, dois pares 5 e um par 2.",
+        "A ordem das cartas dentro da linha não importa.",
+        "Você vê uma carta por vez e nunca a próxima. 27 cartas ficam sem uso."
+      ],
+      "tips": [
+        "Junte naipes nas colunas e números nas linhas, ou o contrário. Misturar estraga os dois.",
+        "Reserve uma linha ou coluna para as cartas inúteis e aceite que ela não pontue.",
+        "Aqui o flush vale mais que a sequência e é bem mais fácil de planejar."
+      ],
+      "stuck": [
+        {
+          "q": "O ás vale alto ou baixo?",
+          "a": "Os dois. A sequência pode ir do ás ao 5 ou do 10 ao ás, mas não dá a volta, como dama, rei, ás, 2, 3."
+        },
+        {
+          "q": "Qual pontuação é boa?",
+          "a": "Uns 60 está bom para começar. Acima de 100 você planejou bem, e 150 é excelente."
+        }
+      ],
+      "shots": [
+        "Um quadrado meio cheio com pontos ao lado das linhas e sob as colunas."
+      ],
+      "aliases": [
+        "pôquer paciência",
+        "mãos de pôquer"
+      ],
+      "seoDescription": "Coloque 25 cartas uma a uma e forme boas mãos na horizontal e na vertical. Sem apostas. O flush dá 20, a sequência 15, a trinca 10, dois pares 5 e um par 2."
+    }
+  }
+}

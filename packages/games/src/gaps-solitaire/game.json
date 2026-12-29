@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 85,
+  "color": "#2a5a5f",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Gaps Solitaire",
+      "seoTitle": "Gaps Solitaire: Free Online Montana Style Card Game",
+      "index": true,
+      "tagline": "Slide 48 cards through four gaps until every row runs from 2 to king.",
+      "description": "The aces are taken out and leave four holes in the layout. Only one card fits each hole, the one that follows its left neighbor, so a single move can set off a whole chain. When all gaps are dead, you may deal the loose cards again.",
+      "howTo": [
+        "Move a card into a gap if it is the same suit as the card to the left of the gap and one higher.",
+        "A gap at the start of a row takes any 2.",
+        "When nothing fits, tap the button below the cards to deal the loose ones again."
+      ],
+      "facts": [
+        "The layout has four rows of 13 places with 48 cards and four gaps.",
+        "You can deal again three times. Cards already in order at the start of a row stay where they are.",
+        "A gap to the right of a king is dead, because nothing follows a king.",
+        "Not every deal can be won, and the three extra deals help a lot."
+      ],
+      "tips": [
+        "Get a 2 to the start of each row early, and decide well which suit goes where.",
+        "Before a move, look at the new gap. If a king is on its left, you lose a place.",
+        "Tap a card and it moves to its gap. You never have to search where a card goes."
+      ],
+      "stuck": [
+        {
+          "q": "Which cards stay when I deal again?",
+          "a": "The ones that are already right: a 2 at the start of a row and every card that follows it in order. Everything else is mixed."
+        },
+        {
+          "q": "All four gaps are behind kings. Is it over?",
+          "a": "Not while you have a new deal left. Tap the button. Without one, take back moves until another gap opens."
+        }
+      ],
+      "shots": [
+        "Four rows of thirteen places with four gaps."
+      ],
+      "aliases": [
+        "montana solitaire style",
+        "spaces solitaire",
+        "addiction style solitaire"
+      ],
+      "seoDescription": "Slide 48 cards through four gaps until every row runs from 2 to king. The layout has four rows of 13 places with 48 cards and four gaps."
+    },
+    "zh": {
+      "title": "空位接龙",
+      "seoTitle": "空位接龙：免费在线四行排序纸牌游戏",
+      "index": true,
+      "tagline": "通过四个空位移动 48 张牌，让每一行都从 2 排到 K。",
+      "description": "拿掉四张 A，牌阵里就留下四个空位。每个空位只能放一张牌，就是左边那张的下一张，所以一步常常会带出一连串。空位全部走死时，可以把没排好的牌重新发一遍。",
+      "howTo": [
+        "空位左边那张牌的同花色、大一点的牌，可以移进这个空位。",
+        "一行最开头的空位可以放任意一张 2。",
+        "没有牌能移时，点下方的按钮，把没排好的牌重新发一遍。"
+      ],
+      "facts": [
+        "牌阵有四行，每行 13 个位置，共 48 张牌和四个空位。",
+        "可以重发三次。每行开头已经排好的牌会留在原位。",
+        "K 右边的空位是死的，因为没有牌能接在 K 后面。",
+        "不是每局都有解，三次重发会有很大帮助。"
+      ],
+      "tips": [
+        "尽早把 2 移到每行开头，想好哪种花色放哪一行。",
+        "移动之前先看看会空出哪里。如果左边是 K，就少了一个可用的空位。",
+        "点一张牌，它会自动去到能放的空位，不用自己找。"
+      ],
+      "stuck": [
+        {
+          "q": "重发时哪些牌会留下？",
+          "a": "已经排好的那些：行首的 2 和它后面依次接上的牌。其他的都会重新打乱。"
+        },
+        {
+          "q": "四个空位都在 K 后面，是不是结束了？",
+          "a": "只要还有重发次数就没有结束，点按钮即可。没有次数时，可以撤销几步，打开别的空位。"
+        }
+      ],
+      "shots": [
+        "四行，每行十三个位置，其中有四个空位。"
+      ],
+      "aliases": [
+        "蒙大拿接龙",
+        "空档接龙",
+        "四行排序纸牌"
+      ],
+      "seoDescription": "通过四个空位移动 48 张牌，让每一行都从 2 排到 K。牌阵有四行，每行 13 个位置，共 48 张牌和四个空位。可以重发三次。每行开头已经排好的牌会留在原位。K 右边的空位是死的，因为没有牌能接在 K 后面。"
+    },
+    "ja": {
+      "title": "すき間ソリティア",
+      "seoTitle": "すき間ソリティア：4行をそろえる無料トランプゲーム",
+      "index": true,
+      "tagline": "4つのすき間を使って48枚を動かし、各行を2からKまでそろえます。",
+      "description": "Aを抜いてできた4つの穴。それぞれに入るのは左どなりに続く1枚だけなので、1手が長い連鎖につながることもあります。すき間がすべて使えなくなったら、そろっていないカードを配り直せます。",
+      "howTo": [
+        "すき間の左にあるカードと同じマークで、1つ大きいカードを入れられます。",
+        "行の先頭のすき間には、どの2でも入ります。",
+        "動かせるカードがなくなったら、下のボタンで残りを配り直します。"
+      ],
+      "facts": [
+        "13か所の4行に、48枚のカードと4つのすき間があります。",
+        "配り直しは3回までです。行の先頭からそろったカードはそのまま残ります。",
+        "Kの右のすき間は使えません。Kに続くカードがないからです。",
+        "解けない配札もありますが、3回の配り直しが大きな助けになります。"
+      ],
+      "tips": [
+        "早めに各行の先頭へ2を置き、どのマークをどの行にするか決めましょう。",
+        "動かす前に、新しくできるすき間を見ましょう。左がKなら場所を1つ失います。",
+        "カードをタップすれば入るすき間へ動きます。行き先を探す必要はありません。"
+      ],
+      "stuck": [
+        {
+          "q": "配り直すとどのカードが残りますか？",
+          "a": "すでに正しいものです。行の先頭の2と、そこから順に続くカードが残り、ほかは混ぜられます。"
+        },
+        {
+          "q": "4つともKの右になりました。終わりですか？",
+          "a": "配り直しが残っていれば続けられます。残っていなければ、手を戻して別のすき間を開けましょう。"
+        }
+      ],
+      "shots": [
+        "4つのすき間がある13か所ずつの4行。"
+      ],
+      "aliases": [
+        "モンタナ風ソリティア",
+        "ギャップ トランプ"
+      ],
+      "seoDescription": "4つのすき間を使って48枚を動かし、各行を2からKまでそろえます。13か所の4行に、48枚のカードと4つのすき間があります。配り直しは3回までです。行の先頭からそろったカードはそのまま残ります。"
+    },
+    "es": {
+      "title": "Solitario Huecos",
+      "seoTitle": "Solitario Huecos gratis: ordena cuatro filas de cartas",
+      "index": true,
+      "tagline": "Desliza 48 cartas por cuatro huecos hasta que cada fila vaya del 2 al rey.",
+      "description": "Se quitan los ases y quedan cuatro agujeros. En cada uno cabe una sola carta, la que sigue a su vecina de la izquierda, así que una jugada puede desatar toda una cadena. Cuando ya no sirve ningún hueco, puedes repartir otra vez las cartas sueltas.",
+      "howTo": [
+        "Mueve una carta a un hueco si es del mismo palo que la de su izquierda y una más alta.",
+        "Un hueco al inicio de una fila recibe cualquier 2.",
+        "Si nada encaja, toca el botón de abajo para repartir de nuevo las cartas sueltas."
+      ],
+      "facts": [
+        "La mesa tiene cuatro filas de 13 lugares con 48 cartas y cuatro huecos.",
+        "Puedes repartir de nuevo tres veces. Las cartas ya ordenadas al inicio de una fila se quedan.",
+        "Un hueco a la derecha de un rey está muerto, porque nada sigue al rey.",
+        "No todas las partidas se pueden ganar, y los tres repartos extra ayudan mucho."
+      ],
+      "tips": [
+        "Lleva pronto un 2 al inicio de cada fila y piensa bien qué palo va en cada una.",
+        "Antes de mover, mira el hueco que dejas. Si a su izquierda hay un rey, pierdes un lugar.",
+        "Toca una carta y va sola a su hueco. No tienes que buscarlo."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué cartas se quedan al repartir otra vez?",
+          "a": "Las que ya están bien: un 2 al inicio de la fila y las que lo siguen en orden. Las demás se mezclan."
+        },
+        {
+          "q": "Los cuatro huecos están tras un rey. ¿Se acabó?",
+          "a": "No mientras te quede un reparto. Toca el botón. Si no te queda, deshaz jugadas hasta abrir otro hueco."
+        }
+      ],
+      "shots": [
+        "Cuatro filas de trece lugares con cuatro huecos."
+      ],
+      "aliases": [
+        "solitario montana",
+        "solitario de espacios"
+      ],
+      "seoDescription": "Desliza 48 cartas por cuatro huecos hasta que cada fila vaya del 2 al rey. La mesa tiene cuatro filas de 13 lugares con 48 cartas y cuatro huecos."
+    },
+    "pt": {
+      "title": "Paciência dos Espaços",
+      "seoTitle": "Paciência dos Espaços grátis: organize quatro fileiras",
+      "index": true,
+      "tagline": "Deslize 48 cartas por quatro espaços até cada fileira ir do 2 ao rei.",
+      "description": "Os ases saem e deixam quatro buracos na mesa. Em cada um cabe só uma carta, a que segue a vizinha da esquerda, então uma jogada pode soltar uma corrente inteira. Quando nenhum espaço serve mais, você pode dar de novo as cartas soltas.",
+      "howTo": [
+        "Mova uma carta para um espaço se ela for do mesmo naipe da carta à esquerda e uma acima.",
+        "Um espaço no começo da fileira recebe qualquer 2.",
+        "Se nada servir, toque no botão de baixo para dar de novo as cartas soltas."
+      ],
+      "facts": [
+        "A mesa tem quatro fileiras de 13 lugares com 48 cartas e quatro espaços.",
+        "Você pode dar de novo três vezes. As cartas já em ordem no começo da fileira ficam.",
+        "Um espaço à direita de um rei está morto, porque nada segue o rei.",
+        "Nem toda partida pode ser vencida, e as três novas distribuições ajudam muito."
+      ],
+      "tips": [
+        "Leve cedo um 2 ao começo de cada fileira e pense bem em qual naipe vai em cada uma.",
+        "Antes de mover, veja o espaço que vai abrir. Se à esquerda há um rei, você perde um lugar.",
+        "Toque em uma carta e ela vai para o espaço certo. Você não precisa procurar."
+      ],
+      "stuck": [
+        {
+          "q": "Quais cartas ficam quando dou de novo?",
+          "a": "As que já estão certas: um 2 no começo da fileira e as que o seguem em ordem. O resto é embaralhado."
+        },
+        {
+          "q": "Os quatro espaços estão atrás de reis. Acabou?",
+          "a": "Não enquanto restar uma nova distribuição. Toque no botão. Sem ela, desfaça jogadas até abrir outro espaço."
+        }
+      ],
+      "shots": [
+        "Quatro fileiras de treze lugares com quatro espaços."
+      ],
+      "aliases": [
+        "paciência montana",
+        "paciência das lacunas"
+      ],
+      "seoDescription": "Deslize 48 cartas por quatro espaços até cada fileira ir do 2 ao rei. A mesa tem quatro fileiras de 13 lugares com 48 cartas e quatro espaços."
+    }
+  }
+}

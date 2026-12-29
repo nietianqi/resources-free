@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 77,
+  "color": "#5a2323",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Canfield Solitaire",
+      "seoTitle": "Canfield Solitaire: Free Online, Every Deal Can Be Won",
+      "index": true,
+      "tagline": "A small table and a stubborn reserve of 13 cards. Suits start at a new rank every time.",
+      "description": "Four short columns, a reserve you must get rid of, and suits that do not start with the ace but with whatever card is dealt first. Canfield looks harmless and is known for being tough. Our deals are picked so that there is always a way.",
+      "howTo": [
+        "Build columns down with the colors taking turns. A king may go on an ace.",
+        "Build the four suits up from the rank shown at the top, going from king on to ace.",
+        "Tap the stock to turn three cards. The top one can be played. An empty stock can be turned over as often as you like."
+      ],
+      "facts": [
+        "The reserve holds 13 cards, and only its top card can be used.",
+        "An empty column is filled from the reserve at once, as long as it has cards.",
+        "You can move a whole column or its last card, but not a part of it.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Play from the reserve whenever you can. It is the only pile that never gets easier by waiting.",
+        "Remember the order of the waste. Taking one card changes which ones you see on the next round.",
+        "Do not hurry with the suits. A card there can no longer hold one of the other color."
+      ],
+      "stuck": [
+        {
+          "q": "Why do my suits start with a 7?",
+          "a": "The first card dealt decides it. All four suits start with that rank, go up to the king, on to the ace, and end one below the start."
+        },
+        {
+          "q": "Why did a card jump into the empty column?",
+          "a": "That is a rule of the game. While the reserve has cards, its top card fills the gap at once."
+        }
+      ],
+      "shots": [
+        "Four columns, the reserve on the left and three turned cards."
+      ],
+      "aliases": [
+        "demon patience",
+        "canfield patience",
+        "reserve solitaire"
+      ],
+      "seoDescription": "A small table and a stubborn reserve of 13 cards. Suits start at a new rank every time. The reserve holds 13 cards, and only its top card can be used."
+    },
+    "zh": {
+      "title": "坎菲尔德接龙",
+      "seoTitle": "坎菲尔德接龙：免费在线纸牌，每一局都能赢",
+      "index": true,
+      "tagline": "桌面很小，13 张储备牌很顽固，每局的起始点数都不一样。",
+      "description": "四个短列，一叠必须清掉的储备牌，而且花色堆不是从 A 开始，而是从发出的第一张牌开始。它看起来无害，其实以难著称。我们挑选的牌局保证都有解。",
+      "howTo": [
+        "列中按颜色交替、由大到小接。K 可以放在 A 上。",
+        "四种花色从上方显示的点数开始往上收，到 K 之后接 A。",
+        "点牌堆一次翻三张，最上面那张可以用。牌堆空了可以无限次翻回来。"
+      ],
+      "facts": [
+        "储备牌有 13 张，只有最上面一张能用。",
+        "只要储备里还有牌，空列会立刻由它补上。",
+        "可以移动整列或最后一张，不能只移动其中一段。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "能用储备牌就用，只有这一叠不会因为等待而变容易。",
+        "记住翻过的牌的顺序，拿走一张就会改变下一轮能看到的牌。",
+        "收花色不要太急，收走的牌就不能再接另一种颜色了。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么我的花色从 7 开始？",
+          "a": "由发出的第一张牌决定。四种花色都从这个点数开始，升到 K，再接 A，最后停在起点的前一位。"
+        },
+        {
+          "q": "为什么有张牌自动跑进了空列？",
+          "a": "这是规则。储备里还有牌时，最上面那张会马上补进空位。"
+        }
+      ],
+      "shots": [
+        "四列牌，左边是储备牌，还有翻开的三张牌。"
+      ],
+      "aliases": [
+        "坎菲尔德纸牌",
+        "储备接龙",
+        "魔鬼接龙"
+      ],
+      "seoDescription": "桌面很小，13 张储备牌很顽固，每局的起始点数都不一样。储备牌有 13 张，只有最上面一张能用。只要储备里还有牌，空列会立刻由它补上。可以移动整列或最后一张，不能只移动其中一段。每一局都能赢，我们用电脑逐一验证过。"
+    },
+    "ja": {
+      "title": "キャンフィールド",
+      "seoTitle": "キャンフィールド ソリティア：必ず解ける無料トランプ",
+      "index": true,
+      "tagline": "小さな場と手ごわい13枚のリザーブ。始まりの数字は毎回変わります。",
+      "description": "短い4列と、減らさなければならないリザーブ。マークの山はAからではなく、最初に配られたカードの数字から始まります。見た目はやさしそうでも難しいことで有名ですが、ここでは必ず解ける配札だけを選んでいます。",
+      "howTo": [
+        "列は色を交互に、数字を小さくしながら重ねます。Aの上にKを置けます。",
+        "4つのマークは、上に示された数字から始めて大きくし、Kの次はAに続きます。",
+        "山札をタップすると3枚めくれ、一番上が使えます。空になれば何度でも戻せます。"
+      ],
+      "facts": [
+        "リザーブは13枚で、使えるのは一番上だけです。",
+        "リザーブがあるかぎり、空いた列はすぐにそこから埋まります。",
+        "動かせるのは列全体か最後の1枚で、途中からは動かせません。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "使えるときは必ずリザーブから。待っても楽にならない唯一の山です。",
+        "めくった順番を覚えましょう。1枚取ると、次の周で見えるカードが変わります。",
+        "マークの山へ急がないこと。上げたカードは、もう別の色を受けられません。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜマークが7から始まるのですか？",
+          "a": "最初に配られたカードで決まります。4つともその数字から始まり、K、Aと続き、始まりの1つ前で終わります。"
+        },
+        {
+          "q": "カードが勝手に空いた列に入りました。なぜですか？",
+          "a": "ルールどおりです。リザーブに残りがあると、一番上のカードがすぐに空きを埋めます。"
+        }
+      ],
+      "shots": [
+        "4列と左のリザーブ、めくられた3枚。"
+      ],
+      "aliases": [
+        "デーモン",
+        "キャンフィールド トランプ"
+      ],
+      "seoDescription": "小さな場と手ごわい13枚のリザーブ。始まりの数字は毎回変わります。リザーブは13枚で、使えるのは一番上だけです。リザーブがあるかぎり、空いた列はすぐにそこから埋まります。"
+    },
+    "es": {
+      "title": "Solitario Canfield",
+      "seoTitle": "Solitario Canfield gratis: todas las partidas se ganan",
+      "index": true,
+      "tagline": "Una mesa pequeña y una reserva terca de 13 cartas. Los palos empiezan distinto cada vez.",
+      "description": "Cuatro columnas cortas, una reserva que hay que gastar y palos que no empiezan en el as, sino en la primera carta repartida. Parece inofensivo y tiene fama de duro. Elegimos partidas en las que siempre hay un camino.",
+      "howTo": [
+        "Baja en las columnas alternando colores. Un rey puede ir sobre un as.",
+        "Sube los cuatro palos desde el número que se ve arriba. Después del rey sigue el as.",
+        "Toca el mazo para voltear tres cartas. Se usa la de arriba. El mazo vacío se da vuelta cuantas veces quieras."
+      ],
+      "facts": [
+        "La reserva tiene 13 cartas y solo se usa la de arriba.",
+        "Una columna vacía se llena enseguida desde la reserva, mientras tenga cartas.",
+        "Puedes mover una columna entera o su última carta, pero no una parte.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Juega desde la reserva siempre que puedas. Es el único montón que no mejora con esperar.",
+        "Recuerda el orden del descarte. Al tomar una carta cambian las que verás en la vuelta siguiente.",
+        "No te apures con los palos. Una carta allí ya no sostiene a otra del otro color."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué mis palos empiezan en 7?",
+          "a": "Lo decide la primera carta repartida. Los cuatro empiezan en ese número, suben al rey, siguen con el as y acaban uno antes del inicio."
+        },
+        {
+          "q": "¿Por qué una carta saltó a la columna vacía?",
+          "a": "Es la regla. Mientras la reserva tenga cartas, la de arriba llena el hueco enseguida."
+        }
+      ],
+      "shots": [
+        "Cuatro columnas, la reserva a la izquierda y tres cartas volteadas."
+      ],
+      "aliases": [
+        "canfield cartas",
+        "solitario con reserva"
+      ],
+      "seoDescription": "Una mesa pequeña y una reserva terca de 13 cartas. Los palos empiezan distinto cada vez. La reserva tiene 13 cartas y solo se usa la de arriba."
+    },
+    "pt": {
+      "title": "Paciência Canfield",
+      "seoTitle": "Paciência Canfield grátis: toda partida pode ser vencida",
+      "index": true,
+      "tagline": "Uma mesa pequena e uma reserva teimosa de 13 cartas. O início dos naipes muda sempre.",
+      "description": "Quatro colunas curtas, uma reserva que você precisa gastar e naipes que não começam no ás, e sim na primeira carta dada. Parece inofensiva e tem fama de dura. Escolhemos partidas em que sempre há um caminho.",
+      "howTo": [
+        "Desça nas colunas alternando as cores. Um rei pode ir sobre um ás.",
+        "Suba os quatro naipes a partir do número mostrado no topo. Depois do rei vem o ás.",
+        "Toque no monte para virar três cartas. A de cima pode ser usada. O monte vazio pode ser virado quantas vezes quiser."
+      ],
+      "facts": [
+        "A reserva tem 13 cartas, e só a de cima pode ser usada.",
+        "Uma coluna vazia é preenchida na hora pela reserva, enquanto ela tiver cartas.",
+        "Você pode mover uma coluna inteira ou a última carta, mas não uma parte.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Jogue da reserva sempre que puder. É a única pilha que não melhora com a espera.",
+        "Lembre a ordem do descarte. Tirar uma carta muda as que você verá na próxima volta.",
+        "Não tenha pressa com os naipes. Lá, a carta já não segura outra da outra cor."
+      ],
+      "stuck": [
+        {
+          "q": "Por que meus naipes começam no 7?",
+          "a": "A primeira carta dada decide. Os quatro começam nesse número, sobem ao rei, seguem no ás e acabam um antes do início."
+        },
+        {
+          "q": "Por que uma carta pulou para a coluna vazia?",
+          "a": "É a regra. Enquanto a reserva tiver cartas, a de cima preenche o espaço na hora."
+        }
+      ],
+      "shots": [
+        "Quatro colunas, a reserva à esquerda e três cartas viradas."
+      ],
+      "aliases": [
+        "canfield cartas",
+        "paciência com reserva"
+      ],
+      "seoDescription": "Uma mesa pequena e uma reserva teimosa de 13 cartas. O início dos naipes muda sempre. A reserva tem 13 cartas, e só a de cima pode ser usada."
+    }
+  }
+}

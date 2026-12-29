@@ -1,0 +1,231 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "casual"
+  ],
+  "added": "2026-12-29",
+  "rank": 73,
+  "color": "#1f4a78",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Three Peaks Solitaire",
+      "seoTitle": "Three Peaks Solitaire: Free Card Game with Long Runs",
+      "index": true,
+      "tagline": "Take apart three mountains of cards. Every card in a row is worth more than the last.",
+      "description": "Three overlapping peaks, one open card and a simple rule: one up or one down. The kings and aces join hands here, so runs can go on and on. Each card of a run scores more than the one before, which makes you think twice before you touch the stock.",
+      "howTo": [
+        "Tap a free card that is one higher or one lower than the open card. Kings and aces fit together.",
+        "A card is free, and turns over, when no other card lies on it.",
+        "Tap the stock when nothing fits. That gives you a new card and ends your run."
+      ],
+      "facts": [
+        "There are 28 cards in the peaks and 23 in the stock.",
+        "The first card of a run scores 10, the second 20, the third 30 and so on.",
+        "Each of the three tops gives 100 extra points.",
+        "Every deal has at least one way to clear all three peaks. We checked them with a computer."
+      ],
+      "tips": [
+        "Do not turn the stock while you have a card that fits. The run is worth more than you think.",
+        "When you can choose, take the card that turns over a covered one.",
+        "Look at the ranks that are still open. Going up and down between two of them, such as 7, 8, 7, 8, keeps a run alive."
+      ],
+      "stuck": [
+        {
+          "q": "Why did my points per card drop?",
+          "a": "You turned the stock. That starts a new run at 10 points, however long the last one was."
+        },
+        {
+          "q": "What happens when the stock is empty?",
+          "a": "You can go on as long as a free card fits the open one. When nothing fits, the round is over and your points count."
+        }
+      ],
+      "shots": [
+        "Three peaks of covered cards above a row of open ones."
+      ],
+      "aliases": [
+        "tri peaks style solitaire",
+        "triple peaks cards",
+        "mountain solitaire"
+      ],
+      "seoDescription": "Take apart three mountains of cards. Every card in a row is worth more than the last. There are 28 cards in the peaks and 23 in the stock."
+    },
+    "zh": {
+      "title": "三峰接龙",
+      "seoTitle": "三峰接龙：免费在线纸牌，连得越长分越高",
+      "index": true,
+      "tagline": "拆掉三座牌山，同一串里的每一张都比前一张更值钱。",
+      "description": "三座叠在一起的牌山，一张明牌，规则只有一条：大一点或小一点。这里 K 和 A 相连，所以能一直接下去。一串中每张牌的分数都比前一张高，翻牌堆之前一定要多想一下。",
+      "howTo": [
+        "点一张没被压住的牌，只要比明牌大一点或小一点。K 和 A 可以相接。",
+        "上面没有别的牌压着时，这张牌就会翻开并可以拿走。",
+        "没有能接的牌就点牌堆，会得到新的明牌，同时这一串结束。"
+      ],
+      "facts": [
+        "三座山共 28 张牌，牌堆有 23 张。",
+        "一串里第一张 10 分，第二张 20 分，第三张 30 分，依次增加。",
+        "三个山顶每个另加 100 分。",
+        "每一局都至少有一种拆完三座山的办法，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "还有牌能接时不要翻牌堆，这一串比你想的更值钱。",
+        "可以选择时，优先拿能翻开暗牌的那张。",
+        "看看还有哪些点数露在外面，在两个点数间来回接，比如 7、8、7、8，就能把一串延长。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么每张牌的分数突然变少了？",
+          "a": "因为你翻了牌堆。不管上一串多长，新的一串都从 10 分重新开始。"
+        },
+        {
+          "q": "牌堆空了怎么办？",
+          "a": "只要还有牌能接明牌就可以继续。没有牌能接时本局结束，按得分结算。"
+        }
+      ],
+      "shots": [
+        "三座盖着的牌山，最下面一排是明牌。"
+      ],
+      "aliases": [
+        "三塔纸牌",
+        "三峰纸牌",
+        "金字塔连牌"
+      ],
+      "seoDescription": "拆掉三座牌山，同一串里的每一张都比前一张更值钱。三座山共 28 张牌，牌堆有 23 张。一串里第一张 10 分，第二张 20 分，第三张 30 分，依次增加。三个山顶每个另加 100 分。"
+    },
+    "ja": {
+      "title": "スリーピークス",
+      "seoTitle": "スリーピークス ソリティア：長くつなぐ無料トランプ",
+      "index": true,
+      "tagline": "3つの山を崩そう。続けて取るほど1枚の得点が上がります。",
+      "description": "重なった3つの山と表のカード1枚。ルールは「1つ上か1つ下」だけです。ここではKとAもつながるので、どこまでも続けられます。続けて取るほど得点が増えるため、山札をめくる前によく考えたくなります。",
+      "howTo": [
+        "表のカードより1つ大きいか小さい、空いているカードをタップします。KとAもつながります。",
+        "上に何も乗っていないカードは表になり、取れるようになります。",
+        "合うカードがなければ山札をタップします。新しいカードが出て、連続はそこで切れます。"
+      ],
+      "facts": [
+        "山は全部で28枚、山札は23枚です。",
+        "連続の1枚目は10点、2枚目は20点、3枚目は30点と増えていきます。",
+        "3つの頂上はそれぞれ100点のボーナスです。",
+        "どの配札にも3つの山をすべて崩す手順があります。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "合うカードがあるうちは山札をめくらないこと。連続の価値は思ったより大きいものです。",
+        "選べるときは、伏せたカードがめくれるほうを取りましょう。",
+        "見えている数字を確認しましょう。7、8、7、8のように往復すると連続が伸びます。"
+      ],
+      "stuck": [
+        {
+          "q": "1枚の得点が急に下がったのはなぜですか？",
+          "a": "山札をめくったからです。前の連続がどれだけ長くても、次はまた10点から始まります。"
+        },
+        {
+          "q": "山札がなくなったらどうなりますか？",
+          "a": "合うカードがあるかぎり続けられます。なくなった時点で終わり、そこまでの得点が記録されます。"
+        }
+      ],
+      "shots": [
+        "伏せたカードの3つの山と、その下の表向きの列。"
+      ],
+      "aliases": [
+        "3つの山 ソリティア",
+        "トライピークス風"
+      ],
+      "seoDescription": "3つの山を崩そう。続けて取るほど1枚の得点が上がります。山は全部で28枚、山札は23枚です。連続の1枚目は10点、2枚目は20点、3枚目は30点と増えていきます。3つの頂上はそれぞれ100点のボーナスです。"
+    },
+    "es": {
+      "title": "Solitario Tres Picos",
+      "seoTitle": "Solitario Tres Picos gratis: cadenas largas, más puntos",
+      "index": true,
+      "tagline": "Desarma tres montañas de cartas. Cada carta seguida vale más que la anterior.",
+      "description": "Tres picos superpuestos, una carta abierta y una regla simple: una más o una menos. Aquí el rey y el as se dan la mano, así que las cadenas pueden seguir y seguir. Cada carta de la cadena suma más que la anterior, y eso te hace pensar antes de tocar el mazo.",
+      "howTo": [
+        "Toca una carta libre que sea una más alta o una más baja que la abierta. Rey y as encajan.",
+        "Una carta queda libre y se voltea cuando no tiene otra encima.",
+        "Si nada encaja, toca el mazo. Sale otra carta y tu cadena termina."
+      ],
+      "facts": [
+        "Hay 28 cartas en los picos y 23 en el mazo.",
+        "La primera carta de una cadena da 10 puntos, la segunda 20, la tercera 30 y así.",
+        "Cada una de las tres cimas da 100 puntos extra.",
+        "Cada partida tiene al menos una forma de quitar los tres picos. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "No voltees el mazo mientras algo encaje. La cadena vale más de lo que parece.",
+        "Si puedes elegir, toma la carta que destapa otra.",
+        "Mira qué números siguen abiertos. Ir y venir entre dos, como 7, 8, 7, 8, alarga la cadena."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué bajaron mis puntos por carta?",
+          "a": "Porque volteaste el mazo. La cadena nueva empieza otra vez en 10 puntos, por larga que fuera la anterior."
+        },
+        {
+          "q": "¿Qué pasa cuando se acaba el mazo?",
+          "a": "Puedes seguir mientras una carta libre encaje. Cuando ya no hay ninguna, la ronda termina y cuentan tus puntos."
+        }
+      ],
+      "shots": [
+        "Tres picos de cartas tapadas sobre una fila de cartas abiertas."
+      ],
+      "aliases": [
+        "tres torres",
+        "solitario de las montañas"
+      ],
+      "seoDescription": "Desarma tres montañas de cartas. Cada carta seguida vale más que la anterior. Hay 28 cartas en los picos y 23 en el mazo."
+    },
+    "pt": {
+      "title": "Paciência Três Picos",
+      "seoTitle": "Paciência Três Picos grátis: sequências longas, mais pontos",
+      "index": true,
+      "tagline": "Desmonte três montanhas de cartas. Cada carta seguida vale mais que a anterior.",
+      "description": "Três picos sobrepostos, uma carta aberta e uma regra simples: uma acima ou uma abaixo. Aqui o rei e o ás se ligam, então a sequência pode ir longe. Cada carta soma mais que a anterior, e isso faz você pensar antes de tocar no monte.",
+      "howTo": [
+        "Toque em uma carta livre que seja uma acima ou uma abaixo da aberta. Rei e ás combinam.",
+        "Uma carta fica livre e vira quando não há outra sobre ela.",
+        "Se nada servir, toque no monte. Sai outra carta e a sequência acaba."
+      ],
+      "facts": [
+        "São 28 cartas nos picos e 23 no monte.",
+        "A primeira carta da sequência dá 10 pontos, a segunda 20, a terceira 30 e assim por diante.",
+        "Cada um dos três topos dá 100 pontos extras.",
+        "Toda partida tem pelo menos um jeito de tirar os três picos. Conferimos com um computador."
+      ],
+      "tips": [
+        "Não vire o monte enquanto algo servir. A sequência vale mais do que parece.",
+        "Quando puder escolher, tire a carta que revela outra.",
+        "Veja quais números ainda estão abertos. Ir e voltar entre dois, como 7, 8, 7, 8, estica a sequência."
+      ],
+      "stuck": [
+        {
+          "q": "Por que meus pontos por carta caíram?",
+          "a": "Porque você virou o monte. A nova sequência começa de novo em 10 pontos, por mais longa que fosse a anterior."
+        },
+        {
+          "q": "O que acontece quando o monte acaba?",
+          "a": "Você continua enquanto uma carta livre servir. Quando nenhuma serve, a rodada termina e valem os seus pontos."
+        }
+      ],
+      "shots": [
+        "Três picos de cartas viradas sobre uma fileira de cartas abertas."
+      ],
+      "aliases": [
+        "três torres",
+        "paciência das montanhas"
+      ],
+      "seoDescription": "Desmonte três montanhas de cartas. Cada carta seguida vale mais que a anterior. São 28 cartas nos picos e 23 no monte."
+    }
+  }
+}

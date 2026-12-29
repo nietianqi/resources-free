@@ -1,0 +1,234 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "versus-computer",
+    "strategy"
+  ],
+  "added": "2026-12-29",
+  "rank": 93,
+  "color": "#1e3a5f",
+  "scoreUnit": "score",
+  "scoreOrder": "high",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Spades",
+      "seoTitle": "Spades: Free Online Card Game with a Computer Partner",
+      "index": true,
+      "tagline": "Bid your tricks, trust your partner and let spades win. A full game to 200 points.",
+      "description": "You and Leo play against Mia and Ana. First everybody says how many tricks they will take, then you have to deliver together. Too few costs you dearly, and too many adds up to a penalty as well.",
+      "howTo": [
+        "Look at your hand and choose how many tricks you expect to take.",
+        "Follow the suit that was led. If you cannot, play any card. Spades beat all other suits.",
+        "Your bid and Leo's are added up. Together you need at least that many tricks."
+      ],
+      "facts": [
+        "Four players in two teams, 13 cards each. The first team to reach 200 points wins.",
+        "A bid you make gives 10 points for each trick bid and 1 for each extra trick.",
+        "A bid you miss costs 10 points for each trick bid. Ten extra tricks over time cost 100.",
+        "Spades may be led only after one has been played on another suit, or when nothing else is left."
+      ],
+      "tips": [
+        "Count aces and guarded kings as one trick each, and spades from the fourth on as one each.",
+        "If Leo is already winning the trick, throw a low card and save your high ones.",
+        "Once you have your tricks, lose the rest on purpose. Extra tricks come back to bite you."
+      ],
+      "stuck": [
+        {
+          "q": "Why is a spade not allowed at the start of a trick?",
+          "a": "Because no spade has been played on another suit yet. As soon as one has, or when you hold only spades, you may lead them."
+        },
+        {
+          "q": "What do the numbers next to the names mean?",
+          "a": "Tricks taken and tricks bid in this deal. 2/4 means two of four so far."
+        }
+      ],
+      "shots": [
+        "Two teams of two, a trick in the middle and your hand below."
+      ],
+      "aliases": [
+        "spades with partner",
+        "bid and trump",
+        "call the tricks"
+      ],
+      "seoDescription": "Bid your tricks, trust your partner and let spades win. A full game to 200 points."
+    },
+    "zh": {
+      "title": "黑桃王",
+      "seoTitle": "黑桃王：和电脑搭档的免费在线纸牌",
+      "index": true,
+      "tagline": "先叫墩数，相信搭档，让黑桃称王。完整牌局，先到 200 分获胜。",
+      "description": "你和里奥一队，对手是米娅和安娜。先各自说出能拿几墩，然后两人一起完成。拿少了要重罚，拿多了攒起来也会受罚。",
+      "howTo": [
+        "看看手牌，选择你预计能拿几墩。",
+        "有领出的花色就必须跟，没有则可以出任何牌。黑桃压过其他所有花色。",
+        "你和里奥的叫墩数相加，两人合计至少要拿到这么多。"
+      ],
+      "facts": [
+        "四人分两队，每人 13 张。先到 200 分的一队获胜。",
+        "完成叫墩，每墩得 10 分，多拿的每墩加 1 分。",
+        "没完成则每墩扣 10 分。多拿的墩累计满十墩扣 100 分。",
+        "要等有人在别的花色上出过黑桃，或手里只剩黑桃，才能领出黑桃。"
+      ],
+      "tips": [
+        "A 和有保护的 K 各算一墩，黑桃从第四张起每张算一墩。",
+        "里奥已经赢着这一墩时，垫小牌，把大牌留下。",
+        "墩数够了之后，剩下的要故意输掉，多拿迟早要还。"
+      ],
+      "stuck": [
+        {
+          "q": "为什么一墩开始时不能出黑桃？",
+          "a": "因为还没有人在别的花色上出过黑桃。出过之后，或者你手里只剩黑桃时，就可以领出。"
+        },
+        {
+          "q": "名字旁边的数字是什么意思？",
+          "a": "本局已拿的墩数和叫的墩数。2/4 表示叫了四墩，已经拿到两墩。"
+        }
+      ],
+      "shots": [
+        "两队各两人，中间是这一墩，下方是你的手牌。"
+      ],
+      "aliases": [
+        "黑桃纸牌",
+        "叫墩游戏",
+        "黑桃大战"
+      ],
+      "seoDescription": "先叫墩数，相信搭档，让黑桃称王。完整牌局，先到 200 分获胜。四人分两队，每人 13 张。先到 200 分的一队获胜。完成叫墩，每墩得 10 分，多拿的每墩加 1 分。"
+    },
+    "ja": {
+      "title": "スペード",
+      "seoTitle": "スペード：コンピューターと組んで遊ぶ無料トランプ",
+      "index": true,
+      "tagline": "取る数を宣言し、味方を信じ、切り札はスペード。200点先取の本格ルールです。",
+      "description": "あなたとレオが組み、ミアとアナのペアと対戦します。まず何トリック取るかを宣言し、2人で達成します。足りないと大きな失点、取りすぎも積み重なると罰があります。",
+      "howTo": [
+        "手札を見て、取れそうなトリックの数を選びます。",
+        "最初のマークを持っていれば出します。なければ何でも出せます。スペードはほかのどのマークにも勝ちます。",
+        "あなたとレオの宣言を足した数だけ、2人で取る必要があります。"
+      ],
+      "facts": [
+        "4人が2組に分かれ、手札は13枚ずつ。先に200点に達した組の勝ちです。",
+        "達成すると宣言1つにつき10点、余分に取ったトリックは1つ1点です。",
+        "失敗すると宣言1つにつき10点を失います。余分なトリックが合計10になると100点引かれます。",
+        "スペードから始められるのは、だれかが切り札として出したあとか、手札がスペードだけのときです。"
+      ],
+      "tips": [
+        "Aと守られたKは1つずつ、スペードは4枚目から1枚につき1つと数えましょう。",
+        "レオが勝っているトリックには弱いカードを出し、強いカードを残しましょう。",
+        "必要な数が取れたら、残りはわざと負けましょう。取りすぎは後で響きます。"
+      ],
+      "stuck": [
+        {
+          "q": "なぜ最初にスペードを出せないのですか？",
+          "a": "まだだれも切り札として使っていないからです。使われたあとか、手札がスペードだけになれば出せます。"
+        },
+        {
+          "q": "名前の横の数字は何ですか？",
+          "a": "この回で取ったトリックと宣言した数です。2/4なら、4つの宣言のうち2つ取ったという意味です。"
+        }
+      ],
+      "shots": [
+        "2人ずつの2組、中央のトリック、下に自分の手札。"
+      ],
+      "aliases": [
+        "スペーズ",
+        "切り札ゲーム",
+        "トリックテイキング"
+      ],
+      "seoDescription": "取る数を宣言し、味方を信じ、切り札はスペード。200点先取の本格ルールです。4人が2組に分かれ、手札は13枚ずつ。先に200点に達した組の勝ちです。達成すると宣言1つにつき10点、余分に取ったトリックは1つ1点です。"
+    },
+    "es": {
+      "title": "Picas",
+      "seoTitle": "Picas: juego de cartas gratis con compañero de equipo",
+      "index": true,
+      "tagline": "Anuncia tus bazas, confía en tu compañero y deja mandar a las picas. A 200 puntos.",
+      "description": "Tú y Leo juegan contra Mía y Ana. Primero cada uno dice cuántas bazas hará, y luego hay que cumplir entre los dos. Quedarse corto cuesta caro, y pasarse también termina en castigo.",
+      "howTo": [
+        "Mira tu mano y elige cuántas bazas esperas hacer.",
+        "Sigue el palo de salida. Si no puedes, juega cualquier carta. Las picas ganan a todos los demás palos.",
+        "Se suman tu anuncio y el de Leo. Juntos necesitan al menos esas bazas."
+      ],
+      "facts": [
+        "Cuatro jugadores en dos equipos, 13 cartas cada uno. Gana el primer equipo que llega a 200 puntos.",
+        "Cumplir da 10 puntos por baza anunciada y 1 por cada baza de más.",
+        "Fallar cuesta 10 puntos por baza anunciada. Diez bazas de más acumuladas cuestan 100.",
+        "Solo se sale con picas después de que alguien juegue una en otro palo o si no queda otra cosa."
+      ],
+      "tips": [
+        "Cuenta una baza por cada as y cada rey protegido, y una por cada pica desde la cuarta.",
+        "Si Leo ya gana la baza, tira una carta baja y guarda las altas.",
+        "Cuando tengas tus bazas, pierde las demás a propósito. Las de más se pagan luego."
+      ],
+      "stuck": [
+        {
+          "q": "¿Por qué no puedo salir con una pica?",
+          "a": "Porque nadie ha jugado una en otro palo todavía. Después de eso, o si solo tienes picas, ya puedes."
+        },
+        {
+          "q": "¿Qué significan los números junto a los nombres?",
+          "a": "Las bazas hechas y las anunciadas en esta mano. 2/4 quiere decir dos de cuatro."
+        }
+      ],
+      "shots": [
+        "Dos equipos de dos, una baza en el centro y tu mano abajo."
+      ],
+      "aliases": [
+        "espadas cartas",
+        "anunciar bazas",
+        "juego de triunfos"
+      ],
+      "seoDescription": "Anuncia tus bazas, confía en tu compañero y deja mandar a las picas. A 200 puntos. Cumplir da 10 puntos por baza anunciada y 1 por cada baza de más."
+    },
+    "pt": {
+      "title": "Espadas",
+      "seoTitle": "Espadas: jogo de cartas grátis com parceiro",
+      "index": true,
+      "tagline": "Diga quantas vazas fará, confie no parceiro e deixe as espadas mandarem. Até 200 pontos.",
+      "description": "Você e Leo jogam contra Mia e Ana. Primeiro cada um diz quantas vazas vai fazer, e depois os dois precisam cumprir juntos. Fazer de menos custa caro, e fazer demais também acaba em multa.",
+      "howTo": [
+        "Olhe sua mão e escolha quantas vazas espera fazer.",
+        "Siga o naipe de saída. Se não puder, jogue qualquer carta. Espadas vencem todos os outros naipes.",
+        "O seu lance e o de Leo são somados. Juntos vocês precisam de pelo menos essas vazas."
+      ],
+      "facts": [
+        "Quatro jogadores em duas duplas, 13 cartas cada. Vence a primeira dupla a chegar a 200 pontos.",
+        "Cumprir dá 10 pontos por vaza anunciada e 1 por vaza extra.",
+        "Falhar custa 10 pontos por vaza anunciada. Dez vazas extras acumuladas custam 100.",
+        "Só se sai com espadas depois que alguém jogar uma em outro naipe ou se não restar outra coisa."
+      ],
+      "tips": [
+        "Conte uma vaza por ás e por rei protegido, e uma por espada a partir da quarta.",
+        "Se Leo já está ganhando a vaza, jogue uma carta baixa e guarde as altas.",
+        "Depois de cumprir, perca o resto de propósito. As vazas extras cobram a conta depois."
+      ],
+      "stuck": [
+        {
+          "q": "Por que não posso sair com espadas?",
+          "a": "Porque ninguém jogou uma em outro naipe ainda. Depois disso, ou se você só tiver espadas, já pode."
+        },
+        {
+          "q": "O que são os números ao lado dos nomes?",
+          "a": "As vazas feitas e as anunciadas nesta mão. 2/4 quer dizer duas de quatro."
+        }
+      ],
+      "shots": [
+        "Duas duplas, uma vaza no meio e sua mão embaixo."
+      ],
+      "aliases": [
+        "espadas cartas",
+        "jogo de vazas",
+        "trunfo"
+      ],
+      "seoDescription": "Diga quantas vazas fará, confie no parceiro e deixe as espadas mandarem. Até 200 pontos. Cumprir dá 10 pontos por vaza anunciada e 1 por vaza extra."
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "status": "published",
+  "category": "cards",
+  "tags": [
+    "cards",
+    "solitaire",
+    "brain"
+  ],
+  "added": "2026-12-29",
+  "rank": 81,
+  "color": "#6a3d1e",
+  "scoreUnit": "time",
+  "scoreOrder": "low",
+  "input": [
+    "mouse",
+    "touch",
+    "keyboard"
+  ],
+  "source": {
+    "type": "internal"
+  },
+  "i18n": {
+    "en": {
+      "title": "Baker's Dozen",
+      "seoTitle": "Baker's Dozen Solitaire: Free, All Cards Open, Always Winnable",
+      "index": true,
+      "tagline": "Thirteen columns, no hidden cards and no luck after the deal. Pure planning.",
+      "description": "Everything lies open from the first second, there is no stock and no free place. You build down whatever the suit, and an empty column stays empty for good. Good for players who like to sit back and think a few moves ahead.",
+      "howTo": [
+        "Put the last card of a column on any card that is one higher. Suits do not matter there.",
+        "Build the four suits from ace to king on the right.",
+        "Only one card moves at a time."
+      ],
+      "facts": [
+        "There are 13 columns of 4 cards, a baker's dozen.",
+        "Kings are laid at the bottom of their column before you start, so they never block anything.",
+        "An empty column cannot be filled again.",
+        "Every deal can be won. We checked them with a computer."
+      ],
+      "tips": [
+        "Find the aces and twos first and plan how to reach them.",
+        "Do not put a card on another of its suit that is needed earlier. You would lock it in.",
+        "Long tidy columns are fine as long as no low card is buried in them."
+      ],
+      "stuck": [
+        {
+          "q": "What do I do with an empty column?",
+          "a": "Nothing. It cannot be used again, and that is normal. Emptying one still helps, because its cards have gone somewhere useful."
+        },
+        {
+          "q": "Why is the king always at the back?",
+          "a": "A king can never be put on another card, so it would block a column for the whole game. The rules move it to the bottom at the start."
+        }
+      ],
+      "shots": [
+        "Thirteen short columns in two rows with the suits on the right."
+      ],
+      "aliases": [
+        "bakers dozen patience",
+        "open solitaire"
+      ],
+      "seoDescription": "Thirteen columns, no hidden cards and no luck after the deal. Pure planning. There are 13 columns of 4 cards, a baker's dozen."
+    },
+    "zh": {
+      "title": "面包师的一打",
+      "seoTitle": "面包师的一打：全部明牌、保证有解的免费接龙",
+      "index": true,
+      "tagline": "十三列，没有暗牌，发完牌就不再靠运气，全凭规划。",
+      "description": "从第一秒起所有牌都看得见，没有牌堆，也没有空位可以借用。往下接时不看花色，空出来的列再也不能用。适合喜欢靠在椅背上多想几步的人。",
+      "howTo": [
+        "把一列最后的牌放到任何大一点的牌上，不看花色。",
+        "在右侧把四种花色从 A 收到 K。",
+        "一次只能移动一张。"
+      ],
+      "facts": [
+        "共 13 列，每列 4 张。欧美把 13 个叫作“面包师的一打”。",
+        "开局时 K 都放在各列的最底下，不会挡住别的牌。",
+        "空列不能再放牌。",
+        "每一局都能赢，我们用电脑逐一验证过。"
+      ],
+      "tips": [
+        "先找到 A 和 2，想好怎样把它们露出来。",
+        "不要把牌压在同花色、更早要用到的牌上，那样会把自己锁死。",
+        "列排得长没关系，只要里面没有埋着小牌。"
+      ],
+      "stuck": [
+        {
+          "q": "空出来的列有什么用？",
+          "a": "没有用，不能再放牌，这是正常规则。但清空一列本身有好处，说明里面的牌都去了有用的地方。"
+        },
+        {
+          "q": "为什么 K 总在最里面？",
+          "a": "K 不能放在任何牌上，如果压在中间会一直堵着那一列，所以规则在开局时就把它放到底部。"
+        }
+      ],
+      "shots": [
+        "分成两排的十三个短列，右侧是花色堆。"
+      ],
+      "aliases": [
+        "贝克十三",
+        "面包师接龙"
+      ],
+      "seoDescription": "十三列，没有暗牌，发完牌就不再靠运气，全凭规划。共 13 列，每列 4 张。欧美把 13 个叫作“面包师的一打”。开局时 K 都放在各列的最底下，不会挡住别的牌。空列不能再放牌。每一局都能赢，我们用电脑逐一验证过。"
+    },
+    "ja": {
+      "title": "ベイカーズダズン",
+      "seoTitle": "ベイカーズダズン：全部見えて必ず解ける無料ソリティア",
+      "index": true,
+      "tagline": "13列、伏せ札なし。配られたあとは運に頼らない、計画だけの勝負です。",
+      "description": "最初からすべてのカードが見え、山札も仮置き場もありません。マークに関係なく小さい順に重ね、空いた列はもう使えません。じっくり何手か先を考えるのが好きな人に向いています。",
+      "howTo": [
+        "列の最後のカードを、1つ大きいカードの上に置きます。マークは関係ありません。",
+        "右側にAからKまでマークごとに積みます。",
+        "動かせるのは1枚ずつです。"
+      ],
+      "facts": [
+        "4枚ずつの13列です。13個のことを英語で「パン屋の1ダース」と呼びます。",
+        "Kは始める前に列の一番下へ移されるので、邪魔になりません。",
+        "空いた列には二度と置けません。",
+        "どの配札も必ず解けます。コンピューターで確かめました。"
+      ],
+      "tips": [
+        "まずAと2を探し、どう取り出すかを考えましょう。",
+        "同じマークで先に必要になるカードの上には置かないこと。閉じ込めてしまいます。",
+        "小さいカードが埋まっていなければ、長くそろった列は問題ありません。"
+      ],
+      "stuck": [
+        {
+          "q": "空いた列は何に使えますか？",
+          "a": "使えません。それが普通です。それでも、その列のカードが役立つ場所へ移ったという意味で前進です。"
+        },
+        {
+          "q": "なぜKはいつも一番奥にあるのですか？",
+          "a": "Kはほかのカードに重ねられず、途中にあるとずっと列をふさぎます。そのため最初に一番下へ移すルールです。"
+        }
+      ],
+      "shots": [
+        "2段に並んだ13の短い列と、右側の置き場。"
+      ],
+      "aliases": [
+        "パン屋の1ダース",
+        "ベイカーズ ソリティア"
+      ],
+      "seoDescription": "13列、伏せ札なし。配られたあとは運に頼らない、計画だけの勝負です。4枚ずつの13列です。13個のことを英語で「パン屋の1ダース」と呼びます。Kは始める前に列の一番下へ移されるので、邪魔になりません。"
+    },
+    "es": {
+      "title": "Docena de Fraile",
+      "seoTitle": "Docena de Fraile: solitario gratis, abierto y con solución",
+      "index": true,
+      "tagline": "Trece columnas, ninguna carta oculta y nada de suerte tras repartir. Puro cálculo.",
+      "description": "Todo está a la vista desde el primer segundo, sin mazo ni lugares libres. Se baja sin mirar el palo, y una columna vacía queda vacía para siempre. Ideal para quien disfruta pensando varias jugadas por adelantado.",
+      "howTo": [
+        "Pon la última carta de una columna sobre cualquiera que sea una más alta. El palo no importa.",
+        "Forma los cuatro palos del as al rey a la derecha.",
+        "Solo se mueve una carta a la vez."
+      ],
+      "facts": [
+        "Hay 13 columnas de 4 cartas, una docena de fraile.",
+        "Los reyes se colocan al fondo de su columna antes de empezar, así que no bloquean nada.",
+        "Una columna vacía no se puede volver a usar.",
+        "Todas las partidas se pueden ganar. Lo comprobamos con una computadora."
+      ],
+      "tips": [
+        "Busca primero los ases y los doses y planea cómo llegar a ellos.",
+        "No pongas una carta sobre otra de su palo que se necesita antes. La dejarías encerrada.",
+        "Las columnas largas y ordenadas están bien si no esconden una carta baja."
+      ],
+      "stuck": [
+        {
+          "q": "¿Qué hago con una columna vacía?",
+          "a": "Nada. No se vuelve a usar, y es normal. Vaciarla ayuda igual, porque sus cartas fueron a un lugar útil."
+        },
+        {
+          "q": "¿Por qué el rey está siempre al fondo?",
+          "a": "Un rey no puede ir sobre otra carta, así que bloquearía la columna toda la partida. La regla lo manda al fondo al empezar."
+        }
+      ],
+      "shots": [
+        "Trece columnas cortas en dos filas, con los palos a la derecha."
+      ],
+      "aliases": [
+        "docena del panadero",
+        "bakers dozen"
+      ],
+      "seoDescription": "Trece columnas, ninguna carta oculta y nada de suerte tras repartir. Puro cálculo. Hay 13 columnas de 4 cartas, una docena de fraile."
+    },
+    "pt": {
+      "title": "Dúzia de Padeiro",
+      "seoTitle": "Dúzia de Padeiro: paciência grátis, aberta e com solução",
+      "index": true,
+      "tagline": "Treze colunas, nenhuma carta oculta e nada de sorte depois de dar as cartas. Só plano.",
+      "description": "Tudo está à vista desde o primeiro segundo, sem monte nem lugar livre. Desce-se sem olhar o naipe, e uma coluna vazia fica vazia para sempre. Boa para quem gosta de pensar várias jogadas à frente.",
+      "howTo": [
+        "Ponha a última carta de uma coluna sobre qualquer uma que seja uma acima. O naipe não importa.",
+        "Monte os quatro naipes do ás ao rei à direita.",
+        "Só uma carta anda por vez."
+      ],
+      "facts": [
+        "São 13 colunas de 4 cartas, uma dúzia de padeiro.",
+        "Os reis vão para o fundo da coluna antes de começar, então não bloqueiam nada.",
+        "Uma coluna vazia não pode ser usada de novo.",
+        "Todas as partidas podem ser vencidas. Conferimos com um computador."
+      ],
+      "tips": [
+        "Ache primeiro os ases e os dois e planeje como chegar a eles.",
+        "Não ponha uma carta sobre outra do mesmo naipe que será necessária antes. Você a prenderia.",
+        "Colunas longas e arrumadas não são problema se não escondem carta baixa."
+      ],
+      "stuck": [
+        {
+          "q": "O que faço com uma coluna vazia?",
+          "a": "Nada. Ela não volta a ser usada, e isso é normal. Esvaziar ajuda mesmo assim, porque as cartas foram para um lugar útil."
+        },
+        {
+          "q": "Por que o rei está sempre no fundo?",
+          "a": "Um rei não pode ir sobre outra carta, então bloquearia a coluna o jogo todo. A regra o leva para o fundo no começo."
+        }
+      ],
+      "shots": [
+        "Treze colunas curtas em duas fileiras, com os naipes à direita."
+      ],
+      "aliases": [
+        "treze do padeiro",
+        "bakers dozen"
+      ],
+      "seoDescription": "Treze colunas, nenhuma carta oculta e nada de sorte depois de dar as cartas. Só plano. São 13 colunas de 4 cartas, uma dúzia de padeiro."
+    }
+  }
+}
