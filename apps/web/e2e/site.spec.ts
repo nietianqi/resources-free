@@ -6,9 +6,10 @@ const games = readdirSync(new URL('../../../packages/games/src', import.meta.url
     const file = new URL(`../../../packages/games/src/${d.name}/game.json`, import.meta.url);
     if (!d.isDirectory() || !existsSync(file)) return [];
     const game = JSON.parse(readFileSync(file, 'utf8'));
-    return game.status === 'published' && game.source.type === 'internal' ? [{ slug: d.name, category: game.category as string }] : [];
+    return game.status === 'published' && game.source.type === 'internal' ? [{ slug: d.name, category: game.category as string, tags: game.tags as string[], input: game.input as string[] }] : [];
   });
 const slugs = games.map((game) => game.slug);
+const memory = games.filter((game) => game.tags.includes('memory'));
 const shot = (name: string, project: string) => (process.env.SHOTS ? { path: `${process.env.SHOTS}/${project}-${name}.png` } : null);
 
 function watch(page: Page) {
@@ -174,7 +175,7 @@ test('typing into the list before its scripts arrive keeps the search', async ({
   }
   await expect(page).toHaveURL('/zh/games/?from=home&q=memory#main');
   await expect(field).toHaveValue('memory');
-  await expect(page.locator('main .game-grid:visible li')).toHaveCount(2);
+  await expect(page.locator('main .game-grid:visible li')).toHaveCount(memory.length);
 });
 
 test('controls combine with search, survive reload and reset to the static list', async ({ page }) => {
@@ -184,7 +185,7 @@ test('controls combine with search, survive reload and reset to the static list'
   await page.locator('main input[type=search]').fill('memory');
   await page.getByRole('combobox', { name: '操作方式' }).selectOption('keyboard');
   // Memory Match has no keyboard control.
-  await expect(page.locator('main .game-grid:visible li')).toHaveCount(1);
+  await expect(page.locator('main .game-grid:visible li')).toHaveCount(memory.filter((game) => game.input.includes('keyboard')).length);
   await expect(page.locator('main .game-grid:visible a[href="/zh/games/memory-match/"]')).toHaveCount(0);
   await page.getByRole('combobox', { name: '操作方式' }).selectOption('touch');
   await expect(page).toHaveURL('/zh/games/?q=memory&input=touch');
